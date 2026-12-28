@@ -35,7 +35,17 @@ from creatoros.asset_cleanup import (
 )
 from creatoros.cartoon_engine import run_cartoon_project
 from creatoros.config import MLX_MODEL_LICENSES, OUTPUT_DIR, PROJECTS_DIR, ROOT_DIR, VOICE_PROFILES, resolve_model_license
+from creatoros.cutout import CUTOUT_CACHE_DIR, is_birefnet_cached, is_cutout_ready, render_cutout_preview
 from creatoros.director import generate_storyboard_ollama, list_ollama_models, normalize_project
+from creatoros.packager import generate_packaging
+from creatoros.sfx_engine import (
+    AMBIENCE_PRESETS,
+    SFX_CACHE_DIR,
+    SFX_CUE_PROMPTS,
+    generate_ambience_preview_wav,
+    generate_sfx_cue_wav,
+    get_sfx_backends_status,
+)
 from creatoros.story_cut import run_story_cut
 from creatoros.studio_telemetry import (
     MODEL_CATALOG,
@@ -57,16 +67,20 @@ STATIC_DIR.mkdir(parents=True, exist_ok=True)
 LIBRARY_DIR.mkdir(parents=True, exist_ok=True)
 REFS_DIR.mkdir(parents=True, exist_ok=True)
 TRAINING_DIR.mkdir(parents=True, exist_ok=True)
+SFX_CACHE_DIR.mkdir(parents=True, exist_ok=True)
+CUTOUT_CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
 MFLUX_PYTHON = ROOT_DIR / ".venv-mflux" / "bin" / "python"
 MFLUX_FLUX2_EDIT = ROOT_DIR / ".venv-mflux" / "bin" / "mflux-generate-flux2-edit"
 
-app = FastAPI(title="CreatorOS Local Studio", version="2.0.0")
+app = FastAPI(title="CreatorOS Local Studio", version="2.1.0")
 app.mount("/static", StaticFiles(directory=str(STATIC_DIR)), name="static")
 app.mount("/videos", StaticFiles(directory=str(OUTPUT_DIR)), name="videos")
 app.mount("/library", StaticFiles(directory=str(LIBRARY_DIR)), name="library")
 app.mount("/references", StaticFiles(directory=str(REFS_DIR)), name="references")
 app.mount("/training", StaticFiles(directory=str(TRAINING_DIR)), name="training")
+app.mount("/sfx", StaticFiles(directory=str(SFX_CACHE_DIR)), name="sfx")
+app.mount("/cutouts", StaticFiles(directory=str(CUTOUT_CACHE_DIR)), name="cutouts")
 
 # --- Single-heavy-job queue (protects 16 GB unified RAM & fanless M4 thermals) ---
 _job_queue: queue.Queue[str] = queue.Queue()
@@ -333,6 +347,23 @@ class DatasetUploadRequest(BaseModel):
     filename: str
     data_url: str
     caption: str = ""
+
+
+class PackagingRequest(BaseModel):
+    use_llm: bool = False
+    hook_override: str = ""
+
+
+class SfxPreviewRequest(BaseModel):
+    kind: str = "sting"
+    mode: str = "cue"  # "cue" | "ambience"
+    sfx_engine: str = "auto"
+
+
+class CutoutPreviewRequest(BaseModel):
+    image_rel_path: str
+    title_behind: str = "3:04 AM"
+    title_color: str = "#38bdf8"
 
 
 # --- Core UI & Overview Routes ---
@@ -735,6 +766,82 @@ def api_web_images_download(req: WebDownloadRequest) -> dict:
         return {"reference": download_reference_image(req.item)}
     except Exception as exc:
         raise HTTPException(400, f"Download failed: {exc}") from exc
+
+
+# --- Packaging & Loop Verifier ---
+@app.get("/api/packaging/{project_name}")
+def api_get_packaging(project_name: str) -> dict:
+    p = OUTPUT_DIR / project_name / "packaging.json"
+    if p.is_file():
+        return {"packaging": json.loads(p.read_text(encoding="utf-8"))}
+    mp4 = OUTPUT_DIR / project_name / "final.mp4"
+    if not mp4.is_file():
+        raise HTTPException(404, f"Video '{project_name}' not found")
+    return {"packaging": generate_packaging(project_name, use_llm=False)}
+
+
+@app.post("/api/packaging/{project_name}")
+def api_generate_packaging(project_name: str, req: PackagingRequest) -> dict:
+    try:
+        return {"packaging": generate_packaging(project_name, use_llm=req.use_llm, hook_override=req.hook_override)}
+    except FileNotFoundError as exc:
+        raise HTTPException(404, str(exc)) from exc
+    except Exception as exc:
+        raise HTTPException(500, f"Packaging failed: {exc}") from exc
+
+
+# --- Local SFX & Ambience Engine ---
+@app.get("/api/sfx/status")
+def api_sfx_status() -> dict:
+    return get_sfx_backends_status()
+
+
+@app.post("/api/sfx/preview")
+def api_sfx_preview(req: SfxPreviewRequest) -> dict:
+    try:
+        if req.mode == "ambience":
+            wav_p, info = generate_ambience_preview_wav(req.kind)
+        else:
+            cue = req.kind if req.kind in SFX_CUE_PROMPTS else "sting"
+            wav_p, info = generate_sfx_cue_wav(cue, sfx_engine=req.sfx_engine)
+        return {"audio_url": f"/sfx/{wav_p.name}", "info": info}
+    except Exception as exc:
+        raise HTTPException(500, f"SFX preview failed: {exc}") from exc
+
+
+# --- BiRefNet Cutout & Text-Behind-Hero Lab ---
+@app.get("/api/cutout/status")
+def api_cutout_status() -> dict:
+    return {
+        "ready": is_cutout_ready(),
+        "birefnet_cached": is_birefnet_cached(),
+        "active_backend": "birefnet_lite_onnx" if is_birefnet_cached() else "depth_anything_v2_mps",
+        "license": "MIT" if is_birefnet_cached() else "Apache-2.0 (Depth fallback)",
+        "repo": "onnx-community/BiRefNet_lite-ONNX",
+    }
+
+
+@app.post("/api/cutout/preview")
+def api_cutout_preview(req: CutoutPreviewRequest) -> dict:
+    p = (ROOT_DIR / req.image_rel_path).resolve()
+    if not str(p).startswith(str(ROOT_DIR.resolve())) or not p.is_file():
+        raise HTTPException(400, f"Invalid image path: {req.image_rel_path}")
+    if not is_cutout_ready():
+        raise HTTPException(400, "No local cutout model cached. Download BiRefNet-lite ONNX or Depth-Anything-V2-Small via System → Models.")
+    try:
+        out_name = f"preview_{p.stem}_{abs(hash(req.title_behind + req.title_color)) % 99999}.jpg"
+        out_jpg = CUTOUT_CACHE_DIR / out_name
+        res = render_cutout_preview(p, out_jpg, title_behind=req.title_behind, title_color=req.title_color)
+        cut_name = Path(res["cutout_png"]).name
+        return {
+            "composite_url": f"/cutouts/{out_name}?t={int(time.time())}",
+            "cutout_url": f"/cutouts/{cut_name}",
+            "title_behind": req.title_behind,
+            "license": res["license"],
+        }
+    except Exception as exc:
+        logger.exception("Cutout preview failed")
+        raise HTTPException(500, f"Cutout failed: {exc}") from exc
 
 
 def main() -> None:

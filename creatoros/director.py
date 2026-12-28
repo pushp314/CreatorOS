@@ -57,8 +57,10 @@ Allowed ui_kind values and fields:
 - live_chat: sender, banner, incoming, reply
 - alert_zero: header, sub_label, status
 Allowed motion: zoom_in_fast, zoom_out_slow, pan_down, snap_zoom
-Allowed sfx: ping, ring, sting, disconnect (or omit sfx)
-Write 8-9 tight scenes totaling 55-72 spoken words (~28-35 seconds). Mix 3-4 ui_scene cuts and 4-5 mlx_image cuts (or 3 hero mlx_image cuts when fast mode is requested)."""
+Allowed sfx: ping, ring, sting, braam, disconnect, door_creak, footsteps, riser, thunder, glitch, heartbeat (or omit sfx)
+Allowed ambience (top-level): rain_night, hallway_hum, radio_static, storm_thunder
+Optional on ONE dramatic mlx_image scene: "title_behind": "2-3 WORD UPPERCASE HOOK"
+Write 8-9 tight scenes totaling 55-72 spoken words (~28-35 seconds). Mix 3-4 ui_scene cuts and 4-5 mlx_image cuts (or 3 hero mlx_image cuts when fast mode is requested). End the last line mid-thought with "—" so it loops seamlessly into shot_01!"""
 
 CARTOON_FABLE_SCHEMA = """Return ONLY valid JSON (no markdown fences, no commentary) matching:
 {
@@ -144,6 +146,8 @@ def normalize_project(
         scenes = []
         valid_ui = {"counter_drop", "incoming_call", "live_chat", "alert_zero"}
         valid_mot = {"zoom_in_fast", "zoom_out_slow", "pan_down", "snap_zoom"}
+        valid_sfx = {"ping", "ring", "sting", "braam", "disconnect", "door_creak", "footsteps", "riser", "thunder", "glitch", "heartbeat"}
+        valid_amb = {"rain_night", "hallway_hum", "radio_static", "storm_thunder"}
         for idx, sc in enumerate(raw_scenes[:10], start=1):
             narr = str(sc.get("narration", "")).strip()
             if not narr:
@@ -185,7 +189,7 @@ def normalize_project(
                         "sub_label": str(sc.get("sub_label", "DEVICES ONLINE")),
                         "status": str(sc.get("status", "Connection lost")),
                     })
-                if sc.get("sfx") in {"ping", "ring", "sting", "disconnect"}:
+                if sc.get("sfx") in valid_sfx:
                     entry["sfx"] = sc["sfx"]
                     entry["sfx_offset"] = float(sc.get("sfx_offset", 0.15))
                 scenes.append(entry)
@@ -207,17 +211,42 @@ def normalize_project(
                     "pause_after": float(sc.get("pause_after", 0.22)),
                     "narration": narr,
                 }
-                if sc.get("sfx") in {"ping", "ring", "sting", "disconnect"}:
+                if sc.get("title_behind"):
+                    entry["title_behind"] = str(sc["title_behind"]).strip().upper()[:24]
+                if sc.get("sfx") in valid_sfx:
                     entry["sfx"] = sc["sfx"]
                     entry["sfx_offset"] = float(sc.get("sfx_offset", 0.10))
                 scenes.append(entry)
 
+        amb = str(parsed.get("ambience", "")).strip().lower()
+        if amb not in valid_amb:
+            blob = (title + " " + " ".join(keywords) + " " + " ".join(s.get("narration", "") for s in scenes)).lower()
+            if any(w in blob for w in ("subway", "train", "hallway", "corridor", "elevator", "basement", "hospital")):
+                amb = "hallway_hum"
+            elif any(w in blob for w in ("storm", "thunder", "lightning")):
+                amb = "storm_thunder"
+            elif any(w in blob for w in ("radio", "static", "broadcast", "frequency", "tv")):
+                amb = "radio_static"
+            else:
+                amb = "rain_night"
+        # Auto-repair degenerate counter_drop (e.g. 0 -> 0) and ensure at least one dramatic title_behind hook
+        has_title_behind = any(bool(s.get("title_behind")) for s in scenes)
+        for s in scenes:
+            if s.get("ui_kind") == "counter_drop" and int(s.get("start_count", 0)) == int(s.get("end_count", 0)):
+                s["start_count"] = 120
+                s["end_count"] = 0
+            if not has_title_behind and s.get("kind") == "mlx_image":
+                tm = re.search(r"\b(\d{1,2}:\d{2})\b", " ".join(sc.get("narration", "") for sc in scenes))
+                s["title_behind"] = tm.group(1) if tm else (title.upper().split()[0][:10] if title else "MIDNIGHT")
+                has_title_behind = True
         return {
             "project_name": project_name,
             "engine": "story_cut",
             "title": title,
             "character_bible": "assets/characters/dark_anime_protag.json",
             "voice_profile": voice_profile or "storyteller",
+            "ambience": amb,
+            "sfx_engine": "auto",
             "width": 1080,
             "height": 1920,
             "fps": 30,

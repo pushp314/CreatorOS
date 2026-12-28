@@ -145,9 +145,48 @@
                   <select class="input" id="modelSel"><option value="qwen2.5-coder:7b">qwen2.5-coder:7b</option></select>
                 </div>
                 <div>
+                  <label class="field-label" for="ambienceSel">Ambience Bed</label>
+                  <select class="input" id="ambienceSel">
+                    <option value="rain_night" selected>Rain Night Alley</option>
+                    <option value="hallway_hum">Fluorescent Hallway Hum</option>
+                    <option value="radio_static">Late-Night Radio Static</option>
+                    <option value="storm_thunder">Storm &amp; Distant Thunder</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="field-label" for="sfxEngineSel">SFX Backend</label>
+                  <select class="input" id="sfxEngineSel">
+                    <option value="auto" selected>Auto (Commercial Safe First)</option>
+                    <option value="procedural_pro">Procedural Pro DSP (Reverb)</option>
+                    <option value="stable_audio_open">Stable Audio Open (HF Token)</option>
+                    <option value="audiogen_mlx">AudioGen MLX (NC Only)</option>
+                  </select>
+                </div>
+                <div>
                   <label class="field-label" for="loadProjSel">Open Saved Project</label>
                   <select class="input" id="loadProjSel"><option value="">Choose project...</option></select>
                 </div>
+              </div>
+
+              <div class="btn-row" style="margin-top:14px;justify-content:space-between;flex-wrap:wrap">
+                <div class="btn-row">
+                  <select class="input" id="sfxPreviewCue" style="width:170px;padding:7px 10px">
+                    <option value="sting">SFX · Sting</option>
+                    <option value="braam">SFX · Braam</option>
+                    <option value="door_creak">SFX · Door Creak</option>
+                    <option value="footsteps">SFX · Footsteps</option>
+                    <option value="riser">SFX · Riser</option>
+                    <option value="thunder">SFX · Thunder</option>
+                    <option value="heartbeat">SFX · Heartbeat</option>
+                    <option value="glitch">SFX · Glitch</option>
+                    <option value="ring">SFX · Phone Ring</option>
+                    <option value="ping">SFX · Ping</option>
+                    <option value="disconnect">SFX · Disconnect</option>
+                  </select>
+                  <button class="btn btn-soft btn-sm" id="sfxTestBtn" type="button">Audition SFX</button>
+                  <button class="btn btn-ghost btn-sm" id="ambTestBtn" type="button">Audition Ambience</button>
+                </div>
+                <audio id="sfxAudio" controls style="height:30px;max-width:240px;display:none"></audio>
               </div>
 
               <div class="field-grid" style="margin-top:18px;align-items:center">
@@ -290,6 +329,33 @@
         </div>
       </div>
 
+      <!-- BiRefNet Cutout & Text-Behind-Hero Lab -->
+      <div class="surface">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px">
+          <div>
+            <h2 class="h2">Cutout &amp; Text-Behind-Hero Lab</h2>
+            <div class="tiny subtle">Uses <b>BiRefNet-lite ONNX</b> (MIT, local CPU) to isolate your hero and place bold kinetic titles cleanly behind them.</div>
+          </div>
+          <span class="tag good" id="cutoutStatusTag">MIT ONNX</span>
+        </div>
+        <div class="btn-row" style="flex-wrap:wrap">
+          <input class="input" id="cutoutTitle" value="3:04 AM" placeholder="Title behind hero (e.g. DON'T LOOK)" style="max-width:260px" />
+          <input class="input" id="cutoutColor" type="color" value="#38bdf8" style="width:52px;height:38px;padding:3px" title="Glow color" />
+          <button class="btn btn-primary btn-sm" id="runCutoutBtn">Preview Cutout + Title</button>
+        </div>
+        <div class="tiny muted" id="cutoutStatusText" style="margin-top:10px">Pick any reference image above, then preview your multi-plane title composite.</div>
+        <div id="cutoutResultWrap" style="display:none;margin-top:18px;gap:16px;flex-wrap:wrap;align-items:start">
+          <div>
+            <div class="tiny subtle" style="margin-bottom:6px">Text-Behind-Hero Composite</div>
+            <img id="cutoutCompImg" style="width:220px;border-radius:12px;border:1px solid var(--line)" alt="Composite" />
+          </div>
+          <div>
+            <div class="tiny subtle" style="margin-bottom:6px">Transparent RGBA Cutout</div>
+            <img id="cutoutPngImg" style="width:220px;border-radius:12px;border:1px solid var(--line);background:repeating-conic-gradient(#1f2937 0% 25%,#111827 0% 50%) 50%/16px 16px" alt="Cutout" />
+          </div>
+        </div>
+      </div>
+
       <div class="surface">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px">
           <div>
@@ -388,10 +454,29 @@
         <div class="btn-row" id="mBadges" style="margin-bottom:18px"></div>
         <div class="eyebrow">AUTOMATED QA CHECKS</div>
         <div class="qa-list" id="mQa"></div>
+        <div class="eyebrow" style="margin-top:16px">SHORTS PACKAGING &amp; SEAMLESS LOOP</div>
+        <div id="mLoopBox" class="tiny muted" style="margin:6px 0 10px"></div>
+        <div id="mPackBox" style="display:none;margin-bottom:14px">
+          <div class="btn-row" style="margin-bottom:8px;flex-wrap:wrap">
+            <img id="mCoverImg" style="width:74px;border-radius:8px;border:1px solid var(--line)" alt="Cover Hook" />
+            <div style="flex:1;min-width:180px">
+              <div class="tiny subtle">Title &amp; Description</div>
+              <div id="mPackTitle" style="font-size:13px;font-weight:600;margin:2px 0 6px"></div>
+              <div class="btn-row" style="flex-wrap:wrap;gap:6px">
+                <button class="btn btn-soft btn-sm" id="copyYtBtn" type="button">Copy YT</button>
+                <button class="btn btn-soft btn-sm" id="copyReelsBtn" type="button">Copy Reels</button>
+                <button class="btn btn-soft btn-sm" id="copyTagsBtn" type="button">Copy Tags</button>
+                <button class="btn btn-ghost btn-sm" id="regenPackBtn" type="button">Refresh (AI)</button>
+              </div>
+            </div>
+          </div>
+          <div class="tiny subtle" id="mPackTags" style="word-break:break-word"></div>
+        </div>
         <div class="eyebrow">NARRATION SCRIPT</div>
         <div class="console" id="mScript" style="max-height:150px;margin-top:6px"></div>
         <div class="btn-row" style="margin-top:20px">
           <a class="btn btn-primary btn-sm" id="mDlMp4" download>Download MP4</a>
+          <a class="btn btn-soft btn-sm" id="mDlCover" download style="display:none">Cover JPG</a>
           <a class="btn btn-soft btn-sm" id="mDlSrt" download>Download SRT</a>
           <button class="btn btn-ghost btn-sm" id="mCleanBtn">Save Visuals &amp; Clean Temp</button>
         </div>

@@ -19,10 +19,13 @@ from pathlib import Path
 from loguru import logger
 
 from creatoros.config import AUDIO_SAMPLE_RATE, BT709_VIDEO_FILTER, OUTPUT_DIR, ROOT_DIR, VOICE_PROFILES, resolve_ffmpeg, resolve_ffprobe, resolve_model_license
-from creatoros.fx_overlays import render_image_fx_clip, synthesize_story_soundbed
+from creatoros.cutout import is_cutout_ready, render_cutout_title_clip
+from creatoros.fx_overlays import render_image_fx_clip
 from creatoros.mlx_image_gen import generate_batch_mlx
+from creatoros.packager import generate_packaging
 from creatoros.qa import run_qa
 from creatoros.renderer import probe_duration
+from creatoros.sfx_engine import generate_story_soundbed
 from creatoros.subtitles import align_segments_words, write_srt_and_ass
 from creatoros.tts_client import synthesize_project_segments
 from creatoros.ui_scenes import render_ui_scene
@@ -161,8 +164,30 @@ def run_story_cut(project_json_path: Path, *, device: str = "mps") -> dict:
         if sc["kind"] == "ui_scene":
             render_ui_scene(sc, clip_out, exact_dur, width=width, height=height, fps=fps)
         elif sc["kind"] == "mlx_image":
-            use_parallax = bool(sc.get("parallax", proj.get("parallax", False)))
-            if use_parallax:
+            title_behind = str(sc.get("title_behind", "")).strip()
+            use_cutout = bool(sc.get("cutout", False) or title_behind) and is_cutout_ready()
+            use_parallax = bool(sc.get("parallax", proj.get("parallax", False))) and not use_cutout
+            if use_cutout:
+                try:
+                    render_cutout_title_clip(
+                        visual_dir / f"{sid}.png",
+                        clip_out,
+                        exact_dur,
+                        title_behind=title_behind,
+                        title_color=str(sc.get("title_color", "#38bdf8")),
+                        width=width,
+                        height=height,
+                        fps=fps,
+                        rain=bool(sc.get("rain", False)),
+                        shake=bool(sc.get("shake", False)),
+                        flicker=bool(sc.get("flicker", False)),
+                        impact_flash=bool(sc.get("impact_flash", False)),
+                    )
+                except Exception as exc:
+                    logger.warning(f"BiRefNet cutout clip failed on {sid}, falling back: {exc}")
+                    use_cutout = False
+                    use_parallax = bool(sc.get("parallax", proj.get("parallax", False)))
+            if not use_cutout and use_parallax:
                 mflux_py = ROOT_DIR / ".venv-mflux" / "bin" / "python"
                 p_cmd = [
                     str(mflux_py), "-m", "creatoros.depth_parallax",
@@ -186,7 +211,7 @@ def run_story_cut(project_json_path: Path, *, device: str = "mps") -> dict:
                 if res_p.returncode != 0:
                     logger.warning(f"Parallax failed on {sid}, falling back to flat FX: {res_p.stderr[-400:]}")
                     use_parallax = False
-            if not use_parallax:
+            if not use_cutout and not use_parallax:
                 render_image_fx_clip(
                     visual_dir / f"{sid}.png",
                     clip_out,
@@ -211,9 +236,15 @@ def run_story_cut(project_json_path: Path, *, device: str = "mps") -> dict:
 
     total_dur = cursor
 
-    # Stage 5: Synthesize stereo rain + sub-drone + timed phone/twist SFX bed
+    # Stage 5: Stereo atmospheric bed + hallway reverb + timed SFX cues (multi-backend)
     bed_path = audio_dir / "story_soundbed.wav"
-    synthesize_story_soundbed(bed_path, total_dur + 1.0, sfx_events)
+    sfx_info = generate_story_soundbed(
+        bed_path,
+        total_dur + 1.0,
+        sfx_events,
+        ambience=str(proj.get("ambience", "rain_night")),
+        sfx_engine=str(proj.get("sfx_engine", "auto")),
+    )
 
     # Stage 6: Concat + sidechain ducking + loudnorm (-14 LUFS) + rounded pill libass burn-in
     with tempfile.TemporaryDirectory(prefix="creatoros-sc-") as td:
@@ -265,13 +296,18 @@ def run_story_cut(project_json_path: Path, *, device: str = "mps") -> dict:
     )
     mlx_model = str(proj.get("mlx_model", "schnell"))
     lic = resolve_model_license(mlx_model)
+    # Propagate non-commercial restriction if an NC audio backend was explicitly selected
+    eff_mode = "non_commercial" if (lic["mode"] == "non_commercial" or sfx_info.get("mode") == "non_commercial") else lic["mode"]
+    eff_label = "NON-COMMERCIAL ONLY" if eff_mode == "non_commercial" else lic["label"]
     meta = {
         "project_name": name,
         "title": proj["title"],
         "engine": f"story-cut-v1 ({mlx_model} q4 + animated UI + FX + Kokoro)",
         "mlx_model": mlx_model,
-        "license_mode": lic["mode"],
-        "license_label": lic["label"],
+        "sfx_backend": sfx_info.get("backend", "procedural_pro"),
+        "ambience": sfx_info.get("ambience", "rain_night"),
+        "license_mode": eff_mode,
+        "license_label": eff_label,
         "license": lic["license"],
         "tts_seconds": tts_summary["elapsed_seconds"],
         "mlx_images_seconds": img_seconds,
@@ -285,6 +321,14 @@ def run_story_cut(project_json_path: Path, *, device: str = "mps") -> dict:
         "qa": qa,
     }
     (out_dir / "render_metadata.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
+    # Stage 7: Fast deterministic packaging + cover hook + seamless-loop check
+    try:
+        pack = generate_packaging(name, use_llm=False)
+        meta["loop_score"] = pack["loop_check"]["score"]
+        meta["loop_verdict"] = pack["loop_check"]["verdict"]
+        (out_dir / "render_metadata.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
+    except Exception as exc:
+        logger.warning(f"Packaging step skipped: {exc}")
     logger.success(f"Story-Cut DONE in {meta['total_pipeline_seconds']}s | {qa['format_duration_s']}s | {qa['file_size_mb']} MB | QA={qa['passed']}")
     return meta
 

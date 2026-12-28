@@ -7,6 +7,7 @@ let selectedCharPath = "";
 let webResults = [];
 let activeEditJobId = null;
 let modalProjectName = "";
+let activePackaging = null;
 
 /* ---- Toast ---- */
 function toast(msg) {
@@ -253,7 +254,11 @@ document.getElementById("genBtn").addEventListener("click", async () => {
   const topic = document.getElementById("topicInput").value.trim();
   if (!topic) return toast("Write a story idea first");
   const btn = document.getElementById("genBtn");
-  btn.disabled = true; btn.textContent = "Drafting...";
+  const tDraft = Date.now();
+  btn.disabled = true; btn.textContent = "Drafting (0s)...";
+  const draftTimer = setInterval(() => {
+    btn.textContent = `Drafting (${Math.round((Date.now() - tDraft) / 1000)}s)...`;
+  }, 1000);
   try {
     const res = await fetch("/api/storyboard/generate", {
       method: "POST", headers: { "Content-Type": "application/json" },
@@ -273,7 +278,7 @@ document.getElementById("genBtn").addEventListener("click", async () => {
     await refreshProjectsList();
     toast("Storyboard ready");
   } catch (err) { toast(err.message); }
-  finally { btn.disabled = false; btn.textContent = "Draft Storyboard"; }
+  finally { clearInterval(draftTimer); btn.disabled = false; btn.textContent = "Draft Storyboard"; }
 });
 
 document.getElementById("importBtn").addEventListener("click", async () => {
@@ -335,6 +340,8 @@ document.getElementById("renderBtn").addEventListener("click", async () => {
   if (!currentProject) return;
   currentProject.mlx_model = document.getElementById("mlxModelSel").value;
   currentProject.parallax = document.getElementById("parallaxMode").checked;
+  currentProject.ambience = document.getElementById("ambienceSel").value;
+  currentProject.sfx_engine = document.getElementById("sfxEngineSel").value;
   if (selectedRefPath) {
     currentProject.reference_image = selectedRefPath;
     currentProject.reference_strength = parseFloat(document.getElementById("refStrength").value);
@@ -639,6 +646,117 @@ document.getElementById("cleanAllDeadBtn").addEventListener("click", async () =>
   loadSystem();
 });
 
+document.getElementById("sfxTestBtn").addEventListener("click", async () => {
+  const cue = document.getElementById("sfxPreviewCue").value;
+  const eng = document.getElementById("sfxEngineSel").value;
+  const res = await fetch("/api/sfx/preview", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ kind: cue, mode: "cue", sfx_engine: eng })
+  });
+  const d = await res.json();
+  if (!res.ok) return toast(d.detail || "SFX failed");
+  const aud = document.getElementById("sfxAudio");
+  aud.src = d.audio_url + "?t=" + Date.now();
+  aud.style.display = "block";
+  aud.play().catch(() => {});
+  toast(`Playing ${cue} (${d.info.backend})`);
+});
+
+document.getElementById("ambTestBtn").addEventListener("click", async () => {
+  const amb = document.getElementById("ambienceSel").value;
+  const res = await fetch("/api/sfx/preview", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ kind: amb, mode: "ambience" })
+  });
+  const d = await res.json();
+  if (!res.ok) return toast(d.detail || "Ambience failed");
+  const aud = document.getElementById("sfxAudio");
+  aud.src = d.audio_url + "?t=" + Date.now();
+  aud.style.display = "block";
+  aud.play().catch(() => {});
+  toast(`Playing ambience: ${amb}`);
+});
+
+document.getElementById("runCutoutBtn").addEventListener("click", async () => {
+  if (!selectedCharPath) return toast("Pick a reference image above first");
+  const title_behind = document.getElementById("cutoutTitle").value.trim() || "3:04 AM";
+  const title_color = document.getElementById("cutoutColor").value || "#38bdf8";
+  const btn = document.getElementById("runCutoutBtn");
+  btn.disabled = true; btn.textContent = "Isolating...";
+  document.getElementById("cutoutStatusText").textContent = "Running BiRefNet-lite ONNX locally...";
+  try {
+    const res = await fetch("/api/cutout/preview", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ image_rel_path: selectedCharPath, title_behind, title_color })
+    });
+    const d = await res.json();
+    if (!res.ok) throw new Error(d.detail || "Cutout failed");
+    document.getElementById("cutoutCompImg").src = d.composite_url;
+    document.getElementById("cutoutPngImg").src = d.cutout_url;
+    document.getElementById("cutoutResultWrap").style.display = "flex";
+    document.getElementById("cutoutStatusText").textContent = `Done · ${d.license}`;
+    toast("Cutout & title composite ready");
+  } catch (err) {
+    document.getElementById("cutoutStatusText").textContent = err.message;
+    toast(err.message);
+  } finally {
+    btn.disabled = false; btn.textContent = "Preview Cutout + Title";
+  }
+});
+
+function renderPackagingBox(pack) {
+  activePackaging = pack;
+  const lb = document.getElementById("mLoopBox");
+  const pb = document.getElementById("mPackBox");
+  if (!pack) { lb.innerHTML = ""; pb.style.display = "none"; return; }
+  const lp = pack.loop_check || {};
+  const cls = lp.verdict === "SEAMLESS" ? "good" : (lp.verdict === "GOOD" ? "warn" : "bad");
+  lb.innerHTML = `<span class="tag ${cls}">Loop ${lp.score ?? "?"}/100 · ${lp.verdict || "?"}</span> <span style="margin-left:8px">Audio gap ${lp.audio_gap_db ?? "?"} dB · Visual sim ${lp.visual_similarity ?? "?"}</span><div class="tiny subtle" style="margin-top:4px">${(lp.tips || [])[0] || ""}</div>`;
+  document.getElementById("mPackTitle").textContent = (pack.titles || [pack.title])[0] || "";
+  document.getElementById("mPackTags").textContent = (pack.hashtags || []).join(" ");
+  const ci = document.getElementById("mCoverImg");
+  const dlC = document.getElementById("mDlCover");
+  if (pack.cover_url) {
+    ci.src = pack.cover_url + "?t=" + Date.now();
+    ci.style.display = "block";
+    dlC.href = pack.cover_url;
+    dlC.style.display = "inline-flex";
+  } else {
+    ci.style.display = "none";
+    dlC.style.display = "none";
+  }
+  pb.style.display = "block";
+}
+
+function copyText(txt, label) {
+  navigator.clipboard?.writeText(txt).then(() => toast(`Copied ${label}`)).catch(() => toast("Clipboard unavailable"));
+}
+document.getElementById("copyYtBtn").addEventListener("click", () => {
+  if (!activePackaging) return;
+  copyText(`${(activePackaging.titles || [""])[0]}\n\n${activePackaging.youtube_description || ""}`, "YouTube copy");
+});
+document.getElementById("copyReelsBtn").addEventListener("click", () => {
+  if (!activePackaging) return;
+  copyText(activePackaging.reels_caption || "", "Reels caption");
+});
+document.getElementById("copyTagsBtn").addEventListener("click", () => {
+  if (!activePackaging) return;
+  copyText((activePackaging.hashtags || []).join(" "), "hashtags");
+});
+document.getElementById("regenPackBtn").addEventListener("click", async () => {
+  if (!modalProjectName) return;
+  const btn = document.getElementById("regenPackBtn");
+  btn.disabled = true; btn.textContent = "Generating...";
+  try {
+    const res = await fetch(`/api/packaging/${modalProjectName}`, {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ use_llm: true })
+    });
+    const d = await res.json();
+    if (res.ok) { renderPackagingBox(d.packaging); toast(`Updated (${d.packaging.source})`); }
+  } finally { btn.disabled = false; btn.textContent = "Refresh (AI)"; }
+});
+
 /* ---- VIDEO MODAL ---- */
 async function openVideoModal(name, vUrl, sUrl) {
   modalProjectName = name;
@@ -659,6 +777,8 @@ async function openVideoModal(name, vUrl, sUrl) {
     `<div class="qa-row"><span>${k.replace(/_/g, " ")}</span><b style="color:${v ? "var(--good)" : "var(--bad)"}">${v ? "PASS" : "FAIL"}</b></div>`
   ).join("");
   document.getElementById("mScript").textContent = d.script || "No script recorded.";
+  renderPackagingBox(null);
+  fetch(`/api/packaging/${name}`).then(r => r.ok ? r.json() : null).then(p => { if (p?.packaging && modalProjectName === name) renderPackagingBox(p.packaging); }).catch(() => {});
   document.getElementById("vidModal").classList.add("open");
 }
 
