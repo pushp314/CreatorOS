@@ -75,6 +75,13 @@ def run_story_cut(project_json_path: Path, *, device: str = "mps") -> dict:
     batch_items = []
     for sc in proj["scenes"]:
         if sc["kind"] == "mlx_image":
+            reuse_img = sc.get("reuse_image")
+            if reuse_img:
+                rpath = ROOT_DIR / reuse_img if not Path(reuse_img).is_absolute() else Path(reuse_img)
+                if rpath.is_file():
+                    logger.info(f"Reusing saved library frame for {sc['id']}: {rpath.name}")
+                    shutil.copy2(rpath, visual_dir / f"{sc['id']}.png")
+                    continue
             ref_p = sc.get("image_path") or global_ref_path
             if ref_p and not Path(ref_p).is_absolute():
                 ref_p = str(ROOT_DIR / ref_p)

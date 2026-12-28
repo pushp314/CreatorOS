@@ -141,7 +141,7 @@ def write_srt_and_ass(
         # Dark translucent pill box + bold clean sans-serif (like The_Last_Human_Online.mp4!)
         style_line = (
             f"Style: Default,{font_name},{font_size},"
-            f"&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,260,1"
+            f"&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1"
         )
     else:
         style_line = (
