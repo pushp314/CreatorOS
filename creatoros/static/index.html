@@ -3,417 +3,401 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>CreatorOS Studio</title>
+<title>CreatorOS</title>
 <link rel="stylesheet" href="/static/styles.css" />
 </head>
 <body>
 
-<aside class="sidebar">
-  <div class="logo">
-    <div class="logo-mark">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+<aside class="rail">
+  <div class="brand">
+    <div class="brand-dot">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
     </div>
-    <div>
-      <div class="logo-title">CreatorOS Studio</div>
-      <div class="logo-sub">v2.0 · Local Apple Silicon</div>
-    </div>
+    <span>CreatorOS</span>
   </div>
 
-  <div class="nav-group">
-    <button class="nav-item active" data-view="overview">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
-      Overview
+  <nav class="rail-nav">
+    <button class="nav-link active" data-view="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>
+      Home
     </button>
-    <button class="nav-item" data-view="create">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 5.6L20 11l-5.8 2.4L12 19l-2.2-5.6L4 11l5.8-2.4z"/></svg>
-      Create Studio
+    <button class="nav-link" data-view="create">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2 5.5L19.5 10.5 14 12.5 12 18l-2-5.5L4.5 10.5 10 8.5z"/></svg>
+      Create
     </button>
-    <button class="nav-item" data-view="videos">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polygon points="10 9 15 12 10 15 10 9"/></svg>
-      Videos &amp; QA <span class="nav-pill" id="navVidCount">0</span>
+    <button class="nav-link" data-view="library">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+      Library
     </button>
-    <button class="nav-item" data-view="lab">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
-      Character &amp; LoRA Lab
+    <button class="nav-link" data-view="characters">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+      Characters
     </button>
-    <button class="nav-item" data-view="models">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
-      Models &amp; Levels
+    <button class="nav-link" data-view="system">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.77 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      System
     </button>
-    <button class="nav-item" data-view="assets">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-      Library &amp; Web Refs
-    </button>
-    <button class="nav-item" data-view="storage">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
-      Storage &amp; Cleanup
-    </button>
-  </div>
+  </nav>
 
-  <div class="side-health">
-    <div class="side-health-top">
-      <span><span class="dot" id="sDot"></span><b id="sTherm">COOL</b></span>
-      <span class="muted" id="sSpeed">100%</span>
-    </div>
-    <div class="mini-row"><span>RAM Used</span><b id="sRam">-- / 16 GB</b></div>
-    <div class="mini-bar"><div id="sRamBar" style="width:0%"></div></div>
-    <div class="mini-row"><span>CPU Load</span><b id="sCpu">--%</b></div>
-    <div class="mini-row" style="margin-top:4px"><span>Swap</span><b id="sSwap">-- MB</b></div>
-    <div class="mini-row" style="margin-top:4px"><span>SSD Free</span><b id="sDisk">-- GB</b></div>
+  <div class="rail-footer">
+    <button class="cmd-btn" id="openCmdBtn">
+      <span>Quick actions</span>
+      <span class="kbd">⌘K</span>
+    </button>
+    <button class="sys-pill" onclick="goView('system')">
+      <span class="status-dot" id="railDot"></span>
+      <span id="railStatus">M4 Cool · Ready</span>
+    </button>
   </div>
 </aside>
 
-<div class="main-wrap">
-  <header class="topbar">
-    <div>
-      <h1 class="topbar-title" id="pageTitle">Overview</h1>
-      <div class="topbar-sub" id="pageSub">Your MacBook Air M4 local AI studio, storage &amp; training hub</div>
-    </div>
-    <div class="topbar-right">
-      <span class="chip good">₹0 Local</span>
-      <span class="chip" id="topJobChip">Idle</span>
-      <button class="btn btn-primary btn-sm" onclick="goView('create')">+ New Short</button>
-    </div>
-  </header>
+<div class="stage">
+  <div class="container">
 
-  <main>
-    <!-- OVERVIEW -->
-    <section id="view-overview" class="view active">
-      <div class="hero">
-        <div>
-          <h2>Turn one prompt into a QA-passed Short — entirely on your Mac.</h2>
-          <p>Zero subscriptions, automatic thermal &amp; RAM protection, dual commercial/non-commercial license tagging, and instant multi-reference character consistency with <b>FLUX.2 Klein 4B q4</b>.</p>
-        </div>
-        <div class="btn-row" style="margin:0">
-          <button class="btn btn-primary" onclick="goView('create')">Open Create Studio</button>
-          <button class="btn btn-cyan" onclick="goView('lab')">Test Character Edit</button>
-        </div>
-      </div>
+    <!-- ================= HOME ================= -->
+    <section id="view-home" class="view active">
+      <div class="home-hero">
+        <div class="eyebrow">LOCAL STUDIO · ₹0 · APPLE SILICON</div>
+        <h1 class="h1">What story are you<br/>making next?</h1>
+        <p class="lead">Describe an idea and turn it into a vertical Short—scripted, voiced, illustrated, synced, and quality-checked on your Mac.</p>
 
-      <div class="kpi-grid">
-        <div class="kpi"><div class="kpi-label">Finished Shorts</div><div class="kpi-val" id="kVideos">0</div><div class="kpi-foot">Protected &amp; QA-checked</div></div>
-        <div class="kpi"><div class="kpi-label">Reusable Visuals</div><div class="kpi-val" id="kLib">0</div><div class="kpi-foot">0s reuse in new Shorts</div></div>
-        <div class="kpi"><div class="kpi-label">SSD Free Space</div><div class="kpi-val" id="kDisk">-- GB</div><div class="kpi-foot" id="kDiskSub">of -- GB</div></div>
-        <div class="kpi"><div class="kpi-label">Thermal Headroom</div><div class="kpi-val" id="kTherm">COOL</div><div class="kpi-foot" id="kThermSub">Pressure: normal</div></div>
-      </div>
-
-      <div class="grid-2">
-        <div class="card">
-          <div class="card-head">
-            <h2>Live Mac Performance</h2>
-            <span class="badge ok">Auto Cooldown Guard ON</span>
-          </div>
-          <div class="grid-even">
-            <div class="spark-box">
-              <div class="spark-head"><span>CPU Load</span><b id="spCpuVal">--%</b></div>
-              <svg class="spark-svg" id="spCpu" viewBox="0 0 240 48" preserveAspectRatio="none"></svg>
+        <div class="prompt-bar">
+          <textarea id="homePrompt" rows="2" placeholder="A teenager receives a voicemail from tomorrow warning not to open the front door..."></textarea>
+          <div class="prompt-actions">
+            <div class="seg inline" id="homeEngineSeg">
+              <button class="seg-btn active" data-val="story_cut">Anime Story-Cut</button>
+              <button class="seg-btn" data-val="cartoon_fable">Cartoon Fable</button>
             </div>
-            <div class="spark-box">
-              <div class="spark-head"><span>Memory Pressure (RAM %)</span><b id="spRamVal">--%</b></div>
-              <svg class="spark-svg" id="spRam" viewBox="0 0 240 48" preserveAspectRatio="none"></svg>
-            </div>
+            <button class="btn btn-primary" id="homeGoBtn">
+              Generate Storyboard
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
           </div>
-          <h3>Mac Disk Allocation</h3>
-          <div class="storage-bar" id="ovStorageBar"></div>
-          <div class="legend" id="ovStorageLegend"></div>
-        </div>
-
-        <div class="card">
-          <div class="card-head">
-            <h2>Pipeline Levels Readiness</h2>
-            <button class="btn btn-ghost btn-sm" onclick="goView('models')">Manage Models</button>
-          </div>
-          <div id="ovLevels"></div>
         </div>
       </div>
 
-      <div class="card">
-        <div class="card-head">
-          <h2>Recent Background Jobs</h2>
-          <button class="btn btn-ghost btn-sm" onclick="refreshJobs()">Refresh</button>
-        </div>
-        <div id="ovJobs"></div>
+      <div class="section-head">
+        <h2 class="h2">Recent Shorts</h2>
+        <button class="btn btn-ghost btn-sm" onclick="goView('library')">View library →</button>
+      </div>
+      <div class="reel-grid" id="homeReels"></div>
+
+      <div class="stats-strip">
+        <div class="stat-cell"><div class="stat-k">Shorts Rendered</div><div class="stat-v" id="stVids">—</div></div>
+        <div class="stat-cell"><div class="stat-k">Reusable Scenes</div><div class="stat-v" id="stLib">—</div></div>
+        <div class="stat-cell"><div class="stat-k">SSD Available</div><div class="stat-v" id="stDisk">—</div></div>
+        <div class="stat-cell"><div class="stat-k">Mac Status</div><div class="stat-v" id="stTherm">—</div></div>
       </div>
     </section>
 
-    <!-- CREATE STUDIO -->
+    <!-- ================= CREATE ================= -->
     <section id="view-create" class="view">
-      <div class="grid-2">
+      <div class="eyebrow">CREATE STUDIO</div>
+      <h1 class="h1" style="margin-bottom:28px">Storyboard &amp; Render</h1>
+
+      <div class="create-layout">
         <div>
-          <div class="card">
-            <div class="card-head">
-              <h2>1. Story Prompt &amp; Engine</h2>
-              <span id="createLicBadge" class="badge ok">COMMERCIAL SAFE · Apache-2.0</span>
-            </div>
-            <label for="topicInput">Describe your Short / Reel idea</label>
-            <textarea id="topicInput" rows="3" placeholder="e.g., A teenager gets a text message from tomorrow warning him not to look out his bedroom window at 3:04 AM..."></textarea>
+          <div class="surface">
+            <label class="field-label" for="topicInput">Story Prompt</label>
+            <textarea class="input" id="topicInput" rows="3" placeholder="Describe your hook, tension, and twist in one or two sentences..."></textarea>
 
-            <div class="form-row">
-              <div>
-                <label for="engineSel">Style Engine</label>
-                <select id="engineSel">
-                  <option value="story_cut">Level 3 · Story-Cut (Anime + UI)</option>
-                  <option value="cartoon_fable">Level 4 · Cartoon-Fable (Mina + Kiosk)</option>
-                </select>
+            <div class="btn-row" style="justify-content:space-between;margin-top:16px">
+              <div class="btn-row">
+                <div class="seg inline" id="createEngineSeg">
+                  <button class="seg-btn active" data-val="story_cut">Anime Story-Cut</button>
+                  <button class="seg-btn" data-val="cartoon_fable">Cartoon Fable</button>
+                </div>
+                <span class="tag good" id="createLicTag">Commercial Safe</span>
               </div>
-              <div>
-                <label for="voiceSel">Voice (Kokoro-82M)</label>
-                <select id="voiceSel">
-                  <option value="storyteller">am_michael · Dark Narrator</option>
-                  <option value="fable_female">af_heart · Expressive Female</option>
-                  <option value="professional_presenter">bm_george · Calm British</option>
-                </select>
-              </div>
-              <div>
-                <label for="mlxModelSel">MLX Image Model</label>
-                <select id="mlxModelSel">
-                  <option value="flux2-klein-4b" selected>FLUX.2 Klein 4B q4 (Apache 2.0 · 41s)</option>
-                  <option value="anima-turbo">Anima-Turbo q4 (Anime NC · 40s)</option>
-                  <option value="schnell">FLUX.1 Schnell q4 (Apache 2.0 · 170s)</option>
-                </select>
-              </div>
-              <div>
-                <label for="modelSel">Ollama Script Model</label>
-                <select id="modelSel"><option value="qwen2.5-coder:7b">qwen2.5-coder:7b</option></select>
+              <div class="btn-row">
+                <button class="btn btn-ghost btn-sm" id="toggleSettingsBtn">Settings</button>
+                <button class="btn btn-primary" id="genBtn">Draft Storyboard</button>
               </div>
             </div>
 
-            <div class="form-row" style="align-items:center">
-              <div>
-                <label>Reference Image (Optional img2img)</label>
-                <div class="dropzone" id="refDropzone">Drop PNG/JPG/WEBP here or click to upload</div>
-                <input type="file" id="refUpload" accept="image/png,image/jpeg,image/webp" hidden />
-              </div>
-              <div>
-                <label for="refStrength">Reference Strength: <b id="refStrVal">0.38</b></label>
-                <input type="range" id="refStrength" min="0.15" max="0.85" step="0.05" value="0.38" />
-                <div id="activeRefChip" class="small muted" style="margin-top:6px">No reference image selected</div>
-              </div>
-            </div>
-
-            <div class="checks">
-              <label><input type="checkbox" id="fastMode" checked /> Fast Resolution (512×896)</label>
-              <label><input type="checkbox" id="reuseLib" checked /> Reuse Library Backgrounds (0s)</label>
-              <label><input type="checkbox" id="autoClean" /> Auto-clean temp clips after QA pass</label>
-            </div>
-
-            <div class="btn-row">
-              <button class="btn btn-primary" id="genBtn">Generate Storyboard (Ollama)</button>
-              <select id="loadProjSel" style="max-width:260px"><option value="">Load existing project...</option></select>
-            </div>
-
-            <details>
-              <summary>Paste Storyboard JSON from ChatGPT / Claude web (₹0 API)</summary>
-              <div style="margin-top:10px">
-                <textarea id="pasteJson" rows="5" placeholder='{"title":"...","keywords":[...],"scenes":[...]}'></textarea>
-                <div class="btn-row">
-                  <input id="pasteName" placeholder="project-slug (e.g. floor-13)" style="max-width:240px" />
-                  <button class="btn btn-cyan" id="importBtn">Import JSON</button>
+            <!-- Progressive Disclosure Settings Drawer -->
+            <div class="drawer" id="settingsDrawer">
+              <div class="field-grid">
+                <div>
+                  <label class="field-label" for="mlxModelSel">Image Model</label>
+                  <select class="input" id="mlxModelSel">
+                    <option value="flux2-klein-4b" selected>FLUX.2 Klein 4B q4 · 41s (Apache 2.0)</option>
+                    <option value="anima-turbo">Anima-Turbo q4 · 40s (Non-Commercial)</option>
+                    <option value="schnell">FLUX.1 Schnell q4 · 170s (Apache 2.0)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="field-label" for="voiceSel">Narration Voice</label>
+                  <select class="input" id="voiceSel">
+                    <option value="storyteller">am_michael · Dark Narrator</option>
+                    <option value="fable_female">af_heart · Expressive Female</option>
+                    <option value="professional_presenter">bm_george · Calm British</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="field-label" for="modelSel">Script Model (Ollama)</label>
+                  <select class="input" id="modelSel"><option value="qwen2.5-coder:7b">qwen2.5-coder:7b</option></select>
+                </div>
+                <div>
+                  <label class="field-label" for="loadProjSel">Open Saved Project</label>
+                  <select class="input" id="loadProjSel"><option value="">Choose project...</option></select>
                 </div>
               </div>
-            </details>
+
+              <div class="field-grid" style="margin-top:18px;align-items:center">
+                <div>
+                  <label class="field-label">Reference Image (Optional img2img)</label>
+                  <div class="dropzone" id="refDropzone">Drop image or click to upload</div>
+                  <input type="file" id="refUpload" accept="image/png,image/jpeg,image/webp" hidden />
+                </div>
+                <div>
+                  <label class="field-label" for="refStrength">Influence Strength · <span id="refStrVal">0.38</span></label>
+                  <input type="range" id="refStrength" min="0.15" max="0.85" step="0.05" value="0.38" />
+                  <div class="tiny subtle" id="activeRefText" style="margin-top:8px">No reference image selected</div>
+                </div>
+              </div>
+
+              <div class="btn-row" style="margin-top:18px;gap:20px">
+                <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-2);cursor:pointer"><input type="checkbox" id="fastMode" checked style="width:auto;accent-color:var(--ink)" /> Fast resolution (512×896)</label>
+                <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-2);cursor:pointer"><input type="checkbox" id="reuseLib" checked style="width:auto;accent-color:var(--ink)" /> Reuse saved backgrounds</label>
+                <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-2);cursor:pointer"><input type="checkbox" id="autoClean" style="width:auto;accent-color:var(--ink)" /> Auto-clean temp clips</label>
+              </div>
+
+              <details style="margin-top:16px">
+                <summary class="tiny muted" style="cursor:pointer">Import storyboard JSON from ChatGPT or Claude</summary>
+                <div style="margin-top:10px">
+                  <textarea class="input" id="pasteJson" rows="4" placeholder='{"title":"...","scenes":[...]}'></textarea>
+                  <div class="btn-row" style="margin-top:10px">
+                    <input class="input" id="pasteName" placeholder="project-slug" style="max-width:220px" />
+                    <button class="btn btn-soft btn-sm" id="importBtn">Import JSON</button>
+                  </div>
+                </div>
+              </details>
+            </div>
           </div>
 
-          <div class="card" id="editorCard" style="display:none">
-            <div class="card-head">
+          <!-- Storyboard Shots -->
+          <div class="surface" id="editorCard" style="display:none">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap">
               <div>
-                <h2>2. Visual Storyboard Editor</h2>
-                <div class="small muted" id="projTitleLbl"></div>
+                <h2 class="h2" id="projTitleLbl">Storyboard</h2>
+                <div class="tiny subtle" id="projMetaLbl">Edit any line or prompt before rendering</div>
               </div>
-              <div class="btn-row" style="margin:0">
-                <button class="btn btn-ghost btn-sm" id="saveProjBtn">Save</button>
-                <button class="btn btn-primary" id="renderBtn">Render Final Short</button>
+              <div class="btn-row">
+                <button class="btn btn-soft btn-sm" id="saveProjBtn">Save</button>
+                <button class="btn btn-primary" id="renderBtn">Render Video</button>
               </div>
             </div>
             <div id="shotsList"></div>
           </div>
         </div>
 
+        <!-- Render Queue -->
+        <div class="surface">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+            <h2 class="h2">Activity</h2>
+            <span class="tag" id="queueTag">Idle</span>
+          </div>
+          <p class="tiny subtle" style="margin:0 0 12px;line-height:1.5">Runs one heavy job at a time. Automatically unloads Ollama and pauses if your Mac runs warm.</p>
+          <div id="jobsList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LIBRARY ================= -->
+    <section id="view-library" class="view">
+      <div style="display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px">
         <div>
-          <div class="card">
-            <div class="card-head">
-              <h2>Render Queue &amp; Pipeline Status</h2>
-              <span class="badge ui">1 Heavy Job Max</span>
-            </div>
-            <p class="small muted" style="margin:0 0 12px">Unloads Ollama automatically, checks M4 thermals, generates voice + MLX stills + captions + SFX, and validates 11 QA checks before finishing.</p>
-            <div id="jobsList"></div>
-          </div>
+          <div class="eyebrow">LIBRARY</div>
+          <h1 class="h1" style="margin:0">Your Creative Assets</h1>
+        </div>
+        <div class="seg" id="libSeg">
+          <button class="seg-btn active" data-sub="lib-videos">Shorts</button>
+          <button class="seg-btn" data-sub="lib-scenes">Saved Scenes</button>
+          <button class="seg-btn" data-sub="lib-web">Web Search (CC)</button>
         </div>
       </div>
-    </section>
 
-    <!-- VIDEOS & QA -->
-    <section id="view-videos" class="view">
-      <div class="card">
-        <div class="card-head">
-          <div>
-            <h2>Finished Shorts &amp; Quality Audit</h2>
-            <div class="small muted">Click any video to open the player, full 11/11 QA breakdown, script &amp; license receipt.</div>
-          </div>
-          <button class="btn btn-ghost btn-sm" onclick="loadVideos()">Refresh</button>
-        </div>
-        <div class="vid-grid" id="vidGrid"></div>
+      <div id="sub-lib-videos" class="subview active">
+        <div class="reel-grid" id="vidGrid"></div>
       </div>
-    </section>
 
-    <!-- CHARACTER & LORA LAB -->
-    <section id="view-lab" class="view">
-      <div class="grid-2">
-        <div class="card">
-          <div class="card-head">
-            <h2>Zero-Training Character Consistency Tester</h2>
-            <span class="badge ok">FLUX.2 Klein Edit · Apache 2.0</span>
-          </div>
-          <p class="small muted" style="margin:0 0 12px">Pick a reference character image from your Library or uploaded References, describe a new pose/scene, and generate the <b>exact same character</b> locally in ~41s — zero LoRA training required.</p>
-          <label for="editRefSelect">Reference Image (Image 1)</label>
-          <select id="editRefSelect"></select>
-          <div class="form-row">
-            <div style="grid-column: 1 / -1">
-              <label for="editPrompt">New Scene / Pose Prompt</label>
-              <textarea id="editPrompt" rows="2" placeholder="Same anime boy from image 1, terrified close-up holding a glowing smartphone in a dark rainy bedroom hallway, dramatic cyan rim light"></textarea>
-            </div>
-            <div>
-              <label for="editSeed">Seed</label>
-              <input type="number" id="editSeed" value="777" />
-            </div>
-          </div>
+      <div id="sub-lib-scenes" class="subview">
+        <div class="eyebrow" style="margin-bottom:14px">REUSABLE BACKGROUNDS &amp; STILLS · 0S REUSE</div>
+        <div class="thumb-grid" id="savedScenesGrid"></div>
+        <div class="eyebrow" style="margin:36px 0 14px">UPLOADED &amp; WEB REFERENCES</div>
+        <div class="thumb-grid" id="savedRefsGrid"></div>
+      </div>
+
+      <div id="sub-lib-web" class="subview">
+        <div class="surface">
+          <p class="muted" style="font-size:13.5px;margin:0 0 16px">Search free, open-license imagery from <b>Openverse</b> and <b>Wikimedia Commons</b> (`CC0` / `CC-BY`). Attribution is saved automatically.</p>
           <div class="btn-row">
-            <button class="btn btn-primary" id="runEditBtn">Generate Consistent Scene (~41s)</button>
+            <input class="input" id="webQuery" placeholder="Search e.g. tokyo alley night rain neon" style="flex:1;min-width:220px" />
+            <select class="input" id="webSource" style="width:160px">
+              <option value="both">All sources</option>
+              <option value="openverse">Openverse</option>
+              <option value="wikimedia">Wikimedia</option>
+            </select>
+            <button class="btn btn-primary" id="webSearchBtn">Search</button>
           </div>
-          <div class="compare-grid" id="editCompare" style="display:none">
-            <div class="compare-box"><div class="small muted" style="margin-bottom:6px">BEFORE (Reference)</div><img id="editBeforeImg" /></div>
-            <div class="compare-box"><div class="small" style="color:var(--cyan);margin-bottom:6px">AFTER (FLUX.2 Klein Edit)</div><img id="editAfterImg" /></div>
-          </div>
-          <div id="editJobStatus" class="small muted" style="margin-top:10px"></div>
-        </div>
-
-        <div class="card">
-          <div class="card-head">
-            <h2>Local LoRA Training Dataset Builder</h2>
-            <span class="badge warn">Advanced · 16 GB Heavy</span>
-          </div>
-          <p class="small muted" style="margin:0 0 12px">Use your Mac to organize character training images + captions and export a ready-to-run <code>mflux-train</code> config (<code>--low-ram --vae-tiling</code>). Close heavy apps before fine-tuning.</p>
-          <div class="form-row">
-            <div><label for="dsName">Dataset Name</label><input id="dsName" placeholder="e.g. hero-ren" /></div>
-            <div><label for="dsTrigger">Trigger Word</label><input id="dsTrigger" placeholder="e.g. ohwx_ren" /></div>
-          </div>
-          <div class="btn-row">
-            <button class="btn btn-cyan" id="createDsBtn">Create Dataset</button>
-          </div>
-          <div id="datasetsList" style="margin-top:14px"></div>
+          <div class="thumb-grid" id="webResults" style="margin-top:22px"></div>
         </div>
       </div>
     </section>
 
-    <!-- MODELS & LEVELS -->
-    <section id="view-models" class="view">
-      <div class="card">
-        <div class="card-head">
+    <!-- ================= CHARACTERS ================= -->
+    <section id="view-characters" class="view">
+      <div class="eyebrow">CHARACTER LAB</div>
+      <h1 class="h1">Consistent Characters</h1>
+      <p class="lead" style="margin-bottom:28px">Keep the exact same face, outfit, and style across every scene using <b>FLUX.2 Klein Edit</b>—no training required.</p>
+
+      <div class="surface">
+        <div class="eyebrow" style="margin-bottom:14px">1. PICK A REFERENCE IMAGE</div>
+        <div class="thumb-grid" id="charPicker"></div>
+
+        <div style="margin-top:26px">
+          <label class="field-label" for="editPrompt">2. Describe the new scene or pose</label>
+          <textarea class="input" id="editPrompt" rows="2" placeholder="Same character from the image, standing in a dark misty hallway looking back over their shoulder, dramatic cyan rim light..."></textarea>
+          <div class="btn-row" style="margin-top:16px;justify-content:space-between">
+            <div class="btn-row">
+              <span class="tag good">Apache 2.0 · ~41s</span>
+              <input class="input" id="editSeed" type="number" value="777" style="width:110px;padding:7px 12px" title="Seed" />
+            </div>
+            <button class="btn btn-primary" id="runEditBtn">Generate Consistent Scene</button>
+          </div>
+          <div class="tiny muted" id="editJobStatus" style="margin-top:12px"></div>
+        </div>
+
+        <!-- Draggable Before / After Comparison Slider -->
+        <div id="baContainer" style="display:none">
+          <div class="ba-wrap" id="baWrap">
+            <img id="baBefore" alt="Reference" />
+            <img id="baAfter" class="ba-after" alt="Edited" />
+            <div class="ba-line" id="baLine"></div>
+            <div class="ba-knob" id="baKnob">↔</div>
+            <span class="ba-lbl l">Before</span>
+            <span class="ba-lbl r">After</span>
+          </div>
+          <div class="tiny subtle" style="text-align:center;margin-top:10px">Drag the handle to compare reference vs. generated scene</div>
+        </div>
+      </div>
+
+      <div class="surface">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px">
           <div>
-            <h2>AI Models &amp; License Matrix</h2>
-            <div class="small muted">Manage local weights right from your Mac. Commercial-safe (Apache 2.0 / MIT) and Non-Commercial models are strictly separated.</div>
+            <h2 class="h2">LoRA Training Datasets</h2>
+            <div class="tiny subtle">Optional advanced mode — builds an <code>mflux-train</code> config on your Mac.</div>
           </div>
-          <button class="btn btn-ghost btn-sm" onclick="loadModels()">Refresh Status</button>
+          <span class="tag warn">16 GB Heavy</span>
         </div>
-        <div class="grid-3" id="modelsGrid"></div>
-      </div>
-
-      <div class="card">
-        <h2>CreatorOS Levels Readiness</h2>
-        <div class="grid-3" id="levelsGrid" style="margin-top:12px"></div>
-      </div>
-
-      <div class="card">
-        <h2>Local Ollama Script Models</h2>
-        <div id="ollamaList" class="small muted"></div>
+        <div class="btn-row" style="margin-bottom:18px">
+          <input class="input" id="dsName" placeholder="Dataset name (e.g. hero-ren)" style="max-width:240px" />
+          <input class="input" id="dsTrigger" placeholder="Trigger word (e.g. ohwx_ren)" style="max-width:220px" />
+          <button class="btn btn-soft" id="createDsBtn">Create Dataset</button>
+        </div>
+        <div id="datasetsList"></div>
       </div>
     </section>
 
-    <!-- LIBRARY & WEB REFS -->
-    <section id="view-assets" class="view">
-      <div class="card">
-        <div class="card-head">
-          <div>
-            <h2>Search Open-License Web References (CC0 / PD / CC-BY)</h2>
-            <div class="small muted">Uses official Openverse &amp; Wikimedia Commons APIs — zero API keys, zero copyrighted scraping, auto-saves attribution sidecars.</div>
+    <!-- ================= SYSTEM ================= -->
+    <section id="view-system" class="view">
+      <div style="display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px">
+        <div>
+          <div class="eyebrow">SYSTEM &amp; STORAGE</div>
+          <h1 class="h1" style="margin:0">Mac Control Center</h1>
+        </div>
+        <div class="seg" id="sysSeg">
+          <button class="seg-btn active" data-sub="sys-models">Models</button>
+          <button class="seg-btn" data-sub="sys-storage">Storage</button>
+          <button class="seg-btn" data-sub="sys-health">Hardware &amp; Levels</button>
+        </div>
+      </div>
+
+      <div id="sub-sys-models" class="subview active">
+        <div class="surface">
+          <div id="modelsList"></div>
+        </div>
+        <div class="surface">
+          <div class="eyebrow" style="margin-bottom:10px">LOCAL OLLAMA SCRIPT MODELS</div>
+          <div class="btn-row" id="ollamaList"></div>
+        </div>
+      </div>
+
+      <div id="sub-sys-storage" class="subview">
+        <div class="surface">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <h2 class="h2">SSD Allocation</h2>
+            <button class="btn btn-ghost btn-sm" onclick="loadSystem()">Rescan</button>
+          </div>
+          <div class="storage-bar" id="stBar"></div>
+          <div class="legend" id="stLegend"></div>
+        </div>
+        <div class="surface">
+          <h2 class="h2" style="margin-bottom:6px">Safe Leftover Cleanup</h2>
+          <p class="tiny subtle" style="margin:0 0 18px">Final videos, thumbnails, SRTs, reusable assets, and active models are never touched.</p>
+          <div id="projLeftovers"></div>
+          <div id="deadLeftovers" style="margin-top:16px"></div>
+          <div class="btn-row" id="deadCleanRow" style="display:none;margin-top:16px">
+            <button class="btn btn-danger btn-sm" id="cleanAllDeadBtn">Delete Selected Caches</button>
           </div>
         </div>
-        <div class="btn-row" style="margin-top:0">
-          <input id="webQuery" placeholder="e.g., tokyo alley night rain neon" style="max-width:420px" />
-          <select id="webSource" style="max-width:170px">
-            <option value="both">Both Sources</option>
-            <option value="openverse">Openverse</option>
-            <option value="wikimedia">Wikimedia</option>
-          </select>
-          <button class="btn btn-primary" id="webSearchBtn">Search CC Images</button>
+      </div>
+
+      <div id="sub-sys-health" class="subview">
+        <div class="surface">
+          <div class="spark-grid">
+            <div class="spark-card">
+              <div style="display:flex;justify-content:space-between;font-size:12.5px"><span class="subtle">CPU Load</span><b id="spCpuVal">—</b></div>
+              <svg class="spark-svg" id="spCpu" viewBox="0 0 260 56" preserveAspectRatio="none"></svg>
+            </div>
+            <div class="spark-card">
+              <div style="display:flex;justify-content:space-between;font-size:12.5px"><span class="subtle">Memory Usage</span><b id="spRamVal">—</b></div>
+              <svg class="spark-svg" id="spRam" viewBox="0 0 260 56" preserveAspectRatio="none"></svg>
+            </div>
+          </div>
+          <div class="eyebrow" style="margin-bottom:10px">PIPELINE LEVELS</div>
+          <div id="levelsList"></div>
         </div>
-        <div class="lib-grid" id="webResults" style="margin-top:14px"></div>
-      </div>
-
-      <div class="card">
-        <div class="card-head"><h2>Reusable Asset Library (0s Reuse)</h2><button class="btn btn-ghost btn-sm" onclick="loadAssets()">Refresh</button></div>
-        <div class="lib-grid" id="libGrid"></div>
-      </div>
-
-      <div class="card">
-        <div class="card-head"><h2>Uploaded &amp; Saved Reference Images</h2><button class="btn btn-ghost btn-sm" onclick="loadAssets()">Refresh</button></div>
-        <div class="lib-grid" id="refsGrid"></div>
       </div>
     </section>
 
-    <!-- STORAGE & CLEANUP -->
-    <section id="view-storage" class="view">
-      <div class="card">
-        <div class="card-head">
-          <div>
-            <h2>Mac Storage Breakdown</h2>
-            <div class="small muted">Live footprint across models, virtual environments, outputs, and local libraries.</div>
-          </div>
-          <button class="btn btn-ghost btn-sm" onclick="loadStorage()">Rescan</button>
-        </div>
-        <div class="storage-bar" id="stBar"></div>
-        <div class="legend" id="stLegend"></div>
-      </div>
-
-      <div class="card">
-        <h2>Safe Leftover Cleanup</h2>
-        <p class="small muted" style="margin:4px 0 12px">Your <b>final.mp4</b>, thumbnails, SRTs, reusable Asset Library, and active models are <b>never deleted</b>.</p>
-        <h3>Disposable Project Build Files (clips/, audio/, logs/)</h3>
-        <div id="projLeftovers"></div>
-        <h3>Unused Old Experiment Caches</h3>
-        <div id="deadLeftovers"></div>
-        <div class="btn-row" id="deadCleanRow" style="display:none">
-          <button class="btn btn-danger" id="cleanAllDeadBtn">Delete Selected Unused Caches</button>
-        </div>
-      </div>
-    </section>
-  </main>
+  </div>
 </div>
 
-<!-- VIDEO DETAIL / QA MODAL -->
-<div class="modal-back" id="vidModal">
+<!-- VIDEO DETAIL MODAL -->
+<div class="backdrop" id="vidModal">
   <div class="modal">
-    <div class="card-head">
+    <div style="display:flex;justify-content:space-between;align-items:start;gap:12px">
       <div>
-        <h2 id="mTitle">Video</h2>
-        <div class="small muted" id="mMeta"></div>
+        <h2 class="h2" id="mTitle">Video</h2>
+        <div class="tiny subtle" id="mMeta" style="margin-top:4px"></div>
       </div>
-      <button class="btn btn-ghost btn-sm" onclick="closeModal()">Close</button>
+      <button class="btn btn-soft btn-sm" onclick="closeModal()">Done</button>
     </div>
-    <div class="modal-grid">
-      <video id="mVideo" controls></video>
+    <div class="modal-split">
+      <video id="mVideo" controls playsinline></video>
       <div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px" id="mBadges"></div>
-        <h3>Automated 11-Point QA</h3>
-        <div class="qa-grid" id="mQa"></div>
-        <h3>Script</h3>
-        <div class="logs" id="mScript" style="max-height:160px"></div>
-        <div class="btn-row">
+        <div class="btn-row" id="mBadges" style="margin-bottom:18px"></div>
+        <div class="eyebrow">AUTOMATED QA CHECKS</div>
+        <div class="qa-list" id="mQa"></div>
+        <div class="eyebrow">NARRATION SCRIPT</div>
+        <div class="console" id="mScript" style="max-height:150px;margin-top:6px"></div>
+        <div class="btn-row" style="margin-top:20px">
           <a class="btn btn-primary btn-sm" id="mDlMp4" download>Download MP4</a>
-          <a class="btn btn-ghost btn-sm" id="mDlSrt" download>Download SRT</a>
+          <a class="btn btn-soft btn-sm" id="mDlSrt" download>Download SRT</a>
+          <button class="btn btn-ghost btn-sm" id="mCleanBtn">Save Visuals &amp; Clean Temp</button>
         </div>
       </div>
     </div>
+  </div>
+</div>
+
+<!-- ⌘K COMMAND PALETTE -->
+<div class="backdrop" id="cmdModal">
+  <div class="cmd-box">
+    <input class="cmd-input" id="cmdInput" placeholder="Jump to view or run an action..." />
+    <div class="cmd-list" id="cmdList"></div>
   </div>
 </div>
 

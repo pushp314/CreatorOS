@@ -1,215 +1,188 @@
-/* CreatorOS Local Studio v2.0 — Clean Zero-Dependency Frontend */
-
-const VIEW_META = {
-  overview: ["Overview", "Your MacBook Air M4 local AI studio, storage & training hub"],
-  create: ["Create Studio", "Prompt → editable storyboard → thermal-safe render"],
-  videos: ["Videos & QA", "Preview rendered Shorts, audit 11/11 QA & verify licenses"],
-  lab: ["Character & LoRA Lab", "Zero-training FLUX.2 Klein consistency + local dataset builder"],
-  models: ["Models & Levels", "Manage local AI weights, disk size & commercial licenses"],
-  assets: ["Library & Web Refs", "Reuse generated backgrounds or fetch CC0/CC-BY references"],
-  storage: ["Storage & Cleanup", "Inspect Mac SSD usage & safely remove disposable leftovers"],
-};
+/* CreatorOS Studio v3.0 — Dynamic Minimalist Frontend */
 
 let currentProject = null;
+let selectedEngine = "story_cut";
 let selectedRefPath = "";
-let webResultItems = [];
+let selectedCharPath = "";
+let webResults = [];
 let activeEditJobId = null;
+let modalProjectName = "";
 
+/* ---- Toast ---- */
 function toast(msg) {
   const el = document.getElementById("toast");
   el.textContent = msg;
   el.style.display = "block";
-  clearTimeout(window._tt);
-  window._tt = setTimeout(() => (el.style.display = "none"), 3400);
+  clearTimeout(window._t);
+  window._t = setTimeout(() => (el.style.display = "none"), 3000);
 }
 
+/* ---- Navigation ---- */
 function goView(name) {
-  document.querySelectorAll(".nav-item").forEach(b => b.classList.toggle("active", b.dataset.view === name));
+  document.querySelectorAll(".nav-link").forEach(b => b.classList.toggle("active", b.dataset.view === name));
   document.querySelectorAll(".view").forEach(v => v.classList.toggle("active", v.id === "view-" + name));
-  const meta = VIEW_META[name] || ["CreatorOS", ""];
-  document.getElementById("pageTitle").textContent = meta[0];
-  document.getElementById("pageSub").textContent = meta[1];
-  if (name === "overview") loadOverview();
-  if (name === "videos") loadVideos();
-  if (name === "lab") loadLab();
-  if (name === "models") loadModels();
-  if (name === "assets") loadAssets();
-  if (name === "storage") loadStorage();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+  if (name === "home") loadHome();
+  if (name === "library") loadLibrary();
+  if (name === "characters") loadCharacters();
+  if (name === "system") loadSystem();
+}
+document.querySelectorAll(".nav-link").forEach(b => b.addEventListener("click", () => goView(b.dataset.view)));
+
+/* ---- Segmented Sub-View Switchers ---- */
+function bindSeg(segId, onSwitch) {
+  const seg = document.getElementById(segId);
+  if (!seg) return;
+  seg.querySelectorAll(".seg-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      seg.querySelectorAll(".seg-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      onSwitch(btn);
+    });
+  });
 }
 
-document.querySelectorAll(".nav-item").forEach(btn => {
-  btn.addEventListener("click", () => goView(btn.dataset.view));
+bindSeg("homeEngineSeg", b => {
+  selectedEngine = b.dataset.val;
+  syncEngineSegs();
+});
+bindSeg("createEngineSeg", b => {
+  selectedEngine = b.dataset.val;
+  syncEngineSegs();
+});
+bindSeg("libSeg", b => {
+  document.querySelectorAll("#view-library .subview").forEach(v => v.classList.remove("active"));
+  document.getElementById("sub-" + b.dataset.sub).classList.add("active");
+});
+bindSeg("sysSeg", b => {
+  document.querySelectorAll("#view-system .subview").forEach(v => v.classList.remove("active"));
+  document.getElementById("sub-" + b.dataset.sub).classList.add("active");
 });
 
-function renderSpark(svgId, points, color) {
-  const svg = document.getElementById(svgId);
-  if (!svg || !points.length) return;
-  const w = 240, h = 48, pad = 4;
-  const coords = points.map((v, i) => {
-    const x = points.length === 1 ? w : (i / (points.length - 1)) * w;
+function syncEngineSegs() {
+  ["homeEngineSeg", "createEngineSeg"].forEach(id => {
+    document.querySelectorAll(`#${id} .seg-btn`).forEach(b => b.classList.toggle("active", b.dataset.val === selectedEngine));
+  });
+  document.getElementById("voiceSel").value = selectedEngine === "cartoon_fable" ? "fable_female" : "storyteller";
+}
+
+/* ---- Settings Drawer ---- */
+document.getElementById("toggleSettingsBtn").addEventListener("click", () => {
+  document.getElementById("settingsDrawer").classList.toggle("open");
+});
+
+/* ---- Sparklines ---- */
+function drawSpark(id, pts, stroke) {
+  const svg = document.getElementById(id);
+  if (!svg || !pts?.length) return;
+  const w = 260, h = 56, pad = 5;
+  const coords = pts.map((v, i) => {
+    const x = pts.length === 1 ? w : (i / (pts.length - 1)) * w;
     const y = h - pad - (Math.max(0, Math.min(100, v)) / 100) * (h - pad * 2);
     return `${x.toFixed(1)},${y.toFixed(1)}`;
   });
-  const area = `0,${h} ${coords.join(" ")} ${w},${h}`;
   svg.innerHTML = `
-    <polygon points="${area}" fill="${color}" fill-opacity="0.14"/>
-    <polyline points="${coords.join(" ")}" fill="none" stroke="${color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+    <polygon points="0,${h} ${coords.join(" ")} ${w},${h}" fill="${stroke}" fill-opacity="0.09"/>
+    <polyline points="${coords.join(" ")}" fill="none" stroke="${stroke}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>`;
 }
 
-function renderStorageBar(barId, legendId, st) {
+function drawStorageBar(barId, legId, st) {
   const bar = document.getElementById(barId);
-  const leg = document.getElementById(legendId);
+  const leg = document.getElementById(legId);
   if (!bar || !st) return;
   const total = Math.max(1, st.total_gb);
-  const segs = st.creatoros.map(c => ({ ...c, pct: (c.gb / total) * 100 }));
-  const otherGb = Math.max(0, st.used_gb - st.creatoros.reduce((a, b) => a + b.gb, 0));
+  const palette = ["#fafafa", "#a1a1aa", "#52525b", "#3f3f46"];
+  const segs = st.creatoros.map((c, i) => ({ ...c, color: palette[i % palette.length], pct: (c.gb / total) * 100 }));
+  const other = Math.max(0, st.used_gb - st.creatoros.reduce((a, b) => a + b.gb, 0));
   bar.innerHTML =
-    segs.map(s => `<div class="storage-seg" style="width:${Math.max(0.8, s.pct).toFixed(2)}%;background:${s.color}" title="${s.label}: ${s.gb} GB"></div>`).join("") +
-    `<div class="storage-seg" style="width:${((otherGb / total) * 100).toFixed(2)}%;background:#334155" title="macOS & Other: ${otherGb.toFixed(1)} GB"></div>`;
+    segs.map(s => `<div class="storage-seg" style="width:${Math.max(0.7, s.pct).toFixed(2)}%;background:${s.color}" title="${s.label}: ${s.gb} GB"></div>`).join("") +
+    `<div class="storage-seg" style="width:${((other / total) * 100).toFixed(2)}%;background:#27272a" title="Other: ${other.toFixed(1)} GB"></div>`;
   leg.innerHTML =
-    segs.map(s => `<span class="legend-item"><span class="legend-dot" style="background:${s.color}"></span>${s.label} <b style="color:var(--text)">${s.gb} GB</b></span>`).join("") +
-    `<span class="legend-item"><span class="legend-dot" style="background:#334155"></span>Other <b>${otherGb.toFixed(1)} GB</b></span>` +
-    `<span class="legend-item"><span class="legend-dot" style="background:var(--panel-3);border:1px solid var(--border-hi)"></span>Free <b style="color:var(--good)">${st.free_gb} GB</b></span>`;
+    segs.map(s => `<span class="legend-i"><span class="legend-sq" style="background:${s.color}"></span>${s.label} <b style="color:var(--ink)">${s.gb} GB</b></span>`).join("") +
+    `<span class="legend-i"><span class="legend-sq" style="background:#27272a"></span>macOS &amp; Other ${other.toFixed(1)} GB</span>` +
+    `<span class="legend-i"><span class="legend-sq" style="background:transparent;border:1px solid var(--line-strong)"></span>Free <b style="color:var(--good)">${st.free_gb} GB</b></span>`;
 }
 
-function updateHealthUI(m, hist, activeJobs) {
-  const dot = document.getElementById("sDot");
-  dot.className = "dot " + (m.thermal_status === "cool" ? "" : m.thermal_status);
-  document.getElementById("sTherm").textContent = m.thermal_status.toUpperCase();
-  document.getElementById("sSpeed").textContent = `${m.cpu_speed_limit}%`;
-  document.getElementById("sRam").textContent = `${m.ram_used_gb} / ${m.ram_total_gb} GB`;
-  document.getElementById("sRamBar").style.width = `${m.ram_used_pct}%`;
-  document.getElementById("sCpu").textContent = `${m.cpu_pct_est}%`;
-  document.getElementById("sSwap").textContent = `${Math.round(m.swap_used_mb)} MB`;
-  document.getElementById("sDisk").textContent = `${m.disk_free_gb} GB`;
-
-  const tc = document.getElementById("topJobChip");
-  if (activeJobs > 0) { tc.className = "chip warn"; tc.textContent = `${activeJobs} Running`; }
-  else { tc.className = "chip"; tc.textContent = "Idle · Ready"; }
-
-  if (hist?.length) {
-    renderSpark("spCpu", hist.map(x => x.cpu), "#22d3ee");
-    renderSpark("spRam", hist.map(x => x.ram), "#a78bfa");
-    document.getElementById("spCpuVal").textContent = `${m.cpu_pct_est}%`;
-    document.getElementById("spRamVal").textContent = `${m.ram_used_pct}%`;
-  }
-}
-
+/* ---- Live Stats ---- */
 async function refreshStats() {
   try {
     const d = await (await fetch("/api/stats")).json();
-    updateHealthUI(d.mac, d.history, d.active_jobs);
-  } catch (e) {}
-}
+    const m = d.mac;
+    const dot = document.getElementById("railDot");
+    dot.className = "status-dot " + (m.thermal_status === "cool" ? "" : m.thermal_status) + (d.active_jobs > 0 ? " pulse" : "");
+    document.getElementById("railStatus").textContent = d.active_jobs > 0
+      ? `${d.active_jobs} running · ${m.thermal_status}`
+      : `M4 ${m.thermal_status[0].toUpperCase() + m.thermal_status.slice(1)} · ${m.ram_used_gb} GB`;
 
-async function loadOverview() {
-  const d = await (await fetch("/api/overview")).json();
-  updateHealthUI(d.mac, d.history, d.active_jobs);
-  document.getElementById("kVideos").textContent = d.video_count;
-  document.getElementById("navVidCount").textContent = d.video_count;
-  document.getElementById("kLib").textContent = d.library_count;
-  document.getElementById("kDisk").textContent = `${d.storage.free_gb} GB`;
-  document.getElementById("kDiskSub").textContent = `of ${d.storage.total_gb} GB SSD`;
-  document.getElementById("kTherm").textContent = d.mac.thermal_status.toUpperCase();
-  document.getElementById("kThermSub").textContent = `Pressure: ${d.mac.memory_pressure}`;
-  renderStorageBar("ovStorageBar", "ovStorageLegend", d.storage);
+    const qt = document.getElementById("queueTag");
+    qt.className = d.active_jobs > 0 ? "tag warn" : "tag";
+    qt.textContent = d.active_jobs > 0 ? `${d.active_jobs} Active` : "Idle";
 
-  document.getElementById("ovLevels").innerHTML = d.levels.map(l => `
-    <div class="list-row" style="padding:8px 12px">
-      <div><span class="level-id">${l.id}</span> <b style="margin-left:6px">${l.name}</b><div class="small muted">${l.desc}</div></div>
-      <span class="badge ${l.ready ? 'ok' : (l.optional ? 'warn' : 'bad')}">${l.ready ? 'READY' : (l.optional ? 'OPT' : 'SETUP')}</span>
-    </div>`).join("");
-
-  renderJobsInto("ovJobs", d.recent_jobs);
-}
-
-function renderPipelineStepper(job) {
-  const steps = job.job_type === "model_download"
-    ? [["queued", "Queued"], ["download", "Downloading"], ["done", "Cached"]]
-    : job.job_type === "flux2_edit"
-      ? [["queued", "Queued"], ["prep", "Prep"], ["generate", "FLUX.2 Edit"], ["done", "Done"]]
-      : [["queued", "Queued"], ["prep", "RAM"], ["thermal", "Thermal"], ["render", "Render"], ["qa", "QA"], ["done", "Done"]];
-  const idx = steps.findIndex(s => s[0] === job.stage);
-  return `<div class="stepper">${steps.map((s, i) => {
-    let cls = "step-pill";
-    if (job.status === "failed" && i === Math.max(0, idx)) cls += " fail";
-    else if (job.status === "done" || i < idx) cls += " done";
-    else if (i === idx) cls += " active";
-    return `<span class="${cls}">${s[1]}</span>`;
-  }).join("")}</div>`;
-}
-
-function renderJobsInto(elId, jobs) {
-  const el = document.getElementById(elId);
-  if (!el) return;
-  if (!jobs?.length) {
-    el.innerHTML = `<div class="small muted">No background jobs yet. Start a render or model edit anytime!</div>`;
-    return;
-  }
-  el.innerHTML = jobs.map(j => {
-    const cls = j.status === "done" ? "ok" : (j.status === "failed" ? "bad" : (j.status === "running" ? "warn" : ""));
-    const logs = (j.logs || []).slice(-6).join("\n");
-    let action = "";
-    if (j.result?.video_url) action = `<a class="btn btn-good btn-sm" href="${j.result.video_url}" target="_blank">Open MP4 (${j.result.duration_s}s)</a>`;
-    if (j.result?.output_url) action = `<span class="badge ok">Edit Ready (${j.result.elapsed_s}s)</span>`;
-    return `
-      <div class="shot-card">
-        <div class="shot-head">
-          <div><b>${j.project_name}</b> <span class="badge ${cls}">${j.status.toUpperCase()}</span></div>
-          ${action}
-        </div>
-        ${renderPipelineStepper(j)}
-        <div class="logs">${logs}</div>
-      </div>`;
-  }).join("");
-}
-
-async function refreshJobs() {
-  try {
-    const d = await (await fetch("/api/jobs")).json();
-    renderJobsInto("jobsList", d.jobs);
-    if (document.getElementById("view-overview").classList.contains("active")) {
-      renderJobsInto("ovJobs", d.jobs.slice(0, 5));
-    }
-    if (activeEditJobId) {
-      const ej = d.jobs.find(x => x.job_id === activeEditJobId);
-      if (ej) {
-        const st = document.getElementById("editJobStatus");
-        st.textContent = `[${ej.status.toUpperCase()}] ${ej.message}`;
-        if (ej.status === "done" && ej.result?.output_url) {
-          document.getElementById("editCompare").style.display = "grid";
-          document.getElementById("editBeforeImg").src = ej.result.source_url;
-          document.getElementById("editAfterImg").src = ej.result.output_url + "?t=" + Date.now();
-          activeEditJobId = null;
-          toast(`Character edit finished in ${ej.result.elapsed_s}s!`);
-        } else if (ej.status === "failed") {
-          activeEditJobId = null;
-          toast("Edit failed: " + (ej.error || "check logs"));
-        }
-      }
+    if (d.history?.length) {
+      drawSpark("spCpu", d.history.map(x => x.cpu), "#fafafa");
+      drawSpark("spRam", d.history.map(x => x.ram), "#a1a1aa");
+      document.getElementById("spCpuVal").textContent = `${m.cpu_pct_est}%`;
+      document.getElementById("spRamVal").textContent = `${m.ram_used_pct}%`;
     }
   } catch (e) {}
 }
 
-/* --- CREATE STUDIO --- */
-function updateLicenseBadge() {
+/* ---- Reel Card Builder (Silent Hover-to-Play!) ---- */
+function reelCardHtml(v) {
+  const mode = v.license_mode === "non_commercial" ? "NC Only" : "Commercial";
+  const safeSrt = (v.srt_url || "").replace(/'/g, "");
+  return `
+    <div class="reel-card" onclick="openVideoModal('${v.project_name}','${v.video_url}','${safeSrt}')"
+         onmouseenter="const vid=this.querySelector('video');if(vid){vid.play().catch(()=>{});}"
+         onmouseleave="const vid=this.querySelector('video');if(vid){vid.pause();vid.currentTime=0;}">
+      <img src="${v.thumb_url}" loading="lazy" alt="${v.title}" />
+      <video src="${v.video_url}" muted loop playsinline preload="none"></video>
+      <div class="reel-top-tag">${mode}</div>
+      <div class="reel-overlay">
+        <div class="reel-title">${v.title}</div>
+        <div class="reel-meta"><span>${v.duration_s || "?"}s · ${v.size_mb} MB</span><span>${v.qa_passed ? "11/11 QA" : "Check"}</span></div>
+      </div>
+    </div>`;
+}
+
+/* ---- HOME ---- */
+async function loadHome() {
+  const [ov, vids] = await Promise.all([
+    fetch("/api/overview").then(r => r.json()),
+    fetch("/api/videos").then(r => r.json()),
+  ]);
+  document.getElementById("stVids").textContent = ov.video_count;
+  document.getElementById("stLib").textContent = ov.library_count;
+  document.getElementById("stDisk").textContent = `${ov.storage.free_gb} GB`;
+  document.getElementById("stTherm").textContent = ov.mac.thermal_status[0].toUpperCase() + ov.mac.thermal_status.slice(1);
+  document.getElementById("homeReels").innerHTML = vids.videos.slice(0, 4).map(reelCardHtml).join("") ||
+    `<div class="empty-state">No Shorts yet. Write a prompt above to make your first one.</div>`;
+}
+
+document.getElementById("homeGoBtn").addEventListener("click", () => {
+  const idea = document.getElementById("homePrompt").value.trim();
+  if (idea) document.getElementById("topicInput").value = idea;
+  goView("create");
+  if (idea) document.getElementById("genBtn").click();
+});
+
+/* ---- CREATE STUDIO ---- */
+function updateCreateLic() {
   const m = document.getElementById("mlxModelSel").value;
-  const el = document.getElementById("createLicBadge");
+  const el = document.getElementById("createLicTag");
   if (m === "anima-turbo") {
-    el.className = "badge warn";
-    el.textContent = "NON-COMMERCIAL ONLY · Personal Lab";
+    el.className = "tag warn"; el.textContent = "Non-Commercial Only";
   } else {
-    el.className = "badge ok";
-    el.textContent = "COMMERCIAL SAFE · Apache-2.0";
+    el.className = "tag good"; el.textContent = "Commercial Safe";
   }
 }
-document.getElementById("mlxModelSel").addEventListener("change", updateLicenseBadge);
+document.getElementById("mlxModelSel").addEventListener("change", updateCreateLic);
 document.getElementById("refStrength").addEventListener("input", e => (document.getElementById("refStrVal").textContent = e.target.value));
 
-function setActiveRef(relPath, label) {
-  selectedRefPath = relPath || "";
-  document.getElementById("activeRefChip").innerHTML = selectedRefPath
-    ? `Active: <b style="color:var(--cyan)">${label || selectedRefPath}</b> · <a href="#" onclick="setActiveRef('','');return false" style="color:var(--bad)">clear</a>`
+function setActiveRef(rel, label) {
+  selectedRefPath = rel || "";
+  document.getElementById("activeRefText").innerHTML = selectedRefPath
+    ? `Selected: <b style="color:var(--ink)">${label || rel}</b> · <a href="#" onclick="setActiveRef('','');return false" style="color:var(--bad)">remove</a>`
     : "No reference image selected";
 }
 
@@ -218,27 +191,22 @@ const ru = document.getElementById("refUpload");
 dz.addEventListener("click", () => ru.click());
 dz.addEventListener("dragover", e => { e.preventDefault(); dz.classList.add("drag"); });
 dz.addEventListener("dragleave", () => dz.classList.remove("drag"));
-dz.addEventListener("drop", e => {
-  e.preventDefault(); dz.classList.remove("drag");
-  if (e.dataTransfer.files?.[0]) uploadRefFile(e.dataTransfer.files[0]);
-});
-ru.addEventListener("change", e => { if (e.target.files?.[0]) uploadRefFile(e.target.files[0]); });
+dz.addEventListener("drop", e => { e.preventDefault(); dz.classList.remove("drag"); if (e.dataTransfer.files?.[0]) uploadRef(e.dataTransfer.files[0]); });
+ru.addEventListener("change", e => { if (e.target.files?.[0]) uploadRef(e.target.files[0]); });
 
-function uploadRefFile(file) {
-  const reader = new FileReader();
-  reader.onload = async () => {
-    try {
-      const res = await fetch("/api/references/upload", {
-        method: "POST", headers: {"Content-Type": "application/json"},
-        body: JSON.stringify({ filename: file.name, data_url: reader.result })
-      });
-      const d = await res.json();
-      if (!res.ok) throw new Error(d.detail || "Upload failed");
-      setActiveRef(d.reference.rel_path, d.reference.title);
-      toast("Reference uploaded! Ready for img2img.");
-    } catch (err) { toast("Upload error: " + err.message); }
+function uploadRef(file) {
+  const r = new FileReader();
+  r.onload = async () => {
+    const res = await fetch("/api/references/upload", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ filename: file.name, data_url: r.result })
+    });
+    const d = await res.json();
+    if (!res.ok) return toast("Upload failed: " + (d.detail || ""));
+    setActiveRef(d.reference.rel_path, d.reference.title);
+    toast("Reference uploaded");
   };
-  reader.readAsDataURL(file);
+  r.readAsDataURL(file);
 }
 
 async function initSelects() {
@@ -256,29 +224,31 @@ async function initSelects() {
 async function refreshProjectsList() {
   const pd = await (await fetch("/api/projects")).json();
   document.getElementById("loadProjSel").innerHTML =
-    `<option value="">Load existing project...</option>` +
-    pd.projects.map(p => `<option value="${p.project_name}">${p.project_name} (${p.engine}, ${p.shots} shots)</option>`).join("");
+    `<option value="">Choose project...</option>` +
+    pd.projects.map(p => `<option value="${p.project_name}">${p.project_name} (${p.shots} shots)</option>`).join("");
 }
 
 document.getElementById("loadProjSel").addEventListener("change", async e => {
   if (!e.target.value) return;
   const d = await (await fetch(`/api/projects/${e.target.value}`)).json();
   currentProject = d.project;
-  document.getElementById("engineSel").value = currentProject.engine === "cartoon_fable" || currentProject.backgrounds ? "cartoon_fable" : "story_cut";
+  selectedEngine = (currentProject.engine === "cartoon_fable" || currentProject.backgrounds) ? "cartoon_fable" : "story_cut";
+  syncEngineSegs();
   renderEditor();
+  toast(`Loaded ${currentProject.project_name}`);
 });
 
 document.getElementById("genBtn").addEventListener("click", async () => {
   const topic = document.getElementById("topicInput").value.trim();
-  if (!topic) return toast("Enter a story idea first!");
+  if (!topic) return toast("Write a story idea first");
   const btn = document.getElementById("genBtn");
-  btn.disabled = true; btn.textContent = "Generating via local Ollama...";
+  btn.disabled = true; btn.textContent = "Drafting...";
   try {
     const res = await fetch("/api/storyboard/generate", {
-      method: "POST", headers: {"Content-Type": "application/json"},
+      method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         topic,
-        engine: document.getElementById("engineSel").value,
+        engine: selectedEngine,
         model: document.getElementById("modelSel").value,
         voice_profile: document.getElementById("voiceSel").value,
         fast_mode: document.getElementById("fastMode").checked,
@@ -290,52 +260,51 @@ document.getElementById("genBtn").addEventListener("click", async () => {
     currentProject = d.project;
     renderEditor();
     await refreshProjectsList();
-    toast("Storyboard ready! Ollama unloaded from RAM.");
-  } catch (err) { toast("Error: " + err.message); }
-  finally { btn.disabled = false; btn.textContent = "Generate Storyboard (Ollama)"; }
+    toast("Storyboard ready");
+  } catch (err) { toast(err.message); }
+  finally { btn.disabled = false; btn.textContent = "Draft Storyboard"; }
 });
 
 document.getElementById("importBtn").addEventListener("click", async () => {
   const raw_json = document.getElementById("pasteJson").value.trim();
-  if (!raw_json) return toast("Paste valid JSON first!");
-  try {
-    const res = await fetch("/api/storyboard/import", {
-      method: "POST", headers: {"Content-Type": "application/json"},
-      body: JSON.stringify({
-        raw_json,
-        engine: document.getElementById("engineSel").value,
-        project_name: document.getElementById("pasteName").value.trim() || "imported-short",
-        voice_profile: document.getElementById("voiceSel").value,
-      })
-    });
-    const d = await res.json();
-    if (!res.ok) throw new Error(d.detail || "Import failed");
-    currentProject = d.project;
-    renderEditor();
-    await refreshProjectsList();
-    toast("Imported storyboard!");
-  } catch (err) { toast("Import error: " + err.message); }
+  if (!raw_json) return toast("Paste JSON first");
+  const res = await fetch("/api/storyboard/import", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      raw_json, engine: selectedEngine,
+      project_name: document.getElementById("pasteName").value.trim() || "imported-short",
+      voice_profile: document.getElementById("voiceSel").value,
+    })
+  });
+  const d = await res.json();
+  if (!res.ok) return toast(d.detail || "Invalid JSON");
+  currentProject = d.project;
+  renderEditor();
+  await refreshProjectsList();
+  toast("Imported storyboard");
 });
 
 function renderEditor() {
   if (!currentProject) return;
   document.getElementById("editorCard").style.display = "block";
-  document.getElementById("projTitleLbl").textContent = `${currentProject.project_name} · ${currentProject.title}`;
+  document.getElementById("projTitleLbl").textContent = currentProject.title;
+  document.getElementById("projMetaLbl").textContent = `${currentProject.project_name} · ${currentProject.scenes.length} scenes`;
   const isFable = currentProject.engine === "cartoon_fable" || !!currentProject.backgrounds;
   const wrap = document.getElementById("shotsList");
   wrap.innerHTML = currentProject.scenes.map((sc, i) => {
-    const lbl = isFable ? `${sc.bg} · ${sc.pose} (stage ${sc.stage ?? 0})` : (sc.kind === "ui_scene" ? `UI: ${sc.ui_kind}` : `MLX (${sc.motion})`);
-    const bCls = (!isFable && sc.kind === "ui_scene") ? "badge ui" : "badge";
-    const pBlock = (!isFable && sc.kind === "mlx_image")
-      ? `<label style="margin-top:8px">Image Prompt</label><textarea data-idx="${i}" data-field="prompt" rows="2">${sc.prompt || ""}</textarea>` : "";
+    const kindLbl = isFable ? `${sc.bg} · ${sc.pose}` : (sc.kind === "ui_scene" ? `UI · ${sc.ui_kind}` : `MLX · ${sc.motion}`);
+    const pField = (!isFable && sc.kind === "mlx_image")
+      ? `<textarea class="input" data-idx="${i}" data-field="prompt" rows="2" placeholder="Visual prompt">${sc.prompt || ""}</textarea>` : "";
     const rr = (!isFable && sc.kind === "mlx_image")
-      ? `<button class="btn btn-cyan btn-sm" onclick="rerollShot('${sc.id}', ${i})">Re-roll Shot</button>` : "";
+      ? `<button class="btn btn-soft btn-sm" onclick="rerollShot('${sc.id}', ${i})">Re-roll</button>` : "";
     return `
-      <div class="shot-card">
-        <div class="shot-head"><div><b>${sc.id}</b> <span class="${bCls}">${lbl}</span></div>${rr}</div>
-        <label>Narration</label>
-        <input data-idx="${i}" data-field="narration" value="${(sc.narration || "").replace(/"/g, '&quot;')}" />
-        ${pBlock}
+      <div class="shot-row">
+        <div class="shot-meta">
+          <div style="display:flex;align-items:center;gap:10px"><span class="shot-num">${String(i + 1).padStart(2, "0")}</span><span class="tag">${kindLbl}</span></div>
+          ${rr}
+        </div>
+        <input class="input" data-idx="${i}" data-field="narration" value="${(sc.narration || "").replace(/"/g, "&quot;")}" />
+        ${pField}
       </div>`;
   }).join("");
   wrap.querySelectorAll("input, textarea").forEach(el => {
@@ -346,9 +315,9 @@ function renderEditor() {
 document.getElementById("saveProjBtn").addEventListener("click", async () => {
   if (!currentProject) return;
   await fetch(`/api/projects/${currentProject.project_name}`, {
-    method: "PUT", headers: {"Content-Type": "application/json"}, body: JSON.stringify({ project: currentProject })
+    method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ project: currentProject })
   });
-  toast("Saved project changes!");
+  toast("Saved");
 });
 
 document.getElementById("renderBtn").addEventListener("click", async () => {
@@ -359,76 +328,325 @@ document.getElementById("renderBtn").addEventListener("click", async () => {
     currentProject.reference_strength = parseFloat(document.getElementById("refStrength").value);
   }
   await fetch(`/api/projects/${currentProject.project_name}`, {
-    method: "PUT", headers: {"Content-Type": "application/json"}, body: JSON.stringify({ project: currentProject })
+    method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ project: currentProject })
   });
   const res = await fetch("/api/render", {
-    method: "POST", headers: {"Content-Type": "application/json"},
+    method: "POST", headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
       project_name: currentProject.project_name,
       auto_clean: document.getElementById("autoClean").checked,
       promote_library: true,
     })
   });
-  if (res.ok) { toast("Render queued! Watch progress on the right."); refreshJobs(); }
+  if (res.ok) { toast("Queued for rendering"); refreshJobs(); }
 });
 
 async function rerollShot(shotId, idx) {
   if (!currentProject) return;
   const sc = currentProject.scenes[idx];
   const res = await fetch("/api/reroll-shot", {
-    method: "POST", headers: {"Content-Type": "application/json"},
+    method: "POST", headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
       project_name: currentProject.project_name,
       shot_id: shotId, prompt: sc.prompt, narration: sc.narration,
       auto_clean: document.getElementById("autoClean").checked,
     })
   });
-  if (res.ok) { toast(`Re-rolling ${shotId} (all other shots cached!)`); refreshJobs(); }
+  if (res.ok) { toast(`Re-rolling ${shotId}`); refreshJobs(); }
 }
 
-/* --- VIDEOS & MODAL --- */
-async function loadVideos() {
-  const d = await (await fetch("/api/videos")).json();
-  document.getElementById("navVidCount").textContent = d.videos.length;
-  document.getElementById("vidGrid").innerHTML = d.videos.map(v => `
-    <div class="vid-card">
-      <img class="vid-poster" src="${v.thumb_url}" onclick="openVideoModal('${v.project_name}', '${v.video_url}', '${v.srt_url}')" />
-      <div class="vid-body">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap">
-          <b>${v.project_name}</b>
-          <span class="badge ${v.license_mode === 'commercial' ? 'ok' : 'warn'}">${v.license_mode === 'commercial' ? 'COMMERCIAL' : 'NON-COMM'}</span>
+/* ---- JOBS ---- */
+function jobProgressPct(j) {
+  if (j.status === "done") return 100;
+  if (j.status === "failed") return 100;
+  const map = { queued: 10, prep: 22, thermal: 32, download: 55, generate: 65, render: 68, qa: 90 };
+  return map[j.stage] || 18;
+}
+
+async function refreshJobs() {
+  try {
+    const d = await (await fetch("/api/jobs")).json();
+    const el = document.getElementById("jobsList");
+    if (!d.jobs.length) {
+      el.innerHTML = `<div class="tiny subtle" style="padding:18px 0">No jobs yet. Your queue will appear here.</div>`;
+    } else {
+      el.innerHTML = d.jobs.slice(0, 8).map(j => {
+        const cls = j.status === "done" ? "good" : (j.status === "failed" ? "bad" : (j.status === "running" ? "warn" : ""));
+        const logs = (j.logs || []).slice(-5).join("\n");
+        const act = j.result?.video_url
+          ? `<a class="btn btn-soft btn-sm" href="${j.result.video_url}" target="_blank" style="margin-top:8px">Watch (${j.result.duration_s}s)</a>` : "";
+        return `
+          <div class="job-item">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+              <b style="font-size:13.5px">${j.project_name}</b>
+              <span class="tag ${cls}">${j.status}</span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" style="width:${jobProgressPct(j)}%"></div></div>
+            <div class="tiny subtle">${j.message || ""}</div>
+            <details style="margin-top:6px"><summary class="tiny subtle" style="cursor:pointer">Logs</summary><div class="console">${logs}</div></details>
+            ${act}
+          </div>`;
+      }).join("");
+    }
+
+    if (activeEditJobId) {
+      const ej = d.jobs.find(x => x.job_id === activeEditJobId);
+      if (ej) {
+        document.getElementById("editJobStatus").textContent = ej.message || ej.status;
+        if (ej.status === "done" && ej.result?.output_url) {
+          document.getElementById("baBefore").src = ej.result.source_url;
+          document.getElementById("baAfter").src = ej.result.output_url + "?t=" + Date.now();
+          document.getElementById("baContainer").style.display = "block";
+          setSliderPct(50);
+          activeEditJobId = null;
+          toast(`Done in ${ej.result.elapsed_s}s`);
+        } else if (ej.status === "failed") {
+          activeEditJobId = null;
+          toast("Edit failed");
+        }
+      }
+    }
+  } catch (e) {}
+}
+
+/* ---- LIBRARY ---- */
+async function loadLibrary() {
+  const [vids, lib, refs] = await Promise.all([
+    fetch("/api/videos").then(r => r.json()),
+    fetch("/api/library").then(r => r.json()),
+    fetch("/api/references").then(r => r.json()),
+  ]);
+  document.getElementById("vidGrid").innerHTML = vids.videos.map(reelCardHtml).join("") || `<div class="empty-state">No rendered Shorts yet.</div>`;
+
+  document.getElementById("savedScenesGrid").innerHTML = (lib.assets || []).map(a => `
+    <div class="thumb-card" onclick="setActiveRef('${a.rel_path}','${a.name}');goView('create');toast('Set as reference')">
+      <img src="${a.url}" loading="lazy" alt="${a.name}" />
+      <div class="thumb-cap">${a.name}</div>
+    </div>`).join("") || `<div class="empty-state">No saved scenes yet.</div>`;
+
+  document.getElementById("savedRefsGrid").innerHTML = (refs.references || []).map(r => `
+    <div class="thumb-card" onclick="setActiveRef('${r.rel_path}','${(r.title || r.filename).replace(/'/g, "")}');goView('create');toast('Set as reference')">
+      <img src="${r.url}" loading="lazy" alt="${r.title || r.filename}" />
+      <div class="thumb-cap">${r.title || r.filename}</div>
+    </div>`).join("") || `<div class="tiny subtle">No uploaded references yet.</div>`;
+}
+
+document.getElementById("webSearchBtn").addEventListener("click", async () => {
+  const q = document.getElementById("webQuery").value.trim();
+  if (!q) return toast("Enter search keywords");
+  const btn = document.getElementById("webSearchBtn");
+  btn.disabled = true; btn.textContent = "Searching...";
+  try {
+    const res = await fetch("/api/web-images/search", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ query: q, source: document.getElementById("webSource").value, limit: 8 })
+    });
+    const d = await res.json();
+    webResults = d.results || [];
+    document.getElementById("webResults").innerHTML = webResults.length
+      ? webResults.map((it, i) => `
+        <div class="thumb-card" onclick="saveWebRef(${i})">
+          <img src="${it.thumb_url}" loading="lazy" />
+          <div class="thumb-cap">${it.license} · ${it.title}</div>
+        </div>`).join("")
+      : `<div class="empty-state">No open-license matches found.</div>`;
+  } finally { btn.disabled = false; btn.textContent = "Search"; }
+});
+
+async function saveWebRef(i) {
+  const item = webResults[i];
+  if (!item) return;
+  const res = await fetch("/api/web-images/download", {
+    method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ item })
+  });
+  const d = await res.json();
+  if (!res.ok) return toast(d.detail || "Download failed");
+  setActiveRef(d.reference.rel_path, d.reference.title);
+  loadLibrary();
+  toast("Saved with attribution");
+}
+
+/* ---- CHARACTERS LAB & DRAGGABLE SLIDER ---- */
+async function loadCharacters() {
+  const [lib, refs, ds] = await Promise.all([
+    fetch("/api/library").then(r => r.json()),
+    fetch("/api/references").then(r => r.json()),
+    fetch("/api/training/datasets").then(r => r.json()),
+  ]);
+  const all = [
+    ...(lib.assets || []).map(a => ({ rel: a.rel_path, url: a.url, label: a.name })),
+    ...(refs.references || []).map(r => ({ rel: r.rel_path, url: r.url, label: r.title || r.filename })),
+  ];
+  if (!selectedCharPath && all.length) selectedCharPath = all[0].rel;
+  document.getElementById("charPicker").innerHTML = all.length
+    ? all.map(x => `
+      <div class="thumb-card ${x.rel === selectedCharPath ? "active" : ""}" onclick="pickChar('${x.rel}', this)">
+        <img src="${x.url}" loading="lazy" />
+        <div class="thumb-cap">${x.label}</div>
+      </div>`).join("")
+    : `<div class="tiny subtle">No reference images yet. Render a Short or upload an image first.</div>`;
+
+  document.getElementById("datasetsList").innerHTML = (ds.datasets || []).map(x => `
+    <div class="list-line">
+      <div><b>${x.name}</b> <span class="tiny subtle" style="margin-left:8px">${x.trigger_word} · ${x.image_count} images</span></div>
+      <span class="tag good">${x.has_config ? "Config ready" : "Empty"}</span>
+    </div>`).join("") || `<div class="tiny subtle">No LoRA datasets yet.</div>`;
+}
+
+function pickChar(rel, el) {
+  selectedCharPath = rel;
+  document.querySelectorAll("#charPicker .thumb-card").forEach(c => c.classList.remove("active"));
+  el.classList.add("active");
+}
+
+document.getElementById("runEditBtn").addEventListener("click", async () => {
+  const prompt = document.getElementById("editPrompt").value.trim();
+  if (!selectedCharPath || !prompt) return toast("Pick an image and describe the new scene");
+  const res = await fetch("/api/character/edit-preview", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ image_rel_paths: [selectedCharPath], prompt, seed: Number(document.getElementById("editSeed").value) || 777 })
+  });
+  const d = await res.json();
+  if (!res.ok) return toast(d.detail || "Failed");
+  activeEditJobId = d.job.job_id;
+  document.getElementById("editJobStatus").textContent = "Queued FLUX.2 Klein Edit (~41s)...";
+  toast("Generating consistent scene");
+  refreshJobs();
+});
+
+document.getElementById("createDsBtn").addEventListener("click", async () => {
+  const name = document.getElementById("dsName").value.trim();
+  if (!name) return toast("Enter a dataset name");
+  await fetch("/api/training/datasets", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ name, trigger_word: document.getElementById("dsTrigger").value.trim() })
+  });
+  document.getElementById("dsName").value = "";
+  document.getElementById("dsTrigger").value = "";
+  toast(`Created dataset ${name}`);
+  loadCharacters();
+});
+
+/* Draggable Before/After Handle */
+const baWrap = document.getElementById("baWrap");
+function setSliderPct(pct) {
+  const p = Math.max(0, Math.min(100, pct));
+  document.getElementById("baAfter").style.clipPath = `inset(0 0 0 ${p}%)`;
+  document.getElementById("baLine").style.left = p + "%";
+  document.getElementById("baKnob").style.left = p + "%";
+}
+let dragging = false;
+baWrap.addEventListener("pointerdown", e => { dragging = true; baWrap.setPointerCapture(e.pointerId); });
+baWrap.addEventListener("pointermove", e => {
+  if (!dragging) return;
+  const rect = baWrap.getBoundingClientRect();
+  setSliderPct(((e.clientX - rect.left) / rect.width) * 100);
+});
+baWrap.addEventListener("pointerup", () => (dragging = false));
+
+/* ---- SYSTEM ---- */
+async function loadSystem() {
+  const [md, ov, cl] = await Promise.all([
+    fetch("/api/models").then(r => r.json()),
+    fetch("/api/overview").then(r => r.json()),
+    fetch("/api/cleanup/scan").then(r => r.json()),
+  ]);
+
+  document.getElementById("modelsList").innerHTML = md.models.map(m => `
+    <div class="list-line">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+          <b style="font-size:14.5px">${m.name}</b>
+          <span class="tag ${m.license_mode === "commercial" ? "good" : "warn"}">${m.license}</span>
+          ${m.installed ? `<span class="tag">Installed · ${m.disk_gb} GB</span>` : ""}
         </div>
-        <div class="muted">${v.title}</div>
-        <div class="small muted">${v.duration_s || '?'}s · ${v.size_mb} MB · ${v.lufs ?? '?'} LUFS · ${v.qa_passed ? 'QA PASS' : 'CHECK'}</div>
-        <div class="btn-row" style="margin-top:auto">
-          <button class="btn btn-primary btn-sm" onclick="openVideoModal('${v.project_name}', '${v.video_url}', '${v.srt_url}')">Watch &amp; QA</button>
-          <a class="btn btn-ghost btn-sm" href="${v.video_url}" download>MP4</a>
-          <button class="btn btn-cyan btn-sm" onclick="cleanOne('${v.project_name}')">Clean</button>
-        </div>
+        <div class="tiny subtle" style="margin-top:4px">${m.role} · ${m.speed_m4} · Peak RAM ${m.ram_peak}</div>
       </div>
-    </div>`).join("") || `<div class="muted">No videos rendered yet.</div>`;
+      <div class="btn-row">
+        ${!m.installed ? `<button class="btn btn-primary btn-sm" onclick="dlModel('${m.id}')">Download (${m.download_gb} GB)</button>` : ""}
+        ${m.installed && m.deletable ? `<button class="btn btn-soft btn-sm" onclick="delModel('${m.id}','${m.name}')">Remove</button>` : ""}
+      </div>
+    </div>`).join("");
+
+  document.getElementById("ollamaList").innerHTML = md.ollama_models.length
+    ? md.ollama_models.map(x => `<span class="tag">${x}</span>`).join("")
+    : `<span class="tiny subtle">Ollama offline</span>`;
+
+  drawStorageBar("stBar", "stLegend", ov.storage);
+
+  document.getElementById("projLeftovers").innerHTML = cl.project_leftovers.length
+    ? cl.project_leftovers.map(p => `
+      <div class="list-line">
+        <div><b>${p.project_name}</b> <span class="tiny subtle" style="margin-left:8px">${p.items.join(", ")}</span></div>
+        <div class="btn-row"><span class="tag warn">${p.reclaim_mb} MB</span><button class="btn btn-soft btn-sm" onclick="cleanOne('${p.project_name}')">Clean</button></div>
+      </div>`).join("")
+    : `<div class="tiny subtle">All project folders are clean.</div>`;
+
+  document.getElementById("deadLeftovers").innerHTML = cl.dead_experiments.length
+    ? cl.dead_experiments.map(x => `
+      <div class="list-line">
+        <label style="display:flex;align-items:center;gap:10px;cursor:pointer;font-size:13.5px"><input type="checkbox" class="deadChk" value="${x.key}" checked style="width:auto;accent-color:var(--ink)" /><b>${x.key}</b> <span class="tiny subtle">${x.label}</span></label>
+        <span class="tag bad">${x.reclaim_mb} MB</span>
+      </div>`).join("")
+    : "";
+  document.getElementById("deadCleanRow").style.display = cl.dead_experiments.length ? "flex" : "none";
+
+  document.getElementById("levelsList").innerHTML = ov.levels.map(l => `
+    <div class="list-line">
+      <div><b>${l.id} · ${l.name}</b><div class="tiny subtle" style="margin-top:3px">${l.desc}</div></div>
+      <span class="tag ${l.ready ? "good" : "warn"}">${l.ready ? "Ready" : "Optional"}</span>
+    </div>`).join("");
 }
 
+async function dlModel(id) {
+  const res = await fetch("/api/models/download", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ model_id: id }) });
+  if (res.ok) { toast(`Downloading ${id}`); goView("create"); refreshJobs(); }
+}
+
+async function delModel(id, name) {
+  if (!confirm(`Remove ${name} from your Mac cache?`)) return;
+  const res = await fetch("/api/models/delete", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ model_id: id }) });
+  const d = await res.json();
+  toast(d.deleted ? `Removed ${name} (${d.freed_gb} GB freed)` : "Already removed");
+  loadSystem();
+}
+
+async function cleanOne(name) {
+  const res = await fetch(`/api/cleanup/project/${name}`, { method: "POST" });
+  const d = await res.json();
+  toast(`Freed ${d.freed_mb} MB · saved ${d.promoted} visuals`);
+  loadSystem();
+}
+
+document.getElementById("cleanAllDeadBtn").addEventListener("click", async () => {
+  const keys = Array.from(document.querySelectorAll(".deadChk:checked")).map(c => c.value);
+  if (!keys.length || !confirm(`Delete ${keys.length} selected cache folder(s)?`)) return;
+  const res = await fetch("/api/cleanup/dead", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ keys }) });
+  const d = await res.json();
+  toast(`Freed ${d.freed_mb} MB`);
+  loadSystem();
+});
+
+/* ---- VIDEO MODAL ---- */
 async function openVideoModal(name, vUrl, sUrl) {
+  modalProjectName = name;
   const d = await (await fetch(`/api/videos/${name}/detail`)).json();
   const qa = d.meta.qa || {};
   document.getElementById("mTitle").textContent = d.meta.title || name;
-  document.getElementById("mMeta").textContent = `${name} · ${qa.resolution || '?'} · ${qa.fps || '?'} FPS · ${qa.format_duration_s || '?'}s · ${qa.integrated_lufs ?? '?'} LUFS`;
-  const mv = document.getElementById("mVideo");
-  mv.src = vUrl;
+  document.getElementById("mMeta").textContent = `${name} · ${qa.resolution || "?"} · ${qa.fps || "?"} FPS · ${qa.format_duration_s || "?"}s · ${qa.integrated_lufs ?? "?"} LUFS`;
+  document.getElementById("mVideo").src = vUrl;
   document.getElementById("mDlMp4").href = vUrl;
-  const srtBtn = document.getElementById("mDlSrt");
-  srtBtn.style.display = sUrl ? "inline-flex" : "none";
-  srtBtn.href = sUrl || "#";
+  const sb = document.getElementById("mDlSrt");
+  sb.style.display = sUrl ? "inline-flex" : "none";
+  sb.href = sUrl || "#";
   document.getElementById("mBadges").innerHTML = `
-    <span class="badge ${d.meta.license_mode === 'non_commercial' ? 'warn' : 'ok'}">${d.meta.license_label || 'COMMERCIAL SAFE'}</span>
-    <span class="badge ${qa.passed ? 'ok' : 'warn'}">${qa.passed ? 'QA PASSED' : 'QA CHECK'}</span>
-    <span class="badge ui">${d.meta.mlx_model || 'procedural'}</span>`;
-  const checks = qa.checks || {};
-  document.getElementById("mQa").innerHTML = Object.entries(checks).map(([k, v]) =>
-    `<div class="qa-item"><span>${k.replace(/_/g, " ")}</span><b style="color:${v ? 'var(--good)' : 'var(--bad)'}">${v ? 'PASS' : 'FAIL'}</b></div>`
-  ).join("") || `<div class="small muted">No QA checks recorded.</div>`;
-  document.getElementById("mScript").textContent = d.script || "No script found.";
+    <span class="tag ${d.meta.license_mode === "non_commercial" ? "warn" : "good"}">${d.meta.license_label || "Commercial Safe"}</span>
+    <span class="tag ${qa.passed ? "good" : "warn"}">${qa.passed ? "11/11 QA Pass" : "Check QA"}</span>
+    <span class="tag">${d.meta.mlx_model || "Procedural"}</span>`;
+  document.getElementById("mQa").innerHTML = Object.entries(qa.checks || {}).map(([k, v]) =>
+    `<div class="qa-row"><span>${k.replace(/_/g, " ")}</span><b style="color:${v ? "var(--good)" : "var(--bad)"}">${v ? "PASS" : "FAIL"}</b></div>`
+  ).join("");
+  document.getElementById("mScript").textContent = d.script || "No script recorded.";
   document.getElementById("vidModal").classList.add("open");
 }
 
@@ -437,225 +655,46 @@ function closeModal() {
   document.getElementById("vidModal").classList.remove("open");
 }
 document.getElementById("vidModal").addEventListener("click", e => { if (e.target.id === "vidModal") closeModal(); });
+document.getElementById("mCleanBtn").addEventListener("click", () => { if (modalProjectName) cleanOne(modalProjectName); });
 
-/* --- CHARACTER & LORA LAB --- */
-async function loadLab() {
-  const [lib, refs, ds] = await Promise.all([
-    fetch("/api/library").then(r => r.json()),
-    fetch("/api/references").then(r => r.json()),
-    fetch("/api/training/datasets").then(r => r.json()),
-  ]);
-  const opts = [
-    ...(lib.assets || []).map(a => ({ rel: a.rel_path, label: `[Library] ${a.name}` })),
-    ...(refs.references || []).map(r => ({ rel: r.rel_path, label: `[Ref] ${r.title || r.filename}` })),
-  ];
-  document.getElementById("editRefSelect").innerHTML = opts.length
-    ? opts.map(o => `<option value="${o.rel}">${o.label}</option>`).join("")
-    : `<option value="">Upload a reference image first</option>`;
+/* ---- ⌘K COMMAND PALETTE ---- */
+const COMMANDS = [
+  { label: "New Short in Create Studio", hint: "Create", run: () => goView("create") },
+  { label: "Go to Home Gallery", hint: "Home", run: () => goView("home") },
+  { label: "Browse Shorts & Assets", hint: "Library", run: () => goView("library") },
+  { label: "Open Character Consistency Lab", hint: "Characters", run: () => goView("characters") },
+  { label: "Manage AI Models & Licenses", hint: "System", run: () => goView("system") },
+  { label: "Open Story Settings Drawer", hint: "Create", run: () => { goView("create"); document.getElementById("settingsDrawer").classList.add("open"); } },
+];
 
-  document.getElementById("datasetsList").innerHTML = (ds.datasets || []).map(x => `
-    <div class="list-row">
-      <div><b>${x.name}</b> <span class="badge">${x.trigger_word}</span><div class="small muted">${x.image_count} image(s) · ${x.base_model} · ${x.size_mb} MB</div></div>
-      <span class="badge ok">${x.has_config ? 'CONFIG READY' : 'EMPTY'}</span>
-    </div>`).join("") || `<div class="small muted">No training datasets yet. Create one above to organize character images.</div>`;
+function openCmd() {
+  document.getElementById("cmdModal").classList.add("open");
+  const inp = document.getElementById("cmdInput");
+  inp.value = "";
+  renderCmds("");
+  setTimeout(() => inp.focus(), 40);
 }
+function closeCmd() { document.getElementById("cmdModal").classList.remove("open"); }
+function renderCmds(q) {
+  const f = COMMANDS.filter(c => c.label.toLowerCase().includes(q.toLowerCase()));
+  document.getElementById("cmdList").innerHTML = f.map((c, i) =>
+    `<button class="cmd-item" onclick="runCmd(${COMMANDS.indexOf(c)})"><span>${c.label}</span><span class="subtle tiny">${c.hint}</span></button>`
+  ).join("");
+}
+function runCmd(idx) { closeCmd(); COMMANDS[idx]?.run(); }
 
-document.getElementById("runEditBtn").addEventListener("click", async () => {
-  const rel = document.getElementById("editRefSelect").value;
-  const prompt = document.getElementById("editPrompt").value.trim();
-  if (!rel || !prompt) return toast("Choose a reference image and write an edit prompt!");
-  const res = await fetch("/api/character/edit-preview", {
-    method: "POST", headers: {"Content-Type": "application/json"},
-    body: JSON.stringify({ image_rel_paths: [rel], prompt, seed: Number(document.getElementById("editSeed").value) || 777 })
-  });
-  const d = await res.json();
-  if (!res.ok) return toast("Error: " + (d.detail || "failed"));
-  activeEditJobId = d.job.job_id;
-  document.getElementById("editJobStatus").textContent = "Queued FLUX.2 Klein 4B Edit (~41s)...";
-  toast("Character edit queued!");
-  refreshJobs();
+document.getElementById("openCmdBtn").addEventListener("click", openCmd);
+document.getElementById("cmdInput").addEventListener("input", e => renderCmds(e.target.value));
+document.getElementById("cmdModal").addEventListener("click", e => { if (e.target.id === "cmdModal") closeCmd(); });
+document.addEventListener("keydown", e => {
+  if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") { e.preventDefault(); openCmd(); }
+  if (e.key === "Escape") { closeCmd(); closeModal(); }
 });
 
-document.getElementById("createDsBtn").addEventListener("click", async () => {
-  const name = document.getElementById("dsName").value.trim();
-  if (!name) return toast("Enter a dataset name!");
-  await fetch("/api/training/datasets", {
-    method: "POST", headers: {"Content-Type": "application/json"},
-    body: JSON.stringify({ name, trigger_word: document.getElementById("dsTrigger").value.trim() })
-  });
-  document.getElementById("dsName").value = "";
-  document.getElementById("dsTrigger").value = "";
-  toast(`Created training dataset '${name}'!`);
-  loadLab();
-});
-
-/* --- MODELS & LEVELS --- */
-async function loadModels() {
-  const [md, ov] = await Promise.all([
-    fetch("/api/models").then(r => r.json()),
-    fetch("/api/overview").then(r => r.json()),
-  ]);
-  document.getElementById("modelsGrid").innerHTML = md.models.map(m => `
-    <div class="model-card">
-      <div class="level-top">
-        <b>${m.name}</b>
-        <span class="badge ${m.installed ? 'ok' : ''}">${m.installed ? 'CACHED' : 'ABSENT'}</span>
-      </div>
-      <div class="small muted">${m.role}</div>
-      <div class="small">Speed: <b>${m.speed_m4}</b> · RAM: <b>${m.ram_peak}</b></div>
-      <div class="small">Size: <b>${m.installed ? m.disk_gb : m.download_gb} GB</b> · <span class="badge ${m.license_mode === 'commercial' ? 'ok' : 'warn'}">${m.license}</span></div>
-      <div class="btn-row" style="margin-top:auto">
-        ${!m.installed ? `<button class="btn btn-primary btn-sm" onclick="dlModel('${m.id}')">Download (${m.download_gb} GB)</button>` : ''}
-        ${m.installed && m.deletable ? `<button class="btn btn-danger btn-sm" onclick="delModel('${m.id}','${m.name}')">Remove</button>` : ''}
-      </div>
-    </div>`).join("");
-
-  document.getElementById("levelsGrid").innerHTML = ov.levels.map(l => `
-    <div class="level-card">
-      <div class="level-top"><span class="level-id">${l.id}</span><span class="badge ${l.ready ? 'ok' : (l.optional ? 'warn' : 'bad')}">${l.ready ? 'READY' : (l.optional ? 'OPT' : 'SETUP')}</span></div>
-      <b>${l.name}</b>
-      <div class="small muted">${l.desc}</div>
-    </div>`).join("");
-
-  document.getElementById("ollamaList").innerHTML = md.ollama_models.length
-    ? md.ollama_models.map(x => `<span class="badge" style="margin:3px">${x}</span>`).join(" ")
-    : "Ollama offline (you can still paste JSON in Create Studio).";
-}
-
-async function dlModel(id) {
-  const res = await fetch("/api/models/download", { method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({ model_id: id }) });
-  if (res.ok) { toast(`Queued download for ${id}. Watch Render Queue!`); goView("create"); refreshJobs(); }
-}
-
-async function delModel(id, name) {
-  if (!confirm(`Delete local model '${name}' from your Mac cache?`)) return;
-  const res = await fetch("/api/models/delete", { method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({ model_id: id }) });
-  const d = await res.json();
-  toast(d.deleted ? `Removed ${name} (freed ${d.freed_gb} GB)` : "Already absent");
-  loadModels();
-}
-
-/* --- ASSETS & WEB REFS --- */
-async function loadAssets() {
-  const [lib, refs] = await Promise.all([
-    fetch("/api/library").then(r => r.json()),
-    fetch("/api/references").then(r => r.json()),
-  ]);
-  document.getElementById("libGrid").innerHTML = (lib.assets || []).map(a => `
-    <div class="lib-card">
-      <img src="${a.url}" loading="lazy" />
-      <div class="lib-body">
-        <b style="color:var(--text)">${a.name}</b>
-        <span>${a.kind} · ${a.size_kb} KB</span>
-        <button class="btn btn-ghost btn-sm" style="margin-top:auto" onclick="setActiveRef('${a.rel_path}','${a.name}');toast('Set as active reference!');goView('create')">Use in Studio</button>
-      </div>
-    </div>`).join("") || `<div class="muted small">No saved library assets yet.</div>`;
-
-  document.getElementById("refsGrid").innerHTML = (refs.references || []).map(r => `
-    <div class="lib-card">
-      <img src="${r.url}" loading="lazy" />
-      <div class="lib-body">
-        <b style="color:var(--text)">${(r.title || r.filename).slice(0, 26)}</b>
-        <span>${r.license || r.origin} · ${r.size_kb} KB</span>
-        <button class="btn btn-ghost btn-sm" style="margin-top:auto" onclick="setActiveRef('${r.rel_path}','${(r.title || r.filename).replace(/'/g, '')}');toast('Set as active reference!');goView('create')">Use in Studio</button>
-      </div>
-    </div>`).join("") || `<div class="muted small">No saved references yet. Upload in Create or search CC images above!</div>`;
-}
-
-document.getElementById("webSearchBtn").addEventListener("click", async () => {
-  const q = document.getElementById("webQuery").value.trim();
-  if (!q) return toast("Enter a search query!");
-  const btn = document.getElementById("webSearchBtn");
-  btn.disabled = true; btn.textContent = "Searching...";
-  try {
-    const res = await fetch("/api/web-images/search", {
-      method: "POST", headers: {"Content-Type": "application/json"},
-      body: JSON.stringify({ query: q, source: document.getElementById("webSource").value, limit: 8 })
-    });
-    const d = await res.json();
-    webResultItems = d.results || [];
-    document.getElementById("webResults").innerHTML = webResultItems.length
-      ? webResultItems.map((it, i) => `
-        <div class="lib-card">
-          <img src="${it.thumb_url}" loading="lazy" />
-          <div class="lib-body">
-            <b style="color:var(--text)">${it.title.slice(0, 30)}</b>
-            <span>${it.source} · ${it.license}</span>
-            <button class="btn btn-cyan btn-sm" style="margin-top:auto" onclick="saveWebRef(${i})">Save &amp; Use</button>
-          </div>
-        </div>`).join("")
-      : `<div class="small muted">No matches found. Try broader keywords.</div>`;
-  } catch (err) { toast("Search error: " + err.message); }
-  finally { btn.disabled = false; btn.textContent = "Search CC Images"; }
-});
-
-async function saveWebRef(idx) {
-  const item = webResultItems[idx];
-  if (!item) return;
-  const res = await fetch("/api/web-images/download", {
-    method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({ item })
-  });
-  const d = await res.json();
-  if (!res.ok) return toast("Error: " + (d.detail || "download failed"));
-  setActiveRef(d.reference.rel_path, d.reference.title);
-  loadAssets();
-  toast("Saved with attribution & set as active reference!");
-}
-
-/* --- STORAGE & CLEANUP --- */
-async function loadStorage() {
-  const [ov, d] = await Promise.all([
-    fetch("/api/overview").then(r => r.json()),
-    fetch("/api/cleanup/scan").then(r => r.json()),
-  ]);
-  renderStorageBar("stBar", "stLegend", ov.storage);
-  document.getElementById("projLeftovers").innerHTML = d.project_leftovers.length
-    ? d.project_leftovers.map(p => `
-      <div class="list-row">
-        <div><b>${p.project_name}</b> <span class="muted">(${p.items.join(", ")})</span></div>
-        <div style="display:flex;align-items:center;gap:10px">
-          <span class="badge warn">${p.reclaim_mb} MB</span>
-          <button class="btn btn-cyan btn-sm" onclick="cleanOne('${p.project_name}')">Save Visuals &amp; Clean</button>
-        </div>
-      </div>`).join("")
-    : `<div class="small muted">All project folders are spotless!</div>`;
-
-  document.getElementById("deadLeftovers").innerHTML = d.dead_experiments.length
-    ? d.dead_experiments.map(x => `
-      <div class="list-row">
-        <label style="display:flex;align-items:center;gap:8px;margin:0;color:var(--text);cursor:pointer">
-          <input type="checkbox" class="deadChk" value="${x.key}" style="width:auto" checked />
-          <span><b>${x.key}</b> <span class="muted">— ${x.label}</span></span>
-        </label>
-        <span class="badge bad">${x.reclaim_mb} MB</span>
-      </div>`).join("")
-    : `<div class="small muted">No abandoned experiment caches left!</div>`;
-  document.getElementById("deadCleanRow").style.display = d.dead_experiments.length ? "flex" : "none";
-}
-
-async function cleanOne(name) {
-  const res = await fetch(`/api/cleanup/project/${name}`, { method: "POST" });
-  const d = await res.json();
-  toast(`Saved ${d.promoted} reusable visuals & freed ${d.freed_mb} MB from ${name}`);
-  if (document.getElementById("view-storage").classList.contains("active")) loadStorage();
-  if (document.getElementById("view-videos").classList.contains("active")) loadVideos();
-}
-
-document.getElementById("cleanAllDeadBtn").addEventListener("click", async () => {
-  const keys = Array.from(document.querySelectorAll(".deadChk:checked")).map(c => c.value);
-  if (!keys.length) return;
-  if (!confirm(`Delete ${keys.length} unused cache(s)? Active models & videos stay safe.`)) return;
-  const res = await fetch("/api/cleanup/dead", {
-    method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({ keys })
-  });
-  const d = await res.json();
-  toast(`Freed ${d.freed_mb} MB!`);
-  loadStorage(); refreshStats();
-});
-
-/* --- BOOT --- */
-loadOverview();
+/* ---- BOOT ---- */
+loadHome();
 initSelects();
+refreshStats();
 refreshJobs();
 setInterval(refreshStats, 4000);
 setInterval(refreshJobs, 3000);
