@@ -385,3 +385,29 @@ def generate_storyboard_ollama(
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(proj, indent=2) + "\n", encoding="utf-8")
     return proj
+
+
+def main() -> None:
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Generate a CreatorOS project.json storyboard via local Ollama.")
+    parser.add_argument("--topic", required=True)
+    parser.add_argument("--engine", default="story_cut", choices=["story_cut", "cartoon_fable"])
+    parser.add_argument("--model", default="qwen2.5-coder:7b")
+    parser.add_argument("--voice-profile", default="")
+    parser.add_argument("--project-name", default="")
+    parser.add_argument("--fast", action="store_true")
+    args = parser.parse_args()
+    proj = generate_storyboard_ollama(
+        args.topic,
+        engine=args.engine,
+        model=args.model,
+        voice_profile=args.voice_profile,
+        project_name=args.project_name,
+        fast_mode=args.fast,
+    )
+    print(f"Saved: {PROJECTS_DIR / proj['project_name'] / 'project.json'} ({len(proj['scenes'])} shots)")
+
+
+if __name__ == "__main__":
+    main()

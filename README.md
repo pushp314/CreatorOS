@@ -159,7 +159,7 @@ It reports macOS thermals, RAM/swap, disk free, CLI tools, isolated venvs, cache
 .venv-mflux/bin/python -m creatoros.depth_parallax --image path/to/image.png --out output/parallax_demo.mp4
 
 # Auto-generate a storyboard JSON via local Ollama (unloads model from RAM immediately)
-.venv-core/bin/python -m creatoros.script_gen --topic "The Elevator That Stops on Floor 13" --project-name elevator-13-001
+.venv-core/bin/python -m creatoros.director --topic "The Elevator That Stops on Floor 13" --engine story_cut --project-name elevator-13-001
 ```
 
 ---

@@ -33,9 +33,9 @@ PROTECTED_FILENAMES = {
     "script.txt",
 }
 
-# Known abandoned/unused caches from earlier rejected experiments (safe opt-in delete)
+# Known optional abandoned/unused caches from earlier rejected experiments (safe opt-in delete)
 DEAD_EXPERIMENT_PATHS = [
-    ("research/mlx", ROOT_DIR / "research" / "mlx", "Abandoned LivePortrait/MuseTalk clone"),
+    ("research", ROOT_DIR / "research", "Temporary upstream research clones (not needed at runtime)"),
     (".venv-mlx", ROOT_DIR / ".venv-mlx", "Unused MuseTalk/LivePortrait MLX venv"),
     ("hf:FasterLivePortrait-MLX", Path.home() / ".cache/huggingface/hub/models--ivanfioravanti--FasterLivePortrait-MLX-weights", "Unused Chinese-trained lip-sync weights"),
     ("output/m1_benchmark", OUTPUT_DIR / "m1_benchmark", "Old M1 voice benchmark clips"),
