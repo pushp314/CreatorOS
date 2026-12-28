@@ -1,0 +1,25 @@
+{
+  "active_profile": "balanced_6gb",
+  "overrides": {},
+  "resolved": {
+    "id": "balanced_6gb",
+    "label": "Balanced 6 GB",
+    "description": "Default for 16 GB M4. Smooth multitasking with strong memory headroom.",
+    "memory_limit_gb": 6.0,
+    "cache_limit_gb": 1.25,
+    "cpu_threads": 3,
+    "e_cores_only": true,
+    "nice_level": 15,
+    "duty_sleep_s": 1.5,
+    "duty_every_n_steps": 2,
+    "max_thermal": "hot",
+    "max_pressure_level": 3,
+    "battery_stop_pct": 20,
+    "vae_tile_size": 256,
+    "train_max_res": 512,
+    "train_grad_accum": 4,
+    "train_lora_rank": 16,
+    "train_quantize": 4
+  },
+  "updated_at": 1798468334.78
+}
