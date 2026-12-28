@@ -20,6 +20,7 @@ from pathlib import Path
 from loguru import logger
 
 from creatoros.config import ROOT_DIR
+from creatoros.resource_guard import build_eco_env, load_active_eco_profile, wrap_command
 
 MFLUX_PYTHON = ROOT_DIR / ".venv-mflux" / "bin" / "python"
 MFLUX_BIN = ROOT_DIR / ".venv-mflux" / "bin" / "mflux-generate"
@@ -114,14 +115,16 @@ def generate_still_mlx(
     if out_path.exists():
         out_path.unlink()
 
+    eco = load_active_eco_profile()
+    eff_tile = min(vae_tile_size, eco.vae_tile_size)
     cmd = [
         str(bin_path),
         "--model", model,
         "--quantize", str(quantize),
         "--low-ram",
         "--vae-tiling",
-        "--vae-tile-size", str(vae_tile_size),
-        "--mlx-cache-limit-gb", "1.5",
+        "--vae-tile-size", str(eff_tile),
+        "--mlx-cache-limit-gb", str(eco.cache_limit_gb),
         "--steps", str(steps),
         "--width", str(width),
         "--height", str(height),
@@ -139,9 +142,18 @@ def generate_still_mlx(
         cmd.extend(["--lora", lora_path, str(lora_scale)])
 
     t0 = time.perf_counter()
-    logger.info(f"Generating MLX still ({model} q{quantize}, {width}x{height}, img2img={bool(img_str)}): {out_path.name}...")
-    env = {**os.environ, "HF_HUB_DISABLE_XET": "1"}
-    proc = subprocess.run(cmd, env=env, capture_output=True, text=True, timeout=timeout, check=False)
+    logger.info(
+        f"Generating MLX still ({model} q{quantize}, {width}x{height}, eco={eco.id}, "
+        f"cap={eco.memory_limit_gb}GB, img2img={bool(img_str)}): {out_path.name}..."
+    )
+    proc = subprocess.run(
+        wrap_command(cmd, eco),
+        env=build_eco_env(eco),
+        capture_output=True,
+        text=True,
+        timeout=timeout,
+        check=False,
+    )
     if proc.returncode != 0 or not out_path.is_file():
         raise RuntimeError(f"mflux failed ({proc.returncode}): {proc.stderr[-1200:]}")
     elapsed = round(time.perf_counter() - t0, 2)
@@ -246,13 +258,15 @@ def generate_batch_mlx(
         return out_paths
 
     # Chunked 3-stage warm batch worker for 2+ FLUX.1 Schnell shots!
+    eco = load_active_eco_profile()
     with tempfile.NamedTemporaryFile(mode="w", suffix=".json", delete=False, encoding="utf-8") as tf:
         manifest_path = Path(tf.name)
         json.dump(
             {
                 "quantize": quantize,
-                "vae_tile_size": vae_tile_size,
-                "mlx_cache_limit_gb": 1.5,
+                "vae_tile_size": min(vae_tile_size, eco.vae_tile_size),
+                "mlx_cache_limit_gb": eco.cache_limit_gb,
+                "eco_profile": eco.id,
                 "lora_paths": [lora_path] if lora_path else None,
                 "lora_scales": [lora_scale] if lora_path else None,
                 "jobs": pending,
@@ -261,11 +275,11 @@ def generate_batch_mlx(
             indent=2,
         )
     try:
-        logger.info(f"Launching chunked low-RAM MLX batch worker for {len(pending)} shot(s)...")
+        logger.info(f"Launching chunked Eco-Cap ({eco.id}) MLX batch worker for {len(pending)} shot(s)...")
         proc = subprocess.run(
-            [str(MFLUX_PYTHON), "-m", "creatoros.mlx_batch_worker", "--manifest", str(manifest_path)],
+            wrap_command([str(MFLUX_PYTHON), "-m", "creatoros.mlx_batch_worker", "--manifest", str(manifest_path)], eco),
             cwd=str(ROOT_DIR),
-            env={**os.environ, "HF_HUB_DISABLE_XET": "1"},
+            env=build_eco_env(eco),
             capture_output=True,
             text=True,
             timeout=timeout,

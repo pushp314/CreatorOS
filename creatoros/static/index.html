@@ -62,7 +62,10 @@
       <span class="tstat-sep"></span>
       <div class="tstat"><span class="status-dot" id="topDot"></span><span class="tstat-k">Mac</span><span class="tstat-v" id="stTherm">—</span></div>
     </div>
-    <div class="tiny subtle" id="topRamMini">RAM —</div>
+    <div class="btn-row" style="gap:10px;align-items:center">
+      <button class="tag" id="topEcoPill" type="button" onclick="goView('system')" style="cursor:pointer;border:1px solid var(--line-strong);background:var(--surface-2)" title="Eco-Cap Resource Governor">Balanced 6 GB</button>
+      <div class="tiny subtle" id="topRamMini">RAM —</div>
+    </div>
   </div>
 
   <div class="container">
@@ -364,12 +367,18 @@
           </div>
           <span class="tag warn">16 GB Heavy</span>
         </div>
-        <div class="btn-row" style="margin-bottom:18px">
-          <input class="input" id="dsName" placeholder="Dataset name (e.g. hero-ren)" style="max-width:240px" />
-          <input class="input" id="dsTrigger" placeholder="Trigger word (e.g. ohwx_ren)" style="max-width:220px" />
+        <div class="btn-row" style="margin-bottom:18px;flex-wrap:wrap">
+          <input class="input" id="dsName" placeholder="Dataset name (e.g. hero-ren)" style="max-width:220px" />
+          <input class="input" id="dsTrigger" placeholder="Trigger word (e.g. ohwx_ren)" style="max-width:200px" />
+          <select class="input" id="dsBaseModel" style="width:170px">
+            <option value="flux2-klein-4b" selected>FLUX.2 Klein 4B</option>
+            <option value="anima-base">Anima Base (NC)</option>
+          </select>
           <button class="btn btn-soft" id="createDsBtn">Create Dataset</button>
         </div>
+        <input type="file" id="dsImgUpload" accept="image/png,image/jpeg,image/webp" hidden />
         <div id="datasetsList"></div>
+        <div id="lorasSummary" class="tiny subtle" style="margin-top:14px"></div>
       </div>
     </section>
 
@@ -418,6 +427,51 @@
       </div>
 
       <div id="sub-sys-health" class="subview">
+        <div class="surface">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px">
+            <div>
+              <h2 class="h2">Eco-Cap Resource Governor</h2>
+              <div class="tiny subtle">Fixed MLX memory cap, E-core scheduling, thread limits, thermal pauses &amp; battery guard.</div>
+            </div>
+            <div class="seg inline" id="ecoSeg">
+              <button class="seg-btn" data-eco="eco_4gb">Eco 4 GB</button>
+              <button class="seg-btn active" data-eco="balanced_6gb">Balanced 6 GB</button>
+              <button class="seg-btn" data-eco="fast_8gb">Fast 8 GB</button>
+            </div>
+          </div>
+          <div class="field-grid" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:14px">
+            <div class="spark-card" style="padding:12px"><div class="tiny subtle">MLX Memory Cap</div><b id="ecoMemVal">—</b></div>
+            <div class="spark-card" style="padding:12px"><div class="tiny subtle">Metal Cache Cap</div><b id="ecoCacheVal">—</b></div>
+            <div class="spark-card" style="padding:12px"><div class="tiny subtle">CPU / E-Cores</div><b id="ecoCpuVal">—</b></div>
+            <div class="spark-card" style="padding:12px"><div class="tiny subtle">Duty Sleep / Battery</div><b id="ecoDutyVal">—</b></div>
+          </div>
+          <details>
+            <summary class="tiny muted" style="cursor:pointer">Fine-tune custom Eco-Cap limits (16 GB safe bounds: 2.5–9.5 GB)</summary>
+            <div class="field-grid" style="margin-top:12px">
+              <div>
+                <label class="field-label" for="ecoMemInput">Memory Limit (GB) · <span id="ecoMemInpLbl">6.0</span></label>
+                <input type="range" id="ecoMemInput" min="2.5" max="9.5" step="0.5" value="6.0" />
+              </div>
+              <div>
+                <label class="field-label" for="ecoSleepInput">Cooling Sleep (s / chunk) · <span id="ecoSleepInpLbl">1.5</span></label>
+                <input type="range" id="ecoSleepInput" min="0" max="10" step="0.5" value="1.5" />
+              </div>
+              <div>
+                <label class="field-label" for="ecoThrInput">CPU Threads · <span id="ecoThrInpLbl">3</span></label>
+                <input type="range" id="ecoThrInput" min="1" max="8" step="1" value="3" />
+              </div>
+              <div>
+                <label class="field-label" for="ecoBattInput">Battery Stop (%) · <span id="ecoBattInpLbl">20</span></label>
+                <input type="range" id="ecoBattInput" min="5" max="60" step="5" value="20" />
+              </div>
+            </div>
+            <div class="btn-row" style="margin-top:12px;justify-content:space-between">
+              <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-2);cursor:pointer"><input type="checkbox" id="ecoEcoreChk" checked style="width:auto;accent-color:var(--ink)" /> Pin background work to M4 E-cores (<code>taskpolicy -b</code>)</label>
+              <button class="btn btn-primary btn-sm" id="ecoSaveBtn" type="button">Apply Custom Caps</button>
+            </div>
+          </details>
+          <div class="tiny subtle" id="ecoNote" style="margin-top:12px;line-height:1.5"></div>
+        </div>
         <div class="surface">
           <div class="spark-grid">
             <div class="spark-card">

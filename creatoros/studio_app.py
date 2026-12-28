@@ -37,7 +37,15 @@ from creatoros.cartoon_engine import run_cartoon_project
 from creatoros.config import MLX_MODEL_LICENSES, OUTPUT_DIR, PROJECTS_DIR, ROOT_DIR, VOICE_PROFILES, resolve_model_license
 from creatoros.cutout import CUTOUT_CACHE_DIR, is_birefnet_cached, is_cutout_ready, render_cutout_preview
 from creatoros.director import generate_storyboard_ollama, list_ollama_models, normalize_project
+from creatoros.eco_train_runner import inspect_dataset_readiness, list_loras_and_checkpoints, write_dataset_train_config
 from creatoros.packager import generate_packaging
+from creatoros.resource_guard import (
+    build_eco_env,
+    get_eco_status_payload,
+    load_active_eco_profile,
+    save_active_eco_profile,
+    wrap_command,
+)
 from creatoros.sfx_engine import (
     AMBIENCE_PRESETS,
     SFX_CACHE_DIR,
@@ -144,22 +152,74 @@ def _worker_loop() -> None:
                 _set_job(job_id, status="done", finished_at=round(time.time(), 2), result={"repo": repo})
                 _log_job(job_id, f"Downloaded {repo} successfully!", stage="done")
 
-            elif job_type == "flux2_edit":
-                _log_job(job_id, "Freeing RAM: unloading warm Ollama models...", stage="prep")
+            elif job_type == "eco_lora_train":
+                eco = load_active_eco_profile(job.get("eco_profile"))
+                stop_file = Path(job["stop_file"])
+                stop_file.unlink(missing_ok=True)
+                _log_job(job_id, f"Freeing RAM: unloading warm Ollama models (Eco={eco.label}, cap={eco.memory_limit_gb} GB)...", stage="prep")
                 unload_ollama_models()
+                wait_for_thermal_cooldown(progress_cb=lambda m: _log_job(job_id, m, stage="thermal"))
+                cmd = [
+                    str(MFLUX_PYTHON), "-u", "-m", "creatoros.eco_train_runner",
+                    "--profile", eco.id,
+                    "--stop-file", str(stop_file),
+                ]
+                if job.get("resume_path"):
+                    cmd.extend(["--resume", str(job["resume_path"])])
+                else:
+                    cmd.extend(["--config", str(job["config_path"])])
+                _log_job(job_id, f"Launching Eco-Cap LoRA training ({eco.id}, E-cores={eco.e_cores_only}, threads={eco.cpu_threads})...", stage="train")
+                proc = subprocess.Popen(
+                    wrap_command(cmd, eco),
+                    cwd=str(ROOT_DIR),
+                    env=build_eco_env(eco),
+                    stdout=subprocess.PIPE,
+                    stderr=subprocess.STDOUT,
+                    text=True,
+                )
+                last_done = {}
+                assert proc.stdout is not None
+                for line in proc.stdout:
+                    s = line.strip()
+                    if not s:
+                        continue
+                    if s.startswith("[eco-train] DONE "):
+                        try:
+                            last_done = json.loads(s[len("[eco-train] DONE "):])
+                        except Exception:
+                            pass
+                    if "[eco-train]" in s or "[eco-guard]" in s or "ERROR" in s or "Exception" in s:
+                        _log_job(job_id, s[:220], stage="train")
+                rc = proc.wait()
+                stop_file.unlink(missing_ok=True)
+                if rc != 0:
+                    raise RuntimeError(f"eco_lora_train exited with code {rc}")
+                msg = (
+                    f"Paused safely with checkpoint: {last_done.get('stop_reason', '')}"
+                    if last_done.get("stopped_gracefully")
+                    else f"Training complete in {last_done.get('elapsed_s', '?')}s (peak {last_done.get('peak_mlx_gb', '?')} GB)"
+                )
+                _set_job(job_id, status="done", finished_at=round(time.time(), 2), result=last_done)
+                _log_job(job_id, msg, stage="done")
+
+            elif job_type == "flux2_edit":
+                eco = load_active_eco_profile()
+                _log_job(job_id, f"Freeing RAM: unloading warm Ollama models (Eco={eco.label})...", stage="prep")
+                unloaded = unload_ollama_models()
                 wait_for_thermal_cooldown(progress_cb=lambda m: _log_job(job_id, m, stage="thermal"))
                 out_dir = REFS_DIR / "_edit_lab"
                 out_dir.mkdir(parents=True, exist_ok=True)
                 out_name = f"edit_{int(time.time())}.png"
                 out_path = out_dir / out_name
-                _log_job(job_id, f"Running FLUX.2 Klein 4B Edit (~41s, Apache 2.0)...", stage="generate")
+                _log_job(job_id, f"Running FLUX.2 Klein 4B Edit ({eco.label}, cap={eco.memory_limit_gb} GB)...", stage="generate")
                 cmd = [
                     str(MFLUX_FLUX2_EDIT),
                     "--model", "flux2-klein-4b",
                     "--quantize", "4",
                     "--low-ram",
                     "--vae-tiling",
-                    "--mlx-cache-limit-gb", "1.5",
+                    "--vae-tile-size", str(eco.vae_tile_size),
+                    "--mlx-cache-limit-gb", str(eco.cache_limit_gb),
                     "--steps", "4",
                     "--width", str(job.get("width", 576)),
                     "--height", str(job.get("height", 1024)),
@@ -169,7 +229,7 @@ def _worker_loop() -> None:
                     "--output", str(out_path),
                 ]
                 t0 = time.perf_counter()
-                proc = subprocess.run(cmd, env={**os.environ, "HF_HUB_DISABLE_XET": "1"}, capture_output=True, text=True, timeout=600, check=False)
+                proc = subprocess.run(wrap_command(cmd, eco), env=build_eco_env(eco), capture_output=True, text=True, timeout=600, check=False)
                 if proc.returncode != 0 or not out_path.is_file():
                     raise RuntimeError(proc.stderr[-900:] or f"Exit {proc.returncode}")
                 elapsed = round(time.perf_counter() - t0, 1)
@@ -206,7 +266,7 @@ def _worker_loop() -> None:
                 if engine == "cartoon_fable":
                     meta = run_cartoon_project(proj_path, device=job.get("device", "mps"))
                 else:
-                    meta = run_story_cut(proj_path, device=job.get("device", "mps"))
+                    meta = run_story_cut(proj_path, device=job.get("device", "mps"), progress_cb=lambda m, st: _log_job(job_id, m, stage=st))
 
                 qa_ok = bool(meta.get("qa", {}).get("passed", False))
                 if promote_lib:
@@ -349,6 +409,25 @@ class DatasetUploadRequest(BaseModel):
     caption: str = ""
 
 
+class EcoProfileRequest(BaseModel):
+    profile_id: str
+    overrides: dict | None = None
+
+
+class TrainConfigureRequest(BaseModel):
+    base_model: str = "flux2-klein-4b"
+    num_epochs: int = 20
+    learning_rate: float = 1e-4
+    lora_rank: int | None = None
+    max_resolution: int | None = None
+    save_frequency: int = 25
+
+
+class StartTrainRequest(BaseModel):
+    profile_id: str | None = None
+    resume_path: str | None = None
+
+
 class PackagingRequest(BaseModel):
     use_llm: bool = False
     hook_override: str = ""
@@ -378,6 +457,7 @@ def api_stats() -> dict:
         active = sum(1 for j in _jobs.values() if j["status"] in ("queued", "running"))
     return {
         "mac": get_mac_stats(),
+        "eco": get_eco_status_payload(),
         "history": get_telemetry_history(),
         "active_jobs": active,
         "voices": [
@@ -387,6 +467,128 @@ def api_stats() -> dict:
         ],
         "mlx_models": MLX_MODEL_LICENSES,
     }
+
+
+@app.get("/api/eco")
+def api_get_eco() -> dict:
+    return get_eco_status_payload()
+
+
+@app.put("/api/eco")
+def api_set_eco(req: EcoProfileRequest) -> dict:
+    try:
+        save_active_eco_profile(req.profile_id, req.overrides)
+        return get_eco_status_payload()
+    except ValueError as exc:
+        raise HTTPException(400, str(exc)) from exc
+
+
+@app.post("/api/jobs/{job_id}/stop")
+def api_stop_job(job_id: str) -> dict:
+    with _jobs_lock:
+        job = _jobs.get(job_id)
+    if not job:
+        raise HTTPException(404, f"Job '{job_id}' not found")
+    stop_file = job.get("stop_file")
+    if not stop_file:
+        raise HTTPException(400, "Only cooperative Eco-Cap training jobs support checkpoint-safe stop.")
+    Path(stop_file).parent.mkdir(parents=True, exist_ok=True)
+    Path(stop_file).write_text("stop\n", encoding="utf-8")
+    _log_job(job_id, "Stop signal sent — finishing current step and saving resumable checkpoint...")
+    return {"stopping": True, "job_id": job_id}
+
+
+@app.get("/api/training/loras")
+def api_list_loras() -> dict:
+    return list_loras_and_checkpoints()
+
+
+@app.post("/api/training/datasets/{name}/configure")
+def api_configure_dataset(name: str, req: TrainConfigureRequest) -> dict:
+    d = TRAINING_DIR / re.sub(r"[^a-z0-9_-]+", "-", name.lower()).strip("-")
+    if not d.is_dir():
+        raise HTTPException(404, "Dataset not found")
+    prof = load_active_eco_profile()
+    cfg_p = write_dataset_train_config(
+        d,
+        slug=d.name,
+        base_model=req.base_model,
+        profile=prof,
+        num_epochs=req.num_epochs,
+        learning_rate=req.learning_rate,
+        lora_rank=req.lora_rank,
+        max_resolution=req.max_resolution,
+        save_frequency=req.save_frequency,
+    )
+    return {
+        "saved": True,
+        "config_path": str(cfg_p.relative_to(ROOT_DIR)),
+        "eco_profile": prof.id,
+        "config": json.loads(cfg_p.read_text(encoding="utf-8")),
+    }
+
+
+@app.post("/api/training/datasets/{name}/dry-run")
+def api_dry_run_dataset(name: str) -> dict:
+    d = TRAINING_DIR / re.sub(r"[^a-z0-9_-]+", "-", name.lower()).strip("-")
+    if not d.is_dir():
+        raise HTTPException(404, "Dataset not found")
+    ready = inspect_dataset_readiness(d)
+    if not ready["ready_for_dry_run"]:
+        raise HTTPException(
+            400,
+            f"Dataset not ready ({ready['image_count']} images, {len(ready['missing_captions'])} missing captions).",
+        )
+    cfg_p = d / "train_config.json"
+    if not cfg_p.is_file():
+        write_dataset_train_config(d, slug=d.name, profile=load_active_eco_profile())
+    eco = load_active_eco_profile()
+    cmd = [str(MFLUX_PYTHON), "-u", "-m", "creatoros.eco_train_runner", "--config", str(cfg_p), "--profile", eco.id, "--dry-run"]
+    proc = subprocess.run(wrap_command(cmd, eco), cwd=str(ROOT_DIR), env=build_eco_env(eco), capture_output=True, text=True, timeout=60, check=False)
+    out = (proc.stdout or "") + "\n" + (proc.stderr or "")
+    if proc.returncode != 0:
+        raise HTTPException(400, f"Dry-run failed: {out[-800:]}")
+    summary = {}
+    for ln in out.splitlines():
+        if ln.startswith("[eco-train] DRY_RUN_OK "):
+            try:
+                summary = json.loads(ln[len("[eco-train] DRY_RUN_OK "):])
+            except Exception:
+                pass
+    return {"ok": True, "summary": summary, "output": out[-1000:]}
+
+
+@app.post("/api/training/datasets/{name}/train")
+def api_start_dataset_train(name: str, req: StartTrainRequest) -> dict:
+    d = TRAINING_DIR / re.sub(r"[^a-z0-9_-]+", "-", name.lower()).strip("-")
+    if not d.is_dir():
+        raise HTTPException(404, "Dataset not found")
+    resume_path = None
+    if req.resume_path:
+        rp = Path(req.resume_path).resolve()
+        if not str(rp).startswith(str(ROOT_DIR.resolve())) or not rp.is_file():
+            raise HTTPException(400, f"Invalid checkpoint path: {req.resume_path}")
+        resume_path = str(rp)
+    else:
+        ready = inspect_dataset_readiness(d)
+        if not ready["ready_for_dry_run"]:
+            raise HTTPException(400, "Upload at least 1 captioned image before training.")
+    cfg_p = d / "train_config.json"
+    if not resume_path and not cfg_p.is_file():
+        write_dataset_train_config(d, slug=d.name, profile=load_active_eco_profile(req.profile_id))
+    eco = load_active_eco_profile(req.profile_id)
+    stop_file = d / ".stop_requested"
+    job = _enqueue_job({
+        "job_type": "eco_lora_train",
+        "project_name": f"lora:{d.name}",
+        "engine": eco.id,
+        "eco_profile": eco.id,
+        "config_path": str(cfg_p),
+        "resume_path": resume_path,
+        "stop_file": str(stop_file),
+        "message": f"Queued Eco-Cap LoRA training ({eco.label}, cap={eco.memory_limit_gb} GB)",
+    })
+    return {"job": job}
 
 
 @app.get("/api/overview")

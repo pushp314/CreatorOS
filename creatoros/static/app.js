@@ -8,6 +8,8 @@ let webResults = [];
 let activeEditJobId = null;
 let modalProjectName = "";
 let activePackaging = null;
+let activeEcoProfileId = "balanced_6gb";
+let uploadTargetDataset = "";
 
 /* ---- Toast ---- */
 function toast(msg) {
@@ -125,6 +127,14 @@ async function refreshStats() {
     document.getElementById("stDisk").textContent = `${ov.storage.free_gb} GB`;
     document.getElementById("stTherm").textContent = m.thermal_status[0].toUpperCase() + m.thermal_status.slice(1);
     document.getElementById("topRamMini").textContent = `RAM ${m.ram_used_gb}/${m.ram_total_gb} GB · CPU ${m.cpu_pct_est}%`;
+    if (d.eco?.active) {
+      activeEcoProfileId = d.eco.active.id;
+      const pill = document.getElementById("topEcoPill");
+      if (pill) {
+        pill.textContent = `${d.eco.active.label} · ${d.eco.active.e_cores_only ? "E-core" : "All-core"}`;
+        pill.className = "tag " + (d.eco.active.id === "eco_4gb" ? "good" : (d.eco.active.id === "fast_8gb" ? "warn" : ""));
+      }
+    }
 
     const qt = document.getElementById("queueTag");
     qt.className = d.active_jobs > 0 ? "tag warn" : "tag";
@@ -378,7 +388,7 @@ async function rerollShot(shotId, idx) {
 function jobProgressPct(j) {
   if (j.status === "done") return 100;
   if (j.status === "failed") return 100;
-  const map = { queued: 10, prep: 22, thermal: 32, download: 55, generate: 65, render: 68, qa: 90 };
+  const map = { queued: 8, prep: 16, thermal: 24, tts: 34, download: 55, generate: 58, subtitles: 68, render: 80, qa: 92 };
   return map[j.stage] || 18;
 }
 
@@ -394,6 +404,8 @@ async function refreshJobs() {
         const logs = (j.logs || []).slice(-5).join("\n");
         const act = j.result?.video_url
           ? `<a class="btn btn-soft btn-sm" href="${j.result.video_url}" target="_blank" style="margin-top:8px">Watch (${j.result.duration_s}s)</a>` : "";
+        const stopBtn = (j.job_type === "eco_lora_train" && (j.status === "running" || j.status === "queued"))
+          ? `<button class="btn btn-danger btn-sm" style="margin-top:8px" onclick="stopEcoJob('${j.job_id}')">Stop &amp; Save Checkpoint</button>` : "";
         return `
           <div class="job-item">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
@@ -403,7 +415,7 @@ async function refreshJobs() {
             <div class="progress-track"><div class="progress-fill" style="width:${jobProgressPct(j)}%"></div></div>
             <div class="tiny subtle">${j.message || ""}</div>
             <details style="margin-top:6px"><summary class="tiny subtle" style="cursor:pointer">Logs</summary><div class="console">${logs}</div></details>
-            ${act}
+            <div class="btn-row">${act}${stopBtn}</div>
           </div>`;
       }).join("");
     }
@@ -505,11 +517,79 @@ async function loadCharacters() {
       </div>`).join("")
     : `<div class="tiny subtle">No reference images yet. Render a Short or upload an image first.</div>`;
 
-  document.getElementById("datasetsList").innerHTML = (ds.datasets || []).map(x => `
-    <div class="list-line">
-      <div><b>${x.name}</b> <span class="tiny subtle" style="margin-left:8px">${x.trigger_word} · ${x.image_count} images</span></div>
-      <span class="tag good">${x.has_config ? "Config ready" : "Empty"}</span>
-    </div>`).join("") || `<div class="tiny subtle">No LoRA datasets yet.</div>`;
+  document.getElementById("datasetsList").innerHTML = (ds.datasets || []).map(x => {
+    const miss = (x.missing_captions || []).length;
+    const ckpt = x.latest_checkpoint;
+    const statusTag = x.ready_for_dry_run
+      ? `<span class="tag good">${x.image_count} captioned</span>`
+      : `<span class="tag warn">${x.image_count} img${miss ? ` · ${miss} need .txt` : ""}</span>`;
+    const resumeBtn = ckpt
+      ? `<button class="btn btn-soft btn-sm" onclick="startEcoTrain('${x.name}','${ckpt.abs_path.replace(/'/g, "")}')">Resume</button>` : "";
+    return `
+      <div class="list-line" style="flex-wrap:wrap;gap:10px">
+        <div><b>${x.name}</b> <span class="tiny subtle" style="margin-left:8px">${x.trigger_word} · ${x.base_model}</span> ${statusTag}</div>
+        <div class="btn-row" style="flex-wrap:wrap;gap:6px">
+          <button class="btn btn-soft btn-sm" onclick="pickDatasetUpload('${x.name}')">+ Image</button>
+          <button class="btn btn-soft btn-sm" onclick="dryRunDataset('${x.name}')">Dry Run</button>
+          <button class="btn btn-primary btn-sm" onclick="startEcoTrain('${x.name}','')">Train (Eco-Cap)</button>
+          ${resumeBtn}
+        </div>
+      </div>`;
+  }).join("") || `<div class="tiny subtle">No LoRA datasets yet.</div>`;
+
+  fetch("/api/training/loras").then(r => r.json()).then(lr => {
+    const el = document.getElementById("lorasSummary");
+    if (!el) return;
+    el.textContent = `Trained LoRAs: ${(lr.loras || []).length} · Resumable Checkpoints: ${(lr.checkpoints || []).length}`;
+  }).catch(() => {});
+}
+
+function pickDatasetUpload(dsName) {
+  uploadTargetDataset = dsName;
+  document.getElementById("dsImgUpload").click();
+}
+document.getElementById("dsImgUpload").addEventListener("change", e => {
+  const f = e.target.files?.[0];
+  if (!f || !uploadTargetDataset) return;
+  const caption = prompt("Caption for this image (include trigger word):", `${uploadTargetDataset} character portrait`) || "";
+  const r = new FileReader();
+  r.onload = async () => {
+    const res = await fetch(`/api/training/datasets/${uploadTargetDataset}/add-image`, {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ filename: f.name, data_url: r.result, caption })
+    });
+    toast(res.ok ? `Added ${f.name} to ${uploadTargetDataset}` : "Upload failed");
+    e.target.value = "";
+    loadCharacters();
+  };
+  r.readAsDataURL(f);
+});
+
+async function dryRunDataset(name) {
+  const res = await fetch(`/api/training/datasets/${name}/dry-run`, { method: "POST" });
+  const d = await res.json();
+  if (!res.ok) return toast(d.detail || "Dry-run failed");
+  const s = d.summary || {};
+  toast(`Dry-run OK: ${s.profile} · cap ${s.memory_limit_gb} GB · ${s.data_items} imgs · ${s.lora_targets} LoRA targets`);
+}
+
+async function startEcoTrain(name, resumePath) {
+  if (!confirm(`Start Eco-Cap LoRA ${resumePath ? "resume" : "training"} for "${name}"? (Uses active Eco profile: ${activeEcoProfileId})`)) return;
+  const res = await fetch(`/api/training/datasets/${name}/train`, {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ profile_id: activeEcoProfileId, resume_path: resumePath || null })
+  });
+  const d = await res.json();
+  if (!res.ok) return toast(d.detail || "Could not start training");
+  toast("Queued Eco-Cap LoRA training");
+  goView("create");
+  refreshJobs();
+}
+
+async function stopEcoJob(jobId) {
+  const res = await fetch(`/api/jobs/${jobId}/stop`, { method: "POST" });
+  toast(res.ok ? "Stopping safely after current step..." : "Stop failed");
+  refreshJobs();
 }
 
 function pickChar(rel, el) {
@@ -538,7 +618,11 @@ document.getElementById("createDsBtn").addEventListener("click", async () => {
   if (!name) return toast("Enter a dataset name");
   await fetch("/api/training/datasets", {
     method: "POST", headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ name, trigger_word: document.getElementById("dsTrigger").value.trim() })
+    body: JSON.stringify({
+      name,
+      trigger_word: document.getElementById("dsTrigger").value.trim(),
+      base_model: document.getElementById("dsBaseModel").value,
+    })
   });
   document.getElementById("dsName").value = "";
   document.getElementById("dsTrigger").value = "";
@@ -565,11 +649,13 @@ baWrap.addEventListener("pointerup", () => (dragging = false));
 
 /* ---- SYSTEM ---- */
 async function loadSystem() {
-  const [md, ov, cl] = await Promise.all([
+  const [md, ov, cl, eco] = await Promise.all([
     fetch("/api/models").then(r => r.json()),
     fetch("/api/overview").then(r => r.json()),
     fetch("/api/cleanup/scan").then(r => r.json()),
+    fetch("/api/eco").then(r => r.json()),
   ]);
+  renderEcoPanel(eco);
 
   document.getElementById("modelsList").innerHTML = md.models.map(m => `
     <div class="list-line">
@@ -616,6 +702,57 @@ async function loadSystem() {
       <span class="tag ${l.ready ? "good" : "warn"}">${l.ready ? "Ready" : "Optional"}</span>
     </div>`).join("");
 }
+
+function renderEcoPanel(eco) {
+  if (!eco?.active) return;
+  const a = eco.active;
+  activeEcoProfileId = a.id;
+  document.querySelectorAll("#ecoSeg .seg-btn").forEach(b => b.classList.toggle("active", b.dataset.eco === a.id));
+  document.getElementById("ecoMemVal").textContent = `${a.memory_limit_gb} GB hard cap`;
+  document.getElementById("ecoCacheVal").textContent = `${a.cache_limit_gb} GB pool`;
+  document.getElementById("ecoCpuVal").textContent = `${a.cpu_threads} thr · ${a.e_cores_only ? "E-cores" : "All"} · nice ${a.nice_level}`;
+  const b = eco.battery || {};
+  document.getElementById("ecoDutyVal").textContent = `${a.duty_sleep_s}s / ${b.percent ?? "?"}% ${b.on_ac ? "AC" : "Batt"}`;
+  document.getElementById("ecoMemInput").value = a.memory_limit_gb;
+  document.getElementById("ecoMemInpLbl").textContent = a.memory_limit_gb;
+  document.getElementById("ecoSleepInput").value = a.duty_sleep_s;
+  document.getElementById("ecoSleepInpLbl").textContent = a.duty_sleep_s;
+  document.getElementById("ecoThrInput").value = a.cpu_threads;
+  document.getElementById("ecoThrInpLbl").textContent = a.cpu_threads;
+  document.getElementById("ecoBattInput").value = a.battery_stop_pct;
+  document.getElementById("ecoBattInpLbl").textContent = a.battery_stop_pct;
+  document.getElementById("ecoEcoreChk").checked = !!a.e_cores_only;
+  document.getElementById("ecoNote").textContent = eco.hard_limits_note || "";
+}
+
+document.querySelectorAll("#ecoSeg .seg-btn").forEach(btn => {
+  btn.addEventListener("click", async () => {
+    const res = await fetch("/api/eco", {
+      method: "PUT", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ profile_id: btn.dataset.eco })
+    });
+    if (res.ok) { renderEcoPanel(await res.json()); refreshStats(); toast(`Eco-Cap set to ${btn.textContent}`); }
+  });
+});
+[["ecoMemInput", "ecoMemInpLbl"], ["ecoSleepInput", "ecoSleepInpLbl"], ["ecoThrInput", "ecoThrInpLbl"], ["ecoBattInput", "ecoBattInpLbl"]].forEach(([i, l]) => {
+  document.getElementById(i)?.addEventListener("input", e => (document.getElementById(l).textContent = e.target.value));
+});
+document.getElementById("ecoSaveBtn")?.addEventListener("click", async () => {
+  const res = await fetch("/api/eco", {
+    method: "PUT", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      profile_id: activeEcoProfileId,
+      overrides: {
+        memory_limit_gb: Number(document.getElementById("ecoMemInput").value),
+        duty_sleep_s: Number(document.getElementById("ecoSleepInput").value),
+        cpu_threads: Number(document.getElementById("ecoThrInput").value),
+        battery_stop_pct: Number(document.getElementById("ecoBattInput").value),
+        e_cores_only: document.getElementById("ecoEcoreChk").checked,
+      }
+    })
+  });
+  if (res.ok) { renderEcoPanel(await res.json()); refreshStats(); toast("Applied custom Eco-Cap limits"); }
+});
 
 async function dlModel(id) {
   const res = await fetch("/api/models/download", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ model_id: id }) });

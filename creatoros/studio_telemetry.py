@@ -12,6 +12,8 @@ import time
 from pathlib import Path
 
 from creatoros.config import OUTPUT_DIR, ROOT_DIR
+from creatoros.eco_train_runner import inspect_dataset_readiness, list_loras_and_checkpoints, write_dataset_train_config
+from creatoros.resource_guard import load_active_eco_profile
 from creatoros.system_monitor import get_mac_stats
 
 HF_HUB = Path.home() / ".cache" / "huggingface" / "hub"
@@ -307,6 +309,7 @@ def _safe_name(name: str) -> str:
 
 def list_training_datasets() -> list[dict]:
     TRAINING_DIR.mkdir(parents=True, exist_ok=True)
+    artifacts = list_loras_and_checkpoints()
     out = []
     for d in sorted(TRAINING_DIR.iterdir()):
         if not d.is_dir():
@@ -315,14 +318,21 @@ def list_training_datasets() -> list[dict]:
         cfg_p = d / "train_config.json"
         meta_p = d / "dataset.json"
         meta = json.loads(meta_p.read_text(encoding="utf-8")) if meta_p.is_file() else {}
+        ready = inspect_dataset_readiness(d)
+        run_ckpts = [c for c in artifacts["checkpoints"] if d.name in c["run_dir"]]
+        run_loras = [l for l in artifacts["loras"] if d.name in l["run_dir"]]
         out.append({
             "name": d.name,
             "trigger_word": meta.get("trigger_word", d.name),
             "base_model": meta.get("base_model", "flux2-klein-4b"),
             "image_count": len(imgs),
+            "missing_captions": ready["missing_captions"],
+            "ready_for_dry_run": ready["ready_for_dry_run"],
             "images": [{"name": p.name, "url": f"/training/{d.name}/{p.name}"} for p in imgs],
             "has_config": cfg_p.is_file(),
             "config_path": str(cfg_p.relative_to(ROOT_DIR)) if cfg_p.is_file() else "",
+            "latest_checkpoint": run_ckpts[0] if run_ckpts else None,
+            "lora_count": len(run_loras),
             "size_mb": round(_dir_bytes(d) / (1024 * 1024), 2),
         })
     return out
@@ -340,16 +350,6 @@ def create_training_dataset(name: str, trigger_word: str = "", base_model: str =
         "created_at": round(time.time(), 1),
     }
     (d / "dataset.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
-    train_cfg = {
-        "model": base_model,
-        "data_root": str(d),
-        "output_path": str(ROOT_DIR / "assets" / "loras" / slug),
-        "low_ram": True,
-        "quantize": 4,
-        "steps": 200,
-        "learning_rate": 1e-4,
-        "lora_rank": 16,
-        "note": "On 16 GB Apple Silicon, prefer zero-training FLUX.2 Klein Edit for daily consistency; LoRA training is heavy and should run with all other apps closed.",
-    }
-    (d / "train_config.json").write_text(json.dumps(train_cfg, indent=2) + "\n", encoding="utf-8")
-    return {"name": slug, "trigger_word": trig, "base_model": base_model, "path": str(d)}
+    prof = load_active_eco_profile()
+    cfg_p = write_dataset_train_config(d, slug=slug, base_model=base_model, profile=prof)
+    return {"name": slug, "trigger_word": trig, "base_model": base_model, "path": str(d), "config_path": str(cfg_p)}

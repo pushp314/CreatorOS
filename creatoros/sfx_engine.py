@@ -60,6 +60,9 @@ SFX_CUE_PROMPTS: dict[str, str] = {
     "thunder": "deep distant rolling thunder crack fading into rain",
     "glitch": "short digital VHS static glitch burst and audio stutter",
     "heartbeat": "deep muffled anxious human heartbeat pounding slowly",
+    "foghorn": "deep haunting maritime lighthouse foghorn echoing across a dark stormy ocean",
+    "ocean_waves": "heavy North Sea storm waves crashing against wet granite rocks",
+    "radio_crackle": "vintage analog ship radio static crackle and tuning click",
 }
 
 
@@ -378,6 +381,46 @@ def _synth_cue(kind: str, sr: int, rng: np.random.Generator) -> tuple[np.ndarray
                     out[idx : idx + hlen] += 0.56 * g * env * np.sin(2 * np.pi * freq * bt)
         return out, out
 
+    if k == "foghorn":
+        blen = int(3.8 * sr)
+        bt = np.arange(blen, dtype=np.float32) / sr
+        env = np.minimum(1.0, bt / 0.35) * np.minimum(1.0, np.maximum(0.0, (3.8 - bt) / 1.15))
+        # Rich detuned brass low horn chord (F1 + C2 + subtle grit)
+        horn_l = np.tanh(1.9 * (
+            0.55 * np.sin(2 * np.pi * 43.65 * bt)
+            + 0.38 * np.sin(2 * np.pi * 65.41 * bt)
+            + 0.28 * np.sin(2 * np.pi * 87.31 * bt)
+            + 0.14 * np.sin(2 * np.pi * 130.81 * bt)
+        ))
+        horn_r = np.tanh(1.9 * (
+            0.55 * np.sin(2 * np.pi * 43.92 * bt)
+            + 0.38 * np.sin(2 * np.pi * 65.18 * bt)
+            + 0.28 * np.sin(2 * np.pi * 87.62 * bt)
+            + 0.14 * np.sin(2 * np.pi * 130.40 * bt)
+        ))
+        return _fft_bandpass(horn_l * env * 0.52, sr, 30, 460), _fft_bandpass(horn_r * env * 0.52, sr, 30, 460)
+
+    if k == "ocean_waves":
+        blen = int(4.5 * sr)
+        bt = np.arange(blen, dtype=np.float32) / sr
+        swell = (0.35 + 0.65 * np.sin(np.pi * bt / 4.5) ** 1.6)
+        wl = _fft_bandpass(rng.standard_normal(blen).astype(np.float32), sr, 60, 1200)
+        wr = _fft_bandpass(rng.standard_normal(blen).astype(np.float32), sr, 60, 1200)
+        wl = wl / (np.max(np.abs(wl)) + 1e-6) * 0.42 * swell
+        wr = wr / (np.max(np.abs(wr)) + 1e-6) * 0.42 * swell
+        foam = _fft_bandpass(rng.standard_normal(blen).astype(np.float32), sr, 1400, 6500) * 0.12 * (swell ** 2)
+        return wl + foam, wr - foam * 0.6
+
+    if k == "radio_crackle":
+        blen = int(1.4 * sr)
+        bt = np.arange(blen, dtype=np.float32) / sr
+        nz = _fft_bandpass(rng.standard_normal(blen).astype(np.float32), sr, 650, 4800)
+        nz = nz / (np.max(np.abs(nz)) + 1e-6) * 0.24
+        pops = (rng.random(blen) > 0.996).astype(np.float32) * rng.uniform(-0.45, 0.45, blen).astype(np.float32)
+        env = np.minimum(1.0, bt / 0.06) * np.minimum(1.0, (1.4 - bt) / 0.15)
+        sig = (nz + pops) * env
+        return sig, sig * 0.92
+
     # fallback ping
     return _synth_cue("ping", sr, rng)
 
@@ -440,7 +483,7 @@ def generate_story_soundbed(
         idx = max(0, min(n - 1, int(at * sample_rate)))
         cl, cr = _synth_cue(kind, sample_rate, rng)
         cl_r = np.stack([cl, cr], axis=1)
-        if kind in ("door_creak", "footsteps", "sting", "braam", "ring", "thunder"):
+        if kind in ("door_creak", "footsteps", "sting", "braam", "ring", "thunder", "foghorn", "ocean_waves"):
             cl_r = _apply_hallway_reverb(cl_r, sample_rate, wet=0.28, rt60_s=1.35)
         end = min(n, idx + cl_r.shape[0])
         gain = float(ev.get("gain", 1.0))

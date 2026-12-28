@@ -21,10 +21,12 @@ from loguru import logger
 from creatoros.config import AUDIO_SAMPLE_RATE, BT709_VIDEO_FILTER, OUTPUT_DIR, ROOT_DIR, VOICE_PROFILES, resolve_ffmpeg, resolve_ffprobe, resolve_model_license
 from creatoros.cutout import is_cutout_ready, render_cutout_title_clip
 from creatoros.fx_overlays import render_image_fx_clip
+from creatoros.maritime_ui import render_maritime_ui_scene
 from creatoros.mlx_image_gen import generate_batch_mlx
 from creatoros.packager import generate_packaging
 from creatoros.qa import run_qa
 from creatoros.renderer import probe_duration
+from creatoros.resource_guard import build_eco_env, ffmpeg_thread_args, load_active_eco_profile, wrap_command
 from creatoros.sfx_engine import generate_story_soundbed
 from creatoros.subtitles import align_segments_words, write_srt_and_ass
 from creatoros.tts_client import synthesize_project_segments
@@ -32,7 +34,11 @@ from creatoros.ui_scenes import render_ui_scene
 
 
 def _run_ffmpeg(cmd: list[str], log_file: Path) -> None:
-    proc = subprocess.run(cmd, capture_output=True, text=True, timeout=300, check=False)
+    eco = load_active_eco_profile()
+    # Inject thread cap right after executable path so FFmpeg obeys Eco-Cap CPU budget
+    if len(cmd) >= 2 and "-threads" not in cmd:
+        cmd = [cmd[0], *ffmpeg_thread_args(eco), *cmd[1:]]
+    proc = subprocess.run(wrap_command(cmd, eco), env=build_eco_env(eco), capture_output=True, text=True, timeout=300, check=False)
     with log_file.open("a", encoding="utf-8") as lf:
         lf.write(f"\n$ {' '.join(cmd)}\n{proc.stderr or ''}\n")
     if proc.returncode != 0:
@@ -43,7 +49,13 @@ def _escape_filter_path(path: Path) -> str:
     return str(path.resolve()).replace("\\", "/").replace(":", "\\:").replace("'", "\\'")
 
 
-def run_story_cut(project_json_path: Path, *, device: str = "mps") -> dict:
+def run_story_cut(project_json_path: Path, *, device: str = "mps", progress_cb=None) -> dict:
+    def _emit(msg: str, stage: str = "render") -> None:
+        if progress_cb:
+            try:
+                progress_cb(msg, stage)
+            except Exception:
+                pass
     t0 = time.perf_counter()
     proj = json.loads(project_json_path.read_text(encoding="utf-8"))
     name = proj["project_name"]
@@ -68,16 +80,18 @@ def run_story_cut(project_json_path: Path, *, device: str = "mps") -> dict:
     bible_path = ROOT_DIR / proj["character_bible"] if proj.get("character_bible") else None
 
     # Stage 1: Kokoro-82M voiceover (subprocess exits immediately -> 100% RAM freed for mflux!)
+    _emit("Synthesizing narration voiceover (Kokoro-82M)...", "tts")
     tts_summary = synthesize_project_segments(proj["scenes"], profile, audio_dir, device=device)
 
-    # Stage 2: Generate MLX dark-anime stills in ONE chunked low-RAM batch (evicts T5+CLIP once encoded!)
+    # Stage 2: Generate MLX stills in ONE chunked low-RAM batch (evicts T5+CLIP once encoded!)
+    _emit("Generating visual scenes locally (MLX)...", "generate")
     t_img = time.perf_counter()
     global_ref = proj.get("reference_image")
     global_ref_path = str(ROOT_DIR / global_ref) if (global_ref and not Path(global_ref).is_absolute()) else global_ref
     global_strength = float(proj.get("reference_strength", 0.35))
     batch_items = []
     for sc in proj["scenes"]:
-        if sc["kind"] == "mlx_image":
+        if sc["kind"] in ("mlx_image", "talking_scene"):
             reuse_img = sc.get("reuse_image")
             if reuse_img:
                 rpath = ROOT_DIR / reuse_img if not Path(reuse_img).is_absolute() else Path(reuse_img)
@@ -112,6 +126,7 @@ def run_story_cut(project_json_path: Path, *, device: str = "mps") -> dict:
     img_seconds = round(time.perf_counter() - t_img, 2)
 
     # Stage 3: Per-segment Whisper alignment -> rounded dark pill ASS subtitles
+    _emit("Aligning word-level subtitles (Whisper)...", "subtitles")
     t_sub = time.perf_counter()
     words = align_segments_words(
         tts_summary["segments"],
@@ -160,9 +175,27 @@ def run_story_cut(project_json_path: Path, *, device: str = "mps") -> dict:
         )
         voice_parts.append(wav_48)
 
+        _emit(f"Rendering clip {sid} ({sc['kind']})...", "render")
         clip_out = clips_dir / f"{sid}.mp4"
         if sc["kind"] == "ui_scene":
             render_ui_scene(sc, clip_out, exact_dur, width=width, height=height, fps=fps)
+        elif sc["kind"] == "maritime_ui":
+            render_maritime_ui_scene(sc, clip_out, exact_dur, wav_path=wav_48, width=width, height=height, fps=fps)
+        elif sc["kind"] == "talking_scene":
+            mflux_py = ROOT_DIR / ".venv-mflux" / "bin" / "python"
+            t_cmd = [
+                str(mflux_py), "-m", "creatoros.talking_scene",
+                "--image", str(visual_dir / f"{sid}.png"),
+                "--out", str(clip_out),
+                "--wav", str(wav_48),
+                "--duration", f"{exact_dur:.4f}",
+                "--spec-json", json.dumps(sc),
+            ]
+            eco_p = load_active_eco_profile()
+            res_t = subprocess.run(wrap_command(t_cmd, eco_p), cwd=str(ROOT_DIR), env=build_eco_env(eco_p), capture_output=True, text=True, timeout=180, check=False)
+            if res_t.returncode != 0:
+                logger.warning(f"talking_scene failed on {sid}, falling back to flat FX: {res_t.stderr[-400:]}")
+                render_image_fx_clip(visual_dir / f"{sid}.png", clip_out, exact_dur, width=width, height=height, fps=fps, motion=sc.get("motion", "zoom_in_slow"), rain=bool(sc.get("rain", False)))
         elif sc["kind"] == "mlx_image":
             title_behind = str(sc.get("title_behind", "")).strip()
             use_cutout = bool(sc.get("cutout", False) or title_behind) and is_cutout_ready()
@@ -206,8 +239,8 @@ def run_story_cut(project_json_path: Path, *, device: str = "mps") -> dict:
                     p_cmd.append("--flicker")
                 if sc.get("impact_flash"):
                     p_cmd.append("--impact-flash")
-                env_p = {**os.environ, "HF_HUB_DISABLE_XET": "1"}
-                res_p = subprocess.run(p_cmd, cwd=str(ROOT_DIR), env=env_p, capture_output=True, text=True, timeout=180, check=False)
+                eco_p = load_active_eco_profile()
+                res_p = subprocess.run(wrap_command(p_cmd, eco_p), cwd=str(ROOT_DIR), env=build_eco_env(eco_p), capture_output=True, text=True, timeout=180, check=False)
                 if res_p.returncode != 0:
                     logger.warning(f"Parallax failed on {sid}, falling back to flat FX: {res_p.stderr[-400:]}")
                     use_parallax = False

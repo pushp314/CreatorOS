@@ -48,9 +48,15 @@ def run_batch(manifest_path: Path) -> None:
         print(json.dumps({"ok": True, "generated": []}))
         return
 
+    from creatoros.resource_guard import apply_mlx_caps, duty_cycle_pause, load_active_eco_profile
+
+    eco = load_active_eco_profile(spec.get("eco_profile"))
+    caps = apply_mlx_caps(eco)
+    print(f"[chunk-worker] Eco-Cap active: {json.dumps(caps)}", file=sys.stderr, flush=True)
+
     quantize = int(spec.get("quantize", 4))
-    tile_size = int(spec.get("vae_tile_size", 256))
-    cache_limit_gb = float(spec.get("mlx_cache_limit_gb", 1.5))
+    tile_size = int(spec.get("vae_tile_size", eco.vae_tile_size))
+    cache_limit_gb = float(spec.get("mlx_cache_limit_gb", eco.cache_limit_gb))
     lora_paths = spec.get("lora_paths") or None
     lora_scales = spec.get("lora_scales") or None
 
@@ -155,8 +161,19 @@ def run_batch(manifest_path: Path) -> None:
         )
         results.append({"out_path": str(out_path), "elapsed_s": elapsed, "peak_mlx_gb": peak_gb})
         print(f"[chunk-worker] Saved {out_path.name} in {elapsed}s (peak MLX: {peak_gb} GB)", file=sys.stderr, flush=True)
-        gc.collect()
-        mx.clear_cache()
+        if idx < len(jobs):
+            pause = duty_cycle_pause(
+                eco,
+                step=idx,
+                clear_mlx=True,
+                progress_cb=lambda m: print(m, file=sys.stderr, flush=True),
+            )
+            if pause["should_stop"]:
+                print(f"[chunk-worker] Stopping early safely: {pause['stop_reason']}", file=sys.stderr, flush=True)
+                break
+        else:
+            gc.collect()
+            mx.clear_cache()
 
     print(json.dumps({"ok": True, "load_s": load_s, "generated": results}))
 
