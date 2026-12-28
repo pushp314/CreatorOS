@@ -25,6 +25,7 @@ MFLUX_PYTHON = ROOT_DIR / ".venv-mflux" / "bin" / "python"
 MFLUX_BIN = ROOT_DIR / ".venv-mflux" / "bin" / "mflux-generate"
 MFLUX_ANIMA_BIN = ROOT_DIR / ".venv-mflux" / "bin" / "mflux-generate-anima"
 MFLUX_FLUX2_BIN = ROOT_DIR / ".venv-mflux" / "bin" / "mflux-generate-flux2"
+MFLUX_FLUX2_EDIT_BIN = ROOT_DIR / ".venv-mflux" / "bin" / "mflux-generate-flux2-edit"
 
 
 def _prompt_hash(
@@ -81,13 +82,16 @@ def generate_still_mlx(
     model: str = "schnell",
     image_path: str | Path | None = None,
     image_strength: float = 0.45,
+    edit_refs: list[str] | None = None,
     lora_path: str | None = None,
     lora_scale: float = 0.85,
     vae_tile_size: int = 256,
     timeout: float = 600.0,
 ) -> Path:
-    """Generate one vertical still image locally via mflux (supports img2img ref + LoRA)."""
-    bin_path = MFLUX_ANIMA_BIN if model.startswith("anima") else (MFLUX_FLUX2_BIN if model.startswith("flux2") else MFLUX_BIN)
+    """Generate one vertical still image locally via mflux (supports img2img, multi-ref flux2-edit & LoRA)."""
+    valid_refs = [str(p) for p in (edit_refs or []) if p and Path(p).is_file()]
+    use_flux2_edit = bool(valid_refs) and model.startswith("flux2")
+    bin_path = MFLUX_FLUX2_EDIT_BIN if use_flux2_edit else (MFLUX_ANIMA_BIN if model.startswith("anima") else (MFLUX_FLUX2_BIN if model.startswith("flux2") else MFLUX_BIN))
     if not bin_path.is_file():
         raise FileNotFoundError(f"mflux binary not found at {bin_path}")
 
@@ -95,7 +99,8 @@ def generate_still_mlx(
     img_str = str(image_path) if (image_path and Path(image_path).is_file()) else None
     out_path.parent.mkdir(parents=True, exist_ok=True)
     meta_path = out_path.with_suffix(".meta.json")
-    phash = _prompt_hash(full_prompt, seed, width, height, steps, quantize, model, img_str, image_strength if img_str else None, lora_path)
+    hash_ref = "|".join(valid_refs) if use_flux2_edit else img_str
+    phash = _prompt_hash(full_prompt, seed, width, height, steps, quantize, model, hash_ref, image_strength if img_str else None, lora_path)
 
     if out_path.is_file() and meta_path.is_file():
         try:
@@ -124,7 +129,9 @@ def generate_still_mlx(
         "--prompt", full_prompt,
         "--output", str(out_path),
     ]
-    if img_str and not model.startswith("anima"):
+    if use_flux2_edit:
+        cmd.extend(["--image-paths", *valid_refs])
+    elif img_str and not model.startswith("anima"):
         cmd.extend(["--image", img_str, str(image_strength)])
     if model.startswith("anima"):
         cmd.extend(["--negative-prompt", "text, logo, watermark, signature, white border, frame"])
@@ -186,7 +193,9 @@ def generate_batch_mlx(
         steps = int(it.get("steps", 4))
         img_ref = str(it["image_path"]) if (it.get("image_path") and Path(it["image_path"]).is_file()) else None
         img_str = float(it.get("image_strength", 0.45)) if img_ref else None
-        phash = _prompt_hash(full_prompt, seed, width, height, steps, quantize, model, img_ref, img_str, lora_path)
+        edit_refs = [str(p) for p in (it.get("edit_refs") or []) if p and Path(p).is_file()]
+        hash_ref = "|".join(edit_refs) if edit_refs else img_ref
+        phash = _prompt_hash(full_prompt, seed, width, height, steps, quantize, model, hash_ref, img_str, lora_path)
 
         meta_path = out_path.with_suffix(".meta.json")
         if out_path.is_file() and meta_path.is_file():
@@ -208,6 +217,7 @@ def generate_batch_mlx(
                 "steps": steps,
                 "image_path": img_ref,
                 "image_strength": img_str,
+                "edit_refs": edit_refs,
             }
         )
 
@@ -228,6 +238,7 @@ def generate_batch_mlx(
                 model=model,
                 image_path=p["image_path"],
                 image_strength=p["image_strength"] or 0.45,
+                edit_refs=p["edit_refs"] or None,
                 lora_path=lora_path,
                 lora_scale=lora_scale,
                 vae_tile_size=vae_tile_size,

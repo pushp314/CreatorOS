@@ -111,6 +111,36 @@ body::before {
 .status-dot.pulse { animation: pulseDot 1.6s infinite ease-in-out; }
 @keyframes pulseDot { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .45; transform: scale(.85); } }
 
+/* ---- Compact Sticky Top Telemetry Bar ---- */
+.top-stats {
+  position: sticky;
+  top: 0;
+  z-index: 25;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 56px;
+  background: rgba(9, 9, 11, 0.78);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--line);
+}
+.top-stats-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+.tstat {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 7px;
+  font-size: 12px;
+}
+.tstat-k { color: var(--ink-3); font-weight: 500; }
+.tstat-v { color: var(--ink); font-weight: 600; font-size: 12.5px; letter-spacing: -0.01em; }
+.tstat-sep { width: 1px; height: 12px; background: var(--line-strong); }
+
 /* ---- Main Stage ---- */
 .stage {
   margin-left: var(--rail-w);
@@ -118,9 +148,9 @@ body::before {
   min-width: 0;
   position: relative;
   z-index: 1;
-  padding: 44px 56px 96px;
+  padding: 0 0 96px;
 }
-.container { max-width: 1120px; margin: 0 auto; }
+.container { max-width: 1120px; margin: 0 auto; padding: 34px 56px 0; }
 .view { display: none; }
 .view.active { display: block; animation: rise .28s var(--ease); }
 @keyframes rise {
@@ -447,7 +477,9 @@ input[type="range"] { width: 100%; accent-color: var(--ink); cursor: pointer; }
 
 /* ---- Responsive ---- */
 @media (max-width: 980px) {
-  .stage { padding: 32px 24px 80px; }
+  .top-stats { padding: 10px 24px; }
+  .container { padding: 28px 24px 0; }
+  .stage { padding: 0 0 80px; }
   .create-layout, .modal-split, .spark-grid { grid-template-columns: 1fr; }
   .stats-strip { grid-template-columns: repeat(2, 1fr); }
 }

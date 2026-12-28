@@ -52,6 +52,19 @@
 </aside>
 
 <div class="stage">
+  <div class="top-stats">
+    <div class="top-stats-group">
+      <div class="tstat"><span class="tstat-k">Shorts</span><span class="tstat-v" id="stVids">—</span></div>
+      <span class="tstat-sep"></span>
+      <div class="tstat"><span class="tstat-k">Reusable Scenes</span><span class="tstat-v" id="stLib">—</span></div>
+      <span class="tstat-sep"></span>
+      <div class="tstat"><span class="tstat-k">SSD Free</span><span class="tstat-v" id="stDisk">—</span></div>
+      <span class="tstat-sep"></span>
+      <div class="tstat"><span class="status-dot" id="topDot"></span><span class="tstat-k">Mac</span><span class="tstat-v" id="stTherm">—</span></div>
+    </div>
+    <div class="tiny subtle" id="topRamMini">RAM —</div>
+  </div>
+
   <div class="container">
 
     <!-- ================= HOME ================= -->
@@ -81,13 +94,6 @@
         <button class="btn btn-ghost btn-sm" onclick="goView('library')">View library →</button>
       </div>
       <div class="reel-grid" id="homeReels"></div>
-
-      <div class="stats-strip">
-        <div class="stat-cell"><div class="stat-k">Shorts Rendered</div><div class="stat-v" id="stVids">—</div></div>
-        <div class="stat-cell"><div class="stat-k">Reusable Scenes</div><div class="stat-v" id="stLib">—</div></div>
-        <div class="stat-cell"><div class="stat-k">SSD Available</div><div class="stat-v" id="stDisk">—</div></div>
-        <div class="stat-cell"><div class="stat-k">Mac Status</div><div class="stat-v" id="stTherm">—</div></div>
-      </div>
     </section>
 
     <!-- ================= CREATE ================= -->
@@ -159,6 +165,7 @@
 
               <div class="btn-row" style="margin-top:18px;gap:20px">
                 <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-2);cursor:pointer"><input type="checkbox" id="fastMode" checked style="width:auto;accent-color:var(--ink)" /> Fast resolution (512×896)</label>
+                <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-2);cursor:pointer"><input type="checkbox" id="parallaxMode" checked style="width:auto;accent-color:var(--ink)" /> 2.5D depth parallax</label>
                 <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-2);cursor:pointer"><input type="checkbox" id="reuseLib" checked style="width:auto;accent-color:var(--ink)" /> Reuse saved backgrounds</label>
                 <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-2);cursor:pointer"><input type="checkbox" id="autoClean" style="width:auto;accent-color:var(--ink)" /> Auto-clean temp clips</label>
               </div>

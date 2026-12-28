@@ -78,6 +78,8 @@ def run_story_cut(project_json_path: Path, *, device: str = "mps") -> dict:
             ref_p = sc.get("image_path") or global_ref_path
             if ref_p and not Path(ref_p).is_absolute():
                 ref_p = str(ROOT_DIR / ref_p)
+            raw_edit_refs = sc.get("edit_refs") or []
+            edit_refs = [str(ROOT_DIR / r) if not Path(r).is_absolute() else r for r in raw_edit_refs]
             batch_items.append({
                 "prompt": sc["prompt"],
                 "out_path": visual_dir / f"{sc['id']}.png",
@@ -87,6 +89,7 @@ def run_story_cut(project_json_path: Path, *, device: str = "mps") -> dict:
                 "steps": int(sc.get("steps", 8 if str(proj.get("mlx_model", "schnell")).startswith("anima") else 4)),
                 "image_path": ref_p,
                 "image_strength": float(sc.get("image_strength", global_strength)),
+                "edit_refs": edit_refs,
             })
     if batch_items:
         generate_batch_mlx(
@@ -151,18 +154,44 @@ def run_story_cut(project_json_path: Path, *, device: str = "mps") -> dict:
         if sc["kind"] == "ui_scene":
             render_ui_scene(sc, clip_out, exact_dur, width=width, height=height, fps=fps)
         elif sc["kind"] == "mlx_image":
-            render_image_fx_clip(
-                visual_dir / f"{sid}.png",
-                clip_out,
-                exact_dur,
-                width=width,
-                height=height,
-                fps=fps,
-                motion=sc.get("motion", "zoom_in_fast"),
-                rain=bool(sc.get("rain", False)),
-                shake=bool(sc.get("shake", False)),
-                flicker=bool(sc.get("flicker", False)),
-            )
+            use_parallax = bool(sc.get("parallax", proj.get("parallax", False)))
+            if use_parallax:
+                mflux_py = ROOT_DIR / ".venv-mflux" / "bin" / "python"
+                p_cmd = [
+                    str(mflux_py), "-m", "creatoros.depth_parallax",
+                    "--mode", "clip",
+                    "--image", str(visual_dir / f"{sid}.png"),
+                    "--out", str(clip_out),
+                    "--duration", f"{exact_dur:.4f}",
+                    "--width", str(width), "--height", str(height), "--fps", str(fps),
+                    "--motion", sc.get("motion", "zoom_in_fast"),
+                ]
+                if sc.get("rain"):
+                    p_cmd.append("--rain")
+                if sc.get("shake"):
+                    p_cmd.append("--shake")
+                if sc.get("flicker"):
+                    p_cmd.append("--flicker")
+                if sc.get("impact_flash"):
+                    p_cmd.append("--impact-flash")
+                env_p = {**os.environ, "HF_HUB_DISABLE_XET": "1"}
+                res_p = subprocess.run(p_cmd, cwd=str(ROOT_DIR), env=env_p, capture_output=True, text=True, timeout=180, check=False)
+                if res_p.returncode != 0:
+                    logger.warning(f"Parallax failed on {sid}, falling back to flat FX: {res_p.stderr[-400:]}")
+                    use_parallax = False
+            if not use_parallax:
+                render_image_fx_clip(
+                    visual_dir / f"{sid}.png",
+                    clip_out,
+                    exact_dur,
+                    width=width,
+                    height=height,
+                    fps=fps,
+                    motion=sc.get("motion", "zoom_in_fast"),
+                    rain=bool(sc.get("rain", False)),
+                    shake=bool(sc.get("shake", False)),
+                    flicker=bool(sc.get("flicker", False)),
+                )
         else:
             raise ValueError(f"Unknown scene kind: {sc['kind']}")
         scene_clips.append(clip_out)

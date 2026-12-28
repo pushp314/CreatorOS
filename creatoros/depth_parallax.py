@@ -153,12 +153,127 @@ def render_comparison(
     return out_mp4
 
 
+def render_parallax_clip(
+    image_path: Path,
+    out_mp4: Path,
+    duration_s: float,
+    *,
+    width: int = 1080,
+    height: int = 1920,
+    fps: int = 30,
+    motion: str = "zoom_in_fast",
+    rain: bool = False,
+    shake: bool = False,
+    flicker: bool = False,
+    impact_flash: bool = False,
+    work_scale: float = 0.5,
+) -> Path:
+    """Render a full 1080x1920 30 FPS 2.5D depth-parallax shot (low compute, smooth 3D shift)."""
+    src_full = cv2.imread(str(image_path))
+    if src_full is None:
+        raise FileNotFoundError(image_path)
+    src_full = cv2.resize(src_full, (width, height), interpolation=cv2.INTER_CUBIC)
+    depth = estimate_depth(image_path)
+    depth = cv2.resize(depth, (width, height), interpolation=cv2.INTER_LINEAR)
+
+    # Soft foreground mask so far rain passes behind the hero
+    fg_mask = np.clip((depth - 0.50) / 0.20, 0.0, 1.0)[:, :, None].astype(np.float32)
+
+    rng = np.random.default_rng(abs(hash(image_path.name)) % 9999)
+    bg_rain = np.column_stack([rng.uniform(0, width, 60), rng.uniform(0, height, 60), rng.uniform(900, 1300, 60), rng.uniform(28, 52, 60)])
+    fg_rain = np.column_stack([rng.uniform(0, width, 30), rng.uniform(0, height, 30), rng.uniform(1450, 1950, 30), rng.uniform(46, 84, 30)])
+
+    yy, xx = np.mgrid[0:height, 0:width].astype(np.float32)
+    cx, cy = width * 0.5, height * 0.45
+    n_frames = max(1, int(round(duration_s * fps)))
+
+    out_mp4.parent.mkdir(parents=True, exist_ok=True)
+    cmd = [
+        FFMPEG, "-hide_banner", "-loglevel", "error", "-nostdin", "-y",
+        "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{width}x{height}", "-r", str(fps), "-i", "pipe:0",
+        "-vf", "scale=out_color_matrix=bt709:out_range=tv,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv,format=yuv420p",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+        str(out_mp4),
+    ]
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=subprocess.PIPE)
+    assert proc.stdin is not None
+    try:
+        for i in range(n_frames):
+            u = i / max(1, n_frames - 1)
+            t = i / fps
+            if motion == "zoom_out_slow":
+                base_z = 1.16 - 0.08 * u
+                pan_x = np.sin(u * np.pi) * 14.0
+                pan_y = -6.0 * u
+            elif motion == "pan_down":
+                base_z = 1.12
+                pan_x = np.sin(u * np.pi) * 10.0
+                pan_y = (u - 0.5) * 26.0
+            elif motion == "snap_zoom":
+                eased = 1.0 - (1.0 - min(1.0, u * 1.4)) ** 3
+                base_z = 1.08 + 0.14 * eased
+                pan_x = np.sin(u * np.pi * 2.0) * 12.0
+                pan_y = -10.0 * eased
+            else:  # zoom_in_fast
+                base_z = 1.08 + 0.09 * u
+                pan_x = np.sin(u * np.pi * 2.0) * 16.0
+                pan_y = -np.cos(u * np.pi * 2.0) * 6.0
+
+            sx = float(np.sin(t * 48.0) * 6.0) if shake else 0.0
+            sy = float(np.cos(t * 39.0) * 5.0) if shake else 0.0
+
+            scale_map = base_z + 0.05 * (depth - 0.4)
+            map_x = cx + (xx - cx) / scale_map - pan_x * (depth - 0.35) + sx
+            map_y = cy + (yy - cy) / scale_map - pan_y * (depth - 0.35) + sy
+
+            warped = cv2.remap(src_full, map_x.astype(np.float32), map_y.astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+            if rain:
+                wmask = cv2.remap(fg_mask[:, :, 0], map_x.astype(np.float32), map_y.astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)[:, :, None]
+                bg_r = warped.copy()
+                _draw_rain_layer(bg_r, t, bg_rain, 0.28, 1)
+                frame = (warped * wmask + bg_r * (1.0 - wmask)).astype(np.uint8)
+                _draw_rain_layer(frame, t, fg_rain, 0.30, 2)
+            else:
+                frame = warped
+
+            if flicker and (i % 13 in (0, 1)):
+                frame = cv2.convertScaleAbs(frame, alpha=0.72, beta=0)
+            if impact_flash and i < 2:
+                frame = cv2.addWeighted(frame, 0.45, np.full_like(frame, 245), 0.55, 0)
+
+            proc.stdin.write(frame.tobytes())
+    finally:
+        proc.stdin.close()
+    err = proc.stderr.read().decode("utf-8", errors="ignore") if proc.stderr else ""
+    if proc.wait() != 0:
+        raise RuntimeError(f"FFmpeg parallax clip failed: {err}")
+    return out_mp4
+
+
 def main() -> None:
     p = argparse.ArgumentParser()
     p.add_argument("--image", type=Path, required=True)
     p.add_argument("--out", type=Path, required=True)
+    p.add_argument("--mode", default="compare", choices=["compare", "clip"])
+    p.add_argument("--duration", type=float, default=3.0)
+    p.add_argument("--width", type=int, default=1080)
+    p.add_argument("--height", type=int, default=1920)
+    p.add_argument("--fps", type=int, default=30)
+    p.add_argument("--motion", default="zoom_in_fast")
+    p.add_argument("--rain", action="store_true")
+    p.add_argument("--shake", action="store_true")
+    p.add_argument("--flicker", action="store_true")
+    p.add_argument("--impact-flash", action="store_true")
     args = p.parse_args()
-    render_comparison(args.image, args.out)
+    if args.mode == "clip":
+        render_parallax_clip(
+            args.image, args.out, args.duration,
+            width=args.width, height=args.height, fps=args.fps,
+            motion=args.motion, rain=args.rain, shake=args.shake,
+            flicker=args.flicker, impact_flash=args.impact_flash,
+        )
+    else:
+        render_comparison(args.image, args.out)
 
 
 if __name__ == "__main__":

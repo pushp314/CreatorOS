@@ -106,13 +106,24 @@ function drawStorageBar(barId, legId, st) {
 /* ---- Live Stats ---- */
 async function refreshStats() {
   try {
-    const d = await (await fetch("/api/stats")).json();
+    const [d, ov] = await Promise.all([
+      fetch("/api/stats").then(r => r.json()),
+      fetch("/api/overview").then(r => r.json()),
+    ]);
     const m = d.mac;
     const dot = document.getElementById("railDot");
     dot.className = "status-dot " + (m.thermal_status === "cool" ? "" : m.thermal_status) + (d.active_jobs > 0 ? " pulse" : "");
     document.getElementById("railStatus").textContent = d.active_jobs > 0
       ? `${d.active_jobs} running · ${m.thermal_status}`
       : `M4 ${m.thermal_status[0].toUpperCase() + m.thermal_status.slice(1)} · ${m.ram_used_gb} GB`;
+
+    const tDot = document.getElementById("topDot");
+    tDot.className = "status-dot " + (m.thermal_status === "cool" ? "" : m.thermal_status) + (d.active_jobs > 0 ? " pulse" : "");
+    document.getElementById("stVids").textContent = ov.video_count;
+    document.getElementById("stLib").textContent = ov.library_count;
+    document.getElementById("stDisk").textContent = `${ov.storage.free_gb} GB`;
+    document.getElementById("stTherm").textContent = m.thermal_status[0].toUpperCase() + m.thermal_status.slice(1);
+    document.getElementById("topRamMini").textContent = `RAM ${m.ram_used_gb}/${m.ram_total_gb} GB · CPU ${m.cpu_pct_est}%`;
 
     const qt = document.getElementById("queueTag");
     qt.className = d.active_jobs > 0 ? "tag warn" : "tag";
@@ -323,6 +334,7 @@ document.getElementById("saveProjBtn").addEventListener("click", async () => {
 document.getElementById("renderBtn").addEventListener("click", async () => {
   if (!currentProject) return;
   currentProject.mlx_model = document.getElementById("mlxModelSel").value;
+  currentProject.parallax = document.getElementById("parallaxMode").checked;
   if (selectedRefPath) {
     currentProject.reference_image = selectedRefPath;
     currentProject.reference_strength = parseFloat(document.getElementById("refStrength").value);
