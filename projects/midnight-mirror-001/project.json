@@ -1,0 +1,79 @@
+{
+  "project_name": "midnight-mirror-001",
+  "title": "Never Look at the Hallway Mirror at 3:14 AM",
+  "language": "en",
+  "target_duration": 45,
+  "min_duration": 38,
+  "max_duration": 52,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice_profile": "storyteller",
+  "visual_style": "cinematic_horror",
+  "subtitle_font": "Georgia",
+  "subtitle_font_size": 62,
+  "bgm_volume": 0.34,
+  "whisper_model": "tiny.en",
+  "twist_scene_id": "scene_005",
+  "keywords": [
+    "3:14",
+    "mirror",
+    "reflection",
+    "half",
+    "second",
+    "breathing",
+    "blinks",
+    "late",
+    "smiling",
+    "closer",
+    "glass",
+    "staring",
+    "wrong"
+  ],
+  "scenes": [
+    {
+      "id": "scene_001",
+      "visual_kind": "clock_314",
+      "motion": "zoom_in_slow",
+      "lead_in": 0.25,
+      "pause_after": 0.45,
+      "narration": "If you ever wake up at three fourteen in the morning, do not look in the hallway mirror."
+    },
+    {
+      "id": "scene_002",
+      "visual_kind": "hallway_mirror",
+      "motion": "pan_down",
+      "pause_after": 0.45,
+      "narration": "Most nights, it sits quiet at the end of the dark hall, catching only the cold glow from your bedroom door."
+    },
+    {
+      "id": "scene_003",
+      "visual_kind": "lagging_reflection",
+      "motion": "zoom_in_tense",
+      "pause_after": 0.50,
+      "narration": "But last Tuesday, I raised my hand to rub my eyes, and my reflection moved half a second too late."
+    },
+    {
+      "id": "scene_004",
+      "visual_kind": "breathing_glass",
+      "motion": "zoom_in_tense",
+      "pause_after": 0.65,
+      "narration": "I froze and held my breath. Then a pale circle of fog bloomed across the inside of the glass, like someone was breathing on the other side."
+    },
+    {
+      "id": "scene_005",
+      "visual_kind": "eyes_open_twist",
+      "motion": "zoom_in_tense",
+      "lead_in": 0.15,
+      "pause_after": 0.55,
+      "narration": "I blinked once to clear my vision. My reflection didn't blink. It tilted its head, smiled wider, and stepped closer."
+    },
+    {
+      "id": "scene_006",
+      "visual_kind": "final_dark",
+      "motion": "zoom_out_slow",
+      "pause_after": 0.85,
+      "narration": "So if your mirror ever feels a fraction too slow tonight, don't wait to see who wins."
+    }
+  ]
+}

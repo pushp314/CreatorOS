@@ -1,0 +1,7 @@
+{
+  "character_id": "dark_anime_protag",
+  "style_prefix": "dark cinematic anime graphic novel illustration, moody dramatic lighting, fine ink linework, deep teal night shadows, cold cyan screen glow, subtle warm amber streetlights, rain-soaked atmosphere, sharp composition, vertical 9:16 framing, no text, no watermarks, no speech bubbles",
+  "character_tokens": "19-year-old young man with messy wet black hair, tired intense eyes, wearing a dark rust-red oversized hoodie with drawstrings",
+  "negative_hint": "bright daylight, cheerful cartoon, blurry, deformed hands, extra fingers, text, watermark, logo",
+  "base_seed": 4096
+}

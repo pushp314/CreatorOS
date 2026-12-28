@@ -1,0 +1,51 @@
+# Secrets & credentials (NEVER commit)
+kaggle.txt
+kaggle.json
+access_token
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# Python virtual environments & bytecode
+.venv-*/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+
+# Local OS & editor noise
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db
+*.log
+
+# Model weights, caches, generated outputs & external reference videos
+.cache/
+output/
+research/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.zip
+
+# User-local generated/uploaded assets (keep assets/characters/*.json tracked!)
+assets/library/*
+!assets/library/.gitkeep
+assets/references/*
+!assets/references/.gitkeep
+assets/models/
+assets/level2_bundle/
+assets/level2_bundle.zip

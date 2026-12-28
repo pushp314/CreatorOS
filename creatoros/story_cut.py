@@ -1,0 +1,265 @@
+"""Story-Cut Engine: Rapid 2-4s vertical Shorts combining local MLX art + animated UI + FX + SFX.
+
+Usage:
+    .venv-core/bin/python -m creatoros.story_cut --project projects/last-signal-001/project.json
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import math
+import os
+import shutil
+import subprocess
+import tempfile
+import time
+from pathlib import Path
+
+from loguru import logger
+
+from creatoros.config import AUDIO_SAMPLE_RATE, BT709_VIDEO_FILTER, OUTPUT_DIR, ROOT_DIR, VOICE_PROFILES, resolve_ffmpeg, resolve_ffprobe, resolve_model_license
+from creatoros.fx_overlays import render_image_fx_clip, synthesize_story_soundbed
+from creatoros.mlx_image_gen import generate_batch_mlx
+from creatoros.qa import run_qa
+from creatoros.renderer import probe_duration
+from creatoros.subtitles import align_segments_words, write_srt_and_ass
+from creatoros.tts_client import synthesize_project_segments
+from creatoros.ui_scenes import render_ui_scene
+
+
+def _run_ffmpeg(cmd: list[str], log_file: Path) -> None:
+    proc = subprocess.run(cmd, capture_output=True, text=True, timeout=300, check=False)
+    with log_file.open("a", encoding="utf-8") as lf:
+        lf.write(f"\n$ {' '.join(cmd)}\n{proc.stderr or ''}\n")
+    if proc.returncode != 0:
+        raise RuntimeError(f"FFmpeg failed ({proc.returncode}): {proc.stderr[-1500:]}")
+
+
+def _escape_filter_path(path: Path) -> str:
+    return str(path.resolve()).replace("\\", "/").replace(":", "\\:").replace("'", "\\'")
+
+
+def run_story_cut(project_json_path: Path, *, device: str = "mps") -> dict:
+    t0 = time.perf_counter()
+    proj = json.loads(project_json_path.read_text(encoding="utf-8"))
+    name = proj["project_name"]
+    out_dir = OUTPUT_DIR / name
+    audio_dir = out_dir / "audio"
+    visual_dir = out_dir / "visuals"
+    clips_dir = out_dir / "clips"
+    log_dir = out_dir / "logs"
+    for d in (out_dir, audio_dir, visual_dir, clips_dir, log_dir):
+        d.mkdir(parents=True, exist_ok=True)
+    log_file = log_dir / "rendering.log"
+    log_file.write_text("", encoding="utf-8")
+
+    shutil.copy2(project_json_path, out_dir / "project.json")
+    full_script = "\n\n".join(sc["narration"].strip() for sc in proj["scenes"])
+    (out_dir / "script.txt").write_text(full_script + "\n", encoding="utf-8")
+
+    width = int(proj.get("width", 1080))
+    height = int(proj.get("height", 1920))
+    fps = int(proj.get("fps", 30))
+    profile = VOICE_PROFILES[proj.get("voice_profile", "storyteller")]
+    bible_path = ROOT_DIR / proj["character_bible"] if proj.get("character_bible") else None
+
+    # Stage 1: Kokoro-82M voiceover (subprocess exits immediately -> 100% RAM freed for mflux!)
+    tts_summary = synthesize_project_segments(proj["scenes"], profile, audio_dir, device=device)
+
+    # Stage 2: Generate MLX dark-anime stills in ONE chunked low-RAM batch (evicts T5+CLIP once encoded!)
+    t_img = time.perf_counter()
+    global_ref = proj.get("reference_image")
+    global_ref_path = str(ROOT_DIR / global_ref) if (global_ref and not Path(global_ref).is_absolute()) else global_ref
+    global_strength = float(proj.get("reference_strength", 0.35))
+    batch_items = []
+    for sc in proj["scenes"]:
+        if sc["kind"] == "mlx_image":
+            ref_p = sc.get("image_path") or global_ref_path
+            if ref_p and not Path(ref_p).is_absolute():
+                ref_p = str(ROOT_DIR / ref_p)
+            batch_items.append({
+                "prompt": sc["prompt"],
+                "out_path": visual_dir / f"{sc['id']}.png",
+                "seed": int(sc.get("seed", 4096)),
+                "width": int(sc.get("gen_width", 576)),
+                "height": int(sc.get("gen_height", 1024)),
+                "steps": int(sc.get("steps", 8 if str(proj.get("mlx_model", "schnell")).startswith("anima") else 4)),
+                "image_path": ref_p,
+                "image_strength": float(sc.get("image_strength", global_strength)),
+            })
+    if batch_items:
+        generate_batch_mlx(
+            batch_items,
+            character_bible_path=bible_path,
+            quantize=int(proj.get("quantize", 4)),
+            model=str(proj.get("mlx_model", "schnell")),
+            vae_tile_size=int(proj.get("vae_tile_size", 256)),
+        )
+    img_seconds = round(time.perf_counter() - t_img, 2)
+
+    # Stage 3: Per-segment Whisper alignment -> rounded dark pill ASS subtitles
+    t_sub = time.perf_counter()
+    words = align_segments_words(
+        tts_summary["segments"],
+        model_size=proj.get("whisper_model", "tiny.en"),
+        device="cpu",
+        compute_type="int8",
+    )
+    srt_path = out_dir / "subtitles.srt"
+    ass_path = out_dir / "subtitles.ass"
+    write_srt_and_ass(
+        words,
+        srt_path,
+        ass_path,
+        out_dir / "alignment.json",
+        width=width,
+        height=height,
+        font_name=proj.get("subtitle_font", "Helvetica Neue"),
+        font_size=int(proj.get("subtitle_font_size", 56)),
+        keywords=set(proj.get("keywords", [])),
+        style=proj.get("subtitle_style", "pill"),
+    )
+    sub_seconds = round(time.perf_counter() - t_sub, 2)
+
+    # Stage 4: Render each rapid-cut clip (30 FPS UI animation OR animated FX still)
+    t_ren = time.perf_counter()
+    ffmpeg = resolve_ffmpeg()
+    ffprobe = resolve_ffprobe()
+    scene_clips: list[Path] = []
+    voice_parts: list[Path] = []
+    sfx_events: list[dict] = []
+    cursor = 0.0
+    timeline = []
+
+    for sc in proj["scenes"]:
+        sid = sc["id"]
+        wav_in = audio_dir / f"{sid}.wav"
+        dur_s = probe_duration(wav_in, ffprobe)
+        frame_count = math.ceil(round(dur_s * AUDIO_SAMPLE_RATE) * fps / AUDIO_SAMPLE_RATE)
+        exact_dur = frame_count / fps
+
+        # Pad audio to exact video frame duration at 48kHz stereo PCM
+        wav_48 = clips_dir / f"{sid}.wav"
+        _run_ffmpeg(
+            [ffmpeg, "-hide_banner", "-loglevel", "error", "-nostdin", "-y", "-i", str(wav_in), "-af", "apad", "-t", f"{exact_dur:.6f}", "-ar", str(AUDIO_SAMPLE_RATE), "-ac", "2", "-c:a", "pcm_s16le", str(wav_48)],
+            log_file,
+        )
+        voice_parts.append(wav_48)
+
+        clip_out = clips_dir / f"{sid}.mp4"
+        if sc["kind"] == "ui_scene":
+            render_ui_scene(sc, clip_out, exact_dur, width=width, height=height, fps=fps)
+        elif sc["kind"] == "mlx_image":
+            render_image_fx_clip(
+                visual_dir / f"{sid}.png",
+                clip_out,
+                exact_dur,
+                width=width,
+                height=height,
+                fps=fps,
+                motion=sc.get("motion", "zoom_in_fast"),
+                rain=bool(sc.get("rain", False)),
+                shake=bool(sc.get("shake", False)),
+                flicker=bool(sc.get("flicker", False)),
+            )
+        else:
+            raise ValueError(f"Unknown scene kind: {sc['kind']}")
+        scene_clips.append(clip_out)
+
+        if sc.get("sfx"):
+            sfx_events.append({"kind": sc["sfx"], "time_s": round(cursor + float(sc.get("sfx_offset", 0.15)), 3)})
+
+        timeline.append({"id": sid, "kind": sc["kind"], "start": round(cursor, 3), "duration": round(exact_dur, 3)})
+        cursor += exact_dur
+
+    total_dur = cursor
+
+    # Stage 5: Synthesize stereo rain + sub-drone + timed phone/twist SFX bed
+    bed_path = audio_dir / "story_soundbed.wav"
+    synthesize_story_soundbed(bed_path, total_dur + 1.0, sfx_events)
+
+    # Stage 6: Concat + sidechain ducking + loudnorm (-14 LUFS) + rounded pill libass burn-in
+    with tempfile.TemporaryDirectory(prefix="creatoros-sc-") as td:
+        tmp = Path(td)
+        vl = tmp / "v.txt"
+        al = tmp / "a.txt"
+        vl.write_text("".join(f"file '{p.resolve()}'\n" for p in scene_clips), encoding="utf-8")
+        al.write_text("".join(f"file '{p.resolve()}'\n" for p in voice_parts), encoding="utf-8")
+        assembled_v = tmp / "v.mp4"
+        final_voice = audio_dir / "final_voice.wav"
+        _run_ffmpeg([ffmpeg, "-hide_banner", "-loglevel", "error", "-nostdin", "-y", "-f", "concat", "-safe", "0", "-i", str(vl), "-c", "copy", str(assembled_v)], log_file)
+        _run_ffmpeg([ffmpeg, "-hide_banner", "-loglevel", "error", "-nostdin", "-y", "-f", "concat", "-safe", "0", "-i", str(al), "-c", "copy", str(final_voice)], log_file)
+
+        out_mp4 = out_dir / "final.mp4"
+        tmp_mp4 = out_mp4.with_suffix(".tmp.mp4")
+        ass_esc = _escape_filter_path(ass_path)
+        fc = (
+            f"[1:a]volume={float(proj.get('bgm_volume', 0.42)):.3f},aresample={AUDIO_SAMPLE_RATE}[bgm];"
+            f"[0:a]asplit=2[vox_sc][vox_mix];"
+            f"[bgm][vox_sc]sidechaincompress=threshold=0.03:ratio=4:attack=35:release=280:makeup=1.0[bgm_d];"
+            f"[vox_mix][bgm_d]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[aout];"
+            f"[2:v]ass='{ass_esc}',{BT709_VIDEO_FILTER},format=yuv420p[vout]"
+        )
+        _run_ffmpeg(
+            [
+                ffmpeg, "-hide_banner", "-loglevel", "error", "-nostdin", "-y",
+                "-i", str(final_voice), "-i", str(bed_path), "-i", str(assembled_v),
+                "-filter_complex", fc, "-map", "[vout]", "-map", "[aout]",
+                "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-pix_fmt", "yuv420p",
+                "-c:a", "aac", "-b:a", "192k", "-ar", str(AUDIO_SAMPLE_RATE), "-ac", "2",
+                "-shortest", "-movflags", "+faststart", str(tmp_mp4),
+            ],
+            log_file,
+        )
+        os.replace(tmp_mp4, out_mp4)
+
+    thumb_t = min(max(1.0, float(proj.get("thumb_time_s", 5.0))), max(1.0, total_dur - 1.5))
+    thumb_path = out_dir / "thumbnail.jpg"
+    _run_ffmpeg([ffmpeg, "-hide_banner", "-loglevel", "error", "-nostdin", "-y", "-ss", f"{thumb_t:.2f}", "-i", str(out_mp4), "-frames:v", "1", "-q:v", "2", str(thumb_path)], log_file)
+    ren_seconds = round(time.perf_counter() - t_ren, 2)
+
+    qa = run_qa(
+        out_mp4,
+        expected_width=width,
+        expected_height=height,
+        expected_fps=fps,
+        min_duration=float(proj.get("min_duration", 24.0)),
+        max_duration=float(proj.get("max_duration", 48.0)),
+    )
+    mlx_model = str(proj.get("mlx_model", "schnell"))
+    lic = resolve_model_license(mlx_model)
+    meta = {
+        "project_name": name,
+        "title": proj["title"],
+        "engine": f"story-cut-v1 ({mlx_model} q4 + animated UI + FX + Kokoro)",
+        "mlx_model": mlx_model,
+        "license_mode": lic["mode"],
+        "license_label": lic["label"],
+        "license": lic["license"],
+        "tts_seconds": tts_summary["elapsed_seconds"],
+        "mlx_images_seconds": img_seconds,
+        "subtitles_seconds": sub_seconds,
+        "render_seconds": ren_seconds,
+        "total_pipeline_seconds": round(time.perf_counter() - t0, 2),
+        "timeline": timeline,
+        "sfx_events": sfx_events,
+        "output_mp4": str(out_mp4),
+        "thumbnail_path": str(thumb_path),
+        "qa": qa,
+    }
+    (out_dir / "render_metadata.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
+    logger.success(f"Story-Cut DONE in {meta['total_pipeline_seconds']}s | {qa['format_duration_s']}s | {qa['file_size_mb']} MB | QA={qa['passed']}")
+    return meta
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--project", type=Path, required=True)
+    parser.add_argument("--device", default="mps", choices=["mps", "cpu"])
+    args = parser.parse_args()
+    print(json.dumps(run_story_cut(args.project, device=args.device), indent=2))
+
+
+if __name__ == "__main__":
+    main()

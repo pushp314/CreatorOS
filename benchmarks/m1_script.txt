@@ -1,0 +1,4 @@
+Every time you open a website, your computer asks DNS for the real IP address.
+In DNS cache poisoning, an attacker races to inject a fake answer into a resolver before the real server replies.
+If the resolver trusts that forged record, every visitor behind it gets silently redirected to a malicious clone.
+Modern defenses like DNSSEC and randomized source ports make this attack dramatically harder, but misconfigured resolvers still expose entire networks.
