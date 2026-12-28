@@ -3,744 +3,421 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>CreatorOS Local Studio</title>
-<style>
-  :root {
-    --bg: #090b10;
-    --panel: #11151f;
-    --panel-2: #171c29;
-    --border: #242c3f;
-    --text: #eef2ff;
-    --muted: #8b96ad;
-    --accent: #7c3aed;
-    --accent-2: #22d3ee;
-    --good: #34d399;
-    --warn: #f59e0b;
-    --bad: #ef4444;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
-    background: var(--bg); color: var(--text); min-height: 100vh;
-  }
-  header {
-    position: sticky; top: 0; z-index: 20;
-    display: flex; align-items: center; justify-content: space-between; gap: 16px;
-    padding: 12px 22px; background: rgba(9, 11, 16, 0.92);
-    backdrop-filter: blur(12px); border-bottom: 1px solid var(--border);
-    flex-wrap: wrap;
-  }
-  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; letter-spacing: -0.02em; }
-  .pill {
-    font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px;
-    background: rgba(52, 211, 153, 0.14); color: var(--good); border: 1px solid rgba(52, 211, 153, 0.35);
-  }
-  .health { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 12px; }
-  .metric {
-    background: var(--panel); border: 1px solid var(--border); border-radius: 8px;
-    padding: 5px 10px; display: flex; align-items: center; gap: 6px;
-  }
-  .metric b { font-weight: 600; color: var(--text); }
-  .metric span { color: var(--muted); }
-  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--good); }
-  .dot.warm { background: var(--warn); }
-  .dot.hot { background: var(--bad); }
-
-  nav {
-    display: flex; gap: 8px; padding: 12px 22px 0; border-bottom: 1px solid var(--border);
-    background: var(--bg);
-  }
-  .tab {
-    background: transparent; border: none; color: var(--muted); font-size: 14px; font-weight: 600;
-    padding: 10px 16px; cursor: pointer; border-bottom: 2px solid transparent; transition: .15s;
-  }
-  .tab.active { color: var(--text); border-bottom-color: var(--accent-2); }
-  .tab:hover { color: var(--text); }
-
-  main { max-width: 1240px; margin: 0 auto; padding: 20px 22px 60px; }
-  .view { display: none; }
-  .view.active { display: block; }
-
-  .card {
-    background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
-    padding: 18px; margin-bottom: 16px;
-  }
-  .grid-2 { display: grid; grid-template-columns: 1.35fr 1fr; gap: 16px; }
-  @media (max-width: 920px) { .grid-2 { grid-template-columns: 1fr; } }
-
-  h2 { margin: 0 0 12px; font-size: 16px; font-weight: 700; }
-  h3 { margin: 0 0 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
-  label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 5px; font-weight: 600; }
-  textarea, input, select {
-    width: 100%; background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
-    border-radius: 10px; padding: 10px 12px; font-size: 14px; font-family: inherit; outline: none;
-  }
-  textarea:focus, input:focus, select:focus { border-color: var(--accent-2); }
-  .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-top: 12px; }
-  .checks { display: flex; gap: 18px; flex-wrap: wrap; margin: 12px 0; font-size: 13px; color: var(--muted); }
-  .checks label { display: flex; align-items: center; gap: 6px; margin: 0; cursor: pointer; font-weight: 500; }
-  .checks input { width: auto; accent-color: var(--accent-2); }
-
-  .btn {
-    border: none; border-radius: 10px; padding: 10px 16px; font-weight: 600; font-size: 13px;
-    cursor: pointer; transition: .15s; display: inline-flex; align-items: center; gap: 6px;
-  }
-  .btn:disabled { opacity: .5; cursor: not-allowed; }
-  .btn-primary { background: linear-gradient(135deg, var(--accent), #4f46e5); color: #fff; }
-  .btn-cyan { background: rgba(34, 211, 238, 0.16); color: var(--accent-2); border: 1px solid rgba(34, 211, 238, 0.4); }
-  .btn-ghost { background: var(--panel-2); color: var(--text); border: 1px solid var(--border); }
-  .btn-danger { background: rgba(239, 68, 68, 0.16); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.4); }
-  .btn-good { background: rgba(52, 211, 153, 0.16); color: var(--good); border: 1px solid rgba(52, 211, 153, 0.4); }
-  .btn-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
-
-  .shot {
-    background: var(--panel-2); border: 1px solid var(--border); border-radius: 12px;
-    padding: 12px; margin-bottom: 10px;
-  }
-  .shot-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; gap: 8px; }
-  .badge {
-    font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 6px;
-    background: rgba(124, 58, 237, 0.2); color: #c4b5fd;
-  }
-  .badge.ui { background: rgba(34, 211, 238, 0.18); color: var(--accent-2); }
-  .badge.ok { background: rgba(52, 211, 153, 0.16); color: var(--good); }
-  .badge.bad { background: rgba(239, 68, 68, 0.16); color: #fca5a5; }
-  .badge.warn { background: rgba(245, 158, 11, 0.18); color: var(--warn); }
-
-  .logs {
-    background: #06080d; border: 1px solid var(--border); border-radius: 10px;
-    padding: 10px 12px; font-family: ui-monospace, Menlo, monospace; font-size: 12px;
-    color: #b7c4db; max-height: 220px; overflow-y: auto; white-space: pre-wrap;
-  }
-  .vid-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
-  .vid-card {
-    background: var(--panel); border: 1px solid var(--border); border-radius: 14px; overflow: hidden;
-    display: flex; flex-direction: column;
-  }
-  .vid-card video, .vid-card img {
-    width: 100%; aspect-ratio: 9/16; object-fit: cover; background: #000; display: block; max-height: 390px;
-  }
-  .vid-body { padding: 12px; font-size: 13px; flex: 1; display: flex; flex-direction: column; gap: 8px; }
-  .lib-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 12px; }
-  .lib-card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; font-size: 12px; }
-  .lib-card img { width: 100%; aspect-ratio: 9/16; object-fit: cover; display: block; }
-  .lib-card div { padding: 8px; color: var(--muted); }
-  .toast {
-    position: fixed; bottom: 20px; right: 20px; background: var(--panel-2); border: 1px solid var(--accent-2);
-    color: var(--text); padding: 10px 16px; border-radius: 10px; font-size: 13px; z-index: 50; display: none;
-    box-shadow: 0 12px 30px rgba(0,0,0,.45);
-  }
-  details summary { cursor: pointer; font-size: 13px; color: var(--accent-2); font-weight: 600; margin-top: 10px; }
-  .list-row {
-    display: flex; justify-content: space-between; align-items: center; gap: 12px;
-    padding: 10px 12px; background: var(--panel-2); border: 1px solid var(--border);
-    border-radius: 10px; margin-bottom: 8px; font-size: 13px;
-  }
-  .muted { color: var(--muted); }
-</style>
+<title>CreatorOS Studio</title>
+<link rel="stylesheet" href="/static/styles.css" />
 </head>
 <body>
 
-<header>
-  <div class="brand">
-    <span>CreatorOS Studio</span>
-    <span class="pill">₹0 Local · M4</span>
+<aside class="sidebar">
+  <div class="logo">
+    <div class="logo-mark">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+    </div>
+    <div>
+      <div class="logo-title">CreatorOS Studio</div>
+      <div class="logo-sub">v2.0 · Local Apple Silicon</div>
+    </div>
   </div>
-  <div class="health" id="healthBar">
-    <div class="metric"><span class="dot" id="thermDot"></span><b id="thermTxt">Cool</b></div>
-    <div class="metric"><span>CPU</span><b id="cpuTxt">--%</b></div>
-    <div class="metric"><span>RAM</span><b id="ramTxt">-- GB</b></div>
-    <div class="metric"><span>Swap</span><b id="swapTxt">-- MB</b></div>
-    <div class="metric"><span>SSD Free</span><b id="diskTxt">-- GB</b></div>
+
+  <div class="nav-group">
+    <button class="nav-item active" data-view="overview">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+      Overview
+    </button>
+    <button class="nav-item" data-view="create">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 5.6L20 11l-5.8 2.4L12 19l-2.2-5.6L4 11l5.8-2.4z"/></svg>
+      Create Studio
+    </button>
+    <button class="nav-item" data-view="videos">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polygon points="10 9 15 12 10 15 10 9"/></svg>
+      Videos &amp; QA <span class="nav-pill" id="navVidCount">0</span>
+    </button>
+    <button class="nav-item" data-view="lab">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+      Character &amp; LoRA Lab
+    </button>
+    <button class="nav-item" data-view="models">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+      Models &amp; Levels
+    </button>
+    <button class="nav-item" data-view="assets">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+      Library &amp; Web Refs
+    </button>
+    <button class="nav-item" data-view="storage">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+      Storage &amp; Cleanup
+    </button>
   </div>
-</header>
 
-<nav>
-  <button class="tab active" data-tab="create">Create</button>
-  <button class="tab" data-tab="videos">Videos</button>
-  <button class="tab" data-tab="refs">References &amp; Web</button>
-  <button class="tab" data-tab="library">Asset Library</button>
-  <button class="tab" data-tab="cleanup">Storage &amp; Cleanup</button>
-</nav>
+  <div class="side-health">
+    <div class="side-health-top">
+      <span><span class="dot" id="sDot"></span><b id="sTherm">COOL</b></span>
+      <span class="muted" id="sSpeed">100%</span>
+    </div>
+    <div class="mini-row"><span>RAM Used</span><b id="sRam">-- / 16 GB</b></div>
+    <div class="mini-bar"><div id="sRamBar" style="width:0%"></div></div>
+    <div class="mini-row"><span>CPU Load</span><b id="sCpu">--%</b></div>
+    <div class="mini-row" style="margin-top:4px"><span>Swap</span><b id="sSwap">-- MB</b></div>
+    <div class="mini-row" style="margin-top:4px"><span>SSD Free</span><b id="sDisk">-- GB</b></div>
+  </div>
+</aside>
 
-<main>
-  <!-- CREATE TAB -->
-  <section id="tab-create" class="view active">
-    <div class="grid-2">
-      <div>
+<div class="main-wrap">
+  <header class="topbar">
+    <div>
+      <h1 class="topbar-title" id="pageTitle">Overview</h1>
+      <div class="topbar-sub" id="pageSub">Your MacBook Air M4 local AI studio, storage &amp; training hub</div>
+    </div>
+    <div class="topbar-right">
+      <span class="chip good">₹0 Local</span>
+      <span class="chip" id="topJobChip">Idle</span>
+      <button class="btn btn-primary btn-sm" onclick="goView('create')">+ New Short</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- OVERVIEW -->
+    <section id="view-overview" class="view active">
+      <div class="hero">
+        <div>
+          <h2>Turn one prompt into a QA-passed Short — entirely on your Mac.</h2>
+          <p>Zero subscriptions, automatic thermal &amp; RAM protection, dual commercial/non-commercial license tagging, and instant multi-reference character consistency with <b>FLUX.2 Klein 4B q4</b>.</p>
+        </div>
+        <div class="btn-row" style="margin:0">
+          <button class="btn btn-primary" onclick="goView('create')">Open Create Studio</button>
+          <button class="btn btn-cyan" onclick="goView('lab')">Test Character Edit</button>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi"><div class="kpi-label">Finished Shorts</div><div class="kpi-val" id="kVideos">0</div><div class="kpi-foot">Protected &amp; QA-checked</div></div>
+        <div class="kpi"><div class="kpi-label">Reusable Visuals</div><div class="kpi-val" id="kLib">0</div><div class="kpi-foot">0s reuse in new Shorts</div></div>
+        <div class="kpi"><div class="kpi-label">SSD Free Space</div><div class="kpi-val" id="kDisk">-- GB</div><div class="kpi-foot" id="kDiskSub">of -- GB</div></div>
+        <div class="kpi"><div class="kpi-label">Thermal Headroom</div><div class="kpi-val" id="kTherm">COOL</div><div class="kpi-foot" id="kThermSub">Pressure: normal</div></div>
+      </div>
+
+      <div class="grid-2">
         <div class="card">
-          <h2>1. Describe Your Short</h2>
-          <label for="topicInput">Prompt / Story Idea</label>
-          <textarea id="topicInput" rows="3" placeholder="e.g., A phone receives a voicemail from 24 hours in the future warning not to open the front door..."></textarea>
-          <div class="row">
-            <div>
-              <label for="engineSel">Style Engine</label>
-              <select id="engineSel">
-                <option value="story_cut">Story-Cut (Dark Anime + UI)</option>
-                <option value="cartoon_fable">Cartoon-Fable (Mina + Kiosk)</option>
-              </select>
+          <div class="card-head">
+            <h2>Live Mac Performance</h2>
+            <span class="badge ok">Auto Cooldown Guard ON</span>
+          </div>
+          <div class="grid-even">
+            <div class="spark-box">
+              <div class="spark-head"><span>CPU Load</span><b id="spCpuVal">--%</b></div>
+              <svg class="spark-svg" id="spCpu" viewBox="0 0 240 48" preserveAspectRatio="none"></svg>
             </div>
-            <div>
-              <label for="voiceSel">Voice (Kokoro-82M)</label>
-              <select id="voiceSel">
-                <option value="storyteller">am_michael (Dark Narrator)</option>
-                <option value="fable_female">af_heart (Fable Female)</option>
-                <option value="professional_presenter">bm_george (British Calm)</option>
-              </select>
-            </div>
-            <div>
-              <label for="modelSel">Local Ollama Model</label>
-              <select id="modelSel"><option value="qwen2.5-coder:7b">qwen2.5-coder:7b</option></select>
-            </div>
-            <div>
-              <label for="mlxModelSel">MLX Image Model</label>
-              <select id="mlxModelSel">
-                <option value="flux2-klein-4b" selected>FLUX.2 Klein 4B q4 (Apache 2.0 · 41s, 3.2 GB)</option>
-                <option value="anima-turbo">Anima-Turbo q4 (Anime NC · 40s, 3.9 GB)</option>
-                <option value="schnell">FLUX.1 Schnell q4 (Apache 2.0 · 170s, 8.2 GB)</option>
-              </select>
-              <div id="licenseBadge" style="margin-top:6px"><span class="badge ok">COMMERCIAL SAFE · Apache-2.0</span></div>
+            <div class="spark-box">
+              <div class="spark-head"><span>Memory Pressure (RAM %)</span><b id="spRamVal">--%</b></div>
+              <svg class="spark-svg" id="spRam" viewBox="0 0 240 48" preserveAspectRatio="none"></svg>
             </div>
           </div>
-          <div class="row" style="align-items:end">
-            <div>
-              <label for="refUpload">Upload Reference Image (img2img style/composition)</label>
-              <input type="file" id="refUpload" accept="image/png,image/jpeg,image/webp" />
+          <h3>Mac Disk Allocation</h3>
+          <div class="storage-bar" id="ovStorageBar"></div>
+          <div class="legend" id="ovStorageLegend"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h2>Pipeline Levels Readiness</h2>
+            <button class="btn btn-ghost btn-sm" onclick="goView('models')">Manage Models</button>
+          </div>
+          <div id="ovLevels"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2>Recent Background Jobs</h2>
+          <button class="btn btn-ghost btn-sm" onclick="refreshJobs()">Refresh</button>
+        </div>
+        <div id="ovJobs"></div>
+      </div>
+    </section>
+
+    <!-- CREATE STUDIO -->
+    <section id="view-create" class="view">
+      <div class="grid-2">
+        <div>
+          <div class="card">
+            <div class="card-head">
+              <h2>1. Story Prompt &amp; Engine</h2>
+              <span id="createLicBadge" class="badge ok">COMMERCIAL SAFE · Apache-2.0</span>
             </div>
-            <div>
-              <label for="refStrength">Reference Strength: <b id="refStrVal">0.38</b></label>
-              <input type="range" id="refStrength" min="0.15" max="0.85" step="0.05" value="0.38" />
-            </div>
-            <div id="activeRefChip" class="muted" style="font-size:12px;padding-bottom:8px">No reference image selected</div>
-          </div>
-          <div class="checks">
-            <label><input type="checkbox" id="fastMode" checked /> Fast Mode (512×896 MLX)</label>
-            <label><input type="checkbox" id="reuseLib" checked /> Reuse Library Backgrounds (0s)</label>
-            <label><input type="checkbox" id="autoClean" /> Auto-clean temp clips after QA pass</label>
-          </div>
-          <div class="btn-row">
-            <button class="btn btn-primary" id="genBtn">Generate Storyboard (Local Ollama)</button>
-            <select id="loadProjSel" style="max-width:240px"><option value="">Load existing project...</option></select>
-          </div>
-          <details>
-            <summary>Or paste JSON from ChatGPT / Claude web (₹0 API)</summary>
-            <div style="margin-top:8px">
-              <textarea id="pasteJson" rows="5" placeholder='{"title":"...","keywords":[...],"scenes":[...]}'></textarea>
-              <div class="btn-row">
-                <input id="pasteName" placeholder="project-slug (e.g. elevator-13)" style="max-width:240px" />
-                <button class="btn btn-cyan" id="importBtn">Import JSON Storyboard</button>
+            <label for="topicInput">Describe your Short / Reel idea</label>
+            <textarea id="topicInput" rows="3" placeholder="e.g., A teenager gets a text message from tomorrow warning him not to look out his bedroom window at 3:04 AM..."></textarea>
+
+            <div class="form-row">
+              <div>
+                <label for="engineSel">Style Engine</label>
+                <select id="engineSel">
+                  <option value="story_cut">Level 3 · Story-Cut (Anime + UI)</option>
+                  <option value="cartoon_fable">Level 4 · Cartoon-Fable (Mina + Kiosk)</option>
+                </select>
+              </div>
+              <div>
+                <label for="voiceSel">Voice (Kokoro-82M)</label>
+                <select id="voiceSel">
+                  <option value="storyteller">am_michael · Dark Narrator</option>
+                  <option value="fable_female">af_heart · Expressive Female</option>
+                  <option value="professional_presenter">bm_george · Calm British</option>
+                </select>
+              </div>
+              <div>
+                <label for="mlxModelSel">MLX Image Model</label>
+                <select id="mlxModelSel">
+                  <option value="flux2-klein-4b" selected>FLUX.2 Klein 4B q4 (Apache 2.0 · 41s)</option>
+                  <option value="anima-turbo">Anima-Turbo q4 (Anime NC · 40s)</option>
+                  <option value="schnell">FLUX.1 Schnell q4 (Apache 2.0 · 170s)</option>
+                </select>
+              </div>
+              <div>
+                <label for="modelSel">Ollama Script Model</label>
+                <select id="modelSel"><option value="qwen2.5-coder:7b">qwen2.5-coder:7b</option></select>
               </div>
             </div>
-          </details>
+
+            <div class="form-row" style="align-items:center">
+              <div>
+                <label>Reference Image (Optional img2img)</label>
+                <div class="dropzone" id="refDropzone">Drop PNG/JPG/WEBP here or click to upload</div>
+                <input type="file" id="refUpload" accept="image/png,image/jpeg,image/webp" hidden />
+              </div>
+              <div>
+                <label for="refStrength">Reference Strength: <b id="refStrVal">0.38</b></label>
+                <input type="range" id="refStrength" min="0.15" max="0.85" step="0.05" value="0.38" />
+                <div id="activeRefChip" class="small muted" style="margin-top:6px">No reference image selected</div>
+              </div>
+            </div>
+
+            <div class="checks">
+              <label><input type="checkbox" id="fastMode" checked /> Fast Resolution (512×896)</label>
+              <label><input type="checkbox" id="reuseLib" checked /> Reuse Library Backgrounds (0s)</label>
+              <label><input type="checkbox" id="autoClean" /> Auto-clean temp clips after QA pass</label>
+            </div>
+
+            <div class="btn-row">
+              <button class="btn btn-primary" id="genBtn">Generate Storyboard (Ollama)</button>
+              <select id="loadProjSel" style="max-width:260px"><option value="">Load existing project...</option></select>
+            </div>
+
+            <details>
+              <summary>Paste Storyboard JSON from ChatGPT / Claude web (₹0 API)</summary>
+              <div style="margin-top:10px">
+                <textarea id="pasteJson" rows="5" placeholder='{"title":"...","keywords":[...],"scenes":[...]}'></textarea>
+                <div class="btn-row">
+                  <input id="pasteName" placeholder="project-slug (e.g. floor-13)" style="max-width:240px" />
+                  <button class="btn btn-cyan" id="importBtn">Import JSON</button>
+                </div>
+              </div>
+            </details>
+          </div>
+
+          <div class="card" id="editorCard" style="display:none">
+            <div class="card-head">
+              <div>
+                <h2>2. Visual Storyboard Editor</h2>
+                <div class="small muted" id="projTitleLbl"></div>
+              </div>
+              <div class="btn-row" style="margin:0">
+                <button class="btn btn-ghost btn-sm" id="saveProjBtn">Save</button>
+                <button class="btn btn-primary" id="renderBtn">Render Final Short</button>
+              </div>
+            </div>
+            <div id="shotsList"></div>
+          </div>
         </div>
 
-        <div class="card" id="editorCard" style="display:none">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px">
-            <h2 style="margin:0">2. Edit Storyboard — <span id="projTitleLbl" class="muted"></span></h2>
-            <div class="btn-row" style="margin:0">
-              <button class="btn btn-ghost" id="saveProjBtn">Save Changes</button>
-              <button class="btn btn-primary" id="renderBtn">Render Final Short</button>
+        <div>
+          <div class="card">
+            <div class="card-head">
+              <h2>Render Queue &amp; Pipeline Status</h2>
+              <span class="badge ui">1 Heavy Job Max</span>
+            </div>
+            <p class="small muted" style="margin:0 0 12px">Unloads Ollama automatically, checks M4 thermals, generates voice + MLX stills + captions + SFX, and validates 11 QA checks before finishing.</p>
+            <div id="jobsList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEOS & QA -->
+    <section id="view-videos" class="view">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Finished Shorts &amp; Quality Audit</h2>
+            <div class="small muted">Click any video to open the player, full 11/11 QA breakdown, script &amp; license receipt.</div>
+          </div>
+          <button class="btn btn-ghost btn-sm" onclick="loadVideos()">Refresh</button>
+        </div>
+        <div class="vid-grid" id="vidGrid"></div>
+      </div>
+    </section>
+
+    <!-- CHARACTER & LORA LAB -->
+    <section id="view-lab" class="view">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-head">
+            <h2>Zero-Training Character Consistency Tester</h2>
+            <span class="badge ok">FLUX.2 Klein Edit · Apache 2.0</span>
+          </div>
+          <p class="small muted" style="margin:0 0 12px">Pick a reference character image from your Library or uploaded References, describe a new pose/scene, and generate the <b>exact same character</b> locally in ~41s — zero LoRA training required.</p>
+          <label for="editRefSelect">Reference Image (Image 1)</label>
+          <select id="editRefSelect"></select>
+          <div class="form-row">
+            <div style="grid-column: 1 / -1">
+              <label for="editPrompt">New Scene / Pose Prompt</label>
+              <textarea id="editPrompt" rows="2" placeholder="Same anime boy from image 1, terrified close-up holding a glowing smartphone in a dark rainy bedroom hallway, dramatic cyan rim light"></textarea>
+            </div>
+            <div>
+              <label for="editSeed">Seed</label>
+              <input type="number" id="editSeed" value="777" />
             </div>
           </div>
-          <div id="shotsList"></div>
+          <div class="btn-row">
+            <button class="btn btn-primary" id="runEditBtn">Generate Consistent Scene (~41s)</button>
+          </div>
+          <div class="compare-grid" id="editCompare" style="display:none">
+            <div class="compare-box"><div class="small muted" style="margin-bottom:6px">BEFORE (Reference)</div><img id="editBeforeImg" /></div>
+            <div class="compare-box"><div class="small" style="color:var(--cyan);margin-bottom:6px">AFTER (FLUX.2 Klein Edit)</div><img id="editAfterImg" /></div>
+          </div>
+          <div id="editJobStatus" class="small muted" style="margin-top:10px"></div>
         </div>
-      </div>
 
-      <div>
         <div class="card">
-          <h2>Render Queue &amp; Thermal Guard</h2>
-          <p class="muted" style="font-size:12px;margin:0 0 10px">Runs <b>one heavy job at a time</b>, auto-unloads Ollama before MLX, and pauses if the M4 gets warm or hits critical memory pressure.</p>
-          <div id="jobsList"></div>
+          <div class="card-head">
+            <h2>Local LoRA Training Dataset Builder</h2>
+            <span class="badge warn">Advanced · 16 GB Heavy</span>
+          </div>
+          <p class="small muted" style="margin:0 0 12px">Use your Mac to organize character training images + captions and export a ready-to-run <code>mflux-train</code> config (<code>--low-ram --vae-tiling</code>). Close heavy apps before fine-tuning.</p>
+          <div class="form-row">
+            <div><label for="dsName">Dataset Name</label><input id="dsName" placeholder="e.g. hero-ren" /></div>
+            <div><label for="dsTrigger">Trigger Word</label><input id="dsTrigger" placeholder="e.g. ohwx_ren" /></div>
+          </div>
+          <div class="btn-row">
+            <button class="btn btn-cyan" id="createDsBtn">Create Dataset</button>
+          </div>
+          <div id="datasetsList" style="margin-top:14px"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODELS & LEVELS -->
+    <section id="view-models" class="view">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>AI Models &amp; License Matrix</h2>
+            <div class="small muted">Manage local weights right from your Mac. Commercial-safe (Apache 2.0 / MIT) and Non-Commercial models are strictly separated.</div>
+          </div>
+          <button class="btn btn-ghost btn-sm" onclick="loadModels()">Refresh Status</button>
+        </div>
+        <div class="grid-3" id="modelsGrid"></div>
+      </div>
+
+      <div class="card">
+        <h2>CreatorOS Levels Readiness</h2>
+        <div class="grid-3" id="levelsGrid" style="margin-top:12px"></div>
+      </div>
+
+      <div class="card">
+        <h2>Local Ollama Script Models</h2>
+        <div id="ollamaList" class="small muted"></div>
+      </div>
+    </section>
+
+    <!-- LIBRARY & WEB REFS -->
+    <section id="view-assets" class="view">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Search Open-License Web References (CC0 / PD / CC-BY)</h2>
+            <div class="small muted">Uses official Openverse &amp; Wikimedia Commons APIs — zero API keys, zero copyrighted scraping, auto-saves attribution sidecars.</div>
+          </div>
+        </div>
+        <div class="btn-row" style="margin-top:0">
+          <input id="webQuery" placeholder="e.g., tokyo alley night rain neon" style="max-width:420px" />
+          <select id="webSource" style="max-width:170px">
+            <option value="both">Both Sources</option>
+            <option value="openverse">Openverse</option>
+            <option value="wikimedia">Wikimedia</option>
+          </select>
+          <button class="btn btn-primary" id="webSearchBtn">Search CC Images</button>
+        </div>
+        <div class="lib-grid" id="webResults" style="margin-top:14px"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h2>Reusable Asset Library (0s Reuse)</h2><button class="btn btn-ghost btn-sm" onclick="loadAssets()">Refresh</button></div>
+        <div class="lib-grid" id="libGrid"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h2>Uploaded &amp; Saved Reference Images</h2><button class="btn btn-ghost btn-sm" onclick="loadAssets()">Refresh</button></div>
+        <div class="lib-grid" id="refsGrid"></div>
+      </div>
+    </section>
+
+    <!-- STORAGE & CLEANUP -->
+    <section id="view-storage" class="view">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Mac Storage Breakdown</h2>
+            <div class="small muted">Live footprint across models, virtual environments, outputs, and local libraries.</div>
+          </div>
+          <button class="btn btn-ghost btn-sm" onclick="loadStorage()">Rescan</button>
+        </div>
+        <div class="storage-bar" id="stBar"></div>
+        <div class="legend" id="stLegend"></div>
+      </div>
+
+      <div class="card">
+        <h2>Safe Leftover Cleanup</h2>
+        <p class="small muted" style="margin:4px 0 12px">Your <b>final.mp4</b>, thumbnails, SRTs, reusable Asset Library, and active models are <b>never deleted</b>.</p>
+        <h3>Disposable Project Build Files (clips/, audio/, logs/)</h3>
+        <div id="projLeftovers"></div>
+        <h3>Unused Old Experiment Caches</h3>
+        <div id="deadLeftovers"></div>
+        <div class="btn-row" id="deadCleanRow" style="display:none">
+          <button class="btn btn-danger" id="cleanAllDeadBtn">Delete Selected Unused Caches</button>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- VIDEO DETAIL / QA MODAL -->
+<div class="modal-back" id="vidModal">
+  <div class="modal">
+    <div class="card-head">
+      <div>
+        <h2 id="mTitle">Video</h2>
+        <div class="small muted" id="mMeta"></div>
+      </div>
+      <button class="btn btn-ghost btn-sm" onclick="closeModal()">Close</button>
+    </div>
+    <div class="modal-grid">
+      <video id="mVideo" controls></video>
+      <div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px" id="mBadges"></div>
+        <h3>Automated 11-Point QA</h3>
+        <div class="qa-grid" id="mQa"></div>
+        <h3>Script</h3>
+        <div class="logs" id="mScript" style="max-height:160px"></div>
+        <div class="btn-row">
+          <a class="btn btn-primary btn-sm" id="mDlMp4" download>Download MP4</a>
+          <a class="btn btn-ghost btn-sm" id="mDlSrt" download>Download SRT</a>
         </div>
       </div>
     </div>
-  </section>
-
-  <!-- VIDEOS TAB -->
-  <section id="tab-videos" class="view">
-    <div class="card">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
-        <h2 style="margin:0">Finished Shorts</h2>
-        <button class="btn btn-ghost" onclick="loadVideos()">Refresh</button>
-      </div>
-      <div class="vid-grid" id="vidGrid"></div>
-    </div>
-  </section>
-
-  <!-- REFERENCES & OPEN WEB TAB -->
-  <section id="tab-refs" class="view">
-    <div class="card">
-      <h2>Search Open-License Images (CC0 / Public Domain / CC-BY)</h2>
-      <p class="muted" style="font-size:12px;margin:0 0 10px">Uses official <b>Openverse</b> &amp; <b>Wikimedia Commons</b> APIs (zero API keys, zero copyrighted scraping, auto-saves attribution). Click <b>Save &amp; Use as Ref</b> to guide MLX img2img.</p>
-      <div class="btn-row" style="margin-top:0">
-        <input id="webQuery" placeholder="e.g., tokyo alley night rain neon" style="max-width:420px" />
-        <select id="webSource" style="max-width:170px">
-          <option value="both">Both Sources</option>
-          <option value="openverse">Openverse</option>
-          <option value="wikimedia">Wikimedia</option>
-        </select>
-        <button class="btn btn-primary" id="webSearchBtn">Search CC Images</button>
-      </div>
-      <div class="lib-grid" id="webResults" style="margin-top:14px"></div>
-    </div>
-    <div class="card">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
-        <h2 style="margin:0">Saved &amp; Uploaded Reference Images</h2>
-        <button class="btn btn-ghost" onclick="loadRefs()">Refresh</button>
-      </div>
-      <div class="lib-grid" id="refsGrid"></div>
-    </div>
-  </section>
-
-  <!-- LIBRARY TAB -->
-  <section id="tab-library" class="view">
-    <div class="card">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;flex-wrap:wrap;gap:10px">
-        <div>
-          <h2 style="margin:0">Reusable Asset Library</h2>
-          <div class="muted" style="font-size:12px">Saved MLX backgrounds &amp; scenes reused in 0 seconds for future Shorts.</div>
-        </div>
-        <button class="btn btn-ghost" onclick="loadLibrary()">Refresh</button>
-      </div>
-      <div class="lib-grid" id="libGrid"></div>
-    </div>
-  </section>
-
-  <!-- CLEANUP TAB -->
-  <section id="tab-cleanup" class="view">
-    <div class="card">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px">
-        <div>
-          <h2 style="margin:0">Storage &amp; Safe Leftover Cleanup</h2>
-          <div class="muted" style="font-size:12px">Your <b>final.mp4</b>, thumbnails, SRTs &amp; reusable library are <b>never deleted</b>.</div>
-        </div>
-        <button class="btn btn-ghost" onclick="loadCleanup()">Rescan Disk</button>
-      </div>
-      <h3>Disposable Project Build Files (clips/, audio/, logs/)</h3>
-      <div id="projLeftovers"></div>
-      <h3 style="margin-top:18px">Unused Old Experiment Caches &amp; Venvs</h3>
-      <div id="deadLeftovers"></div>
-      <div class="btn-row" id="deadCleanRow" style="display:none">
-        <button class="btn btn-danger" id="cleanAllDeadBtn">Delete Selected Unused Caches</button>
-      </div>
-    </div>
-  </section>
-</main>
+  </div>
+</div>
 
 <div class="toast" id="toast"></div>
-
-<script>
-let currentProject = null;
-let selectedRefPath = "";
-let webResultItems = [];
-
-function toast(msg) {
-  const el = document.getElementById("toast");
-  el.textContent = msg;
-  el.style.display = "block";
-  clearTimeout(window._tt);
-  window._tt = setTimeout(() => el.style.display = "none", 3200);
-}
-
-// Tabs
-document.querySelectorAll(".tab").forEach(btn => {
-  btn.addEventListener("click", () => {
-    document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
-    document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
-    btn.classList.add("active");
-    document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
-    if (btn.dataset.tab === "videos") loadVideos();
-    if (btn.dataset.tab === "refs") loadRefs();
-    if (btn.dataset.tab === "library") loadLibrary();
-    if (btn.dataset.tab === "cleanup") loadCleanup();
-  });
-});
-
-async function refreshStats() {
-  try {
-    const d = await (await fetch("/api/stats")).json();
-    const m = d.mac;
-    const dot = document.getElementById("thermDot");
-    dot.className = "dot " + (m.thermal_status === "cool" ? "" : m.thermal_status);
-    document.getElementById("thermTxt").textContent = `${m.thermal_status.toUpperCase()} (${m.cpu_speed_limit}%)`;
-    document.getElementById("cpuTxt").textContent = `${m.cpu_pct_est}%`;
-    document.getElementById("ramTxt").textContent = `${m.ram_used_gb}/${m.ram_total_gb} GB`;
-    document.getElementById("swapTxt").textContent = `${Math.round(m.swap_used_mb)} MB`;
-    document.getElementById("diskTxt").textContent = `${m.disk_free_gb} GB`;
-  } catch (e) {}
-}
-
-async function initModelsAndProjects() {
-  try {
-    const md = await (await fetch("/api/ollama-models")).json();
-    const sel = document.getElementById("modelSel");
-    if (md.models?.length) {
-      sel.innerHTML = md.models.map(m => `<option value="${m}">${m}</option>`).join("");
-      const pref = md.models.find(m => m.includes("qwen2.5-coder")) || md.models[0];
-      sel.value = pref;
-    }
-  } catch (e) {}
-  await refreshProjectsList();
-}
-
-async function refreshProjectsList() {
-  const pd = await (await fetch("/api/projects")).json();
-  const sel = document.getElementById("loadProjSel");
-  sel.innerHTML = `<option value="">Load existing project...</option>` +
-    pd.projects.map(p => `<option value="${p.project_name}">${p.project_name} (${p.engine}, ${p.shots} shots)</option>`).join("");
-}
-
-document.getElementById("loadProjSel").addEventListener("change", async (e) => {
-  if (!e.target.value) return;
-  const d = await (await fetch(`/api/projects/${e.target.value}`)).json();
-  currentProject = d.project;
-  document.getElementById("engineSel").value = currentProject.engine === "cartoon_fable" || currentProject.backgrounds ? "cartoon_fable" : "story_cut";
-  renderEditor();
-});
-
-document.getElementById("genBtn").addEventListener("click", async () => {
-  const topic = document.getElementById("topicInput").value.trim();
-  if (!topic) return toast("Enter a story idea first!");
-  const btn = document.getElementById("genBtn");
-  btn.disabled = true; btn.textContent = "Generating via local Ollama...";
-  try {
-    const res = await fetch("/api/storyboard/generate", {
-      method: "POST", headers: {"Content-Type":"application/json"},
-      body: JSON.stringify({
-        topic,
-        engine: document.getElementById("engineSel").value,
-        model: document.getElementById("modelSel").value,
-        voice_profile: document.getElementById("voiceSel").value,
-        fast_mode: document.getElementById("fastMode").checked,
-        reuse_library: document.getElementById("reuseLib").checked,
-      })
-    });
-    const d = await res.json();
-    if (!res.ok) throw new Error(d.detail || "Generation failed");
-    currentProject = d.project;
-    renderEditor();
-    await refreshProjectsList();
-    toast("Storyboard ready! Ollama unloaded from RAM.");
-  } catch (err) {
-    toast("Error: " + err.message);
-  } finally {
-    btn.disabled = false; btn.textContent = "Generate Storyboard (Local Ollama)";
-  }
-});
-
-document.getElementById("importBtn").addEventListener("click", async () => {
-  const raw_json = document.getElementById("pasteJson").value.trim();
-  if (!raw_json) return toast("Paste valid JSON first!");
-  try {
-    const res = await fetch("/api/storyboard/import", {
-      method: "POST", headers: {"Content-Type":"application/json"},
-      body: JSON.stringify({
-        raw_json,
-        engine: document.getElementById("engineSel").value,
-        project_name: document.getElementById("pasteName").value.trim() || "imported-short",
-        voice_profile: document.getElementById("voiceSel").value,
-      })
-    });
-    const d = await res.json();
-    if (!res.ok) throw new Error(d.detail || "Import failed");
-    currentProject = d.project;
-    renderEditor();
-    await refreshProjectsList();
-    toast("Imported storyboard!");
-  } catch (err) { toast("Import error: " + err.message); }
-});
-
-function renderEditor() {
-  if (!currentProject) return;
-  document.getElementById("editorCard").style.display = "block";
-  document.getElementById("projTitleLbl").textContent = `${currentProject.project_name} · ${currentProject.title}`;
-  const isFable = currentProject.engine === "cartoon_fable" || !!currentProject.backgrounds;
-  const wrap = document.getElementById("shotsList");
-  wrap.innerHTML = currentProject.scenes.map((sc, i) => {
-    const kindLbl = isFable ? `${sc.bg} · ${sc.pose} (stage ${sc.stage ?? 0})` : (sc.kind === "ui_scene" ? `UI: ${sc.ui_kind}` : `MLX Image (${sc.motion})`);
-    const badgeCls = (!isFable && sc.kind === "ui_scene") ? "badge ui" : "badge";
-    const promptBlock = (!isFable && sc.kind === "mlx_image")
-      ? `<label style="margin-top:8px">MLX Image Prompt</label><textarea data-idx="${i}" data-field="prompt" rows="2">${sc.prompt || ""}</textarea>`
-      : "";
-    const rerollBtn = (!isFable && sc.kind === "mlx_image")
-      ? `<button class="btn btn-cyan" style="padding:5px 10px;font-size:12px" onclick="rerollShot('${sc.id}', ${i})">Re-roll Shot</button>`
-      : "";
-    return `
-      <div class="shot">
-        <div class="shot-head">
-          <div><b>${sc.id}</b> <span class="${badgeCls}">${kindLbl}</span></div>
-          ${rerollBtn}
-        </div>
-        <label>Narration</label>
-        <input data-idx="${i}" data-field="narration" value="${(sc.narration || "").replace(/"/g, '&quot;')}" />
-        ${promptBlock}
-      </div>`;
-  }).join("");
-
-  wrap.querySelectorAll("input, textarea").forEach(el => {
-    el.addEventListener("input", () => {
-      const idx = Number(el.dataset.idx);
-      currentProject.scenes[idx][el.dataset.field] = el.value;
-    });
-  });
-}
-
-document.getElementById("refStrength").addEventListener("input", (e) => {
-  document.getElementById("refStrVal").textContent = e.target.value;
-});
-
-function updateLicenseBadge() {
-  const m = document.getElementById("mlxModelSel").value;
-  const el = document.getElementById("licenseBadge");
-  if (m === "anima-turbo" || m === "anima-aesthetic") {
-    el.innerHTML = `<span class="badge warn">NON-COMMERCIAL ONLY · Personal Lab</span>`;
-  } else {
-    el.innerHTML = `<span class="badge ok">COMMERCIAL SAFE · Apache-2.0</span>`;
-  }
-}
-document.getElementById("mlxModelSel").addEventListener("change", updateLicenseBadge);
-updateLicenseBadge();
-
-function setActiveRef(relPath, label) {
-  selectedRefPath = relPath || "";
-  document.getElementById("activeRefChip").innerHTML = selectedRefPath
-    ? `Active ref: <b style="color:var(--accent-2)">${label || selectedRefPath}</b> <a href="#" onclick="setActiveRef('','');return false" style="color:var(--bad);margin-left:6px">clear</a>`
-    : "No reference image selected";
-}
-
-document.getElementById("refUpload").addEventListener("change", async (e) => {
-  const file = e.target.files?.[0];
-  if (!file) return;
-  const reader = new FileReader();
-  reader.onload = async () => {
-    try {
-      const res = await fetch("/api/references/upload", {
-        method: "POST", headers: {"Content-Type":"application/json"},
-        body: JSON.stringify({filename: file.name, data_url: reader.result})
-      });
-      const d = await res.json();
-      if (!res.ok) throw new Error(d.detail || "Upload failed");
-      setActiveRef(d.reference.rel_path, d.reference.title);
-      toast("Reference uploaded! Will apply img2img on render.");
-    } catch (err) { toast("Upload error: " + err.message); }
-  };
-  reader.readAsDataURL(file);
-});
-
-document.getElementById("webSearchBtn").addEventListener("click", async () => {
-  const q = document.getElementById("webQuery").value.trim();
-  if (!q) return toast("Enter a search query first!");
-  const btn = document.getElementById("webSearchBtn");
-  btn.disabled = true; btn.textContent = "Searching...";
-  try {
-    const res = await fetch("/api/web-images/search", {
-      method: "POST", headers: {"Content-Type":"application/json"},
-      body: JSON.stringify({query: q, source: document.getElementById("webSource").value, limit: 8})
-    });
-    const d = await res.json();
-    webResultItems = d.results || [];
-    document.getElementById("webResults").innerHTML = webResultItems.length
-      ? webResultItems.map((it, idx) => `
-        <div class="lib-card">
-          <img src="${it.thumb_url}" loading="lazy" />
-          <div>
-            <b style="color:var(--text)">${it.title.slice(0,32)}</b><br/>
-            <span>${it.source} · ${it.license}</span><br/>
-            <button class="btn btn-cyan" style="padding:4px 8px;font-size:11px;margin-top:6px;width:100%" onclick="saveWebRef(${idx})">Save &amp; Use as Ref</button>
-          </div>
-        </div>`).join("")
-      : `<div class="muted">No open-license matches found. Try broader keywords!</div>`;
-  } catch (err) { toast("Search error: " + err.message); }
-  finally { btn.disabled = false; btn.textContent = "Search CC Images"; }
-});
-
-async function saveWebRef(idx) {
-  const item = webResultItems[idx];
-  if (!item) return;
-  try {
-    const res = await fetch("/api/web-images/download", {
-      method: "POST", headers: {"Content-Type":"application/json"}, body: JSON.stringify({item})
-    });
-    const d = await res.json();
-    if (!res.ok) throw new Error(d.detail || "Download failed");
-    setActiveRef(d.reference.rel_path, d.reference.title);
-    loadRefs();
-    toast("Saved with attribution & set as active reference!");
-  } catch (err) { toast("Error: " + err.message); }
-}
-
-async function loadRefs() {
-  const d = await (await fetch("/api/references")).json();
-  document.getElementById("refsGrid").innerHTML = (d.references || []).map(r => `
-    <div class="lib-card">
-      <img src="${r.url}" loading="lazy" />
-      <div>
-        <b style="color:var(--text)">${(r.title || r.filename).slice(0,26)}</b><br/>
-        <span>${r.license || r.origin} · ${r.size_kb} KB</span><br/>
-        <button class="btn btn-ghost" style="padding:4px 8px;font-size:11px;margin-top:6px;width:100%" onclick="setActiveRef('${r.rel_path}', '${(r.title || r.filename).replace(/'/g,'')}');toast('Active reference set!')">Use as Ref</button>
-      </div>
-    </div>`).join("") || `<div class="muted">No saved references yet. Upload an image in Create or search CC images above!</div>`;
-}
-
-document.getElementById("saveProjBtn").addEventListener("click", async () => {
-  if (!currentProject) return;
-  await fetch(`/api/projects/${currentProject.project_name}`, {
-    method: "PUT", headers: {"Content-Type":"application/json"},
-    body: JSON.stringify({project: currentProject})
-  });
-  toast("Saved project changes!");
-});
-
-document.getElementById("renderBtn").addEventListener("click", async () => {
-  if (!currentProject) return;
-  currentProject.mlx_model = document.getElementById("mlxModelSel").value;
-  if (selectedRefPath) {
-    currentProject.reference_image = selectedRefPath;
-    currentProject.reference_strength = parseFloat(document.getElementById("refStrength").value);
-  }
-  await fetch(`/api/projects/${currentProject.project_name}`, {
-    method: "PUT", headers: {"Content-Type":"application/json"},
-    body: JSON.stringify({project: currentProject})
-  });
-  const res = await fetch("/api/render", {
-    method: "POST", headers: {"Content-Type":"application/json"},
-    body: JSON.stringify({
-      project_name: currentProject.project_name,
-      auto_clean: document.getElementById("autoClean").checked,
-      promote_library: true,
-    })
-  });
-  if (res.ok) { toast("Queued! Watch progress on the right."); refreshJobs(); }
-});
-
-async function rerollShot(shotId, idx) {
-  if (!currentProject) return;
-  const sc = currentProject.scenes[idx];
-  const res = await fetch("/api/reroll-shot", {
-    method: "POST", headers: {"Content-Type":"application/json"},
-    body: JSON.stringify({
-      project_name: currentProject.project_name,
-      shot_id: shotId,
-      prompt: sc.prompt,
-      narration: sc.narration,
-      auto_clean: document.getElementById("autoClean").checked,
-    })
-  });
-  if (res.ok) { toast(`Re-rolling ${shotId} (all other shots cached!)`); refreshJobs(); }
-}
-
-async function refreshJobs() {
-  try {
-    const d = await (await fetch("/api/jobs")).json();
-    const el = document.getElementById("jobsList");
-    if (!d.jobs.length) {
-      el.innerHTML = `<div class="muted" style="font-size:13px">No jobs queued yet. Generate a storyboard and hit Render!</div>`;
-      return;
-    }
-    el.innerHTML = d.jobs.map(j => {
-      const b = j.status === "done" ? "ok" : (j.status === "failed" ? "bad" : (j.status === "running" ? "warn" : ""));
-      const logs = (j.logs || []).slice(-6).join("\n");
-      const link = j.result ? `<div style="margin-top:8px"><a class="btn btn-good" href="${j.result.video_url}" target="_blank">Open MP4 (${j.result.duration_s}s)</a></div>` : "";
-      return `
-        <div class="shot">
-          <div class="shot-head">
-            <div><b>${j.project_name}</b> <span class="badge ${b}">${j.status.toUpperCase()}</span></div>
-            <span class="muted" style="font-size:11px">${j.engine}</span>
-          </div>
-          <div class="logs">${logs}</div>
-          ${link}
-        </div>`;
-    }).join("");
-  } catch (e) {}
-}
-
-async function loadVideos() {
-  const d = await (await fetch("/api/videos")).json();
-  const g = document.getElementById("vidGrid");
-  g.innerHTML = d.videos.map(v => `
-    <div class="vid-card">
-      <video src="${v.video_url}" poster="${v.thumb_url}" controls preload="metadata"></video>
-      <div class="vid-body">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap">
-          <b>${v.project_name}</b>
-          <div style="display:flex;gap:4px">
-            <span class="badge ${v.license_mode === 'commercial' ? 'ok' : 'warn'}">${v.license_mode === 'commercial' ? 'COMMERCIAL' : 'NON-COMM'}</span>
-            <span class="badge ${v.qa_passed ? 'ok' : 'warn'}">${v.qa_passed ? 'QA PASS' : 'CHECK'}</span>
-          </div>
-        </div>
-        <div class="muted">${v.title}</div>
-        <div class="muted" style="font-size:12px">${v.duration_s || '?'}s · ${v.size_mb} MB · ${v.lufs ?? '?'} LUFS</div>
-        <div class="btn-row" style="margin-top:auto">
-          <a class="btn btn-ghost" href="${v.video_url}" download>MP4</a>
-          ${v.srt_url ? `<a class="btn btn-ghost" href="${v.srt_url}" download>SRT</a>` : ''}
-          <button class="btn btn-cyan" onclick="cleanOne('${v.project_name}')">Save + Clean</button>
-        </div>
-      </div>
-    </div>`).join("") || `<div class="muted">No videos rendered yet.</div>`;
-}
-
-async function loadLibrary() {
-  const d = await (await fetch("/api/library")).json();
-  const g = document.getElementById("libGrid");
-  g.innerHTML = d.assets.map(a => `
-    <div class="lib-card">
-      <img src="${a.url}" loading="lazy" />
-      <div><b style="color:var(--text)">${a.name}</b><br/>${a.kind} · ${a.size_kb} KB</div>
-    </div>`).join("") || `<div class="muted">Library empty. Click "Save + Clean" on any video or render a new Short!</div>`;
-}
-
-async function loadCleanup() {
-  const d = await (await fetch("/api/cleanup/scan")).json();
-  const pl = document.getElementById("projLeftovers");
-  pl.innerHTML = d.project_leftovers.length
-    ? d.project_leftovers.map(p => `
-      <div class="list-row">
-        <div><b>${p.project_name}</b> <span class="muted">(${p.items.join(", ")})</span></div>
-        <div style="display:flex;align-items:center;gap:10px">
-          <span class="badge warn">${p.reclaim_mb} MB</span>
-          <button class="btn btn-cyan" onclick="cleanOne('${p.project_name}')">Save Visuals &amp; Clean</button>
-        </div>
-      </div>`).join("")
-    : `<div class="muted" style="font-size:13px">All project folders are already spotless!</div>`;
-
-  const dl = document.getElementById("deadLeftovers");
-  dl.innerHTML = d.dead_experiments.length
-    ? d.dead_experiments.map(x => `
-      <div class="list-row">
-        <label style="display:flex;align-items:center;gap:8px;margin:0;color:var(--text);cursor:pointer">
-          <input type="checkbox" class="deadChk" value="${x.key}" style="width:auto" checked />
-          <span><b>${x.key}</b> <span class="muted">— ${x.label}</span></span>
-        </label>
-        <span class="badge bad">${x.reclaim_mb} MB</span>
-      </div>`).join("")
-    : `<div class="muted" style="font-size:13px">No abandoned experiment caches left!</div>`;
-  document.getElementById("deadCleanRow").style.display = d.dead_experiments.length ? "flex" : "none";
-}
-
-async function cleanOne(name) {
-  const res = await fetch(`/api/cleanup/project/${name}`, {method: "POST"});
-  const d = await res.json();
-  toast(`Saved ${d.promoted} reusable visuals & freed ${d.freed_mb} MB from ${name}`);
-  loadCleanup(); loadVideos();
-}
-
-document.getElementById("cleanAllDeadBtn").addEventListener("click", async () => {
-  const keys = Array.from(document.querySelectorAll(".deadChk:checked")).map(c => c.value);
-  if (!keys.length) return;
-  if (!confirm(`Delete ${keys.length} unused experiment folder(s)? Active models & videos are NOT touched.`)) return;
-  const res = await fetch("/api/cleanup/dead", {
-    method: "POST", headers: {"Content-Type":"application/json"}, body: JSON.stringify({keys})
-  });
-  const d = await res.json();
-  toast(`Freed ${d.freed_mb} MB!`);
-  loadCleanup(); refreshStats();
-});
-
-refreshStats();
-refreshJobs();
-initModelsAndProjects();
-setInterval(refreshStats, 4000);
-setInterval(refreshJobs, 3000);
-</script>
+<script src="/static/app.js"></script>
 </body>
 </html>

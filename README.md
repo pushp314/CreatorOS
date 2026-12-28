@@ -169,8 +169,12 @@ It reports macOS thermals, RAM/swap, disk free, CLI tools, isolated venvs, cache
 ```text
 CreatorOS/
 ├── creatoros/
-│   ├── studio_app.py           # FastAPI Local Studio backend + job queue + thermal guard
-│   ├── static/index.html       # Offline single-page Studio UI
+│   ├── studio_app.py           # FastAPI Local Studio v2.0 backend + job queue + thermal guard
+│   ├── studio_telemetry.py     # Telemetry sparklines, storage breakdown, model catalog & LoRA datasets
+│   ├── static/
+│   │   ├── index.html          # Offline modern sidebar Studio shell (7 views)
+│   │   ├── styles.css          # Dark-glass design system (zero external CDN deps)
+│   │   └── app.js              # Interactive dashboard, editor, QA modal & Edit Lab client
 │   ├── director.py             # Prompt -> Storyboard JSON (Ollama + paste mode)
 │   ├── check_models.py         # System, Levels & AI model license checker
 │   ├── system_monitor.py       # macOS CPU, RAM, swap, disk & thermal monitor

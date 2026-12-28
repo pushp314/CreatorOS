@@ -1,4 +1,4 @@
-"""Standalone CreatorOS Local Studio (FastAPI + single-heavy-job queue + thermal guard).
+"""Standalone CreatorOS Local Studio v2.0 (FastAPI + telemetry + models + character edit lab).
 
 Run directly with zero Antigravity dependency:
     .venv-core/bin/python -m creatoros.studio_app
@@ -10,8 +10,10 @@ from __future__ import annotations
 import base64
 import hashlib
 import json
+import os
 import queue
 import re
+import subprocess
 import threading
 import time
 import uuid
@@ -35,6 +37,18 @@ from creatoros.cartoon_engine import run_cartoon_project
 from creatoros.config import MLX_MODEL_LICENSES, OUTPUT_DIR, PROJECTS_DIR, ROOT_DIR, VOICE_PROFILES, resolve_model_license
 from creatoros.director import generate_storyboard_ollama, list_ollama_models, normalize_project
 from creatoros.story_cut import run_story_cut
+from creatoros.studio_telemetry import (
+    MODEL_CATALOG,
+    TRAINING_DIR,
+    create_training_dataset,
+    delete_hf_model,
+    get_levels_readiness,
+    get_models_status,
+    get_storage_breakdown,
+    get_telemetry_history,
+    list_training_datasets,
+    start_telemetry_sampler,
+)
 from creatoros.system_monitor import get_mac_stats, unload_ollama_models, wait_for_thermal_cooldown
 from creatoros.web_assets import REFS_DIR, download_reference_image, list_reference_images, search_open_images
 
@@ -42,27 +56,44 @@ STATIC_DIR = Path(__file__).parent / "static"
 STATIC_DIR.mkdir(parents=True, exist_ok=True)
 LIBRARY_DIR.mkdir(parents=True, exist_ok=True)
 REFS_DIR.mkdir(parents=True, exist_ok=True)
+TRAINING_DIR.mkdir(parents=True, exist_ok=True)
 
-app = FastAPI(title="CreatorOS Local Studio", version="1.1.0")
+MFLUX_PYTHON = ROOT_DIR / ".venv-mflux" / "bin" / "python"
+MFLUX_FLUX2_EDIT = ROOT_DIR / ".venv-mflux" / "bin" / "mflux-generate-flux2-edit"
+
+app = FastAPI(title="CreatorOS Local Studio", version="2.0.0")
+app.mount("/static", StaticFiles(directory=str(STATIC_DIR)), name="static")
 app.mount("/videos", StaticFiles(directory=str(OUTPUT_DIR)), name="videos")
 app.mount("/library", StaticFiles(directory=str(LIBRARY_DIR)), name="library")
 app.mount("/references", StaticFiles(directory=str(REFS_DIR)), name="references")
+app.mount("/training", StaticFiles(directory=str(TRAINING_DIR)), name="training")
 
-# --- Single-heavy-job queue (protects 16 GB unified RAM & fanless M4 thermals!) ---
+# --- Single-heavy-job queue (protects 16 GB unified RAM & fanless M4 thermals) ---
 _job_queue: queue.Queue[str] = queue.Queue()
 _jobs: dict[str, dict] = {}
 _jobs_lock = threading.Lock()
 _worker_started = False
 
 
-def _log_job(job_id: str, msg: str) -> None:
+def _set_job(job_id: str, **fields) -> None:
+    with _jobs_lock:
+        job = _jobs.get(job_id)
+        if not job:
+            return
+        job.update(fields)
+        job["updated_at"] = round(time.time(), 2)
+
+
+def _log_job(job_id: str, msg: str, stage: str | None = None) -> None:
     with _jobs_lock:
         job = _jobs.get(job_id)
         if not job:
             return
         job["message"] = msg
+        if stage:
+            job["stage"] = stage
         job["logs"].append(f"[{time.strftime('%H:%M:%S')}] {msg}")
-        job["logs"] = job["logs"][-40:]
+        job["logs"] = job["logs"][-60:]
         job["updated_at"] = round(time.time(), 2)
 
 
@@ -81,63 +112,121 @@ def _worker_loop() -> None:
             if not job:
                 _job_queue.task_done()
                 continue
+            job_type = job.get("job_type", "render")
             job["status"] = "running"
             job["started_at"] = round(time.time(), 2)
 
         try:
-            proj_path = Path(job["project_path"])
-            proj = json.loads(proj_path.read_text(encoding="utf-8"))
-            engine = job["engine"]
-            auto_clean = bool(job.get("auto_clean", False))
-            promote_lib = bool(job.get("promote_library", True))
+            if job_type == "model_download":
+                repo = job["repo"]
+                _log_job(job_id, f"Downloading {repo} (HF_HUB_DISABLE_XET=1)...", stage="download")
+                env = {**os.environ, "HF_HUB_DISABLE_XET": "1"}
+                proc = subprocess.run(
+                    [str(MFLUX_PYTHON), "-c", f"from huggingface_hub import snapshot_download; print(snapshot_download('{repo}', max_workers=4))"],
+                    env=env, capture_output=True, text=True, timeout=1800, check=False,
+                )
+                if proc.returncode != 0:
+                    raise RuntimeError(proc.stderr[-800:] or f"Exit {proc.returncode}")
+                _set_job(job_id, status="done", finished_at=round(time.time(), 2), result={"repo": repo})
+                _log_job(job_id, f"Downloaded {repo} successfully!", stage="done")
 
-            _log_job(job_id, "Freeing RAM: unloading warm Ollama models...")
-            unloaded = unload_ollama_models()
-            if unloaded:
-                _log_job(job_id, f"Unloaded: {', '.join(unloaded)}")
+            elif job_type == "flux2_edit":
+                _log_job(job_id, "Freeing RAM: unloading warm Ollama models...", stage="prep")
+                unload_ollama_models()
+                wait_for_thermal_cooldown(progress_cb=lambda m: _log_job(job_id, m, stage="thermal"))
+                out_dir = REFS_DIR / "_edit_lab"
+                out_dir.mkdir(parents=True, exist_ok=True)
+                out_name = f"edit_{int(time.time())}.png"
+                out_path = out_dir / out_name
+                _log_job(job_id, f"Running FLUX.2 Klein 4B Edit (~41s, Apache 2.0)...", stage="generate")
+                cmd = [
+                    str(MFLUX_FLUX2_EDIT),
+                    "--model", "flux2-klein-4b",
+                    "--quantize", "4",
+                    "--low-ram",
+                    "--vae-tiling",
+                    "--mlx-cache-limit-gb", "1.5",
+                    "--steps", "4",
+                    "--width", str(job.get("width", 576)),
+                    "--height", str(job.get("height", 1024)),
+                    "--seed", str(job.get("seed", 777)),
+                    "--image-paths", *job["image_paths"],
+                    "--prompt", job["prompt"],
+                    "--output", str(out_path),
+                ]
+                t0 = time.perf_counter()
+                proc = subprocess.run(cmd, env={**os.environ, "HF_HUB_DISABLE_XET": "1"}, capture_output=True, text=True, timeout=600, check=False)
+                if proc.returncode != 0 or not out_path.is_file():
+                    raise RuntimeError(proc.stderr[-900:] or f"Exit {proc.returncode}")
+                elapsed = round(time.perf_counter() - t0, 1)
+                _set_job(
+                    job_id,
+                    status="done",
+                    finished_at=round(time.time(), 2),
+                    result={
+                        "output_url": f"/references/_edit_lab/{out_name}",
+                        "source_url": job.get("source_url", ""),
+                        "elapsed_s": elapsed,
+                        "prompt": job["prompt"],
+                        "license_label": "COMMERCIAL SAFE · Apache-2.0",
+                    },
+                )
+                _log_job(job_id, f"Character edit complete in {elapsed}s!", stage="done")
 
-            _log_job(job_id, "Checking Mac thermal & memory headroom...")
-            wait_for_thermal_cooldown(progress_cb=lambda m: _log_job(job_id, m))
-
-            _log_job(job_id, f"Running {engine} pipeline for '{proj['project_name']}'...")
-            if engine == "cartoon_fable":
-                meta = run_cartoon_project(proj_path, device=job.get("device", "mps"))
             else:
-                meta = run_story_cut(proj_path, device=job.get("device", "mps"))
+                proj_path = Path(job["project_path"])
+                proj = json.loads(proj_path.read_text(encoding="utf-8"))
+                engine = job["engine"]
+                auto_clean = bool(job.get("auto_clean", False))
+                promote_lib = bool(job.get("promote_library", True))
 
-            qa_ok = bool(meta.get("qa", {}).get("passed", False))
-            if promote_lib:
-                added = promote_project_visuals(proj["project_name"])
-                if added:
-                    _log_job(job_id, f"Saved {len(added)} reusable visual(s) to Asset Library")
+                _log_job(job_id, "Freeing RAM: unloading warm Ollama models...", stage="prep")
+                unloaded = unload_ollama_models()
+                if unloaded:
+                    _log_job(job_id, f"Unloaded: {', '.join(unloaded)}")
 
-            freed_mb = 0.0
-            if auto_clean and qa_ok:
-                res = cleanup_project_leftovers(proj["project_name"], promote_first=False)
-                freed_mb = res.get("freed_mb", 0.0)
-                _log_job(job_id, f"Auto-cleanup freed {freed_mb} MB of disposable build files")
+                _log_job(job_id, "Checking Mac thermal & memory headroom...", stage="thermal")
+                wait_for_thermal_cooldown(progress_cb=lambda m: _log_job(job_id, m, stage="thermal"))
 
-            with _jobs_lock:
-                job["status"] = "done"
-                job["finished_at"] = round(time.time(), 2)
-                job["result"] = {
-                    "project_name": proj["project_name"],
-                    "qa_passed": qa_ok,
-                    "duration_s": meta.get("qa", {}).get("format_duration_s"),
-                    "size_mb": meta.get("qa", {}).get("file_size_mb"),
-                    "total_seconds": meta.get("total_pipeline_seconds"),
-                    "freed_mb": freed_mb,
-                    "video_url": f"/videos/{proj['project_name']}/final.mp4",
-                    "thumb_url": f"/videos/{proj['project_name']}/thumbnail.jpg",
-                }
-            _log_job(job_id, f"Finished in {meta.get('total_pipeline_seconds')}s (QA={'PASS' if qa_ok else 'CHECK'})")
+                _log_job(job_id, f"Running {engine} pipeline (Voice → MLX → Sync → Render → QA)...", stage="render")
+                if engine == "cartoon_fable":
+                    meta = run_cartoon_project(proj_path, device=job.get("device", "mps"))
+                else:
+                    meta = run_story_cut(proj_path, device=job.get("device", "mps"))
+
+                qa_ok = bool(meta.get("qa", {}).get("passed", False))
+                if promote_lib:
+                    added = promote_project_visuals(proj["project_name"])
+                    if added:
+                        _log_job(job_id, f"Saved {len(added)} reusable visual(s) to Asset Library", stage="qa")
+
+                freed_mb = 0.0
+                if auto_clean and qa_ok:
+                    res = cleanup_project_leftovers(proj["project_name"], promote_first=False)
+                    freed_mb = res.get("freed_mb", 0.0)
+                    _log_job(job_id, f"Auto-cleanup freed {freed_mb} MB", stage="qa")
+
+                _set_job(
+                    job_id,
+                    status="done",
+                    finished_at=round(time.time(), 2),
+                    result={
+                        "project_name": proj["project_name"],
+                        "qa_passed": qa_ok,
+                        "duration_s": meta.get("qa", {}).get("format_duration_s"),
+                        "size_mb": meta.get("qa", {}).get("file_size_mb"),
+                        "total_seconds": meta.get("total_pipeline_seconds"),
+                        "freed_mb": freed_mb,
+                        "video_url": f"/videos/{proj['project_name']}/final.mp4",
+                        "thumb_url": f"/videos/{proj['project_name']}/thumbnail.jpg",
+                        "license_label": meta.get("license_label", "COMMERCIAL SAFE"),
+                    },
+                )
+                _log_job(job_id, f"Finished in {meta.get('total_pipeline_seconds')}s (QA={'PASS' if qa_ok else 'CHECK'})", stage="done")
         except Exception as exc:
             logger.exception(f"Job {job_id} failed")
-            with _jobs_lock:
-                job["status"] = "failed"
-                job["finished_at"] = round(time.time(), 2)
-                job["error"] = str(exc)
-            _log_job(job_id, f"ERROR: {exc}")
+            _set_job(job_id, status="failed", finished_at=round(time.time(), 2), error=str(exc))
+            _log_job(job_id, f"ERROR: {exc}", stage="failed")
         finally:
             _job_queue.task_done()
 
@@ -145,9 +234,27 @@ def _worker_loop() -> None:
 def _ensure_worker() -> None:
     global _worker_started
     if not _worker_started:
-        t = threading.Thread(target=_worker_loop, daemon=True, name="creatoros-render-worker")
-        t.start()
+        threading.Thread(target=_worker_loop, daemon=True, name="creatoros-render-worker").start()
         _worker_started = True
+
+
+def _enqueue_job(job: dict) -> dict:
+    _ensure_worker()
+    job_id = str(uuid.uuid4())[:8]
+    now = round(time.time(), 2)
+    full = {
+        "job_id": job_id,
+        "status": "queued",
+        "stage": "queued",
+        "logs": [f"[{time.strftime('%H:%M:%S')}] {job.get('message', 'Queued')}"],
+        "created_at": now,
+        "updated_at": now,
+        **job,
+    }
+    with _jobs_lock:
+        _jobs[job_id] = full
+    _job_queue.put(job_id)
+    return full
 
 
 # --- Request models ---
@@ -204,13 +311,34 @@ class WebDownloadRequest(BaseModel):
     item: dict
 
 
-# --- Routes ---
+class ModelActionRequest(BaseModel):
+    model_id: str
+
+
+class Flux2EditRequest(BaseModel):
+    image_rel_paths: list[str]
+    prompt: str
+    seed: int = 777
+    width: int = 576
+    height: int = 1024
+
+
+class CreateDatasetRequest(BaseModel):
+    name: str
+    trigger_word: str = ""
+    base_model: str = "flux2-klein-4b"
+
+
+class DatasetUploadRequest(BaseModel):
+    filename: str
+    data_url: str
+    caption: str = ""
+
+
+# --- Core UI & Overview Routes ---
 @app.get("/", response_class=HTMLResponse)
 def index() -> FileResponse:
-    idx = STATIC_DIR / "index.html"
-    if not idx.is_file():
-        raise HTTPException(404, "Studio UI not found")
-    return FileResponse(idx)
+    return FileResponse(STATIC_DIR / "index.html")
 
 
 @app.get("/api/stats")
@@ -219,6 +347,7 @@ def api_stats() -> dict:
         active = sum(1 for j in _jobs.values() if j["status"] in ("queued", "running"))
     return {
         "mac": get_mac_stats(),
+        "history": get_telemetry_history(),
         "active_jobs": active,
         "voices": [
             {"id": k, "provider": v.provider, "voice_id": v.voice_id, "speed": v.speed}
@@ -229,11 +358,59 @@ def api_stats() -> dict:
     }
 
 
+@app.get("/api/overview")
+def api_overview() -> dict:
+    with _jobs_lock:
+        active = [j for j in _jobs.values() if j["status"] in ("queued", "running")]
+        recent_jobs = sorted(_jobs.values(), key=lambda x: x["created_at"], reverse=True)[:5]
+    return {
+        "mac": get_mac_stats(),
+        "history": get_telemetry_history(),
+        "storage": get_storage_breakdown(),
+        "levels": get_levels_readiness(),
+        "ollama_models": list_ollama_models(),
+        "active_jobs": len(active),
+        "recent_jobs": recent_jobs,
+        "video_count": len(api_list_videos()["videos"]),
+        "library_count": len(list_library_assets()),
+        "ref_count": len(list_reference_images()),
+    }
+
+
 @app.get("/api/ollama-models")
 def api_ollama_models() -> dict:
     return {"models": list_ollama_models()}
 
 
+@app.get("/api/models")
+def api_models() -> dict:
+    return {"models": get_models_status(), "ollama_models": list_ollama_models()}
+
+
+@app.post("/api/models/download")
+def api_model_download(req: ModelActionRequest) -> dict:
+    m = next((x for x in MODEL_CATALOG if x["id"] == req.model_id), None)
+    if not m:
+        raise HTTPException(404, f"Unknown model '{req.model_id}'")
+    job = _enqueue_job({
+        "job_type": "model_download",
+        "project_name": f"download:{m['id']}",
+        "engine": m["license_mode"],
+        "repo": m["repo"],
+        "message": f"Queued download: {m['name']} ({m['download_gb']} GB)",
+    })
+    return {"job": job}
+
+
+@app.post("/api/models/delete")
+def api_model_delete(req: ModelActionRequest) -> dict:
+    try:
+        return delete_hf_model(req.model_id)
+    except Exception as exc:
+        raise HTTPException(400, str(exc)) from exc
+
+
+# --- Storyboard & Render Routes ---
 @app.post("/api/storyboard/generate")
 def api_storyboard_generate(req: GenerateRequest) -> dict:
     if not req.topic.strip():
@@ -308,45 +485,27 @@ def api_save_project(project_name: str, payload: dict) -> dict:
     return {"saved": True, "project_name": project_name}
 
 
-def _enqueue_project(project_name: str, *, device: str = "mps", auto_clean: bool = False, promote_library: bool = True, note: str = "Queued") -> dict:
-    _ensure_worker()
+def _enqueue_render(project_name: str, *, device: str = "mps", auto_clean: bool = False, promote_library: bool = True, note: str = "Queued") -> dict:
     p = PROJECTS_DIR / project_name / "project.json"
     if not p.is_file():
         raise HTTPException(404, f"Project '{project_name}' not found")
     data = json.loads(p.read_text(encoding="utf-8"))
-    engine = _detect_engine(data)
-    job_id = str(uuid.uuid4())[:8]
-    job = {
-        "job_id": job_id,
+    return _enqueue_job({
+        "job_type": "render",
         "project_name": project_name,
         "project_path": str(p),
         "title": data.get("title", project_name),
-        "engine": engine,
+        "engine": _detect_engine(data),
         "device": device,
         "auto_clean": auto_clean,
         "promote_library": promote_library,
-        "status": "queued",
         "message": note,
-        "logs": [f"[{time.strftime('%H:%M:%S')}] {note}"],
-        "created_at": round(time.time(), 2),
-        "updated_at": round(time.time(), 2),
-    }
-    with _jobs_lock:
-        _jobs[job_id] = job
-    _job_queue.put(job_id)
-    return job
+    })
 
 
 @app.post("/api/render")
 def api_render(req: RenderRequest) -> dict:
-    job = _enqueue_project(
-        req.project_name,
-        device=req.device,
-        auto_clean=req.auto_clean,
-        promote_library=req.promote_library,
-        note=f"Queued render for '{req.project_name}'",
-    )
-    return {"job": job}
+    return {"job": _enqueue_render(req.project_name, device=req.device, auto_clean=req.auto_clean, promote_library=req.promote_library, note=f"Queued render for '{req.project_name}'")}
 
 
 @app.post("/api/reroll-shot")
@@ -362,21 +521,13 @@ def api_reroll_shot(req: RerollShotRequest) -> dict:
                 sc["prompt"] = req.prompt.strip()
             if req.narration is not None and req.narration.strip():
                 sc["narration"] = req.narration.strip()
-            if req.seed is not None:
-                sc["seed"] = int(req.seed)
-            else:
-                sc["seed"] = int(sc.get("seed", 4100)) + 17
+            sc["seed"] = int(req.seed) if req.seed is not None else int(sc.get("seed", 4100)) + 17
             found = True
             break
     if not found:
         raise HTTPException(404, f"Shot '{req.shot_id}' not found")
     p.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
-    job = _enqueue_project(
-        req.project_name,
-        auto_clean=req.auto_clean,
-        note=f"Re-rolling {req.shot_id} (all other shots cached)",
-    )
-    return {"job": job, "project": data}
+    return {"job": _enqueue_render(req.project_name, auto_clean=req.auto_clean, note=f"Re-rolling {req.shot_id} (cached)"), "project": data}
 
 
 @app.get("/api/jobs")
@@ -386,6 +537,7 @@ def api_list_jobs() -> dict:
     return {"jobs": items}
 
 
+# --- Videos & QA Detail ---
 @app.get("/api/videos")
 def api_list_videos() -> dict:
     videos = []
@@ -425,11 +577,87 @@ def api_list_videos() -> dict:
                 "size_mb": qa.get("file_size_mb") or round(mp4.stat().st_size / (1024 * 1024), 2),
                 "lufs": qa.get("integrated_lufs"),
                 "qa_passed": qa.get("passed", False),
+                "qa_checks": qa.get("checks", {}),
                 "total_seconds": meta.get("total_pipeline_seconds"),
             })
     return {"videos": videos}
 
 
+@app.get("/api/videos/{project_name}/detail")
+def api_video_detail(project_name: str) -> dict:
+    d = OUTPUT_DIR / project_name
+    if not d.is_dir():
+        raise HTTPException(404, "Video not found")
+    mp = d / "render_metadata.json"
+    sp = d / "script.txt"
+    meta = json.loads(mp.read_text(encoding="utf-8")) if mp.is_file() else {}
+    script = sp.read_text(encoding="utf-8") if sp.is_file() else ""
+    return {"project_name": project_name, "meta": meta, "script": script}
+
+
+# --- Character Consistency & Training Lab ---
+@app.post("/api/character/edit-preview")
+def api_flux2_edit_preview(req: Flux2EditRequest) -> dict:
+    if not req.image_rel_paths or not req.prompt.strip():
+        raise HTTPException(400, "Select at least one reference image and enter an edit prompt")
+    resolved = []
+    first_url = ""
+    for rel in req.image_rel_paths[:2]:
+        p = (ROOT_DIR / rel).resolve()
+        if not str(p).startswith(str(ROOT_DIR.resolve())) or not p.is_file():
+            raise HTTPException(400, f"Invalid reference path: {rel}")
+        resolved.append(str(p))
+        if not first_url:
+            if rel.startswith("assets/library/"):
+                first_url = "/library/" + p.name
+            elif rel.startswith("assets/references/"):
+                first_url = "/references/" + p.name
+    job = _enqueue_job({
+        "job_type": "flux2_edit",
+        "project_name": "character-edit-lab",
+        "engine": "flux2-klein-4b",
+        "image_paths": resolved,
+        "source_url": first_url,
+        "prompt": req.prompt.strip(),
+        "seed": req.seed,
+        "width": req.width,
+        "height": req.height,
+        "message": f"Queued multi-ref character edit ({len(resolved)} ref image)",
+    })
+    return {"job": job}
+
+
+@app.get("/api/training/datasets")
+def api_list_datasets() -> dict:
+    return {"datasets": list_training_datasets()}
+
+
+@app.post("/api/training/datasets")
+def api_create_dataset(req: CreateDatasetRequest) -> dict:
+    if not req.name.strip():
+        raise HTTPException(400, "Dataset name required")
+    return {"dataset": create_training_dataset(req.name, req.trigger_word, req.base_model)}
+
+
+@app.post("/api/training/datasets/{name}/add-image")
+def api_add_dataset_image(name: str, req: DatasetUploadRequest) -> dict:
+    d = TRAINING_DIR / re.sub(r"[^a-z0-9_-]+", "-", name.lower()).strip("-")
+    if not d.is_dir():
+        raise HTTPException(404, "Dataset not found")
+    raw_b64 = req.data_url.split(",", 1)[1] if "," in req.data_url else req.data_url
+    data = base64.b64decode(raw_b64)
+    ext = Path(req.filename).suffix.lower()
+    if ext not in (".png", ".jpg", ".jpeg", ".webp"):
+        ext = ".png"
+    stem = re.sub(r"[^a-z0-9_-]+", "-", Path(req.filename).stem.lower()).strip("-")[:28] or "img"
+    fname = f"{stem}_{hashlib.sha1(data).hexdigest()[:6]}{ext}"
+    (d / fname).write_bytes(data)
+    if req.caption.strip():
+        (d / Path(fname).with_suffix(".txt")).write_text(req.caption.strip() + "\n", encoding="utf-8")
+    return {"saved": fname, "url": f"/training/{d.name}/{fname}"}
+
+
+# --- Asset Library, References & Cleanup ---
 @app.get("/api/library")
 def api_list_library() -> dict:
     return {"assets": list_library_assets()}
@@ -456,7 +684,6 @@ def api_cleanup_dead(req: DeadCleanupRequest) -> dict:
     return cleanup_dead_experiments(req.keys)
 
 
-# --- Reference Image Upload & Safe Open-License Web Image Search ---
 @app.get("/api/references")
 def api_list_references() -> dict:
     return {"references": list_reference_images()}
@@ -464,7 +691,6 @@ def api_list_references() -> dict:
 
 @app.post("/api/references/upload")
 def api_upload_reference(req: UploadRefRequest) -> dict:
-    """Zero-dependency base64 image upload (no python-multipart required)."""
     raw_b64 = req.data_url.split(",", 1)[1] if "," in req.data_url else req.data_url
     try:
         data = base64.b64decode(raw_b64)
@@ -506,8 +732,7 @@ def api_web_images_search(req: WebSearchRequest) -> dict:
 @app.post("/api/web-images/download")
 def api_web_images_download(req: WebDownloadRequest) -> dict:
     try:
-        meta = download_reference_image(req.item)
-        return {"reference": meta}
+        return {"reference": download_reference_image(req.item)}
     except Exception as exc:
         raise HTTPException(400, f"Download failed: {exc}") from exc
 
@@ -515,8 +740,9 @@ def api_web_images_download(req: WebDownloadRequest) -> dict:
 def main() -> None:
     import uvicorn
 
+    start_telemetry_sampler(4.0)
     _ensure_worker()
-    print(f"\n  CreatorOS Local Studio running at: http://127.0.0.1:7860  (root: {ROOT_DIR})\n")
+    print(f"\n  CreatorOS Local Studio v2.0 running at: http://127.0.0.1:7860  (root: {ROOT_DIR})\n")
     uvicorn.run(app, host="127.0.0.1", port=7860, log_level="warning")
 
 

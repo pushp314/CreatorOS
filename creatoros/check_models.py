@@ -25,11 +25,17 @@ HF_HUB = Path.home() / ".cache" / "huggingface" / "hub"
 def _dir_gb(path: Path) -> float:
     if not path.exists():
         return 0.0
+    seen: set[tuple[int, int]] = set()
     total = 0
     for p in path.rglob("*"):
         try:
-            if p.is_file():
-                total += p.stat().st_size
+            rp = p.resolve()
+            if rp.is_file():
+                st = rp.stat()
+                key = (st.st_dev, st.st_ino)
+                if key not in seen:
+                    seen.add(key)
+                    total += st.st_size
         except OSError:
             pass
     return round(total / (1024 ** 3), 2)
