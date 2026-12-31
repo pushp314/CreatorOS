@@ -1,0 +1,260 @@
+{
+  "source_sprite": "experiments/motionforge/sprites/pose_neutral.png",
+  "source_size": [
+    342,
+    859
+  ],
+  "colors": {
+    "jacket": [
+      29,
+      115,
+      125
+    ],
+    "pants": [
+      79,
+      81,
+      87
+    ],
+    "skin": [
+      254,
+      231,
+      210
+    ],
+    "shoe": [
+      31,
+      42,
+      59
+    ],
+    "scarf": [
+      244,
+      152,
+      128
+    ]
+  },
+  "parts": {
+    "head": {
+      "size": [
+        164,
+        170
+      ],
+      "pivot_px": [
+        78.0,
+        142.0
+      ],
+      "tip_px": [
+        78.0,
+        28.0
+      ],
+      "rest_angle_deg": -90.0,
+      "rest_len_px": 114.0
+    },
+    "torso": {
+      "size": [
+        185,
+        361
+      ],
+      "pivot_px": [
+        90.0,
+        310.0
+      ],
+      "tip_px": [
+        90.0,
+        14.0
+      ],
+      "rest_angle_deg": -90.0,
+      "rest_len_px": 296.0
+    },
+    "upper_arm_l": {
+      "size": [
+        79,
+        169
+      ],
+      "pivot_px": [
+        47.0,
+        31.0
+      ],
+      "tip_px": [
+        31.0,
+        139.0
+      ],
+      "rest_angle_deg": 98.43,
+      "rest_len_px": 109.18
+    },
+    "lower_arm_l": {
+      "size": [
+        75,
+        145
+      ],
+      "pivot_px": [
+        40.0,
+        28.0
+      ],
+      "tip_px": [
+        32.0,
+        118.0
+      ],
+      "rest_angle_deg": 95.08,
+      "rest_len_px": 90.35
+    },
+    "hand_l": {
+      "size": [
+        61,
+        107
+      ],
+      "pivot_px": [
+        27.0,
+        24.0
+      ],
+      "tip_px": [
+        29.0,
+        84.0
+      ],
+      "rest_angle_deg": 88.09,
+      "rest_len_px": 60.03
+    },
+    "upper_arm_r": {
+      "size": [
+        83,
+        169
+      ],
+      "pivot_px": [
+        31.0,
+        31.0
+      ],
+      "tip_px": [
+        53.0,
+        139.0
+      ],
+      "rest_angle_deg": 78.49,
+      "rest_len_px": 110.22
+    },
+    "lower_arm_r": {
+      "size": [
+        76,
+        145
+      ],
+      "pivot_px": [
+        34.0,
+        28.0
+      ],
+      "tip_px": [
+        42.0,
+        118.0
+      ],
+      "rest_angle_deg": 84.92,
+      "rest_len_px": 90.35
+    },
+    "hand_r": {
+      "size": [
+        57,
+        107
+      ],
+      "pivot_px": [
+        31.0,
+        24.0
+      ],
+      "tip_px": [
+        31.0,
+        84.0
+      ],
+      "rest_angle_deg": 90.0,
+      "rest_len_px": 60.0
+    },
+    "upper_leg_l": {
+      "size": [
+        108,
+        233
+      ],
+      "pivot_px": [
+        53.0,
+        39.0
+      ],
+      "tip_px": [
+        47.0,
+        195.0
+      ],
+      "rest_angle_deg": 92.2,
+      "rest_len_px": 156.12
+    },
+    "lower_leg_l": {
+      "size": [
+        97,
+        235
+      ],
+      "pivot_px": [
+        49.0,
+        35.0
+      ],
+      "tip_px": [
+        45.0,
+        201.0
+      ],
+      "rest_angle_deg": 91.38,
+      "rest_len_px": 166.05
+    },
+    "foot_l": {
+      "size": [
+        133,
+        116
+      ],
+      "pivot_px": [
+        43.0,
+        27.0
+      ],
+      "tip_px": [
+        115.0,
+        77.0
+      ],
+      "rest_angle_deg": 34.78,
+      "rest_len_px": 87.66
+    },
+    "upper_leg_r": {
+      "size": [
+        110,
+        233
+      ],
+      "pivot_px": [
+        50.0,
+        39.0
+      ],
+      "tip_px": [
+        60.0,
+        195.0
+      ],
+      "rest_angle_deg": 86.33,
+      "rest_len_px": 156.32
+    },
+    "lower_leg_r": {
+      "size": [
+        99,
+        235
+      ],
+      "pivot_px": [
+        42.0,
+        35.0
+      ],
+      "tip_px": [
+        50.0,
+        201.0
+      ],
+      "rest_angle_deg": 87.24,
+      "rest_len_px": 166.19
+    },
+    "foot_r": {
+      "size": [
+        129,
+        120
+      ],
+      "pivot_px": [
+        39.0,
+        27.0
+      ],
+      "tip_px": [
+        115.0,
+        83.0
+      ],
+      "rest_angle_deg": 36.38,
+      "rest_len_px": 94.4
+    }
+  }
+}

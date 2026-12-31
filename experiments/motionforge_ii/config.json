@@ -1,0 +1,63 @@
+{
+  "project": "Operation MotionForge II",
+  "branch": "exp/motionforge-ii",
+  "baseline_git_commit": "11226bd6a633e67f19e317520a7b57655b9fb87e",
+  "eco_profile": "eco_4gb",
+  "video_size": [1080, 1920],
+  "fps": 30,
+  "duration_s": 12.0,
+  "fixed_dt_s": 0.008333333333333333,
+  "seed": 2027,
+  "rig_scale": 0.86,
+  "physics": {
+    "ground_y_norm": 0.785,
+    "gravity_px_s2": 2250.0,
+    "jump_velocity_px_s": -980.0,
+    "camera_damping": 5.5
+  },
+  "assets": {
+    "source_sprite": "experiments/motionforge/sprites/pose_neutral.png",
+    "background": "experiments/motionforge/assets/bg_rooftop_wide.png",
+    "model_repo": "mflux-community/flux2-klein-4b-mflux-q4",
+    "license": "Apache-2.0",
+    "font_license": "SIL OFL 1.1 (DM Sans)"
+  },
+  "experiments": {
+    "MF2-A": {
+      "title": "MotionForge2 A Rig Walk Run",
+      "result": "Prototype",
+      "tag_secondary": "Skeletal Rig",
+      "objective": "Demonstrate Kavi's 17-bone hierarchical 2D skeletal rig with rounded joint end-caps walking (0-6s) and sprinting (6-12s) with optional joint-axis overlay."
+    },
+    "MF2-B": {
+      "title": "MotionForge2 B IK Foot Lock",
+      "result": "Comparison",
+      "tag_secondary": "Inverse Kinematics",
+      "objective": "Split-screen comparison on identical rooftop, speed, and camera: TOP = open-loop FK (no ground lock) vs BOTTOM = analytical 2-bone IK foot placement. Measures real grounded foot sliding (px/frame)."
+    },
+    "MF2-C": {
+      "title": "MotionForge2 C Jump Physics",
+      "result": "Prototype",
+      "tag_secondary": "Procedural Physics",
+      "objective": "Fixed-timestep (1/120s) jump preparation, takeoff, parabolic gravity arc, ground collision detection, squash-stretch spring recovery, landing dust burst, and collision-responsive camera shake."
+    },
+    "MF2-D": {
+      "title": "MotionForge2 D Cloth Hair Sim",
+      "result": "Comparison",
+      "tag_secondary": "Verlet Physics",
+      "objective": "Split-screen secondary dynamics comparison under gusty rooftop wind: LEFT = rigid scarf/hair off vs RIGHT = Verlet distance-constrained coral scarf with fringe, floor clamp, and Verlet hair tufts."
+    },
+    "MF2-E": {
+      "title": "MotionForge2 E FSM Blending",
+      "result": "Prototype",
+      "tag_secondary": "State Machine",
+      "objective": "Showcase all 8 animation FSM states (idle, walk, run, jump_prep, takeoff, airborne, landing, recovery) with live transition timeline bar, blend-weight meter, and shortest-angle pose blending."
+    },
+    "MF2-F": {
+      "title": "MotionForge2 F Anime Sequence",
+      "result": "Passed",
+      "tag_secondary": "Procedural Animation",
+      "objective": "Integrated cinematic anime-style rooftop run sequence combining the 17-bone rig, 2-bone analytical IK foot lock, 8-state FSM blending, fixed-dt physics, Verlet scarf/hair, depth parallax, dust, sparse speed lines, 2-frame impact flash, and synced procedural audio (-14 LUFS)."
+    }
+  }
+}
