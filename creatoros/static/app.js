@@ -365,6 +365,7 @@ document.getElementById("renderBtn").addEventListener("click", async () => {
       project_name: currentProject.project_name,
       auto_clean: document.getElementById("autoClean").checked,
       promote_library: true,
+      archive_to_sandbox: Boolean(document.getElementById("archiveSandbox")?.checked),
     })
   });
   if (res.ok) { toast("Queued for rendering"); refreshJobs(); }

@@ -1,0 +1,76 @@
+{
+  "experiment_id": "EXP-001",
+  "project_name": "Project MotionForge",
+  "eco_profile": "eco_4gb",
+  "model": "flux2-klein-4b",
+  "model_repo": "mflux-community/flux2-klein-4b-mflux-q4",
+  "license": "Apache-2.0",
+  "quantize": 4,
+  "steps": 4,
+  "vae_tile_size": 256,
+  "sprite_gen_size": [576, 896],
+  "background_gen_size": [1024, 576],
+  "video_size": [1080, 1920],
+  "fps": 30,
+  "duration_s": 12.0,
+  "cooldown_s": 16.0,
+  "character_name": "Kavi",
+  "character_desc": "an original 20-year-old agile rooftop courier anime character named Kavi with messy dark navy-black hair, bright determined amber eyes, teal-navy cropped tech jacket with yellow-gold collar trim, vibrant coral-orange flowing knit scarf (trailing end on the left), charcoal cargo joggers, crossbody leather courier satchel, and sturdy dark sneakers with white soles",
+  "sprite_style": "Clean Japanese 2D cel-shaded anime character game sprite sheet style, crisp uniform black ink outlines, sharp flat cel shading with warm rim highlight, ENTIRE FULL BODY visible from top of hair to soles of BOTH shoes with generous empty margin on all sides, isolated centered against a COMPLETELY FLAT UNIFORM SOLID LIGHT GREY-WHITE (#F4F6F9) empty studio background, NO floor shadow, NO props, NO scenery, NO ground line, NO text, NO borders, NO watermark",
+  "poses": [
+    {
+      "id": "pose_neutral",
+      "seed": 3101,
+      "ref": null,
+      "prompt": "Full-body standing side-three-quarter heroic idle pose facing right, weight balanced calmly on both feet, both arms clearly visible relaxed at sides, scarf hanging naturally behind shoulders."
+    },
+    {
+      "id": "pose_walk",
+      "seed": 3102,
+      "ref": "pose_neutral",
+      "prompt": "Same exact character Kavi from the reference image in a full-body mid-stride walking pose facing right, left leg stepped forward, right heel lifting back, arms swinging naturally in opposition, BOTH legs and BOTH arms clearly visible, crisp identical outfit colors and scarf."
+    },
+    {
+      "id": "pose_run",
+      "seed": 3103,
+      "ref": "pose_neutral",
+      "prompt": "Same exact character Kavi from the reference image in a dynamic full-body forward sprint running pose facing right, torso leaning forward sharply, right knee driven high forward, left leg stretched pushing back off toes, bent arms pumping hard, vibrant coral-orange scarf streaming horizontally straight back behind him, BOTH arms and BOTH legs clearly visible, identical outfit."
+    },
+    {
+      "id": "pose_jump",
+      "seed": 3104,
+      "ref": "pose_neutral",
+      "prompt": "Same exact character Kavi from the reference image in an agile full-body mid-air leaping jump pose facing right, front knee tucked high, rear leg trailing back and down, arms thrown outward and upward for balance, coral-orange scarf billowing upward behind him, BOTH legs and BOTH arms clearly visible, identical outfit."
+    },
+    {
+      "id": "pose_land",
+      "seed": 3105,
+      "ref": "pose_neutral",
+      "prompt": "Same exact character Kavi from the reference image in a low crouched superhero landing pose facing right, knees bent deeply absorbing impact, one hand steadying low near toes and the other arm pulled back for balance, scarf whipping downward over shoulder, BOTH arms and BOTH legs clearly visible, identical outfit."
+    }
+  ],
+  "background": {
+    "id": "bg_rooftop_wide",
+    "seed": 3201,
+    "prompt": "Wide panoramic Japanese 2D cel-shaded anime background painting of a warm golden-amber sunset city rooftop runway spanning cleanly left to right, flat concrete rooftop ledge along the bottom third, water towers, AC vents, distant steel skyline silhouettes, dramatic crimson-gold dusk clouds, clean Makoto Shinkai meets urban shonen anime art style, ZERO characters, ZERO people, NO text, NO watermark, NO borders"
+  },
+  "physics": {
+    "ground_y_norm": 0.785,
+    "gravity_px_s2": 2250.0,
+    "jump_start_s": 7.0,
+    "jump_velocity_px_s": -960.0,
+    "camera_damping": 5.5,
+    "scarf_segments": 8,
+    "scarf_seg_len": 22.0,
+    "enable_extra_verlet_scarf": false,
+    "use_optical_flow": true
+  },
+  "timeline": [
+    {"start": 0.0, "end": 2.0, "state": "idle", "pose": "pose_neutral", "x_start": 320, "x_end": 320},
+    {"start": 2.0, "end": 4.4, "state": "walk", "pose": "pose_walk", "x_start": 320, "x_end": 780},
+    {"start": 4.4, "end": 7.0, "state": "run", "pose": "pose_run", "x_start": 780, "x_end": 1620},
+    {"start": 7.0, "end": 7.86, "state": "jump", "pose": "pose_jump", "x_start": 1620, "x_end": 2120},
+    {"start": 7.86, "end": 9.4, "state": "land", "pose": "pose_land", "x_start": 2120, "x_end": 2260},
+    {"start": 9.4, "end": 12.0, "state": "settle", "pose": "pose_neutral", "x_start": 2260, "x_end": 2300}
+  ]
+}

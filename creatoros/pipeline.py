@@ -13,13 +13,14 @@ from loguru import logger
 from creatoros.audio_fx import generate_horror_bed
 from creatoros.config import OUTPUT_DIR, VOICE_PROFILES
 from creatoros.qa import run_qa
+from creatoros.render_sandbox import archive_project_output
 from creatoros.renderer import build_final_video
 from creatoros.subtitles import align_segments_words, write_srt_and_ass
 from creatoros.tts_client import synthesize_project_segments
 from creatoros.visuals import render_scene
 
 
-def run_project(project_json_path: Path, *, device: str = "mps") -> dict:
+def run_project(project_json_path: Path, *, device: str = "mps", archive_to_sandbox: bool = False) -> dict:
     t_start = time.perf_counter()
     proj = json.loads(project_json_path.read_text(encoding="utf-8"))
     name = proj["project_name"]
@@ -145,6 +146,16 @@ def run_project(project_json_path: Path, *, device: str = "mps") -> dict:
     }
     meta_path = out_dir / "render_metadata.json"
     meta_path.write_text(json.dumps(metadata, indent=2) + "\n", encoding="utf-8")
+    if archive_to_sandbox:
+        try:
+            metadata["sandbox_archive"] = archive_project_output(
+                name,
+                result="Passed" if qa_result["passed"] else "Failed",
+                tag_secondary="Kokoro TTS" if profile.provider == "kokoro" else "Qwen3 TTS",
+            )
+        except Exception as exc:
+            logger.warning(f"Render Sandbox archiving skipped for {name}: {exc}")
+            metadata["sandbox_archive"] = {"status": "error", "error": str(exc)}
     logger.success(
         f"Pipeline finished in {metadata['total_pipeline_seconds']:.2f}s | "
         f"duration={qa_result['format_duration_s']}s | size={qa_result['file_size_mb']} MB | "
@@ -157,8 +168,9 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--project", type=Path, required=True)
     parser.add_argument("--device", default="mps", choices=["mps", "cpu"])
+    parser.add_argument("--archive-sandbox", action="store_true", help="Copy rendered final.mp4 into Render Sandbox.")
     args = parser.parse_args()
-    meta = run_project(args.project, device=args.device)
+    meta = run_project(args.project, device=args.device, archive_to_sandbox=args.archive_sandbox)
     print(json.dumps(meta, indent=2))
 
 

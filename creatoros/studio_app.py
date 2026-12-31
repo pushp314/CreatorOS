@@ -39,6 +39,7 @@ from creatoros.cutout import CUTOUT_CACHE_DIR, is_birefnet_cached, is_cutout_rea
 from creatoros.director import generate_storyboard_ollama, list_ollama_models, normalize_project
 from creatoros.eco_train_runner import inspect_dataset_readiness, list_loras_and_checkpoints, write_dataset_train_config
 from creatoros.packager import generate_packaging
+from creatoros.render_sandbox import archive_project_output, get_sandbox_summary
 from creatoros.resource_guard import (
     build_eco_env,
     get_eco_status_payload,
@@ -280,6 +281,17 @@ def _worker_loop() -> None:
                     freed_mb = res.get("freed_mb", 0.0)
                     _log_job(job_id, f"Auto-cleanup freed {freed_mb} MB", stage="qa")
 
+                if job.get("archive_to_sandbox"):
+                    try:
+                        sb = archive_project_output(
+                            proj["project_name"],
+                            result="Passed" if qa_ok else "Failed",
+                            tag_secondary="Story Cut" if engine != "cartoon_fable" else "Cartoon Engine",
+                        )
+                        _log_job(job_id, f"Render Sandbox: {sb.get('status')} ({sb.get('experiment_id', '-')})", stage="qa")
+                    except Exception as exc:
+                        _log_job(job_id, f"Render Sandbox skipped: {exc}", stage="qa")
+
                 _set_job(
                     job_id,
                     status="done",
@@ -354,6 +366,7 @@ class RenderRequest(BaseModel):
     device: str = "mps"
     auto_clean: bool = False
     promote_library: bool = True
+    archive_to_sandbox: bool = False
 
 
 class RerollShotRequest(BaseModel):
@@ -718,7 +731,15 @@ def api_save_project(project_name: str, payload: dict) -> dict:
     return {"saved": True, "project_name": project_name}
 
 
-def _enqueue_render(project_name: str, *, device: str = "mps", auto_clean: bool = False, promote_library: bool = True, note: str = "Queued") -> dict:
+def _enqueue_render(
+    project_name: str,
+    *,
+    device: str = "mps",
+    auto_clean: bool = False,
+    promote_library: bool = True,
+    archive_to_sandbox: bool = False,
+    note: str = "Queued",
+) -> dict:
     p = PROJECTS_DIR / project_name / "project.json"
     if not p.is_file():
         raise HTTPException(404, f"Project '{project_name}' not found")
@@ -732,13 +753,38 @@ def _enqueue_render(project_name: str, *, device: str = "mps", auto_clean: bool 
         "device": device,
         "auto_clean": auto_clean,
         "promote_library": promote_library,
+        "archive_to_sandbox": archive_to_sandbox,
         "message": note,
     })
 
 
 @app.post("/api/render")
 def api_render(req: RenderRequest) -> dict:
-    return {"job": _enqueue_render(req.project_name, device=req.device, auto_clean=req.auto_clean, promote_library=req.promote_library, note=f"Queued render for '{req.project_name}'")}
+    return {
+        "job": _enqueue_render(
+            req.project_name,
+            device=req.device,
+            auto_clean=req.auto_clean,
+            promote_library=req.promote_library,
+            archive_to_sandbox=req.archive_to_sandbox,
+            note=f"Queued render for '{req.project_name}'",
+        )
+    }
+
+
+@app.get("/api/sandbox")
+def api_sandbox_status() -> dict:
+    return get_sandbox_summary()
+
+
+@app.post("/api/sandbox/archive/{project_name}")
+def api_sandbox_archive(project_name: str, result: str = "Prototype", tag_secondary: str = "Story Cut") -> dict:
+    if not (OUTPUT_DIR / project_name / "final.mp4").is_file():
+        raise HTTPException(404, f"Rendered final.mp4 not found for '{project_name}'")
+    try:
+        return archive_project_output(project_name, result=result, tag_secondary=tag_secondary)
+    except ValueError as exc:
+        raise HTTPException(400, str(exc)) from exc
 
 
 @app.post("/api/reroll-shot")

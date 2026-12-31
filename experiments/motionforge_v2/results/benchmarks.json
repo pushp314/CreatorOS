@@ -1,0 +1,75 @@
+{
+  "experiment": "MotionForge v2 (RS-0017)",
+  "eco_profile": "eco_4gb",
+  "baseline_rs0016_render_s": 58.48,
+  "libx264": {
+    "encoder": "libx264",
+    "video": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v2/videos/bench_libx264.mp4",
+    "size_mb": 2.913,
+    "render_time_s": 52.32,
+    "peak_rss_gb": 0.663,
+    "swap_before_mb": 2995.75,
+    "swap_after_mb": 2995.75,
+    "swap_delta_mb": 0.0,
+    "thermal_before": "cool",
+    "thermal_after": "cool",
+    "mem_pressure_before": 1,
+    "mem_pressure_after": 1,
+    "battery_after_pct": 41
+  },
+  "videotoolbox": {
+    "encoder": "h264_videotoolbox",
+    "video": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v2/videos/bench_videotoolbox.mp4",
+    "size_mb": 5.47,
+    "render_time_s": 44.42,
+    "peak_rss_gb": 0.839,
+    "swap_before_mb": 2995.75,
+    "swap_after_mb": 2995.75,
+    "swap_delta_mb": 0.0,
+    "thermal_before": "cool",
+    "thermal_after": "cool",
+    "mem_pressure_before": 1,
+    "mem_pressure_after": 1,
+    "battery_after_pct": 41
+  },
+  "quality_vt_vs_x264": {
+    "ssim": 0.9893,
+    "psnr_db": 36.27
+  },
+  "final_render": {
+    "video": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v2/videos/final_rs0017.mp4",
+    "render_time_s": 46.06,
+    "peak_rss_gb": 0.734,
+    "thermal_after": "cool",
+    "mem_pressure_after": 1,
+    "swap_delta_mb": 0.0,
+    "qa": {
+      "passed": true,
+      "file_size_mb": 5.85,
+      "format_duration_s": 12.0,
+      "video_duration_s": 12.0,
+      "audio_duration_s": 11.989,
+      "resolution": "1080x1920",
+      "fps": 30.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "pix_fmt": "yuv420p",
+      "integrated_lufs": -15.3,
+      "true_peak_dbfs": -1.4,
+      "black_segments": [],
+      "checks": {
+        "has_video_stream": true,
+        "has_audio_stream": true,
+        "video_codec_h264": true,
+        "audio_codec_aac": true,
+        "pixel_format_yuv420p": true,
+        "resolution_match": true,
+        "fps_match": true,
+        "duration_in_range": true,
+        "av_sync_ok": true,
+        "no_extended_black_frames": true,
+        "no_audio_clipping": true
+      }
+    }
+  }
+}

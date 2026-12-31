@@ -1,0 +1,127 @@
+{
+  "device": "mps",
+  "model": "depth-anything/Depth-Anything-V2-Small-hf",
+  "elapsed_s": 4.31,
+  "sprites": {
+    "pose_neutral": {
+      "orig_size": [
+        576,
+        896
+      ],
+      "crop_bbox": [
+        96,
+        17,
+        438,
+        876
+      ],
+      "sprite_size": [
+        342,
+        859
+      ],
+      "foot_y_in_crop": 849,
+      "fg_coverage_pct": 25.94,
+      "bg_lab_median": [
+        253.0,
+        128.0,
+        128.0
+      ],
+      "sprite_file": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge/sprites/pose_neutral.png"
+    },
+    "pose_walk": {
+      "orig_size": [
+        576,
+        896
+      ],
+      "crop_bbox": [
+        85,
+        18,
+        532,
+        859
+      ],
+      "sprite_size": [
+        447,
+        841
+      ],
+      "foot_y_in_crop": 831,
+      "fg_coverage_pct": 27.19,
+      "bg_lab_median": [
+        251.0,
+        128.0,
+        128.0
+      ],
+      "sprite_file": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge/sprites/pose_walk.png"
+    },
+    "pose_run": {
+      "orig_size": [
+        576,
+        896
+      ],
+      "crop_bbox": [
+        30,
+        56,
+        545,
+        809
+      ],
+      "sprite_size": [
+        515,
+        753
+      ],
+      "foot_y_in_crop": 743,
+      "fg_coverage_pct": 29.55,
+      "bg_lab_median": [
+        252.0,
+        128.0,
+        128.0
+      ],
+      "sprite_file": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge/sprites/pose_run.png"
+    },
+    "pose_jump": {
+      "orig_size": [
+        576,
+        896
+      ],
+      "crop_bbox": [
+        11,
+        27,
+        560,
+        690
+      ],
+      "sprite_size": [
+        549,
+        663
+      ],
+      "foot_y_in_crop": 653,
+      "fg_coverage_pct": 23.27,
+      "bg_lab_median": [
+        253.0,
+        128.0,
+        128.0
+      ],
+      "sprite_file": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge/sprites/pose_jump.png"
+    },
+    "pose_land": {
+      "orig_size": [
+        576,
+        896
+      ],
+      "crop_bbox": [
+        49,
+        105,
+        489,
+        753
+      ],
+      "sprite_size": [
+        440,
+        648
+      ],
+      "foot_y_in_crop": 638,
+      "fg_coverage_pct": 27.16,
+      "bg_lab_median": [
+        254.0,
+        128.0,
+        128.0
+      ],
+      "sprite_file": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge/sprites/pose_land.png"
+    }
+  }
+}

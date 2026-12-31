@@ -27,6 +27,7 @@ Thumbs.db
 # Model weights, caches, generated outputs & external reference videos
 .cache/
 output/
+Render Sandbox/
 research/
 *.mp4
 *.mov
