@@ -1,0 +1,44 @@
+{
+  "character": "Kavi",
+  "source_sprite": "experiments/motionforge/sprites/pose_neutral.png",
+  "parts_dir": "experiments/motionforge_ii/parts",
+  "scale": 0.90,
+  "ground_y_px": 1460,
+  "bone_lengths_unscaled": {
+    "torso": 248.0,
+    "neck": 28.0,
+    "head": 112.0,
+    "upper_arm": 114.0,
+    "lower_arm": 94.0,
+    "hand": 66.0,
+    "thigh": 158.0,
+    "shin": 166.0,
+    "foot": 86.0,
+    "ankle_to_sole": 82.0
+  },
+  "joint_limits_deg": {
+    "torso": [-35.0, 48.0],
+    "neck": [-25.0, 25.0],
+    "head": [-32.0, 32.0],
+    "upper_arm": [55.0, 305.0],
+    "lower_arm": [-145.0, -2.0],
+    "thigh": [-88.0, 72.0],
+    "knee": [2.0, 148.0],
+    "ankle": [-135.0, -40.0]
+  },
+  "gait_profiles": {
+    "idle": {"freq_rad_s": 2.4, "speed_px_s": 0.0, "hip_amp_deg": 0.0, "arm_amp_deg": 4.0, "bob_px": 4.0, "stride_px": 0.0, "lift_px": 0.0, "lean_deg": 0.0},
+    "walk": {"freq_rad_s": 5.5, "speed_px_s": 195.0, "hip_amp_deg": 28.0, "arm_amp_deg": 32.0, "bob_px": 12.0, "stride_px": 168.0, "lift_px": 54.0, "lean_deg": 5.0},
+    "run": {"freq_rad_s": 10.0, "speed_px_s": 395.0, "hip_amp_deg": 49.0, "arm_amp_deg": 56.0, "bob_px": 26.0, "stride_px": 248.0, "lift_px": 96.0, "lean_deg": 14.0},
+    "sprint": {"freq_rad_s": 13.5, "speed_px_s": 540.0, "hip_amp_deg": 58.0, "arm_amp_deg": 68.0, "bob_px": 34.0, "stride_px": 292.0, "lift_px": 118.0, "lean_deg": 22.0}
+  },
+  "palette_reference": {
+    "bg": [16, 28, 37],
+    "grid": [38, 59, 72],
+    "ground": [100, 128, 139],
+    "bone_front": [71, 216, 220],
+    "bone_back": [40, 125, 144],
+    "joint": [255, 189, 89],
+    "label": [145, 176, 188]
+  }
+}
