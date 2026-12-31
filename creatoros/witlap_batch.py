@@ -34,6 +34,7 @@ from creatoros.config import OUTPUT_DIR
 from creatoros.witlap_engine import render_cover_png, render_witlap_episode
 
 PACKAGES_DIR = OUTPUT_DIR / "witlap_packages"
+HQ_STAGING_DIR = OUTPUT_DIR / "witlap_hq_staging"
 
 # Exact 7-day schedule starting Thursday, Dec 31, 2026 (Asia/Kolkata IST)
 EPISODES: list[dict] = [
@@ -67,7 +68,13 @@ EPISODES: list[dict] = [
         "youtube_tags": ["logic puzzle", "three boxes riddle", "brain teaser", "deductive reasoning", "witlap", "pip check", "shorts"],
         "instagram_caption": "One item. One box. All three solved.\n\nEvery label is WRONG — Box A says CHIPS, Box B says CABLES, Box C says BOTH. You can pull just one item without peeking.\n\nDrop A, B, or C before checking the reveal! What was your first answer?\n\nTrain your reasoning with WitLap · playwithlap.tech",
         "instagram_hashtags": ["#WitLap", "#PipCheck", "#LogicPuzzle", "#BrainTeaser", "#CriticalThinking", "#ProblemSolving", "#RiddleOfTheDay", "#Reels"],
-        "ai_disclosure": False,
+        "ai_disclosure": True,
+        "hq_id": "CREATOROS-01-Three-Boxes",
+        "hq_family": "three-boxes-derangement",
+        "hq_topic": "logic",
+        "hq_question": "Which single box unlocks all three?",
+        "hq_context": "Box A says CHIPS, Box B says CABLES, and Box C says BOTH. Every label is wrong. You get one draw from one box without peeking. Try it before Pip reveals the deduction.",
+        "hq_method": "Because every label is wrong, Box C cannot be mixed. Pull one item from C to fix its label, which forces B and A by elimination.",
         "scenes": [
             {"id": "s1", "phase": "hook", "min_dur_s": 2.4, "narration": "Which single box unlocks all three?"},
             {"id": "s2", "phase": "challenge", "min_dur_s": 6.4, "narration": "Box A says chips, B says cables, and C says both. Every single label is wrong. Pull just one item from one box."},
@@ -105,7 +112,13 @@ EPISODES: list[dict] = [
         "youtube_tags": ["find the odd one out", "spot the difference", "visual attention test", "86 68 puzzle", "witlap", "pip check", "shorts"],
         "instagram_caption": "29 tiles say 68. One single tile is 86.\n\nNo zooming, no pausing — how many seconds did it take you?\n\nComment your row & column before watching the reveal. Challenge a friend who thinks they never miss details.\n\nTrain your focus with WitLap · playwithlap.tech",
         "instagram_hashtags": ["#WitLap", "#PipCheck", "#VisualPuzzle", "#SpotTheOddOne", "#AttentionChallenge", "#FocusTest", "#BrainTeaser", "#Reels"],
-        "ai_disclosure": False,
+        "ai_disclosure": True,
+        "hq_id": "CREATOROS-02-Hidden-86",
+        "hq_family": "transposed-digit-grid",
+        "hq_topic": "placement",
+        "hq_question": "Can you spot the single 86 in 7 seconds?",
+        "hq_context": "Twenty-nine tiles say 68 and exactly one transposed tile says 86. Scan row by row before the timer hits zero.",
+        "hq_method": "The lone 86 sits at Row 4, Column 5. Swapped digits share curved shapes, so scanning line by line beats skimming.",
         "scenes": [
             {"id": "s1", "phase": "hook", "min_dur_s": 2.3, "narration": "Can you spot the single flipped number?"},
             {"id": "s2", "phase": "challenge", "min_dur_s": 4.4, "narration": "Twenty-nine tiles say sixty-eight. Only one says eighty-six."},
@@ -143,7 +156,13 @@ EPISODES: list[dict] = [
         "youtube_tags": ["detective riddle", "who is lying puzzle", "mystery short", "logic deduction", "witlap", "pip check", "shorts"],
         "instagram_caption": "Three alibis. One weather log. One impossible claim.\n\nRead every timestamp carefully — can you crack who lied before Pip circles the contradiction?\n\nTag the friend who always spots plot holes first.\n\nTrain your reasoning with WitLap · playwithlap.tech",
         "instagram_hashtags": ["#WitLap", "#PipCheck", "#DetectiveRiddle", "#WhoIsLying", "#LogicMystery", "#CriticalThinking", "#BrainChallenge", "#Reels"],
-        "ai_disclosure": False,
+        "ai_disclosure": True,
+        "hq_id": "CREATOROS-03-Rain-Alibi",
+        "hq_family": "rain-timestamp-alibi",
+        "hq_topic": "logic",
+        "hq_question": "Which suspect lied about the rain?",
+        "hq_context": "Asha left at 10:45 PM. Kabir arrived at 11:25 PM to melted iced coffee. Neel locked up at 11:05 PM with a drenched umbrella. The weather station confirms rain began at 11:15 PM.",
+        "hq_method": "Compare each timestamp against the weather log. Neel claimed heavy rain at 11:05 PM, ten minutes before rain started.",
         "scenes": [
             {"id": "s1", "phase": "hook", "min_dur_s": 2.1, "narration": "Which suspect is lying?"},
             {"id": "s2", "phase": "challenge", "min_dur_s": 7.6, "narration": "Asha left at ten forty-five. Kabir arrived at eleven twenty-five to melted iced coffee. Neel locked up at eleven oh five with a drenched umbrella. Rain only started at eleven fifteen."},
@@ -181,7 +200,13 @@ EPISODES: list[dict] = [
         "youtube_tags": ["memory challenge", "what changed puzzle", "change blindness", "visual memory test", "witlap", "pip check", "shorts"],
         "instagram_caption": "6 objects. 1 curtain drop. 1 quiet swap.\n\nTry naming all six out loud before the curtain falls — it makes the swap way easier to catch.\n\nDid you notice what changed on the first watch?\n\nTrain your recall with WitLap · playwithlap.tech",
         "instagram_hashtags": ["#WitLap", "#PipCheck", "#MemoryChallenge", "#ObservationTest", "#VisualMemory", "#BrainTeaser", "#ThinkFirst", "#Reels"],
-        "ai_disclosure": False,
+        "ai_disclosure": True,
+        "hq_id": "CREATOROS-04-Six-Object-Swap",
+        "hq_family": "six-object-swap",
+        "hq_topic": "recall",
+        "hq_question": "Which of the six objects changed?",
+        "hq_context": "Study six objects on the tray: key, clock, star, cup, book, umbrella. When the curtain lifts, one object has swapped.",
+        "hq_method": "Slot 2 changed from a clock to a compass. Same circular cobalt outline, different interior needle.",
         "scenes": [
             {"id": "s1", "phase": "hook", "min_dur_s": 2.3, "narration": "Memorize all six objects right now."},
             {"id": "s2", "phase": "challenge", "min_dur_s": 5.2, "narration": "Key, clock, star, cup, book, umbrella. Lock in every single shape."},
@@ -220,7 +245,13 @@ EPISODES: list[dict] = [
         "youtube_tags": ["ai math mistake", "doubling riddle", "cognitive reflection test", "pip vs ai", "witlap", "shorts"],
         "instagram_caption": "AI said minute 58. Would you trust it?\n\nThe tank doubles every single minute and reaches 50% full at minute 29. When does it hit 100%?\n\nFluent answers still need a sanity check. Drop what you got before the reveal!\n\nThink before you ask AI · playwithlap.tech",
         "instagram_hashtags": ["#WitLap", "#PipCheck", "#PipVsAI", "#MathRiddle", "#CriticalThinking", "#ExponentialGrowth", "#AIvsHuman", "#Reels"],
-        "ai_disclosure": False,
+        "ai_disclosure": True,
+        "hq_id": "CREATOROS-05-Doubling-Tank",
+        "hq_family": "doubling-tank-crt",
+        "hq_topic": "ai",
+        "hq_question": "AI said minute 58. When is the tank full?",
+        "hq_context": "A tank doubles its volume every minute and reaches half full at minute 29. A confident AI answers minute 58. Check the rule yourself.",
+        "hq_method": "Doubling from 50 percent to 100 percent takes exactly one more minute: 29 + 1 = 30, not 58.",
         "scenes": [
             {"id": "s1", "phase": "hook", "min_dur_s": 2.4, "narration": "Can you solve this without trusting AI?"},
             {"id": "s2", "phase": "challenge", "min_dur_s": 6.4, "narration": "A tank doubles its volume every minute. It hits half full at minute twenty-nine. AI guesses minute fifty-eight."},
@@ -258,7 +289,13 @@ EPISODES: list[dict] = [
         "youtube_tags": ["which tank fills first", "water pipe puzzle", "spatial reasoning", "brain game", "witlap", "pip check", "shorts"],
         "instagram_caption": "Only one tank hits 100% first.\n\nWatch the red sealed bars before you pick 1, 2, 3, or 4 — most people skip the pipe height.\n\nComment your number before checking the flow!\n\nTrain your spatial thinking with WitLap · playwithlap.tech",
         "instagram_hashtags": ["#WitLap", "#PipCheck", "#WaterTankPuzzle", "#SpatialReasoning", "#VisualLogic", "#BrainGame", "#PuzzleTime", "#Reels"],
-        "ai_disclosure": False,
+        "ai_disclosure": True,
+        "hq_id": "CREATOROS-06-Pipe-Race",
+        "hq_family": "pipe-flow-race",
+        "hq_topic": "logic",
+        "hq_question": "Which water tank fills first?",
+        "hq_context": "Water pours into Tank 1. Two red bars seal off blocked branches. Trace pipe heights to pick Tank 1, 2, 3, or 4.",
+        "hq_method": "The branch to Tank 4 is sealed, so water drains left into Tank 2 and exits right at 35 percent straight into sealed Tank 3, which tops out first.",
         "scenes": [
             {"id": "s1", "phase": "hook", "min_dur_s": 2.1, "narration": "Which tank fills up first?"},
             {"id": "s2", "phase": "challenge", "min_dur_s": 5.4, "narration": "Water pours into tank one. Red bars seal off blocked pipes. Trace every height carefully."},
@@ -296,7 +333,13 @@ EPISODES: list[dict] = [
         "youtube_tags": ["two ropes 45 minutes puzzle", "lateral thinking riddle", "interview puzzle", "witlap", "pip check", "shorts"],
         "instagram_caption": "No scissors. No ruler. Uneven burn speeds.\n\nYou have two 60-minute ropes and matches. How do you measure EXACTLY 45 minutes?\n\nHint: cutting a rope in half doesn't guarantee 30 minutes. Watch the dual-flame trick!\n\nSave this to test a friend · playwithlap.tech",
         "instagram_hashtags": ["#WitLap", "#PipCheck", "#LateralThinking", "#ProblemSolving", "#InterviewPuzzle", "#BrainTeaser", "#RealWorldPuzzle", "#Reels"],
-        "ai_disclosure": False,
+        "ai_disclosure": True,
+        "hq_id": "CREATOROS-07-Two-Ropes",
+        "hq_family": "uneven-ropes-45",
+        "hq_topic": "placement",
+        "hq_question": "Measure 45 minutes with two uneven ropes?",
+        "hq_context": "Each rope burns for 60 minutes, but unevenly—so cutting one in half fails. You only have matches.",
+        "hq_method": "Light Rope 1 at both ends and Rope 2 at one end. When Rope 1 finishes at 30 minutes, light Rope 2's other end for 15 more minutes.",
         "scenes": [
             {"id": "s1", "phase": "hook", "min_dur_s": 2.6, "narration": "How do you measure forty-five minutes with two uneven ropes?"},
             {"id": "s2", "phase": "challenge", "min_dur_s": 5.8, "narration": "Each rope burns for sixty minutes, but unevenly. Cutting won't give thirty. You only have matches."},
@@ -334,6 +377,55 @@ def _sha256(p: Path) -> str:
     return h.hexdigest()
 
 
+def build_hq_short_manifest(ep: dict, pkg_dir: Path, qa: dict) -> dict:
+    """Build exact WitLap-Shorts-v1.1 Apps Script manifest (`<id>.short.json`).
+
+    Remains strictly HOLD with rights/editorial/exposure/disclosureReviewed=False
+    until explicit founder review and sign-off.
+    """
+    resolution = str(qa.get("resolution", "1080x1920"))
+    w_str, h_str = resolution.split("x", 1)
+    keywords = [k for k in ep["youtube_tags"] if k.lower() not in {"witlap", "pip check", "shorts"}]
+    if not keywords:
+        keywords = list(ep["keywords"])
+    short_manifest = {
+        "schema": 1,
+        "id": ep["hq_id"],
+        "state": "HOLD",
+        "family": ep["hq_family"],
+        "topic": ep["hq_topic"],
+        "question": ep["hq_question"],
+        "context": ep["hq_context"],
+        "method": ep["hq_method"],
+        "keywords": keywords,
+        "madeForKids": False,
+        "synthetic": bool(ep["ai_disclosure"]),
+        "paid": False,
+        "rights": False,
+        "editorial": False,
+        "exposure": False,
+        "disclosureReviewed": False,
+        "openCaptions": True,
+        "videoSha256": _sha256(pkg_dir / "final.mp4"),
+        "coverSha256": _sha256(pkg_dir / "cover.png"),
+        "duration": round(float(qa.get("format_duration_s", 30.0)), 3),
+        "width": int(w_str),
+        "height": int(h_str),
+        "notBefore": ep["publish_date_ist"],
+    }
+    short_path = pkg_dir / f"{ep['hq_id']}.short.json"
+    short_path.write_text(json.dumps(short_manifest, indent=2) + "\n", encoding="utf-8")
+
+    # Stage flat <id>.{mp4,png,srt,short.json} matching Drive Queue layout 1:1
+    HQ_STAGING_DIR.mkdir(parents=True, exist_ok=True)
+    for src_name, dst_ext in (("final.mp4", ".mp4"), ("cover.png", ".png"), ("subtitles.srt", ".srt")):
+        src = pkg_dir / src_name
+        if src.is_file():
+            shutil.copy2(src, HQ_STAGING_DIR / f"{ep['hq_id']}{dst_ext}")
+    shutil.copy2(short_path, HQ_STAGING_DIR / f"{ep['hq_id']}.short.json")
+    return short_manifest
+
+
 def build_package_manifest(ep: dict, meta: dict) -> Path:
     """Create the complete 12-item WitLap HQ package directory (approval_status=HOLD until authorized)."""
     ep_dir = OUTPUT_DIR / ep["slug"]
@@ -344,15 +436,21 @@ def build_package_manifest(ep: dict, meta: dict) -> Path:
         if src.is_file():
             shutil.copy2(src, pkg_dir / fn)
 
+    qa = meta.get("qa", {})
+    hq_short = build_hq_short_manifest(ep, pkg_dir, qa) if (pkg_dir / "final.mp4").is_file() else {}
+
     manifest = {
         "schema_version": "witlap-hq-draft-1.0",
+        "hq_apps_script_schema": 1,
+        "hq_id": ep["hq_id"],
+        "hq_short_json": f"{ep['hq_id']}.short.json",
         "brand": "WitLap",
         "series": ep["series"],
         "ep_code": ep["ep_code"],
         "slug": ep["slug"],
         "category": ep["category"],
         "approval_status": "HOLD",  # Marked HOLD per Section 9 until Pushp approves/authorizes READY
-        "approval_note": "Created by CreatorOS autonomous batch. Requires Drive Apps Script schema alignment before automated YT+IG HQ sync; IG-only Buffer workflow requested by Pushp.",
+        "approval_note": "HOLD pending founder review, two blind reads, phone playback review, artwork/voice rights clearance, and scripted-Pip / countdown policy check. Companion <hq_id>.short.json follows WitLap-Shorts-v1.1.txt exactly.",
         "publishing_schedule": {
             "timezone": "Asia/Kolkata",
             "youtube_shorts_due_at": ep["youtube_due_ist"],
@@ -362,6 +460,7 @@ def build_package_manifest(ep: dict, meta: dict) -> Path:
             "video_mp4": "final.mp4",
             "cover_png": "cover.png",
             "subtitles_srt": "subtitles.srt",
+            "hq_short_json": f"{ep['hq_id']}.short.json",
         },
         "youtube": {
             "title": ep["youtube_title"],
@@ -379,11 +478,17 @@ def build_package_manifest(ep: dict, meta: dict) -> Path:
             "research_references": ep["research_references"],
         },
         "ai_disclosure": ep["ai_disclosure"],
-        "qa": meta.get("qa", {}),
+        "qa": qa,
         "checksums_sha256": {
             fn: _sha256(pkg_dir / fn)
-            for fn in ("final.mp4", "cover.png", "subtitles.srt")
+            for fn in ("final.mp4", "cover.png", "subtitles.srt", f"{ep['hq_id']}.short.json")
             if (pkg_dir / fn).is_file()
+        },
+        "hq_contract_summary": {
+            "family": hq_short.get("family"),
+            "topic": hq_short.get("topic"),
+            "synthetic": hq_short.get("synthetic"),
+            "state": hq_short.get("state"),
         },
     }
     mp = pkg_dir / "manifest.json"
@@ -428,9 +533,18 @@ def write_calendar_and_reserve(metas: list[dict]) -> None:
 def main() -> None:
     p = argparse.ArgumentParser()
     p.add_argument("--covers-only", action="store_true")
+    p.add_argument("--repack-only", action="store_true")
     p.add_argument("--render-all", action="store_true")
     p.add_argument("--render", type=str, default="")
     args = p.parse_args()
+
+    if args.repack_only:
+        for ep in EPISODES:
+            pkg_dir = PACKAGES_DIR / ep["slug"]
+            old_m = json.loads((pkg_dir / "manifest.json").read_text(encoding="utf-8"))
+            mp = build_package_manifest(ep, {"qa": old_m.get("qa", {})})
+            print(f"REPACKED: {mp} -> {HQ_STAGING_DIR / (ep['hq_id'] + '.short.json')}")
+        return
 
     if args.covers_only:
         for ep in EPISODES:

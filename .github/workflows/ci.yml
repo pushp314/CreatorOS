@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  checks:
+    name: Syntax, JSON & Repo Hygiene
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Compile Python modules
+        run: python -m compileall -q creatoros benchmarks
+
+      - name: Check shell scripts syntax
+        run: bash -n setup.sh "Start CreatorOS.command"
+
+      - name: Validate tracked JSON manifests
+        run: |
+          python - <<'EOF'
+          import json
+          from pathlib import Path
+
+          paths = sorted(
+              list(Path("projects").rglob("*.json"))
+              + list(Path("assets/characters").rglob("*.json"))
+              + list(Path("config").rglob("*.json"))
+          )
+          assert paths, "No JSON manifests found"
+          for p in paths:
+              with p.open("r", encoding="utf-8") as f:
+                  json.load(f)
+              print(f"OK: {p}")
+          EOF
+
+      - name: Check for forbidden tracked files
+        run: |
+          BAD=$(git ls-files | grep -iE '\.(env|pem|key|p12|mp4|mov|mkv|wav|mp3|safetensors|gguf|ckpt|pt|pth|onnx|zip)$|kaggle\.(json|txt)|access_token' || true)
+          if [ -n "$BAD" ]; then
+            echo "ERROR: Forbidden files tracked in Git:"
+            echo "$BAD"
+            exit 1
+          fi
+          echo "OK: No forbidden media, weight, or credential files tracked."

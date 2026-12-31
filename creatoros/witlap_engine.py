@@ -709,8 +709,22 @@ def _load_mp3_48k(path: Path) -> np.ndarray:
     return np.frombuffer(res.stdout, dtype=np.float32).reshape(-1, 2).copy()
 
 
-def _synth_witlap_soundbed(out_path: Path, total_s: float, think_start_s: float, think_end_s: float, reveal_s: float, sr: int = AUDIO_SAMPLE_RATE) -> Path:
-    """Gentle warm editorial puzzle music bed + official Pip audio cues + crisp countdown ticks."""
+def _synth_witlap_soundbed(
+    out_path: Path,
+    total_s: float,
+    think_start_s: float,
+    think_end_s: float,
+    reveal_s: float,
+    sr: int = AUDIO_SAMPLE_RATE,
+    *,
+    include_pip_voice_cues: bool = False,
+) -> Path:
+    """Gentle warm editorial puzzle music bed + crisp countdown ticks + reveal chime.
+
+    Note: Spoken `pip-*.mp3` clips (`pip-hello.mp3` 2.8s, `pip-check.mp3` 3.6s) are NOT mixed
+    under Kokoro-82M narration by default to prevent two voices colliding in the intro/reveal.
+    If desired in a future episode, sequence them in a dedicated silent turn before narration starts.
+    """
     n = int(round((total_s + 0.5) * sr))
     t = np.arange(n, dtype=np.float32) / sr
     # Warm minimal Rhodes-like marimba pulse (very soft beneath narration!)
@@ -735,9 +749,10 @@ def _synth_witlap_soundbed(out_path: Path, total_s: float, think_start_s: float,
         end = min(n, idx + clip.shape[0])
         stereo[idx:end] += clip[: end - idx] * gain
 
-    # Mix subtle official Pip audio chimes at hook & reveal!
-    mix_clip(_load_mp3_48k(WITLAP_PUB / "pip-hello.mp3"), 0.08, 0.22)
-    mix_clip(_load_mp3_48k(WITLAP_PUB / "pip-check.mp3"), max(0.2, reveal_s - 0.15), 0.28)
+    # Do NOT mix spoken Pip voice clips (`pip-hello.mp3` 2.8s / `pip-check.mp3` 3.6s) over narration!
+    if include_pip_voice_cues:
+        mix_clip(_load_mp3_48k(WITLAP_PUB / "pip-hello.mp3"), 0.08, 0.22)
+        mix_clip(_load_mp3_48k(WITLAP_PUB / "pip-check.mp3"), max(0.2, reveal_s - 0.15), 0.28)
 
     # Crisp soft wooden tick every second during countdown
     sec_t = think_start_s

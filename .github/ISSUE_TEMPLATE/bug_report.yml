@@ -1,0 +1,54 @@
+name: Bug report
+description: Report a bug, crash, or unexpected render output in CreatorOS
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly and concisely.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the exact command or Studio workflow you ran.
+      placeholder: |
+        1. Run `./Start CreatorOS.command`
+        2. Select Level 3 ...
+        3. Click Render ...
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: CreatorOS Level / Area
+      options:
+        - Local Studio UI (`127.0.0.1:7860`)
+        - Setup / `setup.sh`
+        - Level 0 (Classic Stills)
+        - Level 1 (2D Talking Character)
+        - Level 2 (Optional Kaggle Lip-Sync)
+        - Level 3 (Story-Cut Engine)
+        - Level 4 (Cartoon-Fable Engine)
+        - 2.5D Depth Parallax
+        - Director / Ollama
+        - QA / Subtitles / Audio
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Hardware & macOS / OS
+      description: e.g. MacBook Air M4, 16 GB RAM, macOS 15.x
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / `check_models` output
+      description: Paste any relevant traceback or `.venv-core/bin/python -m creatoros.check_models` output. **Remove any personal tokens or secrets first.**
+      render: shell

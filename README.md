@@ -1,9 +1,40 @@
 # CreatorOS Local Studio
 
-> **₹0, local-first AI Shorts & Reels production studio built for Apple Silicon (M1–M4).**  
-> Turn a single prompt into a finished, QA-passed vertical Short (`1080×1920`, `30 FPS`, `-14 LUFS`, word-synced captions, SFX) — **zero subscriptions, zero paid APIs, zero cloud lock-in.**
+<p align="center">
+  <strong>₹0 / $0, local-first AI Shorts &amp; Reels production studio built for Apple Silicon (M1–M4).</strong><br/>
+  Turn a single prompt into a finished, QA-passed vertical Short (<code>1080×1920</code>, <code>30 FPS</code>, <code>-14 LUFS</code>, word-synced captions, SFX) — <strong>zero subscriptions, zero paid APIs, zero cloud lock-in.</strong>
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT" /></a>
+  <img src="https://img.shields.io/badge/Apple%20Silicon-M1%20|%20M2%20|%20M3%20|%20M4-black?logo=apple" alt="Apple Silicon M1-M4" />
+  <img src="https://img.shields.io/badge/Python-3.11-blue?logo=python&amp;logoColor=white" alt="Python 3.11" />
+  <a href="https://github.com/pushp314/CreatorOS/stargazers"><img src="https://img.shields.io/github/stars/pushp314/CreatorOS?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/pushp314/CreatorOS/actions/workflows/ci.yml"><img src="https://github.com/pushp314/CreatorOS/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+</p>
 
 Copyright © 2026 **Pushp** · Released under the [MIT License](LICENSE)
+
+---
+
+## Demo & Showcase
+
+> **Media tip (before sharing publicly):** Drag-and-drop a 15–20s highlight MP4 (e.g., from `The_Last_Human_Online.mp4`, `Max_ATM_Sync.mp4`, or `Someone_Is_Typing_Ep02.mp4`) and 2–3 screenshots of `http://127.0.0.1:7860` directly into GitHub's README editor so they render inline without bloating the Git repo.
+
+| Local Studio UI (`127.0.0.1:7860`) | Rendered Output (`1080×1920`, `30 FPS`) |
+|---|---|
+| *Add Studio dashboard / storyboard screenshot here* | *Add short demo GIF or GitHub-hosted MP4 here* |
+
+---
+
+## Why CreatorOS?
+
+Most AI video tools either lock you into monthly subscriptions, send every asset to the cloud, or expect a 24 GB+ desktop GPU. **CreatorOS** is engineered from the ground up to run comfortably on a **16 GB fanless MacBook Air (M1–M4)**:
+
+- **Strict single-heavy-job orchestration** with Ollama auto-unload and thermal/RAM cooldown guards.
+- **Commercial-safe by default** — every project and render is tagged **`COMMERCIAL SAFE`** (Apache 2.0 / MIT) or **`NON-COMMERCIAL ONLY`**.
+- **Isolated venvs per engine** so `mlx`, `torch`, `transformers`, and TTS dependencies never clash.
+- **Built-in 11-point QA** checking resolution, frame rate, duration, audio loudness (`-14 LUFS`), and captions before you post.
 
 ---
 
@@ -223,6 +254,29 @@ CreatorOS/
 ## Optional Cloud GPU (Level 2 Kaggle)
 
 Local Levels `0`, `1`, `3`, `4`, and `2.5D` require **no Kaggle or cloud account**. If you want to experiment with optional free Kaggle T4 lip-sync (`notebooks/kaggle_level2_portrait_musetalk.ipynb`), place your own Kaggle token at `~/.kaggle/access_token` (`chmod 600 ~/.kaggle/access_token`). **Never commit API tokens to Git.**
+
+---
+
+## Roadmap
+
+- [ ] Add inline Studio UI screenshots & demo reel to README
+- [ ] More animated smartphone & HUD scene templates in `creatoros/ui_scenes.py`
+- [ ] Additional voice presets and multi-speaker dialogue support
+- [ ] Expanded automated unit tests for `qa.py`, `director.py`, and manifest parsing
+- [ ] Verified Linux / Intel / CUDA community setup guide
+- [ ] One-click `good first issue` onboarding docs for new contributors
+
+---
+
+## Contributing & Community
+
+Contributions are welcome! Please read:
+
+- [CONTRIBUTING.md](CONTRIBUTING.md) — development setup, RAM/license rules, and PR checklist
+- [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) — community standards
+- [SECURITY.md](SECURITY.md) — how to report vulnerabilities privately
+
+If CreatorOS helps you build videos locally, consider **starring the repo** ⭐ to support development and help others discover it.
 
 ---
 
