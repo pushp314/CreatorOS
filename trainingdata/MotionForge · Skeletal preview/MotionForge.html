@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MotionForge / Skeletal preview</title>
+<style>body{max-width:850px;margin:8vh auto;padding:16px;background:#101215;color:white;font:16px system-ui}button{color:white;background:#242932;padding:10px 16px;border:none;border-radius:20px;margin:6px;cursor:pointer}button.active{background:#47d8dc;color:#101c25}</style>
+<h2>MotionForge · Skeletal preview</h2>
+<canvas id="stage" width="640" height="310" style="width:100%;border-radius:10px;background:#101c25"></canvas>
+<nav></nav>
+<script>
+const c=document.getElementById('stage'),ctx=c.getContext('2d');let mode='run';globalThis.__effect?.(()=>{mode=globalThis.__bindings?.motion||'run'});function draw(t){let s=t/1000;ctx.clearRect(0,0,640,310);ctx.strokeStyle='#263b48';ctx.lineWidth=1;for(let x=0;x<640;x+=32){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,310);ctx.stroke()}for(let y=0;y<310;y+=32){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(640,y);ctx.stroke()}let ground=254;ctx.strokeStyle='#64808b';ctx.beginPath();ctx.moveTo(0,ground);ctx.lineTo(640,ground);ctx.stroke();let p=s*(mode==='walk'?5:10),jump=mode==='jump'?Math.max(0,Math.sin(s*2.5))*100:0;let x=320,y=ground-83-jump-(mode==='run'?Math.abs(Math.sin(p))*7:0);let a=mode==='idle'?0:mode==='jump'?0.5:Math.sin(p)*(mode==='walk'?.45:.85);function line(x1,y1,x2,y2,color,w){ctx.strokeStyle=color;ctx.lineWidth=w;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke()}function joint(x,y){ctx.fillStyle='#ffbd59';ctx.beginPath();ctx.arc(x,y,4,0,Math.PI*2);ctx.fill()}for(let d of [-1,1]){let angle=a*d;let kx=x+Math.sin(angle)*40,ky=y+Math.cos(angle)*40;let fx=kx+Math.sin(angle-.35)*43,fy=ky+Math.cos(angle-.35)*43;line(x,y,kx,ky,d===1?'#47d8dc':'#287d90',7);line(kx,ky,fx,Math.min(fy,ground),d===1?'#47d8dc':'#287d90',7);joint(kx,ky);let ax=x-Math.sin(angle)*32,ay=y-49+Math.cos(angle)*32;line(x,y-49,ax,ay,'#47d8dc',6);line(ax,ay,ax+18,ay-17,'#47d8dc',6);joint(ax,ay)}line(x,y,x,y-52,'#47d8dc',10);ctx.strokeStyle='#47d8dc';ctx.lineWidth=4;ctx.beginPath();ctx.arc(x,y-70,15,0,Math.PI*2);ctx.stroke();joint(x,y);joint(x,y-49);ctx.fillStyle='#91b0bc';ctx.font='12px monospace';ctx.fillText('MOTIONFORGE / SKELETAL PREVIEW',18,24);ctx.fillText('MODE: '+mode.toUpperCase(),18,44);requestAnimationFrame(draw)}requestAnimationFrame(draw);
+</script>
+<script>
+for(const m of ['Idle','Walk','Run','Jump']){
+ const b=document.createElement('button');b.textContent=m;
+ b.onclick=()=>{mode=m.toLowerCase();document.querySelectorAll('button').forEach(el=>el.classList.toggle('active',el===b))};
+ document.querySelector('nav').append(b);if(m==='Run')b.click();
+}
+</script>
