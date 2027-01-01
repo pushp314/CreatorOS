@@ -1,0 +1,141 @@
+1
+00:00:00,000 --> 00:00:01,104
+Have you ever watched
+
+2
+00:00:01,124 --> 00:00:02,353
+rain fall straight
+down
+
+3
+00:00:02,373 --> 00:00:03,726
+while a character's
+scarf
+
+4
+00:00:03,746 --> 00:00:04,694
+whips sideways?
+
+5
+00:00:04,714 --> 00:00:06,130
+Disconnected effects
+give
+
+6
+00:00:06,150 --> 00:00:07,180
+fake worlds away.
+
+7
+00:00:08,350 --> 00:00:09,359
+We built one shared
+
+8
+00:00:09,379 --> 00:00:10,516
+wind field that feeds
+
+9
+00:00:10,536 --> 00:00:11,770
+rain slant, drifting
+
+10
+00:00:11,790 --> 00:00:13,185
+leaves, rooftop dust,
+
+11
+00:00:13,205 --> 00:00:14,439
+flags, and character
+
+12
+00:00:14,459 --> 00:00:15,970
+scarves
+simultaneously.
+
+13
+00:00:17,475 --> 00:00:18,588
+Instead of spawning
+
+14
+00:00:18,608 --> 00:00:19,720
+thousands of Python
+
+15
+00:00:19,740 --> 00:00:21,352
+objects, NumPy arrays
+pool
+
+16
+00:00:21,372 --> 00:00:22,352
+up to one thousand
+
+17
+00:00:22,372 --> 00:00:23,784
+particles, track depth
+
+18
+00:00:23,804 --> 00:00:24,950
+scale, and trigger
+
+19
+00:00:24,970 --> 00:00:26,415
+expanding puddle
+ripples
+
+20
+00:00:26,435 --> 00:00:27,135
+on impact.
+
+21
+00:00:28,425 --> 00:00:29,979
+Every rain streak,
+leaf,
+
+22
+00:00:29,999 --> 00:00:31,094
+and scarf tilts with
+
+23
+00:00:31,114 --> 00:00:32,144
+the exact same gust
+
+24
+00:00:32,164 --> 00:00:33,128
+vector in under a
+
+25
+00:00:33,148 --> 00:00:34,636
+millisecond of
+simulation
+
+26
+00:00:34,656 --> 00:00:35,345
+per frame.
+
+27
+00:00:36,525 --> 00:00:37,212
+Limitation:
+
+28
+00:00:37,232 --> 00:00:38,343
+puddle ripples are
+
+29
+00:00:38,363 --> 00:00:40,004
+lightweight 2D
+ellipses,
+
+30
+00:00:40,024 --> 00:00:40,852
+not full fluid
+
+31
+00:00:40,872 --> 00:00:41,807
+simulations.
+
+32
+00:00:41,827 --> 00:00:43,114
+Next, let's tie every
+
+33
+00:00:43,134 --> 00:00:44,725
+physical event to
+sound!

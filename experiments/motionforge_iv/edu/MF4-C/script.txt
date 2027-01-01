@@ -1,0 +1,9 @@
+[hook] How can an animated hand accurately reach, pick up, push, and carry an object without redrawing every frame?
+
+[problem] Hardcoded sprite offsets miss the prop whenever the body leans, and carrying a heavy crate upright looks completely weightless.
+
+[method] We added analytical two-bone arm inverse kinematics, reach checks, torso weight lean for heavy boxes, and strict single-owner locks so props never duplicate.
+
+[comparison] Coordinated IK cut hand-to-object anchor error sharply over hardcoded offsets while adding believable lean during heavy pushes and carries.
+
+[conclusion] This is still a 2D posture approximation, not full biomechanics. Next, we bring in a second original character!

@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF4-A_edu",
+  "title": "How Games Stop Objects Passing Through Walls",
+  "raw_source": "experiments/motionforge_iv/videos/MF4-A.mp4",
+  "total_duration_s": 53.125,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 8.1,
+      "heading": "Why Do Characters Clip Through Walls?",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 8.1,
+      "end_s": 19.2,
+      "heading": "Naive Pair Checks Explode",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 19.2,
+      "end_s": 29.875,
+      "heading": "Spatial Hash + SAT + Swept CCD",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "comparison",
+      "start_s": 29.875,
+      "end_s": 42.125,
+      "heading": "Measured Broad-Phase Speedup",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 42.125,
+      "end_s": 52.525,
+      "heading": "Limits & Next Test",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

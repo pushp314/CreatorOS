@@ -1,0 +1,112 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.20,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Why{\r} does a light
+Dialogue: 0,0:00:00.20,0:00:00.46,Default,,0,0,0,,Why {\c&H0064D5FF&\fscx108\fscy108}does{\r} a light
+Dialogue: 0,0:00:00.46,0:00:00.59,Default,,0,0,0,,Why does {\c&H0064D5FF&\fscx108\fscy108}a{\r} light
+Dialogue: 0,0:00:00.59,0:00:00.89,Default,,0,0,0,,Why does a {\c&H0064D5FF&\fscx108\fscy108}light{\r}
+Dialogue: 0,0:00:00.91,0:00:01.17,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}ball{\r} bounce right off
+Dialogue: 0,0:00:01.17,0:00:01.56,Default,,0,0,0,,ball {\c&H0064D5FF&\fscx108\fscy108}bounce{\r} right off
+Dialogue: 0,0:00:01.56,0:00:01.89,Default,,0,0,0,,ball bounce {\c&H0064D5FF&\fscx108\fscy108}right{\r} off
+Dialogue: 0,0:00:01.89,0:00:02.06,Default,,0,0,0,,ball bounce right {\c&H0064D5FF&\fscx108\fscy108}off{\r}
+Dialogue: 0,0:00:02.08,0:00:02.21,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}a{\r} heavy crate?
+Dialogue: 0,0:00:02.21,0:00:02.54,Default,,0,0,0,,a {\c&H0064D5FF&\fscx108\fscy108}heavy{\r} crate?
+Dialogue: 0,0:00:02.54,0:00:03.01,Default,,0,0,0,,a heavy {\c&H0064D5FF&\fscx108\fscy108}crate?{\r}
+Dialogue: 0,0:00:03.03,0:00:03.29,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Mass{\r} changes how the
+Dialogue: 0,0:00:03.29,0:00:03.74,Default,,0,0,0,,Mass {\c&H0064D5FF&\fscx108\fscy108}changes{\r} how the
+Dialogue: 0,0:00:03.74,0:00:03.94,Default,,0,0,0,,Mass changes {\c&H0064D5FF&\fscx108\fscy108}how{\r} the
+Dialogue: 0,0:00:03.94,0:00:04.11,Default,,0,0,0,,Mass changes how {\c&H0064D5FF&\fscx108\fscy108}the{\r}
+Dialogue: 0,0:00:04.13,0:00:04.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}exact{\r} same collision
+Dialogue: 0,0:00:04.46,0:00:04.72,Default,,0,0,0,,exact {\c&H0064D5FF&\fscx108\fscy108}same{\r} collision
+Dialogue: 0,0:00:04.72,0:00:05.28,Default,,0,0,0,,exact same {\c&H0064D5FF&\fscx108\fscy108}collision{\r}
+Dialogue: 0,0:00:05.30,0:00:05.76,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}impulse{\r} accelerates each
+Dialogue: 0,0:00:05.76,0:00:06.48,Default,,0,0,0,,impulse {\c&H0064D5FF&\fscx108\fscy108}accelerates{\r} each
+Dialogue: 0,0:00:06.48,0:00:06.72,Default,,0,0,0,,impulse accelerates {\c&H0064D5FF&\fscx108\fscy108}each{\r}
+Dialogue: 0,0:00:06.74,0:00:07.28,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}body.{\r}
+Dialogue: 0,0:00:08.32,0:00:08.77,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Without{\r} angular momentum,
+Dialogue: 0,0:00:08.77,0:00:09.22,Default,,0,0,0,,Without {\c&H0064D5FF&\fscx108\fscy108}angular{\r} momentum,
+Dialogue: 0,0:00:09.22,0:00:09.88,Default,,0,0,0,,Without angular {\c&H0064D5FF&\fscx108\fscy108}momentum,{\r}
+Dialogue: 0,0:00:09.90,0:00:10.35,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Coulomb{\r} friction, and
+Dialogue: 0,0:00:10.35,0:00:11.02,Default,,0,0,0,,Coulomb {\c&H0064D5FF&\fscx108\fscy108}friction,{\r} and
+Dialogue: 0,0:00:11.02,0:00:11.19,Default,,0,0,0,,Coulomb friction, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:11.21,0:00:11.73,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}sleeping{\r} thresholds,
+Dialogue: 0,0:00:11.73,0:00:12.51,Default,,0,0,0,,sleeping {\c&H0064D5FF&\fscx108\fscy108}thresholds,{\r}
+Dialogue: 0,0:00:12.53,0:00:12.98,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}stacked{\r} boxes sink, tip
+Dialogue: 0,0:00:12.98,0:00:13.30,Default,,0,0,0,,stacked {\c&H0064D5FF&\fscx108\fscy108}boxes{\r} sink, tip
+Dialogue: 0,0:00:13.30,0:00:13.72,Default,,0,0,0,,stacked boxes {\c&H0064D5FF&\fscx108\fscy108}sink,{\r} tip
+Dialogue: 0,0:00:13.72,0:00:13.89,Default,,0,0,0,,stacked boxes sink, {\c&H0064D5FF&\fscx108\fscy108}tip{\r}
+Dialogue: 0,0:00:13.91,0:00:14.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}weirdly,{\r} or jitter
+Dialogue: 0,0:00:14.52,0:00:14.65,Default,,0,0,0,,weirdly, {\c&H0064D5FF&\fscx108\fscy108}or{\r} jitter
+Dialogue: 0,0:00:14.65,0:00:15.02,Default,,0,0,0,,weirdly, or {\c&H0064D5FF&\fscx108\fscy108}jitter{\r}
+Dialogue: 0,0:00:15.04,0:00:15.76,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}forever.{\r}
+Dialogue: 0,0:00:16.88,0:00:17.00,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} built a lightweight
+Dialogue: 0,0:00:17.00,0:00:17.31,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}built{\r} a lightweight
+Dialogue: 0,0:00:17.31,0:00:17.44,Default,,0,0,0,,We built {\c&H0064D5FF&\fscx108\fscy108}a{\r} lightweight
+Dialogue: 0,0:00:17.44,0:00:18.10,Default,,0,0,0,,We built a {\c&H0064D5FF&\fscx108\fscy108}lightweight{\r}
+Dialogue: 0,0:00:18.12,0:00:18.43,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}rigid{\r} body solver with
+Dialogue: 0,0:00:18.43,0:00:18.68,Default,,0,0,0,,rigid {\c&H0064D5FF&\fscx108\fscy108}body{\r} solver with
+Dialogue: 0,0:00:18.68,0:00:19.06,Default,,0,0,0,,rigid body {\c&H0064D5FF&\fscx108\fscy108}solver{\r} with
+Dialogue: 0,0:00:19.06,0:00:19.28,Default,,0,0,0,,rigid body solver {\c&H0064D5FF&\fscx108\fscy108}with{\r}
+Dialogue: 0,0:00:19.30,0:00:19.71,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}mass,{\r} moment of inertia,
+Dialogue: 0,0:00:19.71,0:00:20.08,Default,,0,0,0,,mass, {\c&H0064D5FF&\fscx108\fscy108}moment{\r} of inertia,
+Dialogue: 0,0:00:20.08,0:00:20.21,Default,,0,0,0,,mass, moment {\c&H0064D5FF&\fscx108\fscy108}of{\r} inertia,
+Dialogue: 0,0:00:20.21,0:00:20.78,Default,,0,0,0,,mass, moment of {\c&H0064D5FF&\fscx108\fscy108}inertia,{\r}
+Dialogue: 0,0:00:20.80,0:00:21.64,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}restitution,{\r} friction,
+Dialogue: 0,0:00:21.64,0:00:22.28,Default,,0,0,0,,restitution, {\c&H0064D5FF&\fscx108\fscy108}friction,{\r}
+Dialogue: 0,0:00:22.30,0:00:22.79,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}position{\r} correction, and
+Dialogue: 0,0:00:22.79,0:00:23.57,Default,,0,0,0,,position {\c&H0064D5FF&\fscx108\fscy108}correction,{\r} and
+Dialogue: 0,0:00:23.57,0:00:23.74,Default,,0,0,0,,position correction, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:23.76,0:00:24.32,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}automatic{\r} sleeping.
+Dialogue: 0,0:00:24.32,0:00:25.10,Default,,0,0,0,,automatic {\c&H0064D5FF&\fscx108\fscy108}sleeping.{\r}
+Dialogue: 0,0:00:26.25,0:00:26.60,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Boxes{\r} fell and settled
+Dialogue: 0,0:00:26.60,0:00:26.87,Default,,0,0,0,,Boxes {\c&H0064D5FF&\fscx108\fscy108}fell{\r} and settled
+Dialogue: 0,0:00:26.87,0:00:27.08,Default,,0,0,0,,Boxes fell {\c&H0064D5FF&\fscx108\fscy108}and{\r} settled
+Dialogue: 0,0:00:27.08,0:00:27.54,Default,,0,0,0,,Boxes fell and {\c&H0064D5FF&\fscx108\fscy108}settled{\r}
+Dialogue: 0,0:00:27.56,0:00:28.22,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}cleanly,{\r} high-friction
+Dialogue: 0,0:00:28.22,0:00:29.02,Default,,0,0,0,,cleanly, {\c&H0064D5FF&\fscx108\fscy108}high-friction{\r}
+Dialogue: 0,0:00:29.04,0:00:29.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}slides{\r} stopped faster than
+Dialogue: 0,0:00:29.46,0:00:29.94,Default,,0,0,0,,slides {\c&H0064D5FF&\fscx108\fscy108}stopped{\r} faster than
+Dialogue: 0,0:00:29.94,0:00:30.35,Default,,0,0,0,,slides stopped {\c&H0064D5FF&\fscx108\fscy108}faster{\r} than
+Dialogue: 0,0:00:30.35,0:00:30.61,Default,,0,0,0,,slides stopped faster {\c&H0064D5FF&\fscx108\fscy108}than{\r}
+Dialogue: 0,0:00:30.63,0:00:31.01,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}ice,{\r} rolling spheres spun
+Dialogue: 0,0:00:31.01,0:00:31.49,Default,,0,0,0,,ice, {\c&H0064D5FF&\fscx108\fscy108}rolling{\r} spheres spun
+Dialogue: 0,0:00:31.49,0:00:31.97,Default,,0,0,0,,ice, rolling {\c&H0064D5FF&\fscx108\fscy108}spheres{\r} spun
+Dialogue: 0,0:00:31.97,0:00:32.23,Default,,0,0,0,,ice, rolling spheres {\c&H0064D5FF&\fscx108\fscy108}spun{\r}
+Dialogue: 0,0:00:32.25,0:00:32.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}down{\r} ramps, and elastic
+Dialogue: 0,0:00:32.52,0:00:33.04,Default,,0,0,0,,down {\c&H0064D5FF&\fscx108\fscy108}ramps,{\r} and elastic
+Dialogue: 0,0:00:33.04,0:00:33.25,Default,,0,0,0,,down ramps, {\c&H0064D5FF&\fscx108\fscy108}and{\r} elastic
+Dialogue: 0,0:00:33.25,0:00:33.71,Default,,0,0,0,,down ramps, and {\c&H0064D5FF&\fscx108\fscy108}elastic{\r}
+Dialogue: 0,0:00:33.73,0:00:34.28,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}momentum{\r} stayed conserved.
+Dialogue: 0,0:00:34.28,0:00:34.70,Default,,0,0,0,,momentum {\c&H0064D5FF&\fscx108\fscy108}stayed{\r} conserved.
+Dialogue: 0,0:00:34.70,0:00:35.61,Default,,0,0,0,,momentum stayed {\c&H0064D5FF&\fscx108\fscy108}conserved.{\r}
+Dialogue: 0,0:00:36.50,0:00:37.19,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Limitation:{\r}
+Dialogue: 0,0:00:37.21,0:00:37.36,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}we{\r} do not claim
+Dialogue: 0,0:00:37.36,0:00:37.50,Default,,0,0,0,,we {\c&H0064D5FF&\fscx108\fscy108}do{\r} not claim
+Dialogue: 0,0:00:37.50,0:00:37.71,Default,,0,0,0,,we do {\c&H0064D5FF&\fscx108\fscy108}not{\r} claim
+Dialogue: 0,0:00:37.71,0:00:38.05,Default,,0,0,0,,we do not {\c&H0064D5FF&\fscx108\fscy108}claim{\r}
+Dialogue: 0,0:00:38.07,0:00:38.50,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}energy{\r} conservation in
+Dialogue: 0,0:00:38.50,0:00:39.35,Default,,0,0,0,,energy {\c&H0064D5FF&\fscx108\fscy108}conservation{\r} in
+Dialogue: 0,0:00:39.35,0:00:39.48,Default,,0,0,0,,energy conservation {\c&H0064D5FF&\fscx108\fscy108}in{\r}
+Dialogue: 0,0:00:39.50,0:00:40.28,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}dissipative{\r} friction
+Dialogue: 0,0:00:40.28,0:00:40.83,Default,,0,0,0,,dissipative {\c&H0064D5FF&\fscx108\fscy108}friction{\r}
+Dialogue: 0,0:00:40.85,0:00:41.37,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}demos.{\r}
+Dialogue: 0,0:00:41.39,0:00:41.85,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} let's teach Kavi's
+Dialogue: 0,0:00:41.85,0:00:42.14,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}let's{\r} teach Kavi's
+Dialogue: 0,0:00:42.14,0:00:42.50,Default,,0,0,0,,Next, let's {\c&H0064D5FF&\fscx108\fscy108}teach{\r} Kavi's
+Dialogue: 0,0:00:42.50,0:00:42.83,Default,,0,0,0,,Next, let's teach {\c&H0064D5FF&\fscx108\fscy108}Kavi's{\r}
+Dialogue: 0,0:00:42.85,0:00:43.21,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}hands{\r} to grab real
+Dialogue: 0,0:00:43.21,0:00:43.35,Default,,0,0,0,,hands {\c&H0064D5FF&\fscx108\fscy108}to{\r} grab real
+Dialogue: 0,0:00:43.35,0:00:43.64,Default,,0,0,0,,hands to {\c&H0064D5FF&\fscx108\fscy108}grab{\r} real
+Dialogue: 0,0:00:43.64,0:00:43.90,Default,,0,0,0,,hands to grab {\c&H0064D5FF&\fscx108\fscy108}real{\r}
+Dialogue: 0,0:00:43.92,0:00:44.60,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}objects!{\r}

@@ -1,0 +1,125 @@
+1
+00:00:00,000 --> 00:00:00,872
+How do you animate
+
+2
+00:00:00,892 --> 00:00:02,359
+flags, ropes, and
+doorway
+
+3
+00:00:02,379 --> 00:00:03,488
+curtains so they never
+
+4
+00:00:03,508 --> 00:00:04,797
+stretch like rubber
+under
+
+5
+00:00:04,817 --> 00:00:05,560
+strong wind?
+
+6
+00:00:06,650 --> 00:00:08,223
+Our naive damped
+spring
+
+7
+00:00:08,243 --> 00:00:09,896
+baseline stretched up
+to
+
+8
+00:00:09,916 --> 00:00:11,330
+446.881 percent under
+
+9
+00:00:11,350 --> 00:00:13,082
+strong gusts because
+high
+
+10
+00:00:13,102 --> 00:00:14,915
+stiffness causes
+bouncing
+
+11
+00:00:14,935 --> 00:00:16,010
+instability.
+
+12
+00:00:17,425 --> 00:00:18,840
+XPBD enforces distance
+
+13
+00:00:18,860 --> 00:00:20,527
+compliance, soft
+bending
+
+14
+00:00:20,547 --> 00:00:22,142
+resistance, and
+capsule
+
+15
+00:00:22,162 --> 00:00:23,577
+collisions directly on
+
+16
+00:00:23,597 --> 00:00:24,797
+positions over four
+
+17
+00:00:24,817 --> 00:00:26,145
+substeps per frame.
+
+18
+00:00:27,375 --> 00:00:29,469
+Maximum stretch
+dropped
+
+19
+00:00:29,489 --> 00:00:31,382
+from 446.881 percent
+on
+
+20
+00:00:31,402 --> 00:00:33,294
+the damped spring down
+
+21
+00:00:33,314 --> 00:00:35,005
+to 0.786 percent with
+
+22
+00:00:35,025 --> 00:00:37,119
+XPBD while staying
+silky
+
+23
+00:00:37,139 --> 00:00:37,995
+smooth!
+
+24
+00:00:39,225 --> 00:00:40,382
+These are still 2D
+
+25
+00:00:40,402 --> 00:00:42,030
+ribbons rather than
+full
+
+26
+00:00:42,050 --> 00:00:43,873
+3D triangle cloth
+meshes.
+
+27
+00:00:43,893 --> 00:00:45,443
+Next, we unify rain,
+
+28
+00:00:45,463 --> 00:00:47,385
+leaves, dust, and
+wind!

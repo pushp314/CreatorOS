@@ -1,0 +1,18 @@
+{
+  "provider": "kokoro",
+  "model": "hexgrad/Kokoro-82M",
+  "license": "Apache-2.0",
+  "voice_id": "af_heart",
+  "device": "mps",
+  "speed": 1.03,
+  "segments": [
+    {
+      "id": "mira_1",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/results/mf4i_dialogue/mira/mira_1.wav",
+      "sample_rate": 24000,
+      "duration": 3.35,
+      "peak_amp": 0.71
+    }
+  ],
+  "elapsed_seconds": 5.884
+}

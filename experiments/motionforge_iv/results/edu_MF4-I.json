@@ -1,0 +1,39 @@
+{
+  "edu_id": "MF4-I_edu",
+  "video": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/videos/MF4-I_edu.mp4",
+  "sheet": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/results/sheet_MF4-I_edu.jpg",
+  "duration_s": 51.725,
+  "word_count": 106,
+  "mean_mouth_open": 0.3269,
+  "talking_frames_pct": 72.7,
+  "qa": {
+    "passed": true,
+    "file_size_mb": 22.78,
+    "format_duration_s": 51.733,
+    "video_duration_s": 51.733,
+    "audio_duration_s": 51.68,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -14.6,
+    "true_peak_dbfs": -2.3,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  },
+  "sha256": "74a509ff33dc0a4d1bfa915c659d8c4dd4febc92bbdcf6ebf8dc5eb7877b763c",
+  "file_size_bytes": 23882478
+}

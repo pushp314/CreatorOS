@@ -1,0 +1,150 @@
+1
+00:00:00,000 --> 00:00:01,504
+Two characters, a
+blocked
+
+2
+00:00:01,524 --> 00:00:03,060
+path, a package
+handoff,
+
+3
+00:00:03,080 --> 00:00:04,491
+wind, rain, a swinging
+
+4
+00:00:04,511 --> 00:00:05,767
+door, and event-driven
+
+5
+00:00:05,787 --> 00:00:06,576
+stereo sound —
+
+6
+00:00:06,596 --> 00:00:07,571
+built locally on a
+
+7
+00:00:07,591 --> 00:00:08,120
+laptop!
+
+8
+00:00:09,450 --> 00:00:10,874
+Instead of
+regenerating
+
+9
+00:00:10,894 --> 00:00:12,353
+entire videos blindly,
+
+10
+00:00:12,373 --> 00:00:13,660
+every crate, flag,
+
+11
+00:00:13,680 --> 00:00:15,311
+raindrop, footstep,
+and
+
+12
+00:00:15,331 --> 00:00:16,618
+voice runs on reusable
+
+13
+00:00:16,638 --> 00:00:17,910
+CreatorOS modules.
+
+14
+00:00:19,175 --> 00:00:20,593
+Kavi speaks with
+Kokoro
+
+15
+00:00:20,613 --> 00:00:22,138
+Puck, Mira answers
+with
+
+16
+00:00:22,158 --> 00:00:23,468
+Kokoro Heart, A-star
+
+17
+00:00:23,488 --> 00:00:25,013
+guides detours, atomic
+
+18
+00:00:25,033 --> 00:00:26,235
+ownership locks the
+
+19
+00:00:26,255 --> 00:00:27,709
+parcel, and XPBD moves
+
+20
+00:00:27,729 --> 00:00:28,915
+the rooftop flag.
+
+21
+00:00:30,125 --> 00:00:31,565
+The entire rooftop
+scene
+
+22
+00:00:31,585 --> 00:00:33,547
+simulated
+deterministically,
+
+23
+00:00:33,567 --> 00:00:35,216
+passed automated
+technical
+
+24
+00:00:35,236 --> 00:00:36,571
+QA, stayed cool under
+
+25
+00:00:36,591 --> 00:00:38,066
+memory limits, and
+cost
+
+26
+00:00:38,086 --> 00:00:39,025
+zero dollars.
+
+27
+00:00:40,250 --> 00:00:41,101
+Limits remain:
+
+28
+00:00:41,121 --> 00:00:42,407
+Mira needs multi-view
+
+29
+00:00:42,427 --> 00:00:44,004
+sprites and facial
+acting
+
+30
+00:00:44,024 --> 00:00:45,165
+still needs deeper
+
+31
+00:00:45,185 --> 00:00:45,855
+emotion.
+
+32
+00:00:45,875 --> 00:00:46,435
+Next stop:
+
+33
+00:00:46,455 --> 00:00:47,669
+MotionForge Five —
+
+34
+00:00:47,689 --> 00:00:49,048
+expressive acting and
+
+35
+00:00:49,068 --> 00:00:49,830
+dialogue!

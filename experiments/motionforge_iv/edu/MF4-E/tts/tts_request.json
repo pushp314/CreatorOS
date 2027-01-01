@@ -1,0 +1,33 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "When a crate blocks the walkway, how does a character choose a smart detour without calling a giant AI model every frame?",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s2",
+      "narration": "Language models are slow and unpredictable for real-time footwork. Deterministic math handles obstacles in under a millisecond.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s3",
+      "narration": "We divide the rooftop into cells, run eight-connected A-star search with corner protection, replan automatically when blocked, and blend smooth arrival steering.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s4",
+      "narration": "You can literally watch explored blue nodes flood around the red wall before locking onto the shortest green route, plus separation when two agents cross.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s5",
+      "narration": "Grid cells create slightly boxy corners unless smoothed. Next, we compare two solvers for flags, ropes, and curtains!",
+      "pause_after": 0.25
+    }
+  ]
+}

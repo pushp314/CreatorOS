@@ -1,0 +1,9 @@
+[hook] How do you animate flags, ropes, and doorway curtains so they never stretch like rubber under strong wind?
+
+[problem] Our naive damped spring baseline stretched up to 446.881 percent under strong gusts because high stiffness causes bouncing instability.
+
+[method] XPBD enforces distance compliance, soft bending resistance, and capsule collisions directly on positions over four substeps per frame.
+
+[comparison] Maximum stretch dropped from 446.881 percent on the damped spring down to 0.786 percent with XPBD while staying silky smooth!
+
+[conclusion] These are still 2D ribbons rather than full 3D triangle cloth meshes. Next, we unify rain, leaves, dust, and wind!

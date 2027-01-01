@@ -1,0 +1,152 @@
+1
+00:00:00,000 --> 00:00:01,035
+Meet Mira, our new
+
+2
+00:00:01,055 --> 00:00:01,994
+original courier
+
+3
+00:00:02,014 --> 00:00:02,729
+character!
+
+4
+00:00:02,749 --> 00:00:03,943
+How do two independent
+
+5
+00:00:03,963 --> 00:00:05,030
+rigs shake hands and
+
+6
+00:00:05,050 --> 00:00:06,309
+pass a package without
+
+7
+00:00:06,329 --> 00:00:07,000
+clipping?
+
+8
+00:00:08,250 --> 00:00:09,747
+Without separation
+forces
+
+9
+00:00:09,767 --> 00:00:11,232
+and ownership locks,
+two
+
+10
+00:00:11,252 --> 00:00:12,815
+walking characters
+overlap
+
+11
+00:00:12,835 --> 00:00:13,606
+like ghosts or
+
+12
+00:00:13,626 --> 00:00:15,124
+accidentally hold the
+same
+
+13
+00:00:15,144 --> 00:00:16,430
+box simultaneously.
+
+14
+00:00:17,875 --> 00:00:18,949
+Each actor runs its
+
+15
+00:00:18,969 --> 00:00:20,591
+own rig, collider,
+cloth
+
+16
+00:00:20,611 --> 00:00:21,958
+physics, and voice.
+
+17
+00:00:21,978 --> 00:00:23,463
+Shared world targets
+line
+
+18
+00:00:23,483 --> 00:00:24,660
+up handshakes, and
+
+19
+00:00:24,680 --> 00:00:25,823
+transfer locks swap
+
+20
+00:00:25,843 --> 00:00:27,190
+ownership in one
+atomic
+
+21
+00:00:27,210 --> 00:00:27,655
+step.
+
+22
+00:00:28,775 --> 00:00:30,236
+Kavi and Mira
+approached,
+
+23
+00:00:30,256 --> 00:00:30,930
+kept natural
+
+24
+00:00:30,950 --> 00:00:32,411
+conversational
+spacing,
+
+25
+00:00:32,431 --> 00:00:33,798
+exchanged a package
+with
+
+26
+00:00:33,818 --> 00:00:35,027
+zero dual ownership,
+
+27
+00:00:35,047 --> 00:00:36,257
+walked together, and
+
+28
+00:00:36,277 --> 00:00:37,695
+pushed a crate
+jointly.
+
+29
+00:00:38,950 --> 00:00:39,364
+Caveat:
+
+30
+00:00:39,384 --> 00:00:40,737
+Mira currently uses a
+
+31
+00:00:40,757 --> 00:00:42,111
+single neutral sprite
+
+32
+00:00:42,131 --> 00:00:43,629
+while Kavi has multi-
+view
+
+33
+00:00:43,649 --> 00:00:44,243
+assets.
+
+34
+00:00:44,263 --> 00:00:45,291
+Next, let's give
+
+35
+00:00:45,311 --> 00:00:47,010
+characters
+pathfinding!

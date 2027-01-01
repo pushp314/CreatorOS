@@ -1,0 +1,161 @@
+{
+  "scene_id": "rooftop_delivery_mf4i",
+  "title": "The Rooftop Delivery",
+  "environment": {
+    "location": "sunset_rooftop",
+    "ground_y": 1460,
+    "base_wind_x": -185.0,
+    "gust_amp": 165.0,
+    "rain_start_s": 19.0
+  },
+  "entities": [
+    {
+      "entity_id": "kavi",
+      "kind": "character",
+      "transform": {
+        "x": 200.0,
+        "y": 1460.0,
+        "scale": 0.9
+      },
+      "components": {
+        "voice": "kokoro/am_puck",
+        "rig": "14_part_lbs"
+      }
+    },
+    {
+      "entity_id": "mira",
+      "kind": "character",
+      "transform": {
+        "x": 1150.0,
+        "y": 1460.0,
+        "scale": 0.87
+      },
+      "components": {
+        "voice": "kokoro/af_heart",
+        "rig": "single_sprite_ik_arm"
+      }
+    },
+    {
+      "entity_id": "parcel",
+      "kind": "prop",
+      "transform": {
+        "x": 250.0,
+        "y": 1120.0
+      },
+      "components": {
+        "mass_kg": 1.8,
+        "material": "wood",
+        "initial_owner": "kavi"
+      }
+    },
+    {
+      "entity_id": "crate",
+      "kind": "prop",
+      "transform": {
+        "x": 640.0,
+        "y": 1396.0
+      },
+      "components": {
+        "mass_kg": 14.0,
+        "material": "wood",
+        "blocking": true
+      }
+    },
+    {
+      "entity_id": "rooftop_flag",
+      "kind": "cloth",
+      "transform": {
+        "x": 1460.0,
+        "y": 820.0
+      },
+      "components": {
+        "solver": "XPBDChain",
+        "nodes": 12
+      }
+    },
+    {
+      "entity_id": "shelter_door",
+      "kind": "door",
+      "transform": {
+        "x": 1690.0,
+        "y": 1200.0
+      },
+      "components": {
+        "hinge_deg_closed": 0.0,
+        "hinge_deg_open": 82.0
+      }
+    },
+    {
+      "entity_id": "weather_rain",
+      "kind": "emitter",
+      "transform": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "components": {
+        "max_particles": 900,
+        "shared_wind": true
+      }
+    }
+  ],
+  "timeline_events": [
+    {
+      "time_s": 0.0,
+      "action": "kavi_enter_carry"
+    },
+    {
+      "time_s": 5.5,
+      "action": "kavi_push_crate"
+    },
+    {
+      "time_s": 10.5,
+      "action": "mira_enter_speak"
+    },
+    {
+      "time_s": 14.5,
+      "action": "kavi_reply_handoff"
+    },
+    {
+      "time_s": 16.9,
+      "action": "atomic_transfer_parcel",
+      "from": "kavi",
+      "to": "mira"
+    },
+    {
+      "time_s": 19.0,
+      "action": "rain_start_and_door_open"
+    },
+    {
+      "time_s": 23.5,
+      "action": "both_walk_to_shelter"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "mira",
+      "start_s": 10.8,
+      "voice": "kokoro/af_heart",
+      "text": "Kavi! Storm's rolling in \u2014 do you have the parcel?"
+    },
+    {
+      "speaker": "kavi",
+      "start_s": 14.8,
+      "voice": "kokoro/am_puck",
+      "text": "Got it! Passing it over now \u2014 watch the doorway!"
+    }
+  ],
+  "camera": {
+    "mode": "smooth_follow",
+    "shake_on_impact": true
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 28.0,
+    "resource_profile": "eco_4gb"
+  },
+  "metadata": {
+    "license": "Apache-2.0 FLUX.2 Klein 4B + Apache-2.0 Kokoro-82M + MIT/CC0 CreatorOS"
+  }
+}

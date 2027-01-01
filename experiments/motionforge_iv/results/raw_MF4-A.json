@@ -1,0 +1,51 @@
+{
+  "experiment_id": "MF4-A",
+  "video": "experiments/motionforge_iv/videos/MF4-A.mp4",
+  "sheet": "experiments/motionforge_iv/results/sheet_MF4-A.jpg",
+  "strip": "experiments/motionforge_iv/results/strip_MF4-A.jpg",
+  "plot": "experiments/motionforge_iv/results/plot_MF4-A.png",
+  "sha256": "81c759080b2e8748fb1d2ee2eff90f845ee5165ce19eda17edb4f5d37bb88eb2",
+  "file_size_bytes": 2820350,
+  "duration_s": 14.0,
+  "sim_time_s": 0.136,
+  "render_time_s": 22.788,
+  "effective_fps": 18.43,
+  "qa": {
+    "passed": true,
+    "file_size_mb": 2.69,
+    "format_duration_s": 14.0,
+    "video_duration_s": 14.0,
+    "audio_duration_s": 13.952,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -18.0,
+    "true_peak_dbfs": -1.9,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  },
+  "scalability_250": {
+    "contacts_match": true,
+    "contacts": 40,
+    "naive_checks": 31125,
+    "spatial_checks": 220,
+    "naive_ms": 4.568,
+    "spatial_ms": 0.208,
+    "speedup_x": 22.0
+  },
+  "ccd_caught_toi": 0.583
+}

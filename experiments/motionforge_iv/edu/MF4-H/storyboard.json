@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF4-H_edu",
+  "title": "Turning Physics Events Into Stereo Sound",
+  "raw_source": "experiments/motionforge_iv/videos/MF4-H.mp4",
+  "total_duration_s": 48.325,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 7.375,
+      "heading": "Why Does Sound Make Physics Feel Heavy?",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 7.375,
+      "end_s": 15.15,
+      "heading": "Hand-Placing SFX Breaks Easily",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 15.15,
+      "end_s": 27.25,
+      "heading": "Material Synth + Speech Ducking",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 27.25,
+      "end_s": 38.425,
+      "heading": "Broadcast-Safe Mastering",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 38.425,
+      "end_s": 47.725,
+      "heading": "Final Showcase Next!",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[hook] Why does a light ball bounce right off a heavy crate? Mass changes how the exact same collision impulse accelerates each body.
+
+[problem] Without angular momentum, Coulomb friction, and sleeping thresholds, stacked boxes sink, tip weirdly, or jitter forever.
+
+[method] We built a lightweight rigid body solver with mass, moment of inertia, restitution, friction, position correction, and automatic sleeping.
+
+[results] Boxes fell and settled cleanly, high-friction slides stopped faster than ice, rolling spheres spun down ramps, and elastic momentum stayed conserved.
+
+[conclusion] Limitation: we do not claim energy conservation in dissipative friction demos. Next, let's teach Kavi's hands to grab real objects!

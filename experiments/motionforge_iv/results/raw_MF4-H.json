@@ -1,0 +1,49 @@
+{
+  "experiment_id": "MF4-H",
+  "video": "experiments/motionforge_iv/videos/MF4-H.mp4",
+  "sheet": "experiments/motionforge_iv/results/sheet_MF4-H.jpg",
+  "strip": "experiments/motionforge_iv/results/strip_MF4-H.jpg",
+  "plot": "experiments/motionforge_iv/results/plot_MF4-H.png",
+  "sha256": "04ad1d95536a4deddde0897a426f5acd4d71b0bbc93965fedb39abaf81f4581e",
+  "file_size_bytes": 2488699,
+  "duration_s": 14.0,
+  "sim_time_s": 0.0,
+  "render_time_s": 25.149,
+  "effective_fps": 16.7,
+  "qa": {
+    "passed": true,
+    "file_size_mb": 2.37,
+    "format_duration_s": 14.0,
+    "video_duration_s": 14.0,
+    "audio_duration_s": 13.952,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -15.5,
+    "true_peak_dbfs": -1.5,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  },
+  "event_count": 9,
+  "materials": [
+    "concrete",
+    "wood",
+    "metal",
+    "door",
+    "water"
+  ]
+}

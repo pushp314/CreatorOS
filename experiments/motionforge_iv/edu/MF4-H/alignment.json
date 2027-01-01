@@ -1,0 +1,521 @@
+{
+  "words": [
+    {
+      "word": "How",
+      "start": 0.0,
+      "end": 0.187
+    },
+    {
+      "word": "do",
+      "start": 0.187,
+      "end": 0.311
+    },
+    {
+      "word": "you",
+      "start": 0.311,
+      "end": 0.498
+    },
+    {
+      "word": "make",
+      "start": 0.498,
+      "end": 0.747
+    },
+    {
+      "word": "concrete",
+      "start": 0.747,
+      "end": 1.244
+    },
+    {
+      "word": "footsteps,",
+      "start": 1.244,
+      "end": 1.96
+    },
+    {
+      "word": "wood",
+      "start": 1.96,
+      "end": 2.209
+    },
+    {
+      "word": "bumps,",
+      "start": 2.209,
+      "end": 2.676
+    },
+    {
+      "word": "metal",
+      "start": 2.676,
+      "end": 2.987
+    },
+    {
+      "word": "clangs,",
+      "start": 2.987,
+      "end": 3.516
+    },
+    {
+      "word": "and",
+      "start": 3.516,
+      "end": 3.702
+    },
+    {
+      "word": "rain",
+      "start": 3.702,
+      "end": 3.951
+    },
+    {
+      "word": "line",
+      "start": 3.951,
+      "end": 4.2
+    },
+    {
+      "word": "up",
+      "start": 4.2,
+      "end": 4.324
+    },
+    {
+      "word": "perfectly",
+      "start": 4.324,
+      "end": 4.884
+    },
+    {
+      "word": "with",
+      "start": 4.884,
+      "end": 5.133
+    },
+    {
+      "word": "animated",
+      "start": 5.133,
+      "end": 5.631
+    },
+    {
+      "word": "motion?",
+      "start": 5.631,
+      "end": 6.16
+    },
+    {
+      "word": "Placing",
+      "start": 7.375,
+      "end": 7.801
+    },
+    {
+      "word": "sound",
+      "start": 7.801,
+      "end": 8.105
+    },
+    {
+      "word": "effects",
+      "start": 8.105,
+      "end": 8.531
+    },
+    {
+      "word": "manually",
+      "start": 8.531,
+      "end": 9.017
+    },
+    {
+      "word": "breaks",
+      "start": 9.017,
+      "end": 9.382
+    },
+    {
+      "word": "the",
+      "start": 9.382,
+      "end": 9.565
+    },
+    {
+      "word": "moment",
+      "start": 9.565,
+      "end": 9.93
+    },
+    {
+      "word": "timing",
+      "start": 9.93,
+      "end": 10.295
+    },
+    {
+      "word": "changes.",
+      "start": 10.295,
+      "end": 10.873
+    },
+    {
+      "word": "Instead,",
+      "start": 10.873,
+      "end": 11.451
+    },
+    {
+      "word": "physics",
+      "start": 11.451,
+      "end": 11.876
+    },
+    {
+      "word": "events",
+      "start": 11.876,
+      "end": 12.241
+    },
+    {
+      "word": "should",
+      "start": 12.241,
+      "end": 12.606
+    },
+    {
+      "word": "trigger",
+      "start": 12.606,
+      "end": 13.032
+    },
+    {
+      "word": "their",
+      "start": 13.032,
+      "end": 13.336
+    },
+    {
+      "word": "own",
+      "start": 13.336,
+      "end": 13.519
+    },
+    {
+      "word": "audio.",
+      "start": 13.519,
+      "end": 13.975
+    },
+    {
+      "word": "Every",
+      "start": 15.15,
+      "end": 15.514
+    },
+    {
+      "word": "impact",
+      "start": 15.514,
+      "end": 15.951
+    },
+    {
+      "word": "emits",
+      "start": 15.951,
+      "end": 16.315
+    },
+    {
+      "word": "material,",
+      "start": 16.315,
+      "end": 17.08
+    },
+    {
+      "word": "speed,",
+      "start": 17.08,
+      "end": 17.626
+    },
+    {
+      "word": "and",
+      "start": 17.626,
+      "end": 17.845
+    },
+    {
+      "word": "screen",
+      "start": 17.845,
+      "end": 18.282
+    },
+    {
+      "word": "X",
+      "start": 18.282,
+      "end": 18.428
+    },
+    {
+      "word": "position.",
+      "start": 18.428,
+      "end": 19.192
+    },
+    {
+      "word": "We",
+      "start": 19.192,
+      "end": 19.338
+    },
+    {
+      "word": "synthesize",
+      "start": 19.338,
+      "end": 20.067
+    },
+    {
+      "word": "stereo",
+      "start": 20.067,
+      "end": 20.504
+    },
+    {
+      "word": "SFX",
+      "start": 20.504,
+      "end": 20.722
+    },
+    {
+      "word": "in",
+      "start": 20.722,
+      "end": 20.868
+    },
+    {
+      "word": "pure",
+      "start": 20.868,
+      "end": 21.159
+    },
+    {
+      "word": "Python,",
+      "start": 21.159,
+      "end": 21.778
+    },
+    {
+      "word": "mix",
+      "start": 21.778,
+      "end": 21.997
+    },
+    {
+      "word": "rain",
+      "start": 21.997,
+      "end": 22.288
+    },
+    {
+      "word": "and",
+      "start": 22.288,
+      "end": 22.507
+    },
+    {
+      "word": "wind",
+      "start": 22.507,
+      "end": 22.798
+    },
+    {
+      "word": "loops,",
+      "start": 22.798,
+      "end": 23.344
+    },
+    {
+      "word": "and",
+      "start": 23.344,
+      "end": 23.563
+    },
+    {
+      "word": "duck",
+      "start": 23.563,
+      "end": 23.854
+    },
+    {
+      "word": "beds",
+      "start": 23.854,
+      "end": 24.145
+    },
+    {
+      "word": "cleanly",
+      "start": 24.145,
+      "end": 24.655
+    },
+    {
+      "word": "beneath",
+      "start": 24.655,
+      "end": 25.165
+    },
+    {
+      "word": "dialogue.",
+      "start": 25.165,
+      "end": 25.93
+    },
+    {
+      "word": "All",
+      "start": 27.25,
+      "end": 27.505
+    },
+    {
+      "word": "audio",
+      "start": 27.505,
+      "end": 27.931
+    },
+    {
+      "word": "masters",
+      "start": 27.931,
+      "end": 28.527
+    },
+    {
+      "word": "automatically",
+      "start": 28.527,
+      "end": 29.634
+    },
+    {
+      "word": "to",
+      "start": 29.634,
+      "end": 29.805
+    },
+    {
+      "word": "around",
+      "start": 29.805,
+      "end": 30.315
+    },
+    {
+      "word": "minus",
+      "start": 30.315,
+      "end": 30.741
+    },
+    {
+      "word": "14.8",
+      "start": 30.741,
+      "end": 30.997
+    },
+    {
+      "word": "LUFS",
+      "start": 30.997,
+      "end": 31.337
+    },
+    {
+      "word": "with",
+      "start": 31.337,
+      "end": 31.678
+    },
+    {
+      "word": "true",
+      "start": 31.678,
+      "end": 32.018
+    },
+    {
+      "word": "peak",
+      "start": 32.018,
+      "end": 32.359
+    },
+    {
+      "word": "safely",
+      "start": 32.359,
+      "end": 32.87
+    },
+    {
+      "word": "below",
+      "start": 32.87,
+      "end": 33.296
+    },
+    {
+      "word": "minus",
+      "start": 33.296,
+      "end": 33.721
+    },
+    {
+      "word": "1",
+      "start": 33.721,
+      "end": 33.892
+    },
+    {
+      "word": "decibel",
+      "start": 33.892,
+      "end": 34.488
+    },
+    {
+      "word": "\u2014",
+      "start": 34.488,
+      "end": 34.658
+    },
+    {
+      "word": "zero",
+      "start": 34.658,
+      "end": 34.999
+    },
+    {
+      "word": "samples",
+      "start": 34.999,
+      "end": 35.595
+    },
+    {
+      "word": "stolen",
+      "start": 35.595,
+      "end": 36.106
+    },
+    {
+      "word": "from",
+      "start": 36.106,
+      "end": 36.446
+    },
+    {
+      "word": "the",
+      "start": 36.446,
+      "end": 36.702
+    },
+    {
+      "word": "web.",
+      "start": 36.702,
+      "end": 37.17
+    },
+    {
+      "word": "Limitation:",
+      "start": 38.425,
+      "end": 39.126
+    },
+    {
+      "word": "procedural",
+      "start": 39.126,
+      "end": 39.827
+    },
+    {
+      "word": "synths",
+      "start": 39.827,
+      "end": 40.247
+    },
+    {
+      "word": "are",
+      "start": 40.247,
+      "end": 40.458
+    },
+    {
+      "word": "simpler",
+      "start": 40.458,
+      "end": 40.948
+    },
+    {
+      "word": "than",
+      "start": 40.948,
+      "end": 41.228
+    },
+    {
+      "word": "studio",
+      "start": 41.228,
+      "end": 41.649
+    },
+    {
+      "word": "foley",
+      "start": 41.649,
+      "end": 41.999
+    },
+    {
+      "word": "recordings.",
+      "start": 41.999,
+      "end": 42.876
+    },
+    {
+      "word": "Now",
+      "start": 42.876,
+      "end": 43.086
+    },
+    {
+      "word": "watch",
+      "start": 43.086,
+      "end": 43.436
+    },
+    {
+      "word": "everything",
+      "start": 43.436,
+      "end": 44.137
+    },
+    {
+      "word": "combine",
+      "start": 44.137,
+      "end": 44.628
+    },
+    {
+      "word": "inside",
+      "start": 44.628,
+      "end": 45.048
+    },
+    {
+      "word": "The",
+      "start": 45.048,
+      "end": 45.258
+    },
+    {
+      "word": "Rooftop",
+      "start": 45.258,
+      "end": 45.749
+    },
+    {
+      "word": "Delivery!",
+      "start": 45.749,
+      "end": 46.485
+    }
+  ],
+  "phrase_count": 33,
+  "event_count": 103
+}

@@ -1,0 +1,9 @@
+[hook] How do you make concrete footsteps, wood bumps, metal clangs, and rain line up perfectly with animated motion?
+
+[problem] Placing sound effects manually breaks the moment timing changes. Instead, physics events should trigger their own audio.
+
+[method] Every impact emits material, speed, and screen X position. We synthesize stereo SFX in pure Python, mix rain and wind loops, and duck beds cleanly beneath dialogue.
+
+[results] All audio masters automatically to around minus 14.8 LUFS with true peak safely below minus 1 decibel — zero samples stolen from the web.
+
+[conclusion] Limitation: procedural synths are simpler than studio foley recordings. Now watch everything combine inside The Rooftop Delivery!

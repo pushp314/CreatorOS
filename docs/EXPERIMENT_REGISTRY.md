@@ -60,4 +60,29 @@
 | `RS-0045` | `MF3-H` | raw | NP | `HOLD` | 18.0 | 137.53 | 0.246 | null | True |
 | `RS-0046` | `MF3-H` | edu | RS | `ALLOW_PUBLIC` | 55.3 | 135.91 | 1.625 | `RS-0045` | True |
 
-**Updated Totals:** `21` videos in main `RS` · `25` videos in `Non_Publishable/` · **`46` total archived (`RS-0001..RS-0046`, next expected: `RS-0047`).**
+**Updated Totals (MF3):** `21` videos in main `RS` · `25` videos in `Non_Publishable/` · `46` total archived (`RS-0001..RS-0046`).
+
+## MotionForge IV Completed Archive (`RS-0047`–`RS-0064`, 2027-01-01)
+
+| RS ID | Group | Variant | Drive | Policy | Dur (s) | Render (s) | Peak RSS (GB) | Parent | Tech QA |
+|---|---|---|---|---|---:|---:|---:|---|---|
+| `RS-0047` | `MF4-A` | raw | NP | `HOLD` | 14.0 | 32.95 | 0.253 | null | True |
+| `RS-0048` | `MF4-A` | edu | RS | `ALLOW_PUBLIC` | 53.1 | 174.98 | 1.300 | `RS-0047` | True |
+| `RS-0049` | `MF4-B` | raw | NP | `HOLD` | 15.0 | 63.88 | 0.256 | null | True |
+| `RS-0050` | `MF4-B` | edu | RS | `ALLOW_PUBLIC` | 46.5 | 116.15 | 1.381 | `RS-0049` | True |
+| `RS-0051` | `MF4-C` | raw | NP | `HOLD` | 14.0 | 236.91 | 0.261 | null | True |
+| `RS-0052` | `MF4-C` | edu | RS | `ALLOW_PUBLIC` | 44.3 | 118.78 | 1.301 | `RS-0051` | True |
+| `RS-0053` | `MF4-D` | raw | NP | `HOLD` | 15.0 | 130.15 | 0.260 | null | True |
+| `RS-0054` | `MF4-D` | edu | RS | `ALLOW_PUBLIC` | 48.8 | 172.10 | 1.382 | `RS-0053` | True |
+| `RS-0055` | `MF4-E` | raw | NP | `HOLD` | 14.0 | 33.41 | 0.250 | null | True |
+| `RS-0056` | `MF4-E` | edu | RS | `ALLOW_PUBLIC` | 46.3 | 166.73 | 1.301 | `RS-0055` | True |
+| `RS-0057` | `MF4-F` | raw | NP | `HOLD` | 14.0 | 41.57 | 0.250 | null | True |
+| `RS-0058` | `MF4-F` | edu | RS | `ALLOW_PUBLIC` | 49.2 | 175.25 | 1.303 | `RS-0057` | True |
+| `RS-0059` | `MF4-G` | raw | NP | `HOLD` | 14.0 | 116.46 | 0.303 | null | True |
+| `RS-0060` | `MF4-G` | edu | RS | `ALLOW_PUBLIC` | 46.5 | 170.37 | 1.302 | `RS-0059` | True |
+| `RS-0061` | `MF4-H` | raw | NP | `HOLD` | 14.0 | 35.91 | 0.259 | null | True |
+| `RS-0062` | `MF4-H` | edu | RS | `ALLOW_PUBLIC` | 48.3 | 171.45 | 1.302 | `RS-0061` | True |
+| `RS-0063` | `MF4-I` | raw | NP | `HOLD` | 28.0 | 253.40 | 0.388 | null | True |
+| `RS-0064` | `MF4-I` | edu | RS | `ALLOW_PUBLIC` | 51.7 | 191.25 | 2.415 | `RS-0063` | True |
+
+**Current Totals:** `30` videos in main `RS` · `34` videos in `Non_Publishable/` · **`64` total archived (`RS-0001..RS-0064`, next expected: `RS-0065`).**

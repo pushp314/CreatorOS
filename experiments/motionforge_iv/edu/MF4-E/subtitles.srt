@@ -1,0 +1,141 @@
+1
+00:00:00,000 --> 00:00:01,057
+When a crate blocks
+
+2
+00:00:01,077 --> 00:00:02,293
+the walkway, how does
+
+3
+00:00:02,313 --> 00:00:03,497
+a character choose a
+
+4
+00:00:03,517 --> 00:00:04,637
+smart detour without
+
+5
+00:00:04,657 --> 00:00:05,651
+calling a giant AI
+
+6
+00:00:05,671 --> 00:00:06,780
+model every frame?
+
+7
+00:00:07,975 --> 00:00:09,480
+Language models are
+slow
+
+8
+00:00:09,500 --> 00:00:10,860
+and unpredictable for
+
+9
+00:00:10,880 --> 00:00:12,204
+real-time footwork.
+
+10
+00:00:12,224 --> 00:00:13,947
+Deterministic math
+handles
+
+11
+00:00:13,967 --> 00:00:15,254
+obstacles in under a
+
+12
+00:00:15,274 --> 00:00:16,255
+millisecond.
+
+13
+00:00:17,250 --> 00:00:18,342
+We divide the rooftop
+
+14
+00:00:18,362 --> 00:00:19,239
+into cells, run
+
+15
+00:00:19,259 --> 00:00:20,413
+eight-connected A-star
+
+16
+00:00:20,433 --> 00:00:21,402
+search with corner
+
+17
+00:00:21,422 --> 00:00:22,545
+protection, replan
+
+18
+00:00:22,565 --> 00:00:23,596
+automatically when
+
+19
+00:00:23,616 --> 00:00:25,048
+blocked, and blend
+smooth
+
+20
+00:00:25,068 --> 00:00:26,150
+arrival steering.
+
+21
+00:00:27,425 --> 00:00:28,728
+You can literally
+watch
+
+22
+00:00:28,748 --> 00:00:30,184
+explored blue nodes
+flood
+
+23
+00:00:30,204 --> 00:00:31,243
+around the red wall
+
+24
+00:00:31,263 --> 00:00:32,566
+before locking onto
+the
+
+25
+00:00:32,586 --> 00:00:34,187
+shortest green route,
+plus
+
+26
+00:00:34,207 --> 00:00:35,709
+separation when two
+agents
+
+27
+00:00:35,729 --> 00:00:36,225
+cross.
+
+28
+00:00:37,300 --> 00:00:38,808
+Grid cells create
+slightly
+
+29
+00:00:38,828 --> 00:00:39,937
+boxy corners unless
+
+30
+00:00:39,957 --> 00:00:40,634
+smoothed.
+
+31
+00:00:40,654 --> 00:00:41,863
+Next, we compare two
+
+32
+00:00:41,883 --> 00:00:43,523
+solvers for flags,
+ropes,
+
+33
+00:00:43,543 --> 00:00:44,440
+and curtains!

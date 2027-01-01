@@ -1,0 +1,604 @@
+{
+  "edu_id": "MF4-I_edu",
+  "total_duration_s": 51.725,
+  "narration_wav": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-I/narration_full.wav",
+  "audio_master_m4a": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-I/audio_master.m4a",
+  "srt_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-I/subtitles.srt",
+  "ass_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-I/subtitles.ass",
+  "script_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-I/script.txt",
+  "audio_config_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-I/audio_config.json",
+  "segments": [
+    {
+      "id": "s1",
+      "beat": "hook",
+      "expression": "happy",
+      "heading": "Everything Working in One Scene!",
+      "caption_note": "",
+      "text": "Two characters, a blocked path, a package handoff, wind, rain, a swinging door, and event-driven stereo sound \u2014 built locally on a laptop!",
+      "start_s": 0.0,
+      "end_s": 9.45,
+      "duration_s": 9.45,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-I/tts/s1.wav"
+    },
+    {
+      "id": "s2",
+      "beat": "problem",
+      "expression": "neutral",
+      "heading": "Zero Giant Video Models Needed",
+      "caption_note": "",
+      "text": "Instead of regenerating entire videos blindly, every crate, flag, raindrop, footstep, and voice runs on reusable CreatorOS modules.",
+      "start_s": 9.45,
+      "end_s": 19.175,
+      "duration_s": 9.725,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-I/tts/s2.wav"
+    },
+    {
+      "id": "s3",
+      "beat": "method",
+      "expression": "curiosity",
+      "heading": "Scene Graph + Dual Original Voices",
+      "caption_note": "",
+      "text": "Kavi speaks with Kokoro Puck, Mira answers with Kokoro Heart, A-star guides detours, atomic ownership locks the parcel, and XPBD moves the rooftop flag.",
+      "start_s": 19.175,
+      "end_s": 30.125,
+      "duration_s": 10.95,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-I/tts/s3.wav"
+    },
+    {
+      "id": "s4",
+      "beat": "results",
+      "expression": "happy",
+      "heading": "Measured on Apple M4 Eco 4 GB",
+      "caption_note": "",
+      "text": "The entire rooftop scene simulated deterministically, passed automated technical QA, stayed cool under memory limits, and cost zero dollars.",
+      "start_s": 30.125,
+      "end_s": 40.25,
+      "duration_s": 10.125,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-I/tts/s4.wav"
+    },
+    {
+      "id": "s5",
+      "beat": "conclusion",
+      "expression": "happy",
+      "heading": "Next: MotionForge Five!",
+      "caption_note": "",
+      "text": "Limits remain: Mira needs multi-view sprites and facial acting still needs deeper emotion. Next stop: MotionForge Five \u2014 expressive acting and dialogue!",
+      "start_s": 40.25,
+      "end_s": 51.125,
+      "duration_s": 10.875,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-I/tts/s5.wav"
+    }
+  ],
+  "words": [
+    {
+      "word": "Two",
+      "start": 0.0,
+      "end": 0.187
+    },
+    {
+      "word": "characters,",
+      "start": 0.187,
+      "end": 0.964
+    },
+    {
+      "word": "a",
+      "start": 0.964,
+      "end": 1.089
+    },
+    {
+      "word": "blocked",
+      "start": 1.089,
+      "end": 1.524
+    },
+    {
+      "word": "path,",
+      "start": 1.524,
+      "end": 1.929
+    },
+    {
+      "word": "a",
+      "start": 1.929,
+      "end": 2.053
+    },
+    {
+      "word": "package",
+      "start": 2.053,
+      "end": 2.489
+    },
+    {
+      "word": "handoff,",
+      "start": 2.489,
+      "end": 3.08
+    },
+    {
+      "word": "wind,",
+      "start": 3.08,
+      "end": 3.484
+    },
+    {
+      "word": "rain,",
+      "start": 3.484,
+      "end": 3.889
+    },
+    {
+      "word": "a",
+      "start": 3.889,
+      "end": 4.013
+    },
+    {
+      "word": "swinging",
+      "start": 4.013,
+      "end": 4.511
+    },
+    {
+      "word": "door,",
+      "start": 4.511,
+      "end": 4.916
+    },
+    {
+      "word": "and",
+      "start": 4.916,
+      "end": 5.102
+    },
+    {
+      "word": "event-driven",
+      "start": 5.102,
+      "end": 5.787
+    },
+    {
+      "word": "stereo",
+      "start": 5.787,
+      "end": 6.16
+    },
+    {
+      "word": "sound",
+      "start": 6.16,
+      "end": 6.471
+    },
+    {
+      "word": "\u2014",
+      "start": 6.471,
+      "end": 6.596
+    },
+    {
+      "word": "built",
+      "start": 6.596,
+      "end": 6.907
+    },
+    {
+      "word": "locally",
+      "start": 6.907,
+      "end": 7.342
+    },
+    {
+      "word": "on",
+      "start": 7.342,
+      "end": 7.467
+    },
+    {
+      "word": "a",
+      "start": 7.467,
+      "end": 7.591
+    },
+    {
+      "word": "laptop!",
+      "start": 7.591,
+      "end": 8.12
+    },
+    {
+      "word": "Instead",
+      "start": 9.45,
+      "end": 9.931
+    },
+    {
+      "word": "of",
+      "start": 9.931,
+      "end": 10.069
+    },
+    {
+      "word": "regenerating",
+      "start": 10.069,
+      "end": 10.894
+    },
+    {
+      "word": "entire",
+      "start": 10.894,
+      "end": 11.307
+    },
+    {
+      "word": "videos",
+      "start": 11.307,
+      "end": 11.72
+    },
+    {
+      "word": "blindly,",
+      "start": 11.72,
+      "end": 12.373
+    },
+    {
+      "word": "every",
+      "start": 12.373,
+      "end": 12.717
+    },
+    {
+      "word": "crate,",
+      "start": 12.717,
+      "end": 13.233
+    },
+    {
+      "word": "flag,",
+      "start": 13.233,
+      "end": 13.68
+    },
+    {
+      "word": "raindrop,",
+      "start": 13.68,
+      "end": 14.402
+    },
+    {
+      "word": "footstep,",
+      "start": 14.402,
+      "end": 15.124
+    },
+    {
+      "word": "and",
+      "start": 15.124,
+      "end": 15.331
+    },
+    {
+      "word": "voice",
+      "start": 15.331,
+      "end": 15.675
+    },
+    {
+      "word": "runs",
+      "start": 15.675,
+      "end": 15.95
+    },
+    {
+      "word": "on",
+      "start": 15.95,
+      "end": 16.087
+    },
+    {
+      "word": "reusable",
+      "start": 16.087,
+      "end": 16.638
+    },
+    {
+      "word": "CreatorOS",
+      "start": 16.638,
+      "end": 17.257
+    },
+    {
+      "word": "modules.",
+      "start": 17.257,
+      "end": 17.91
+    },
+    {
+      "word": "Kavi",
+      "start": 19.175,
+      "end": 19.463
+    },
+    {
+      "word": "speaks",
+      "start": 19.463,
+      "end": 19.894
+    },
+    {
+      "word": "with",
+      "start": 19.894,
+      "end": 20.181
+    },
+    {
+      "word": "Kokoro",
+      "start": 20.181,
+      "end": 20.613
+    },
+    {
+      "word": "Puck,",
+      "start": 20.613,
+      "end": 21.08
+    },
+    {
+      "word": "Mira",
+      "start": 21.08,
+      "end": 21.367
+    },
+    {
+      "word": "answers",
+      "start": 21.367,
+      "end": 21.871
+    },
+    {
+      "word": "with",
+      "start": 21.871,
+      "end": 22.158
+    },
+    {
+      "word": "Kokoro",
+      "start": 22.158,
+      "end": 22.589
+    },
+    {
+      "word": "Heart,",
+      "start": 22.589,
+      "end": 23.129
+    },
+    {
+      "word": "A-star",
+      "start": 23.129,
+      "end": 23.488
+    },
+    {
+      "word": "guides",
+      "start": 23.488,
+      "end": 23.919
+    },
+    {
+      "word": "detours,",
+      "start": 23.919,
+      "end": 24.602
+    },
+    {
+      "word": "atomic",
+      "start": 24.602,
+      "end": 25.033
+    },
+    {
+      "word": "ownership",
+      "start": 25.033,
+      "end": 25.68
+    },
+    {
+      "word": "locks",
+      "start": 25.68,
+      "end": 26.04
+    },
+    {
+      "word": "the",
+      "start": 26.04,
+      "end": 26.255
+    },
+    {
+      "word": "parcel,",
+      "start": 26.255,
+      "end": 26.866
+    },
+    {
+      "word": "and",
+      "start": 26.866,
+      "end": 27.082
+    },
+    {
+      "word": "XPBD",
+      "start": 27.082,
+      "end": 27.37
+    },
+    {
+      "word": "moves",
+      "start": 27.37,
+      "end": 27.729
+    },
+    {
+      "word": "the",
+      "start": 27.729,
+      "end": 27.945
+    },
+    {
+      "word": "rooftop",
+      "start": 27.945,
+      "end": 28.448
+    },
+    {
+      "word": "flag.",
+      "start": 28.448,
+      "end": 28.915
+    },
+    {
+      "word": "The",
+      "start": 30.125,
+      "end": 30.334
+    },
+    {
+      "word": "entire",
+      "start": 30.334,
+      "end": 30.751
+    },
+    {
+      "word": "rooftop",
+      "start": 30.751,
+      "end": 31.237
+    },
+    {
+      "word": "scene",
+      "start": 31.237,
+      "end": 31.585
+    },
+    {
+      "word": "simulated",
+      "start": 31.585,
+      "end": 32.211
+    },
+    {
+      "word": "deterministically,",
+      "start": 32.211,
+      "end": 33.567
+    },
+    {
+      "word": "passed",
+      "start": 33.567,
+      "end": 33.984
+    },
+    {
+      "word": "automated",
+      "start": 33.984,
+      "end": 34.61
+    },
+    {
+      "word": "technical",
+      "start": 34.61,
+      "end": 35.236
+    },
+    {
+      "word": "QA,",
+      "start": 35.236,
+      "end": 35.548
+    },
+    {
+      "word": "stayed",
+      "start": 35.548,
+      "end": 35.966
+    },
+    {
+      "word": "cool",
+      "start": 35.966,
+      "end": 36.244
+    },
+    {
+      "word": "under",
+      "start": 36.244,
+      "end": 36.591
+    },
+    {
+      "word": "memory",
+      "start": 36.591,
+      "end": 37.009
+    },
+    {
+      "word": "limits,",
+      "start": 37.009,
+      "end": 37.6
+    },
+    {
+      "word": "and",
+      "start": 37.6,
+      "end": 37.808
+    },
+    {
+      "word": "cost",
+      "start": 37.808,
+      "end": 38.086
+    },
+    {
+      "word": "zero",
+      "start": 38.086,
+      "end": 38.364
+    },
+    {
+      "word": "dollars.",
+      "start": 38.364,
+      "end": 39.025
+    },
+    {
+      "word": "Limits",
+      "start": 40.25,
+      "end": 40.685
+    },
+    {
+      "word": "remain:",
+      "start": 40.685,
+      "end": 41.121
+    },
+    {
+      "word": "Mira",
+      "start": 41.121,
+      "end": 41.411
+    },
+    {
+      "word": "needs",
+      "start": 41.411,
+      "end": 41.774
+    },
+    {
+      "word": "multi-view",
+      "start": 41.774,
+      "end": 42.427
+    },
+    {
+      "word": "sprites",
+      "start": 42.427,
+      "end": 42.935
+    },
+    {
+      "word": "and",
+      "start": 42.935,
+      "end": 43.153
+    },
+    {
+      "word": "facial",
+      "start": 43.153,
+      "end": 43.588
+    },
+    {
+      "word": "acting",
+      "start": 43.588,
+      "end": 44.024
+    },
+    {
+      "word": "still",
+      "start": 44.024,
+      "end": 44.387
+    },
+    {
+      "word": "needs",
+      "start": 44.387,
+      "end": 44.75
+    },
+    {
+      "word": "deeper",
+      "start": 44.75,
+      "end": 45.185
+    },
+    {
+      "word": "emotion.",
+      "start": 45.185,
+      "end": 45.875
+    },
+    {
+      "word": "Next",
+      "start": 45.875,
+      "end": 46.165
+    },
+    {
+      "word": "stop:",
+      "start": 46.165,
+      "end": 46.455
+    },
+    {
+      "word": "MotionForge",
+      "start": 46.455,
+      "end": 47.254
+    },
+    {
+      "word": "Five",
+      "start": 47.254,
+      "end": 47.544
+    },
+    {
+      "word": "\u2014",
+      "start": 47.544,
+      "end": 47.689
+    },
+    {
+      "word": "expressive",
+      "start": 47.689,
+      "end": 48.415
+    },
+    {
+      "word": "acting",
+      "start": 48.415,
+      "end": 48.85
+    },
+    {
+      "word": "and",
+      "start": 48.85,
+      "end": 49.068
+    },
+    {
+      "word": "dialogue!",
+      "start": 49.068,
+      "end": 49.83
+    }
+  ]
+}

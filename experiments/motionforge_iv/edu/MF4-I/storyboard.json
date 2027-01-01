@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF4-I_edu",
+  "title": "The Rooftop Delivery \u2014 Full World Breakdown",
+  "raw_source": "experiments/motionforge_iv/videos/MF4-I.mp4",
+  "total_duration_s": 51.725,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 9.45,
+      "heading": "Everything Working in One Scene!",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 9.45,
+      "end_s": 19.175,
+      "heading": "Zero Giant Video Models Needed",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 19.175,
+      "end_s": 30.125,
+      "heading": "Scene Graph + Dual Original Voices",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 30.125,
+      "end_s": 40.25,
+      "heading": "Measured on Apple M4 Eco 4 GB",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 40.25,
+      "end_s": 51.125,
+      "heading": "Next: MotionForge Five!",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "mira": {
+    "voice": "kokoro/af_heart",
+    "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/results/mf4i_dialogue/mira/mira_1.wav",
+    "duration_s": 3.35,
+    "text": "Kavi! Storm's rolling in \u2014 do you have the parcel?"
+  },
+  "kavi": {
+    "voice": "kokoro/am_puck",
+    "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/results/mf4i_dialogue/kavi/kavi_1.wav",
+    "duration_s": 2.925,
+    "text": "Got it! Passing it over now \u2014 watch the doorway!",
+    "words": [
+      {
+        "word": "Got",
+        "start": 0.0,
+        "end": 0.42
+      },
+      {
+        "word": "it",
+        "start": 0.42,
+        "end": 0.6
+      },
+      {
+        "word": "passing",
+        "start": 0.6,
+        "end": 0.86
+      },
+      {
+        "word": "it",
+        "start": 0.86,
+        "end": 1.1
+      },
+      {
+        "word": "over",
+        "start": 1.1,
+        "end": 1.18
+      },
+      {
+        "word": "now.",
+        "start": 1.18,
+        "end": 1.44
+      },
+      {
+        "word": "Watch",
+        "start": 1.64,
+        "end": 1.69
+      },
+      {
+        "word": "the",
+        "start": 1.64,
+        "end": 1.8
+      },
+      {
+        "word": "doorway",
+        "start": 1.8,
+        "end": 2.04
+      }
+    ]
+  }
+}

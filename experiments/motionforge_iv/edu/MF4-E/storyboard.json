@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF4-E_edu",
+  "title": "How Characters Pathfind Around Obstacles",
+  "raw_source": "experiments/motionforge_iv/videos/MF4-E.mp4",
+  "total_duration_s": 46.275,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 7.975,
+      "heading": "How Do Characters Find a Detour?",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 7.975,
+      "end_s": 17.25,
+      "heading": "No LLM Needed for Movement",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 17.25,
+      "end_s": 27.425,
+      "heading": "Grid A* + Steering Separation",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "comparison",
+      "start_s": 27.425,
+      "end_s": 37.3,
+      "heading": "Live Explored Grid & Replanning",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 37.3,
+      "end_s": 45.675,
+      "heading": "Limits & Next Test",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

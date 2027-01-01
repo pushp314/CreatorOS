@@ -1,0 +1,13 @@
+{
+  "voice_id": "af_heart",
+  "lang_code": "a",
+  "speed": 1.03,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "mira_1",
+      "narration": "Kavi! Storm's rolling in \u2014 do you have the parcel?",
+      "pause_after": 0.15
+    }
+  ]
+}

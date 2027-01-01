@@ -1,0 +1,120 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.19,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Two{\r} characters, a blocked
+Dialogue: 0,0:00:00.19,0:00:00.96,Default,,0,0,0,,Two {\c&H0064D5FF&\fscx108\fscy108}characters,{\r} a blocked
+Dialogue: 0,0:00:00.96,0:00:01.09,Default,,0,0,0,,Two characters, {\c&H0064D5FF&\fscx108\fscy108}a{\r} blocked
+Dialogue: 0,0:00:01.09,0:00:01.50,Default,,0,0,0,,Two characters, a {\c&H0064D5FF&\fscx108\fscy108}blocked{\r}
+Dialogue: 0,0:00:01.52,0:00:01.93,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}path,{\r} a package handoff,
+Dialogue: 0,0:00:01.93,0:00:02.05,Default,,0,0,0,,path, {\c&H0064D5FF&\fscx108\fscy108}a{\r} package handoff,
+Dialogue: 0,0:00:02.05,0:00:02.49,Default,,0,0,0,,path, a {\c&H0064D5FF&\fscx108\fscy108}package{\r} handoff,
+Dialogue: 0,0:00:02.49,0:00:03.06,Default,,0,0,0,,path, a package {\c&H0064D5FF&\fscx108\fscy108}handoff,{\r}
+Dialogue: 0,0:00:03.08,0:00:03.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}wind,{\r} rain, a swinging
+Dialogue: 0,0:00:03.48,0:00:03.89,Default,,0,0,0,,wind, {\c&H0064D5FF&\fscx108\fscy108}rain,{\r} a swinging
+Dialogue: 0,0:00:03.89,0:00:04.01,Default,,0,0,0,,wind, rain, {\c&H0064D5FF&\fscx108\fscy108}a{\r} swinging
+Dialogue: 0,0:00:04.01,0:00:04.49,Default,,0,0,0,,wind, rain, a {\c&H0064D5FF&\fscx108\fscy108}swinging{\r}
+Dialogue: 0,0:00:04.51,0:00:04.92,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}door,{\r} and event-driven
+Dialogue: 0,0:00:04.92,0:00:05.10,Default,,0,0,0,,door, {\c&H0064D5FF&\fscx108\fscy108}and{\r} event-driven
+Dialogue: 0,0:00:05.10,0:00:05.77,Default,,0,0,0,,door, and {\c&H0064D5FF&\fscx108\fscy108}event-driven{\r}
+Dialogue: 0,0:00:05.79,0:00:06.16,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}stereo{\r} sound —
+Dialogue: 0,0:00:06.16,0:00:06.47,Default,,0,0,0,,stereo {\c&H0064D5FF&\fscx108\fscy108}sound{\r} —
+Dialogue: 0,0:00:06.47,0:00:06.58,Default,,0,0,0,,stereo sound {\c&H0064D5FF&\fscx108\fscy108}—{\r}
+Dialogue: 0,0:00:06.60,0:00:06.91,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}built{\r} locally on a
+Dialogue: 0,0:00:06.91,0:00:07.34,Default,,0,0,0,,built {\c&H0064D5FF&\fscx108\fscy108}locally{\r} on a
+Dialogue: 0,0:00:07.34,0:00:07.47,Default,,0,0,0,,built locally {\c&H0064D5FF&\fscx108\fscy108}on{\r} a
+Dialogue: 0,0:00:07.47,0:00:07.57,Default,,0,0,0,,built locally on {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:07.59,0:00:08.24,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}laptop!{\r}
+Dialogue: 0,0:00:09.45,0:00:09.93,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Instead{\r} of regenerating
+Dialogue: 0,0:00:09.93,0:00:10.07,Default,,0,0,0,,Instead {\c&H0064D5FF&\fscx108\fscy108}of{\r} regenerating
+Dialogue: 0,0:00:10.07,0:00:10.87,Default,,0,0,0,,Instead of {\c&H0064D5FF&\fscx108\fscy108}regenerating{\r}
+Dialogue: 0,0:00:10.89,0:00:11.31,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}entire{\r} videos blindly,
+Dialogue: 0,0:00:11.31,0:00:11.72,Default,,0,0,0,,entire {\c&H0064D5FF&\fscx108\fscy108}videos{\r} blindly,
+Dialogue: 0,0:00:11.72,0:00:12.35,Default,,0,0,0,,entire videos {\c&H0064D5FF&\fscx108\fscy108}blindly,{\r}
+Dialogue: 0,0:00:12.37,0:00:12.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}every{\r} crate, flag,
+Dialogue: 0,0:00:12.72,0:00:13.23,Default,,0,0,0,,every {\c&H0064D5FF&\fscx108\fscy108}crate,{\r} flag,
+Dialogue: 0,0:00:13.23,0:00:13.66,Default,,0,0,0,,every crate, {\c&H0064D5FF&\fscx108\fscy108}flag,{\r}
+Dialogue: 0,0:00:13.68,0:00:14.40,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}raindrop,{\r} footstep, and
+Dialogue: 0,0:00:14.40,0:00:15.12,Default,,0,0,0,,raindrop, {\c&H0064D5FF&\fscx108\fscy108}footstep,{\r} and
+Dialogue: 0,0:00:15.12,0:00:15.31,Default,,0,0,0,,raindrop, footstep, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:15.33,0:00:15.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}voice{\r} runs on reusable
+Dialogue: 0,0:00:15.68,0:00:15.95,Default,,0,0,0,,voice {\c&H0064D5FF&\fscx108\fscy108}runs{\r} on reusable
+Dialogue: 0,0:00:15.95,0:00:16.09,Default,,0,0,0,,voice runs {\c&H0064D5FF&\fscx108\fscy108}on{\r} reusable
+Dialogue: 0,0:00:16.09,0:00:16.62,Default,,0,0,0,,voice runs on {\c&H0064D5FF&\fscx108\fscy108}reusable{\r}
+Dialogue: 0,0:00:16.64,0:00:17.26,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}CreatorOS{\r} modules.
+Dialogue: 0,0:00:17.26,0:00:18.03,Default,,0,0,0,,CreatorOS {\c&H0064D5FF&\fscx108\fscy108}modules.{\r}
+Dialogue: 0,0:00:19.18,0:00:19.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Kavi{\r} speaks with Kokoro
+Dialogue: 0,0:00:19.46,0:00:19.89,Default,,0,0,0,,Kavi {\c&H0064D5FF&\fscx108\fscy108}speaks{\r} with Kokoro
+Dialogue: 0,0:00:19.89,0:00:20.18,Default,,0,0,0,,Kavi speaks {\c&H0064D5FF&\fscx108\fscy108}with{\r} Kokoro
+Dialogue: 0,0:00:20.18,0:00:20.59,Default,,0,0,0,,Kavi speaks with {\c&H0064D5FF&\fscx108\fscy108}Kokoro{\r}
+Dialogue: 0,0:00:20.61,0:00:21.08,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Puck,{\r} Mira answers with
+Dialogue: 0,0:00:21.08,0:00:21.37,Default,,0,0,0,,Puck, {\c&H0064D5FF&\fscx108\fscy108}Mira{\r} answers with
+Dialogue: 0,0:00:21.37,0:00:21.87,Default,,0,0,0,,Puck, Mira {\c&H0064D5FF&\fscx108\fscy108}answers{\r} with
+Dialogue: 0,0:00:21.87,0:00:22.14,Default,,0,0,0,,Puck, Mira answers {\c&H0064D5FF&\fscx108\fscy108}with{\r}
+Dialogue: 0,0:00:22.16,0:00:22.59,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Kokoro{\r} Heart, A-star
+Dialogue: 0,0:00:22.59,0:00:23.13,Default,,0,0,0,,Kokoro {\c&H0064D5FF&\fscx108\fscy108}Heart,{\r} A-star
+Dialogue: 0,0:00:23.13,0:00:23.47,Default,,0,0,0,,Kokoro Heart, {\c&H0064D5FF&\fscx108\fscy108}A-star{\r}
+Dialogue: 0,0:00:23.49,0:00:23.92,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}guides{\r} detours, atomic
+Dialogue: 0,0:00:23.92,0:00:24.60,Default,,0,0,0,,guides {\c&H0064D5FF&\fscx108\fscy108}detours,{\r} atomic
+Dialogue: 0,0:00:24.60,0:00:25.01,Default,,0,0,0,,guides detours, {\c&H0064D5FF&\fscx108\fscy108}atomic{\r}
+Dialogue: 0,0:00:25.03,0:00:25.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}ownership{\r} locks the
+Dialogue: 0,0:00:25.68,0:00:26.04,Default,,0,0,0,,ownership {\c&H0064D5FF&\fscx108\fscy108}locks{\r} the
+Dialogue: 0,0:00:26.04,0:00:26.24,Default,,0,0,0,,ownership locks {\c&H0064D5FF&\fscx108\fscy108}the{\r}
+Dialogue: 0,0:00:26.26,0:00:26.87,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}parcel,{\r} and XPBD moves
+Dialogue: 0,0:00:26.87,0:00:27.08,Default,,0,0,0,,parcel, {\c&H0064D5FF&\fscx108\fscy108}and{\r} XPBD moves
+Dialogue: 0,0:00:27.08,0:00:27.37,Default,,0,0,0,,parcel, and {\c&H0064D5FF&\fscx108\fscy108}XPBD{\r} moves
+Dialogue: 0,0:00:27.37,0:00:27.71,Default,,0,0,0,,parcel, and XPBD {\c&H0064D5FF&\fscx108\fscy108}moves{\r}
+Dialogue: 0,0:00:27.73,0:00:27.94,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}the{\r} rooftop flag.
+Dialogue: 0,0:00:27.94,0:00:28.45,Default,,0,0,0,,the {\c&H0064D5FF&\fscx108\fscy108}rooftop{\r} flag.
+Dialogue: 0,0:00:28.45,0:00:29.04,Default,,0,0,0,,the rooftop {\c&H0064D5FF&\fscx108\fscy108}flag.{\r}
+Dialogue: 0,0:00:30.12,0:00:30.33,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}The{\r} entire rooftop scene
+Dialogue: 0,0:00:30.33,0:00:30.75,Default,,0,0,0,,The {\c&H0064D5FF&\fscx108\fscy108}entire{\r} rooftop scene
+Dialogue: 0,0:00:30.75,0:00:31.24,Default,,0,0,0,,The entire {\c&H0064D5FF&\fscx108\fscy108}rooftop{\r} scene
+Dialogue: 0,0:00:31.24,0:00:31.56,Default,,0,0,0,,The entire rooftop {\c&H0064D5FF&\fscx108\fscy108}scene{\r}
+Dialogue: 0,0:00:31.58,0:00:32.21,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}simulated{\r} deterministically,
+Dialogue: 0,0:00:32.21,0:00:33.55,Default,,0,0,0,,simulated {\c&H0064D5FF&\fscx108\fscy108}deterministically,{\r}
+Dialogue: 0,0:00:33.57,0:00:33.98,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}passed{\r} automated technical
+Dialogue: 0,0:00:33.98,0:00:34.61,Default,,0,0,0,,passed {\c&H0064D5FF&\fscx108\fscy108}automated{\r} technical
+Dialogue: 0,0:00:34.61,0:00:35.22,Default,,0,0,0,,passed automated {\c&H0064D5FF&\fscx108\fscy108}technical{\r}
+Dialogue: 0,0:00:35.24,0:00:35.55,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}QA,{\r} stayed cool under
+Dialogue: 0,0:00:35.55,0:00:35.97,Default,,0,0,0,,QA, {\c&H0064D5FF&\fscx108\fscy108}stayed{\r} cool under
+Dialogue: 0,0:00:35.97,0:00:36.24,Default,,0,0,0,,QA, stayed {\c&H0064D5FF&\fscx108\fscy108}cool{\r} under
+Dialogue: 0,0:00:36.24,0:00:36.57,Default,,0,0,0,,QA, stayed cool {\c&H0064D5FF&\fscx108\fscy108}under{\r}
+Dialogue: 0,0:00:36.59,0:00:37.01,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}memory{\r} limits, and cost
+Dialogue: 0,0:00:37.01,0:00:37.60,Default,,0,0,0,,memory {\c&H0064D5FF&\fscx108\fscy108}limits,{\r} and cost
+Dialogue: 0,0:00:37.60,0:00:37.81,Default,,0,0,0,,memory limits, {\c&H0064D5FF&\fscx108\fscy108}and{\r} cost
+Dialogue: 0,0:00:37.81,0:00:38.07,Default,,0,0,0,,memory limits, and {\c&H0064D5FF&\fscx108\fscy108}cost{\r}
+Dialogue: 0,0:00:38.09,0:00:38.36,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}zero{\r} dollars.
+Dialogue: 0,0:00:38.36,0:00:39.14,Default,,0,0,0,,zero {\c&H0064D5FF&\fscx108\fscy108}dollars.{\r}
+Dialogue: 0,0:00:40.25,0:00:40.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Limits{\r} remain:
+Dialogue: 0,0:00:40.68,0:00:41.10,Default,,0,0,0,,Limits {\c&H0064D5FF&\fscx108\fscy108}remain:{\r}
+Dialogue: 0,0:00:41.12,0:00:41.41,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Mira{\r} needs multi-view
+Dialogue: 0,0:00:41.41,0:00:41.77,Default,,0,0,0,,Mira {\c&H0064D5FF&\fscx108\fscy108}needs{\r} multi-view
+Dialogue: 0,0:00:41.77,0:00:42.41,Default,,0,0,0,,Mira needs {\c&H0064D5FF&\fscx108\fscy108}multi-view{\r}
+Dialogue: 0,0:00:42.43,0:00:42.94,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}sprites{\r} and facial acting
+Dialogue: 0,0:00:42.94,0:00:43.15,Default,,0,0,0,,sprites {\c&H0064D5FF&\fscx108\fscy108}and{\r} facial acting
+Dialogue: 0,0:00:43.15,0:00:43.59,Default,,0,0,0,,sprites and {\c&H0064D5FF&\fscx108\fscy108}facial{\r} acting
+Dialogue: 0,0:00:43.59,0:00:44.00,Default,,0,0,0,,sprites and facial {\c&H0064D5FF&\fscx108\fscy108}acting{\r}
+Dialogue: 0,0:00:44.02,0:00:44.39,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}still{\r} needs deeper
+Dialogue: 0,0:00:44.39,0:00:44.75,Default,,0,0,0,,still {\c&H0064D5FF&\fscx108\fscy108}needs{\r} deeper
+Dialogue: 0,0:00:44.75,0:00:45.16,Default,,0,0,0,,still needs {\c&H0064D5FF&\fscx108\fscy108}deeper{\r}
+Dialogue: 0,0:00:45.18,0:00:45.86,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}emotion.{\r}
+Dialogue: 0,0:00:45.88,0:00:46.16,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next{\r} stop:
+Dialogue: 0,0:00:46.16,0:00:46.43,Default,,0,0,0,,Next {\c&H0064D5FF&\fscx108\fscy108}stop:{\r}
+Dialogue: 0,0:00:46.46,0:00:47.25,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}MotionForge{\r} Five —
+Dialogue: 0,0:00:47.25,0:00:47.54,Default,,0,0,0,,MotionForge {\c&H0064D5FF&\fscx108\fscy108}Five{\r} —
+Dialogue: 0,0:00:47.54,0:00:47.67,Default,,0,0,0,,MotionForge Five {\c&H0064D5FF&\fscx108\fscy108}—{\r}
+Dialogue: 0,0:00:47.69,0:00:48.42,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}expressive{\r} acting and
+Dialogue: 0,0:00:48.42,0:00:48.85,Default,,0,0,0,,expressive {\c&H0064D5FF&\fscx108\fscy108}acting{\r} and
+Dialogue: 0,0:00:48.85,0:00:49.05,Default,,0,0,0,,expressive acting {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:49.07,0:00:49.83,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}dialogue!{\r}

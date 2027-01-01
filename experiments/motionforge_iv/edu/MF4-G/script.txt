@@ -1,0 +1,9 @@
+[hook] Have you ever watched rain fall straight down while a character's scarf whips sideways? Disconnected effects give fake worlds away.
+
+[problem] We built one shared wind field that feeds rain slant, drifting leaves, rooftop dust, flags, and character scarves simultaneously.
+
+[method] Instead of spawning thousands of Python objects, NumPy arrays pool up to one thousand particles, track depth scale, and trigger expanding puddle ripples on impact.
+
+[results] Every rain streak, leaf, and scarf tilts with the exact same gust vector in under a millisecond of simulation per frame.
+
+[conclusion] Limitation: puddle ripples are lightweight 2D ellipses, not full fluid simulations. Next, let's tie every physical event to sound!

@@ -1,0 +1,564 @@
+{
+  "edu_id": "MF4-B_edu",
+  "total_duration_s": 46.45,
+  "narration_wav": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-B/narration_full.wav",
+  "audio_master_m4a": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-B/audio_master.m4a",
+  "srt_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-B/subtitles.srt",
+  "ass_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-B/subtitles.ass",
+  "script_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-B/script.txt",
+  "audio_config_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-B/audio_config.json",
+  "segments": [
+    {
+      "id": "s1",
+      "beat": "hook",
+      "expression": "surprise",
+      "heading": "Why Do Heavy Boxes Barely Budge?",
+      "caption_note": "",
+      "text": "Why does a light ball bounce right off a heavy crate? Mass changes how the exact same collision impulse accelerates each body.",
+      "start_s": 0.0,
+      "end_s": 8.325,
+      "duration_s": 8.325,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-B/tts/s1.wav"
+    },
+    {
+      "id": "s2",
+      "beat": "problem",
+      "expression": "neutral",
+      "heading": "Impulse & Friction Together",
+      "caption_note": "",
+      "text": "Without angular momentum, Coulomb friction, and sleeping thresholds, stacked boxes sink, tip weirdly, or jitter forever.",
+      "start_s": 8.325,
+      "end_s": 16.875,
+      "duration_s": 8.55,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-B/tts/s2.wav"
+    },
+    {
+      "id": "s3",
+      "beat": "method",
+      "expression": "curiosity",
+      "heading": "240 Hz Semi-Implicit Euler",
+      "caption_note": "",
+      "text": "We built a lightweight rigid body solver with mass, moment of inertia, restitution, friction, position correction, and automatic sleeping.",
+      "start_s": 16.875,
+      "end_s": 26.25,
+      "duration_s": 9.375,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-B/tts/s3.wav"
+    },
+    {
+      "id": "s4",
+      "beat": "results",
+      "expression": "happy",
+      "heading": "Controlled Physics Verification",
+      "caption_note": "",
+      "text": "Boxes fell and settled cleanly, high-friction slides stopped faster than ice, rolling spheres spun down ramps, and elastic momentum stayed conserved.",
+      "start_s": 26.25,
+      "end_s": 36.5,
+      "duration_s": 10.25,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-B/tts/s4.wav"
+    },
+    {
+      "id": "s5",
+      "beat": "conclusion",
+      "expression": "neutral",
+      "heading": "Honest Caveats",
+      "caption_note": "",
+      "text": "Limitation: we do not claim energy conservation in dissipative friction demos. Next, let's teach Kavi's hands to grab real objects!",
+      "start_s": 36.5,
+      "end_s": 45.85,
+      "duration_s": 9.35,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-B/tts/s5.wav"
+    }
+  ],
+  "words": [
+    {
+      "word": "Why",
+      "start": 0.0,
+      "end": 0.195
+    },
+    {
+      "word": "does",
+      "start": 0.195,
+      "end": 0.456
+    },
+    {
+      "word": "a",
+      "start": 0.456,
+      "end": 0.586
+    },
+    {
+      "word": "light",
+      "start": 0.586,
+      "end": 0.911
+    },
+    {
+      "word": "ball",
+      "start": 0.911,
+      "end": 1.172
+    },
+    {
+      "word": "bounce",
+      "start": 1.172,
+      "end": 1.562
+    },
+    {
+      "word": "right",
+      "start": 1.562,
+      "end": 1.888
+    },
+    {
+      "word": "off",
+      "start": 1.888,
+      "end": 2.083
+    },
+    {
+      "word": "a",
+      "start": 2.083,
+      "end": 2.213
+    },
+    {
+      "word": "heavy",
+      "start": 2.213,
+      "end": 2.539
+    },
+    {
+      "word": "crate?",
+      "start": 2.539,
+      "end": 3.027
+    },
+    {
+      "word": "Mass",
+      "start": 3.027,
+      "end": 3.287
+    },
+    {
+      "word": "changes",
+      "start": 3.287,
+      "end": 3.743
+    },
+    {
+      "word": "how",
+      "start": 3.743,
+      "end": 3.938
+    },
+    {
+      "word": "the",
+      "start": 3.938,
+      "end": 4.133
+    },
+    {
+      "word": "exact",
+      "start": 4.133,
+      "end": 4.459
+    },
+    {
+      "word": "same",
+      "start": 4.459,
+      "end": 4.719
+    },
+    {
+      "word": "collision",
+      "start": 4.719,
+      "end": 5.305
+    },
+    {
+      "word": "impulse",
+      "start": 5.305,
+      "end": 5.761
+    },
+    {
+      "word": "accelerates",
+      "start": 5.761,
+      "end": 6.477
+    },
+    {
+      "word": "each",
+      "start": 6.477,
+      "end": 6.737
+    },
+    {
+      "word": "body.",
+      "start": 6.737,
+      "end": 7.16
+    },
+    {
+      "word": "Without",
+      "start": 8.325,
+      "end": 8.774
+    },
+    {
+      "word": "angular",
+      "start": 8.774,
+      "end": 9.224
+    },
+    {
+      "word": "momentum,",
+      "start": 9.224,
+      "end": 9.898
+    },
+    {
+      "word": "Coulomb",
+      "start": 9.898,
+      "end": 10.348
+    },
+    {
+      "word": "friction,",
+      "start": 10.348,
+      "end": 11.022
+    },
+    {
+      "word": "and",
+      "start": 11.022,
+      "end": 11.214
+    },
+    {
+      "word": "sleeping",
+      "start": 11.214,
+      "end": 11.728
+    },
+    {
+      "word": "thresholds,",
+      "start": 11.728,
+      "end": 12.531
+    },
+    {
+      "word": "stacked",
+      "start": 12.531,
+      "end": 12.98
+    },
+    {
+      "word": "boxes",
+      "start": 12.98,
+      "end": 13.301
+    },
+    {
+      "word": "sink,",
+      "start": 13.301,
+      "end": 13.719
+    },
+    {
+      "word": "tip",
+      "start": 13.719,
+      "end": 13.911
+    },
+    {
+      "word": "weirdly,",
+      "start": 13.911,
+      "end": 14.521
+    },
+    {
+      "word": "or",
+      "start": 14.521,
+      "end": 14.65
+    },
+    {
+      "word": "jitter",
+      "start": 14.65,
+      "end": 15.035
+    },
+    {
+      "word": "forever.",
+      "start": 15.035,
+      "end": 15.645
+    },
+    {
+      "word": "We",
+      "start": 16.875,
+      "end": 17.0
+    },
+    {
+      "word": "built",
+      "start": 17.0,
+      "end": 17.311
+    },
+    {
+      "word": "a",
+      "start": 17.311,
+      "end": 17.436
+    },
+    {
+      "word": "lightweight",
+      "start": 17.436,
+      "end": 18.121
+    },
+    {
+      "word": "rigid",
+      "start": 18.121,
+      "end": 18.433
+    },
+    {
+      "word": "body",
+      "start": 18.433,
+      "end": 18.682
+    },
+    {
+      "word": "solver",
+      "start": 18.682,
+      "end": 19.056
+    },
+    {
+      "word": "with",
+      "start": 19.056,
+      "end": 19.305
+    },
+    {
+      "word": "mass,",
+      "start": 19.305,
+      "end": 19.71
+    },
+    {
+      "word": "moment",
+      "start": 19.71,
+      "end": 20.084
+    },
+    {
+      "word": "of",
+      "start": 20.084,
+      "end": 20.208
+    },
+    {
+      "word": "inertia,",
+      "start": 20.208,
+      "end": 20.8
+    },
+    {
+      "word": "restitution,",
+      "start": 20.8,
+      "end": 21.642
+    },
+    {
+      "word": "friction,",
+      "start": 21.642,
+      "end": 22.296
+    },
+    {
+      "word": "position",
+      "start": 22.296,
+      "end": 22.794
+    },
+    {
+      "word": "correction,",
+      "start": 22.794,
+      "end": 23.573
+    },
+    {
+      "word": "and",
+      "start": 23.573,
+      "end": 23.76
+    },
+    {
+      "word": "automatic",
+      "start": 23.76,
+      "end": 24.321
+    },
+    {
+      "word": "sleeping.",
+      "start": 24.321,
+      "end": 24.975
+    },
+    {
+      "word": "Boxes",
+      "start": 26.25,
+      "end": 26.595
+    },
+    {
+      "word": "fell",
+      "start": 26.595,
+      "end": 26.871
+    },
+    {
+      "word": "and",
+      "start": 26.871,
+      "end": 27.077
+    },
+    {
+      "word": "settled",
+      "start": 27.077,
+      "end": 27.56
+    },
+    {
+      "word": "cleanly,",
+      "start": 27.56,
+      "end": 28.215
+    },
+    {
+      "word": "high-friction",
+      "start": 28.215,
+      "end": 29.043
+    },
+    {
+      "word": "slides",
+      "start": 29.043,
+      "end": 29.456
+    },
+    {
+      "word": "stopped",
+      "start": 29.456,
+      "end": 29.939
+    },
+    {
+      "word": "faster",
+      "start": 29.939,
+      "end": 30.353
+    },
+    {
+      "word": "than",
+      "start": 30.353,
+      "end": 30.629
+    },
+    {
+      "word": "ice,",
+      "start": 30.629,
+      "end": 31.008
+    },
+    {
+      "word": "rolling",
+      "start": 31.008,
+      "end": 31.491
+    },
+    {
+      "word": "spheres",
+      "start": 31.491,
+      "end": 31.973
+    },
+    {
+      "word": "spun",
+      "start": 31.973,
+      "end": 32.249
+    },
+    {
+      "word": "down",
+      "start": 32.249,
+      "end": 32.525
+    },
+    {
+      "word": "ramps,",
+      "start": 32.525,
+      "end": 33.042
+    },
+    {
+      "word": "and",
+      "start": 33.042,
+      "end": 33.249
+    },
+    {
+      "word": "elastic",
+      "start": 33.249,
+      "end": 33.732
+    },
+    {
+      "word": "momentum",
+      "start": 33.732,
+      "end": 34.283
+    },
+    {
+      "word": "stayed",
+      "start": 34.283,
+      "end": 34.697
+    },
+    {
+      "word": "conserved.",
+      "start": 34.697,
+      "end": 35.49
+    },
+    {
+      "word": "Limitation:",
+      "start": 36.5,
+      "end": 37.214
+    },
+    {
+      "word": "we",
+      "start": 37.214,
+      "end": 37.356
+    },
+    {
+      "word": "do",
+      "start": 37.356,
+      "end": 37.499
+    },
+    {
+      "word": "not",
+      "start": 37.499,
+      "end": 37.713
+    },
+    {
+      "word": "claim",
+      "start": 37.713,
+      "end": 38.07
+    },
+    {
+      "word": "energy",
+      "start": 38.07,
+      "end": 38.498
+    },
+    {
+      "word": "conservation",
+      "start": 38.498,
+      "end": 39.355
+    },
+    {
+      "word": "in",
+      "start": 39.355,
+      "end": 39.497
+    },
+    {
+      "word": "dissipative",
+      "start": 39.497,
+      "end": 40.282
+    },
+    {
+      "word": "friction",
+      "start": 40.282,
+      "end": 40.853
+    },
+    {
+      "word": "demos.",
+      "start": 40.853,
+      "end": 41.389
+    },
+    {
+      "word": "Next,",
+      "start": 41.389,
+      "end": 41.852
+    },
+    {
+      "word": "let's",
+      "start": 41.852,
+      "end": 42.138
+    },
+    {
+      "word": "teach",
+      "start": 42.138,
+      "end": 42.495
+    },
+    {
+      "word": "Kavi's",
+      "start": 42.495,
+      "end": 42.852
+    },
+    {
+      "word": "hands",
+      "start": 42.852,
+      "end": 43.208
+    },
+    {
+      "word": "to",
+      "start": 43.208,
+      "end": 43.351
+    },
+    {
+      "word": "grab",
+      "start": 43.351,
+      "end": 43.637
+    },
+    {
+      "word": "real",
+      "start": 43.637,
+      "end": 43.922
+    },
+    {
+      "word": "objects!",
+      "start": 43.922,
+      "end": 44.6
+    }
+  ]
+}

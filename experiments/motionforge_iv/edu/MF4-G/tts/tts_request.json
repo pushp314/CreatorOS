@@ -1,0 +1,33 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "Have you ever watched rain fall straight down while a character's scarf whips sideways? Disconnected effects give fake worlds away.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s2",
+      "narration": "We built one shared wind field that feeds rain slant, drifting leaves, rooftop dust, flags, and character scarves simultaneously.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s3",
+      "narration": "Instead of spawning thousands of Python objects, NumPy arrays pool up to one thousand particles, track depth scale, and trigger expanding puddle ripples on impact.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s4",
+      "narration": "Every rain streak, leaf, and scarf tilts with the exact same gust vector in under a millisecond of simulation per frame.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s5",
+      "narration": "Limitation: puddle ripples are lightweight 2D ellipses, not full fluid simulations. Next, let's tie every physical event to sound!",
+      "pause_after": 0.25
+    }
+  ]
+}

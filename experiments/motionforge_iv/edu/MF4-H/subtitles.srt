@@ -1,0 +1,141 @@
+1
+00:00:00,000 --> 00:00:00,727
+How do you make
+
+2
+00:00:00,747 --> 00:00:02,189
+concrete footsteps,
+wood
+
+3
+00:00:02,209 --> 00:00:03,682
+bumps, metal clangs,
+and
+
+4
+00:00:03,702 --> 00:00:04,864
+rain line up perfectly
+
+5
+00:00:04,884 --> 00:00:06,160
+with animated motion?
+
+6
+00:00:07,375 --> 00:00:08,511
+Placing sound effects
+
+7
+00:00:08,531 --> 00:00:09,910
+manually breaks the
+moment
+
+8
+00:00:09,930 --> 00:00:10,853
+timing changes.
+
+9
+00:00:10,873 --> 00:00:12,221
+Instead, physics
+events
+
+10
+00:00:12,241 --> 00:00:13,499
+should trigger their
+own
+
+11
+00:00:13,519 --> 00:00:13,975
+audio.
+
+12
+00:00:15,150 --> 00:00:16,295
+Every impact emits
+
+13
+00:00:16,315 --> 00:00:17,825
+material, speed, and
+
+14
+00:00:17,845 --> 00:00:19,172
+screen X position.
+
+15
+00:00:19,192 --> 00:00:20,702
+We synthesize stereo
+SFX
+
+16
+00:00:20,722 --> 00:00:21,977
+in pure Python, mix
+
+17
+00:00:21,997 --> 00:00:23,324
+rain and wind loops,
+
+18
+00:00:23,344 --> 00:00:24,635
+and duck beds cleanly
+
+19
+00:00:24,655 --> 00:00:25,930
+beneath dialogue.
+
+20
+00:00:27,250 --> 00:00:28,507
+All audio masters
+
+21
+00:00:28,527 --> 00:00:30,295
+automatically to
+around
+
+22
+00:00:30,315 --> 00:00:31,658
+minus 14.8 LUFS with
+
+23
+00:00:31,678 --> 00:00:33,276
+true peak safely below
+
+24
+00:00:33,296 --> 00:00:34,638
+minus 1 decibel —
+
+25
+00:00:34,658 --> 00:00:36,426
+zero samples stolen
+from
+
+26
+00:00:36,446 --> 00:00:37,170
+the web.
+
+27
+00:00:38,425 --> 00:00:39,106
+Limitation:
+
+28
+00:00:39,126 --> 00:00:40,438
+procedural synths are
+
+29
+00:00:40,458 --> 00:00:41,979
+simpler than studio
+foley
+
+30
+00:00:41,999 --> 00:00:42,856
+recordings.
+
+31
+00:00:42,876 --> 00:00:44,117
+Now watch everything
+
+32
+00:00:44,137 --> 00:00:45,729
+combine inside The
+Rooftop
+
+33
+00:00:45,749 --> 00:00:46,485
+Delivery!

@@ -1,0 +1,117 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.19,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}How{\r} do you make
+Dialogue: 0,0:00:00.19,0:00:00.31,Default,,0,0,0,,How {\c&H0064D5FF&\fscx108\fscy108}do{\r} you make
+Dialogue: 0,0:00:00.31,0:00:00.50,Default,,0,0,0,,How do {\c&H0064D5FF&\fscx108\fscy108}you{\r} make
+Dialogue: 0,0:00:00.50,0:00:00.73,Default,,0,0,0,,How do you {\c&H0064D5FF&\fscx108\fscy108}make{\r}
+Dialogue: 0,0:00:00.75,0:00:01.24,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}concrete{\r} footsteps, wood
+Dialogue: 0,0:00:01.24,0:00:01.96,Default,,0,0,0,,concrete {\c&H0064D5FF&\fscx108\fscy108}footsteps,{\r} wood
+Dialogue: 0,0:00:01.96,0:00:02.19,Default,,0,0,0,,concrete footsteps, {\c&H0064D5FF&\fscx108\fscy108}wood{\r}
+Dialogue: 0,0:00:02.21,0:00:02.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}bumps,{\r} metal clangs, and
+Dialogue: 0,0:00:02.68,0:00:02.99,Default,,0,0,0,,bumps, {\c&H0064D5FF&\fscx108\fscy108}metal{\r} clangs, and
+Dialogue: 0,0:00:02.99,0:00:03.52,Default,,0,0,0,,bumps, metal {\c&H0064D5FF&\fscx108\fscy108}clangs,{\r} and
+Dialogue: 0,0:00:03.52,0:00:03.68,Default,,0,0,0,,bumps, metal clangs, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:03.70,0:00:03.95,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}rain{\r} line up perfectly
+Dialogue: 0,0:00:03.95,0:00:04.20,Default,,0,0,0,,rain {\c&H0064D5FF&\fscx108\fscy108}line{\r} up perfectly
+Dialogue: 0,0:00:04.20,0:00:04.32,Default,,0,0,0,,rain line {\c&H0064D5FF&\fscx108\fscy108}up{\r} perfectly
+Dialogue: 0,0:00:04.32,0:00:04.86,Default,,0,0,0,,rain line up {\c&H0064D5FF&\fscx108\fscy108}perfectly{\r}
+Dialogue: 0,0:00:04.88,0:00:05.13,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}with{\r} animated motion?
+Dialogue: 0,0:00:05.13,0:00:05.63,Default,,0,0,0,,with {\c&H0064D5FF&\fscx108\fscy108}animated{\r} motion?
+Dialogue: 0,0:00:05.63,0:00:06.28,Default,,0,0,0,,with animated {\c&H0064D5FF&\fscx108\fscy108}motion?{\r}
+Dialogue: 0,0:00:07.38,0:00:07.80,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Placing{\r} sound effects
+Dialogue: 0,0:00:07.80,0:00:08.10,Default,,0,0,0,,Placing {\c&H0064D5FF&\fscx108\fscy108}sound{\r} effects
+Dialogue: 0,0:00:08.10,0:00:08.51,Default,,0,0,0,,Placing sound {\c&H0064D5FF&\fscx108\fscy108}effects{\r}
+Dialogue: 0,0:00:08.53,0:00:09.02,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}manually{\r} breaks the moment
+Dialogue: 0,0:00:09.02,0:00:09.38,Default,,0,0,0,,manually {\c&H0064D5FF&\fscx108\fscy108}breaks{\r} the moment
+Dialogue: 0,0:00:09.38,0:00:09.56,Default,,0,0,0,,manually breaks {\c&H0064D5FF&\fscx108\fscy108}the{\r} moment
+Dialogue: 0,0:00:09.56,0:00:09.91,Default,,0,0,0,,manually breaks the {\c&H0064D5FF&\fscx108\fscy108}moment{\r}
+Dialogue: 0,0:00:09.93,0:00:10.30,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}timing{\r} changes.
+Dialogue: 0,0:00:10.30,0:00:10.85,Default,,0,0,0,,timing {\c&H0064D5FF&\fscx108\fscy108}changes.{\r}
+Dialogue: 0,0:00:10.87,0:00:11.45,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Instead,{\r} physics events
+Dialogue: 0,0:00:11.45,0:00:11.88,Default,,0,0,0,,Instead, {\c&H0064D5FF&\fscx108\fscy108}physics{\r} events
+Dialogue: 0,0:00:11.88,0:00:12.22,Default,,0,0,0,,Instead, physics {\c&H0064D5FF&\fscx108\fscy108}events{\r}
+Dialogue: 0,0:00:12.24,0:00:12.61,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}should{\r} trigger their own
+Dialogue: 0,0:00:12.61,0:00:13.03,Default,,0,0,0,,should {\c&H0064D5FF&\fscx108\fscy108}trigger{\r} their own
+Dialogue: 0,0:00:13.03,0:00:13.34,Default,,0,0,0,,should trigger {\c&H0064D5FF&\fscx108\fscy108}their{\r} own
+Dialogue: 0,0:00:13.34,0:00:13.50,Default,,0,0,0,,should trigger their {\c&H0064D5FF&\fscx108\fscy108}own{\r}
+Dialogue: 0,0:00:13.52,0:00:14.10,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}audio.{\r}
+Dialogue: 0,0:00:15.15,0:00:15.51,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Every{\r} impact emits
+Dialogue: 0,0:00:15.51,0:00:15.95,Default,,0,0,0,,Every {\c&H0064D5FF&\fscx108\fscy108}impact{\r} emits
+Dialogue: 0,0:00:15.95,0:00:16.30,Default,,0,0,0,,Every impact {\c&H0064D5FF&\fscx108\fscy108}emits{\r}
+Dialogue: 0,0:00:16.32,0:00:17.08,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}material,{\r} speed, and
+Dialogue: 0,0:00:17.08,0:00:17.63,Default,,0,0,0,,material, {\c&H0064D5FF&\fscx108\fscy108}speed,{\r} and
+Dialogue: 0,0:00:17.63,0:00:17.82,Default,,0,0,0,,material, speed, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:17.84,0:00:18.28,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}screen{\r} X position.
+Dialogue: 0,0:00:18.28,0:00:18.43,Default,,0,0,0,,screen {\c&H0064D5FF&\fscx108\fscy108}X{\r} position.
+Dialogue: 0,0:00:18.43,0:00:19.17,Default,,0,0,0,,screen X {\c&H0064D5FF&\fscx108\fscy108}position.{\r}
+Dialogue: 0,0:00:19.19,0:00:19.34,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} synthesize stereo SFX
+Dialogue: 0,0:00:19.34,0:00:20.07,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}synthesize{\r} stereo SFX
+Dialogue: 0,0:00:20.07,0:00:20.50,Default,,0,0,0,,We synthesize {\c&H0064D5FF&\fscx108\fscy108}stereo{\r} SFX
+Dialogue: 0,0:00:20.50,0:00:20.70,Default,,0,0,0,,We synthesize stereo {\c&H0064D5FF&\fscx108\fscy108}SFX{\r}
+Dialogue: 0,0:00:20.72,0:00:20.87,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}in{\r} pure Python, mix
+Dialogue: 0,0:00:20.87,0:00:21.16,Default,,0,0,0,,in {\c&H0064D5FF&\fscx108\fscy108}pure{\r} Python, mix
+Dialogue: 0,0:00:21.16,0:00:21.78,Default,,0,0,0,,in pure {\c&H0064D5FF&\fscx108\fscy108}Python,{\r} mix
+Dialogue: 0,0:00:21.78,0:00:21.98,Default,,0,0,0,,in pure Python, {\c&H0064D5FF&\fscx108\fscy108}mix{\r}
+Dialogue: 0,0:00:22.00,0:00:22.29,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}rain{\r} and wind loops,
+Dialogue: 0,0:00:22.29,0:00:22.51,Default,,0,0,0,,rain {\c&H0064D5FF&\fscx108\fscy108}and{\r} wind loops,
+Dialogue: 0,0:00:22.51,0:00:22.80,Default,,0,0,0,,rain and {\c&H0064D5FF&\fscx108\fscy108}wind{\r} loops,
+Dialogue: 0,0:00:22.80,0:00:23.32,Default,,0,0,0,,rain and wind {\c&H0064D5FF&\fscx108\fscy108}loops,{\r}
+Dialogue: 0,0:00:23.34,0:00:23.56,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} duck beds cleanly
+Dialogue: 0,0:00:23.56,0:00:23.85,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}duck{\r} beds cleanly
+Dialogue: 0,0:00:23.85,0:00:24.14,Default,,0,0,0,,and duck {\c&H0064D5FF&\fscx108\fscy108}beds{\r} cleanly
+Dialogue: 0,0:00:24.14,0:00:24.64,Default,,0,0,0,,and duck beds {\c&H0064D5FF&\fscx108\fscy108}cleanly{\r}
+Dialogue: 0,0:00:24.66,0:00:25.16,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}beneath{\r} dialogue.
+Dialogue: 0,0:00:25.16,0:00:26.05,Default,,0,0,0,,beneath {\c&H0064D5FF&\fscx108\fscy108}dialogue.{\r}
+Dialogue: 0,0:00:27.25,0:00:27.50,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}All{\r} audio masters
+Dialogue: 0,0:00:27.50,0:00:27.93,Default,,0,0,0,,All {\c&H0064D5FF&\fscx108\fscy108}audio{\r} masters
+Dialogue: 0,0:00:27.93,0:00:28.51,Default,,0,0,0,,All audio {\c&H0064D5FF&\fscx108\fscy108}masters{\r}
+Dialogue: 0,0:00:28.53,0:00:29.63,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}automatically{\r} to around
+Dialogue: 0,0:00:29.63,0:00:29.80,Default,,0,0,0,,automatically {\c&H0064D5FF&\fscx108\fscy108}to{\r} around
+Dialogue: 0,0:00:29.80,0:00:30.30,Default,,0,0,0,,automatically to {\c&H0064D5FF&\fscx108\fscy108}around{\r}
+Dialogue: 0,0:00:30.32,0:00:30.74,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}minus{\r} 14.8 LUFS with
+Dialogue: 0,0:00:30.74,0:00:31.00,Default,,0,0,0,,minus {\c&H0064D5FF&\fscx108\fscy108}14.8{\r} LUFS with
+Dialogue: 0,0:00:31.00,0:00:31.34,Default,,0,0,0,,minus 14.8 {\c&H0064D5FF&\fscx108\fscy108}LUFS{\r} with
+Dialogue: 0,0:00:31.34,0:00:31.66,Default,,0,0,0,,minus 14.8 LUFS {\c&H0064D5FF&\fscx108\fscy108}with{\r}
+Dialogue: 0,0:00:31.68,0:00:32.02,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}true{\r} peak safely below
+Dialogue: 0,0:00:32.02,0:00:32.36,Default,,0,0,0,,true {\c&H0064D5FF&\fscx108\fscy108}peak{\r} safely below
+Dialogue: 0,0:00:32.36,0:00:32.87,Default,,0,0,0,,true peak {\c&H0064D5FF&\fscx108\fscy108}safely{\r} below
+Dialogue: 0,0:00:32.87,0:00:33.28,Default,,0,0,0,,true peak safely {\c&H0064D5FF&\fscx108\fscy108}below{\r}
+Dialogue: 0,0:00:33.30,0:00:33.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}minus{\r} 1 decibel —
+Dialogue: 0,0:00:33.72,0:00:33.89,Default,,0,0,0,,minus {\c&H0064D5FF&\fscx108\fscy108}1{\r} decibel —
+Dialogue: 0,0:00:33.89,0:00:34.49,Default,,0,0,0,,minus 1 {\c&H0064D5FF&\fscx108\fscy108}decibel{\r} —
+Dialogue: 0,0:00:34.49,0:00:34.64,Default,,0,0,0,,minus 1 decibel {\c&H0064D5FF&\fscx108\fscy108}—{\r}
+Dialogue: 0,0:00:34.66,0:00:35.00,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}zero{\r} samples stolen from
+Dialogue: 0,0:00:35.00,0:00:35.60,Default,,0,0,0,,zero {\c&H0064D5FF&\fscx108\fscy108}samples{\r} stolen from
+Dialogue: 0,0:00:35.60,0:00:36.11,Default,,0,0,0,,zero samples {\c&H0064D5FF&\fscx108\fscy108}stolen{\r} from
+Dialogue: 0,0:00:36.11,0:00:36.43,Default,,0,0,0,,zero samples stolen {\c&H0064D5FF&\fscx108\fscy108}from{\r}
+Dialogue: 0,0:00:36.45,0:00:36.70,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}the{\r} web.
+Dialogue: 0,0:00:36.70,0:00:37.29,Default,,0,0,0,,the {\c&H0064D5FF&\fscx108\fscy108}web.{\r}
+Dialogue: 0,0:00:38.42,0:00:39.11,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Limitation:{\r}
+Dialogue: 0,0:00:39.13,0:00:39.83,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}procedural{\r} synths are
+Dialogue: 0,0:00:39.83,0:00:40.25,Default,,0,0,0,,procedural {\c&H0064D5FF&\fscx108\fscy108}synths{\r} are
+Dialogue: 0,0:00:40.25,0:00:40.44,Default,,0,0,0,,procedural synths {\c&H0064D5FF&\fscx108\fscy108}are{\r}
+Dialogue: 0,0:00:40.46,0:00:40.95,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}simpler{\r} than studio foley
+Dialogue: 0,0:00:40.95,0:00:41.23,Default,,0,0,0,,simpler {\c&H0064D5FF&\fscx108\fscy108}than{\r} studio foley
+Dialogue: 0,0:00:41.23,0:00:41.65,Default,,0,0,0,,simpler than {\c&H0064D5FF&\fscx108\fscy108}studio{\r} foley
+Dialogue: 0,0:00:41.65,0:00:41.98,Default,,0,0,0,,simpler than studio {\c&H0064D5FF&\fscx108\fscy108}foley{\r}
+Dialogue: 0,0:00:42.00,0:00:42.86,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}recordings.{\r}
+Dialogue: 0,0:00:42.88,0:00:43.09,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Now{\r} watch everything
+Dialogue: 0,0:00:43.09,0:00:43.44,Default,,0,0,0,,Now {\c&H0064D5FF&\fscx108\fscy108}watch{\r} everything
+Dialogue: 0,0:00:43.44,0:00:44.12,Default,,0,0,0,,Now watch {\c&H0064D5FF&\fscx108\fscy108}everything{\r}
+Dialogue: 0,0:00:44.14,0:00:44.63,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}combine{\r} inside The Rooftop
+Dialogue: 0,0:00:44.63,0:00:45.05,Default,,0,0,0,,combine {\c&H0064D5FF&\fscx108\fscy108}inside{\r} The Rooftop
+Dialogue: 0,0:00:45.05,0:00:45.26,Default,,0,0,0,,combine inside {\c&H0064D5FF&\fscx108\fscy108}The{\r} Rooftop
+Dialogue: 0,0:00:45.26,0:00:45.73,Default,,0,0,0,,combine inside The {\c&H0064D5FF&\fscx108\fscy108}Rooftop{\r}
+Dialogue: 0,0:00:45.75,0:00:46.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Delivery!{\r}

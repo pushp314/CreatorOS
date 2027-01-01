@@ -1,0 +1,74 @@
+{
+  "seed": 2027,
+  "collision": {
+    "10": {
+      "contacts_match": true,
+      "contacts": 1,
+      "naive_checks": 45,
+      "spatial_checks": 1,
+      "naive_ms": 0.008,
+      "spatial_ms": 0.006,
+      "speedup_x": 1.35
+    },
+    "50": {
+      "contacts_match": true,
+      "contacts": 1,
+      "naive_checks": 1225,
+      "spatial_checks": 7,
+      "naive_ms": 0.176,
+      "spatial_ms": 0.027,
+      "speedup_x": 6.6
+    },
+    "100": {
+      "contacts_match": true,
+      "contacts": 5,
+      "naive_checks": 4950,
+      "spatial_checks": 27,
+      "naive_ms": 0.713,
+      "spatial_ms": 0.058,
+      "speedup_x": 12.25
+    },
+    "250": {
+      "contacts_match": true,
+      "contacts": 40,
+      "naive_checks": 31125,
+      "spatial_checks": 220,
+      "naive_ms": 4.568,
+      "spatial_ms": 0.208,
+      "speedup_x": 22.0
+    }
+  },
+  "characters": {
+    "1": {
+      "sim_ms_per_frame": 3.536,
+      "min_sep_px": null
+    },
+    "2": {
+      "sim_ms_per_frame": 7.201,
+      "min_sep_px": 160.0
+    },
+    "4": {
+      "sim_ms_per_frame": 14.405,
+      "min_sep_px": 160.0
+    },
+    "8": {
+      "sim_ms_per_frame": 29.151,
+      "min_sep_px": 160.0
+    }
+  },
+  "particles": {
+    "100": {
+      "sim_ms_per_frame": 0.0091
+    },
+    "500": {
+      "sim_ms_per_frame": 0.0099
+    },
+    "1000": {
+      "sim_ms_per_frame": 0.0114
+    }
+  },
+  "constraints": {
+    "xpbd_max_stretch_pct": 0.786,
+    "spring_max_stretch_pct": 446.881
+  }
+}

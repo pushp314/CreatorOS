@@ -1,0 +1,549 @@
+{
+  "edu_id": "MF4-F_edu",
+  "total_duration_s": 49.15,
+  "narration_wav": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-F/narration_full.wav",
+  "audio_master_m4a": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-F/audio_master.m4a",
+  "srt_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-F/subtitles.srt",
+  "ass_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-F/subtitles.ass",
+  "script_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-F/script.txt",
+  "audio_config_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-F/audio_config.json",
+  "segments": [
+    {
+      "id": "s1",
+      "beat": "hook",
+      "expression": "surprise",
+      "heading": "Why Do Spring Ropes Stretch Like Rubber?",
+      "caption_note": "",
+      "text": "How do you animate flags, ropes, and doorway curtains so they never stretch like rubber under strong wind?",
+      "start_s": 0.0,
+      "end_s": 6.65,
+      "duration_s": 6.65,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-F/tts/s1.wav"
+    },
+    {
+      "id": "s2",
+      "beat": "problem",
+      "expression": "neutral",
+      "heading": "Damped Springs Fight Stiffness",
+      "caption_note": "",
+      "text": "Our naive damped spring baseline stretched up to 446.881 percent under strong gusts because high stiffness causes bouncing instability.",
+      "start_s": 6.65,
+      "end_s": 17.425,
+      "duration_s": 10.775,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-F/tts/s2.wav"
+    },
+    {
+      "id": "s3",
+      "beat": "method",
+      "expression": "happy",
+      "heading": "Extended Position-Based Dynamics",
+      "caption_note": "",
+      "text": "XPBD enforces distance compliance, soft bending resistance, and capsule collisions directly on positions over four substeps per frame.",
+      "start_s": 17.425,
+      "end_s": 27.375,
+      "duration_s": 9.95,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-F/tts/s3.wav"
+    },
+    {
+      "id": "s4",
+      "beat": "comparison",
+      "expression": "happy",
+      "heading": "Measured Stretch Reduction",
+      "caption_note": "",
+      "text": "Maximum stretch dropped from 446.881 percent on the damped spring down to 0.786 percent with XPBD while staying silky smooth!",
+      "start_s": 27.375,
+      "end_s": 39.225,
+      "duration_s": 11.85,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-F/tts/s4.wav"
+    },
+    {
+      "id": "s5",
+      "beat": "conclusion",
+      "expression": "neutral",
+      "heading": "Limits & Next Test",
+      "caption_note": "",
+      "text": "These are still 2D ribbons rather than full 3D triangle cloth meshes. Next, we unify rain, leaves, dust, and wind!",
+      "start_s": 39.225,
+      "end_s": 48.55,
+      "duration_s": 9.325,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-F/tts/s5.wav"
+    }
+  ],
+  "words": [
+    {
+      "word": "How",
+      "start": 0.0,
+      "end": 0.178
+    },
+    {
+      "word": "do",
+      "start": 0.178,
+      "end": 0.297
+    },
+    {
+      "word": "you",
+      "start": 0.297,
+      "end": 0.476
+    },
+    {
+      "word": "animate",
+      "start": 0.476,
+      "end": 0.892
+    },
+    {
+      "word": "flags,",
+      "start": 0.892,
+      "end": 1.338
+    },
+    {
+      "word": "ropes,",
+      "start": 1.338,
+      "end": 1.784
+    },
+    {
+      "word": "and",
+      "start": 1.784,
+      "end": 1.962
+    },
+    {
+      "word": "doorway",
+      "start": 1.962,
+      "end": 2.379
+    },
+    {
+      "word": "curtains",
+      "start": 2.379,
+      "end": 2.854
+    },
+    {
+      "word": "so",
+      "start": 2.854,
+      "end": 2.973
+    },
+    {
+      "word": "they",
+      "start": 2.973,
+      "end": 3.211
+    },
+    {
+      "word": "never",
+      "start": 3.211,
+      "end": 3.508
+    },
+    {
+      "word": "stretch",
+      "start": 3.508,
+      "end": 3.925
+    },
+    {
+      "word": "like",
+      "start": 3.925,
+      "end": 4.163
+    },
+    {
+      "word": "rubber",
+      "start": 4.163,
+      "end": 4.519
+    },
+    {
+      "word": "under",
+      "start": 4.519,
+      "end": 4.817
+    },
+    {
+      "word": "strong",
+      "start": 4.817,
+      "end": 5.173
+    },
+    {
+      "word": "wind?",
+      "start": 5.173,
+      "end": 5.56
+    },
+    {
+      "word": "Our",
+      "start": 6.65,
+      "end": 6.889
+    },
+    {
+      "word": "naive",
+      "start": 6.889,
+      "end": 7.287
+    },
+    {
+      "word": "damped",
+      "start": 7.287,
+      "end": 7.765
+    },
+    {
+      "word": "spring",
+      "start": 7.765,
+      "end": 8.243
+    },
+    {
+      "word": "baseline",
+      "start": 8.243,
+      "end": 8.88
+    },
+    {
+      "word": "stretched",
+      "start": 8.88,
+      "end": 9.597
+    },
+    {
+      "word": "up",
+      "start": 9.597,
+      "end": 9.757
+    },
+    {
+      "word": "to",
+      "start": 9.757,
+      "end": 9.916
+    },
+    {
+      "word": "446.881",
+      "start": 9.916,
+      "end": 10.394
+    },
+    {
+      "word": "percent",
+      "start": 10.394,
+      "end": 10.952
+    },
+    {
+      "word": "under",
+      "start": 10.952,
+      "end": 11.35
+    },
+    {
+      "word": "strong",
+      "start": 11.35,
+      "end": 11.828
+    },
+    {
+      "word": "gusts",
+      "start": 11.828,
+      "end": 12.226
+    },
+    {
+      "word": "because",
+      "start": 12.226,
+      "end": 12.784
+    },
+    {
+      "word": "high",
+      "start": 12.784,
+      "end": 13.102
+    },
+    {
+      "word": "stiffness",
+      "start": 13.102,
+      "end": 13.819
+    },
+    {
+      "word": "causes",
+      "start": 13.819,
+      "end": 14.297
+    },
+    {
+      "word": "bouncing",
+      "start": 14.297,
+      "end": 14.935
+    },
+    {
+      "word": "instability.",
+      "start": 14.935,
+      "end": 16.01
+    },
+    {
+      "word": "XPBD",
+      "start": 17.425,
+      "end": 17.712
+    },
+    {
+      "word": "enforces",
+      "start": 17.712,
+      "end": 18.286
+    },
+    {
+      "word": "distance",
+      "start": 18.286,
+      "end": 18.86
+    },
+    {
+      "word": "compliance,",
+      "start": 18.86,
+      "end": 19.758
+    },
+    {
+      "word": "soft",
+      "start": 19.758,
+      "end": 20.045
+    },
+    {
+      "word": "bending",
+      "start": 20.045,
+      "end": 20.547
+    },
+    {
+      "word": "resistance,",
+      "start": 20.547,
+      "end": 21.444
+    },
+    {
+      "word": "and",
+      "start": 21.444,
+      "end": 21.659
+    },
+    {
+      "word": "capsule",
+      "start": 21.659,
+      "end": 22.162
+    },
+    {
+      "word": "collisions",
+      "start": 22.162,
+      "end": 22.879
+    },
+    {
+      "word": "directly",
+      "start": 22.879,
+      "end": 23.454
+    },
+    {
+      "word": "on",
+      "start": 23.454,
+      "end": 23.597
+    },
+    {
+      "word": "positions",
+      "start": 23.597,
+      "end": 24.243
+    },
+    {
+      "word": "over",
+      "start": 24.243,
+      "end": 24.53
+    },
+    {
+      "word": "four",
+      "start": 24.53,
+      "end": 24.817
+    },
+    {
+      "word": "substeps",
+      "start": 24.817,
+      "end": 25.391
+    },
+    {
+      "word": "per",
+      "start": 25.391,
+      "end": 25.607
+    },
+    {
+      "word": "frame.",
+      "start": 25.607,
+      "end": 26.145
+    },
+    {
+      "word": "Maximum",
+      "start": 27.375,
+      "end": 28.08
+    },
+    {
+      "word": "stretch",
+      "start": 28.08,
+      "end": 28.784
+    },
+    {
+      "word": "dropped",
+      "start": 28.784,
+      "end": 29.489
+    },
+    {
+      "word": "from",
+      "start": 29.489,
+      "end": 29.892
+    },
+    {
+      "word": "446.881",
+      "start": 29.892,
+      "end": 30.496
+    },
+    {
+      "word": "percent",
+      "start": 30.496,
+      "end": 31.2
+    },
+    {
+      "word": "on",
+      "start": 31.2,
+      "end": 31.402
+    },
+    {
+      "word": "the",
+      "start": 31.402,
+      "end": 31.704
+    },
+    {
+      "word": "damped",
+      "start": 31.704,
+      "end": 32.308
+    },
+    {
+      "word": "spring",
+      "start": 32.308,
+      "end": 32.911
+    },
+    {
+      "word": "down",
+      "start": 32.911,
+      "end": 33.314
+    },
+    {
+      "word": "to",
+      "start": 33.314,
+      "end": 33.515
+    },
+    {
+      "word": "0.786",
+      "start": 33.515,
+      "end": 33.918
+    },
+    {
+      "word": "percent",
+      "start": 33.918,
+      "end": 34.623
+    },
+    {
+      "word": "with",
+      "start": 34.623,
+      "end": 35.025
+    },
+    {
+      "word": "XPBD",
+      "start": 35.025,
+      "end": 35.428
+    },
+    {
+      "word": "while",
+      "start": 35.428,
+      "end": 35.931
+    },
+    {
+      "word": "staying",
+      "start": 35.931,
+      "end": 36.636
+    },
+    {
+      "word": "silky",
+      "start": 36.636,
+      "end": 37.139
+    },
+    {
+      "word": "smooth!",
+      "start": 37.139,
+      "end": 37.995
+    },
+    {
+      "word": "These",
+      "start": 39.225,
+      "end": 39.617
+    },
+    {
+      "word": "are",
+      "start": 39.617,
+      "end": 39.853
+    },
+    {
+      "word": "still",
+      "start": 39.853,
+      "end": 40.245
+    },
+    {
+      "word": "2D",
+      "start": 40.245,
+      "end": 40.402
+    },
+    {
+      "word": "ribbons",
+      "start": 40.402,
+      "end": 40.951
+    },
+    {
+      "word": "rather",
+      "start": 40.951,
+      "end": 41.422
+    },
+    {
+      "word": "than",
+      "start": 41.422,
+      "end": 41.736
+    },
+    {
+      "word": "full",
+      "start": 41.736,
+      "end": 42.05
+    },
+    {
+      "word": "3D",
+      "start": 42.05,
+      "end": 42.207
+    },
+    {
+      "word": "triangle",
+      "start": 42.207,
+      "end": 42.834
+    },
+    {
+      "word": "cloth",
+      "start": 42.834,
+      "end": 43.227
+    },
+    {
+      "word": "meshes.",
+      "start": 43.227,
+      "end": 43.893
+    },
+    {
+      "word": "Next,",
+      "start": 43.893,
+      "end": 44.403
+    },
+    {
+      "word": "we",
+      "start": 44.403,
+      "end": 44.56
+    },
+    {
+      "word": "unify",
+      "start": 44.56,
+      "end": 44.953
+    },
+    {
+      "word": "rain,",
+      "start": 44.953,
+      "end": 45.463
+    },
+    {
+      "word": "leaves,",
+      "start": 45.463,
+      "end": 46.13
+    },
+    {
+      "word": "dust,",
+      "start": 46.13,
+      "end": 46.64
+    },
+    {
+      "word": "and",
+      "start": 46.64,
+      "end": 46.875
+    },
+    {
+      "word": "wind!",
+      "start": 46.875,
+      "end": 47.385
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.26,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Meet{\r} Mira, our new
+Dialogue: 0,0:00:00.26,0:00:00.67,Default,,0,0,0,,Meet {\c&H0064D5FF&\fscx108\fscy108}Mira,{\r} our new
+Dialogue: 0,0:00:00.67,0:00:00.86,Default,,0,0,0,,Meet Mira, {\c&H0064D5FF&\fscx108\fscy108}our{\r} new
+Dialogue: 0,0:00:00.86,0:00:01.03,Default,,0,0,0,,Meet Mira, our {\c&H0064D5FF&\fscx108\fscy108}new{\r}
+Dialogue: 0,0:00:01.06,0:00:01.57,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}original{\r} courier
+Dialogue: 0,0:00:01.57,0:00:01.99,Default,,0,0,0,,original {\c&H0064D5FF&\fscx108\fscy108}courier{\r}
+Dialogue: 0,0:00:02.01,0:00:02.73,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}character!{\r}
+Dialogue: 0,0:00:02.75,0:00:02.94,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}How{\r} do two independent
+Dialogue: 0,0:00:02.94,0:00:03.07,Default,,0,0,0,,How {\c&H0064D5FF&\fscx108\fscy108}do{\r} two independent
+Dialogue: 0,0:00:03.07,0:00:03.26,Default,,0,0,0,,How do {\c&H0064D5FF&\fscx108\fscy108}two{\r} independent
+Dialogue: 0,0:00:03.26,0:00:03.94,Default,,0,0,0,,How do two {\c&H0064D5FF&\fscx108\fscy108}independent{\r}
+Dialogue: 0,0:00:03.96,0:00:04.22,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}rigs{\r} shake hands and
+Dialogue: 0,0:00:04.22,0:00:04.54,Default,,0,0,0,,rigs {\c&H0064D5FF&\fscx108\fscy108}shake{\r} hands and
+Dialogue: 0,0:00:04.54,0:00:04.86,Default,,0,0,0,,rigs shake {\c&H0064D5FF&\fscx108\fscy108}hands{\r} and
+Dialogue: 0,0:00:04.86,0:00:05.03,Default,,0,0,0,,rigs shake hands {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:05.05,0:00:05.31,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}pass{\r} a package without
+Dialogue: 0,0:00:05.31,0:00:05.43,Default,,0,0,0,,pass {\c&H0064D5FF&\fscx108\fscy108}a{\r} package without
+Dialogue: 0,0:00:05.43,0:00:05.88,Default,,0,0,0,,pass a {\c&H0064D5FF&\fscx108\fscy108}package{\r} without
+Dialogue: 0,0:00:05.88,0:00:06.31,Default,,0,0,0,,pass a package {\c&H0064D5FF&\fscx108\fscy108}without{\r}
+Dialogue: 0,0:00:06.33,0:00:07.12,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}clipping?{\r}
+Dialogue: 0,0:00:08.25,0:00:08.71,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Without{\r} separation forces
+Dialogue: 0,0:00:08.71,0:00:09.37,Default,,0,0,0,,Without {\c&H0064D5FF&\fscx108\fscy108}separation{\r} forces
+Dialogue: 0,0:00:09.37,0:00:09.75,Default,,0,0,0,,Without separation {\c&H0064D5FF&\fscx108\fscy108}forces{\r}
+Dialogue: 0,0:00:09.77,0:00:09.96,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} ownership locks, two
+Dialogue: 0,0:00:09.96,0:00:10.56,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}ownership{\r} locks, two
+Dialogue: 0,0:00:10.56,0:00:11.05,Default,,0,0,0,,and ownership {\c&H0064D5FF&\fscx108\fscy108}locks,{\r} two
+Dialogue: 0,0:00:11.05,0:00:11.23,Default,,0,0,0,,and ownership locks, {\c&H0064D5FF&\fscx108\fscy108}two{\r}
+Dialogue: 0,0:00:11.25,0:00:11.71,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}walking{\r} characters overlap
+Dialogue: 0,0:00:11.71,0:00:12.37,Default,,0,0,0,,walking {\c&H0064D5FF&\fscx108\fscy108}characters{\r} overlap
+Dialogue: 0,0:00:12.37,0:00:12.82,Default,,0,0,0,,walking characters {\c&H0064D5FF&\fscx108\fscy108}overlap{\r}
+Dialogue: 0,0:00:12.84,0:00:13.10,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}like{\r} ghosts or
+Dialogue: 0,0:00:13.10,0:00:13.49,Default,,0,0,0,,like {\c&H0064D5FF&\fscx108\fscy108}ghosts{\r} or
+Dialogue: 0,0:00:13.49,0:00:13.61,Default,,0,0,0,,like ghosts {\c&H0064D5FF&\fscx108\fscy108}or{\r}
+Dialogue: 0,0:00:13.63,0:00:14.42,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}accidentally{\r} hold the same
+Dialogue: 0,0:00:14.42,0:00:14.68,Default,,0,0,0,,accidentally {\c&H0064D5FF&\fscx108\fscy108}hold{\r} the same
+Dialogue: 0,0:00:14.68,0:00:14.88,Default,,0,0,0,,accidentally hold {\c&H0064D5FF&\fscx108\fscy108}the{\r} same
+Dialogue: 0,0:00:14.88,0:00:15.12,Default,,0,0,0,,accidentally hold the {\c&H0064D5FF&\fscx108\fscy108}same{\r}
+Dialogue: 0,0:00:15.14,0:00:15.34,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}box{\r} simultaneously.
+Dialogue: 0,0:00:15.34,0:00:16.55,Default,,0,0,0,,box {\c&H0064D5FF&\fscx108\fscy108}simultaneously.{\r}
+Dialogue: 0,0:00:17.88,0:00:18.15,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Each{\r} actor runs its
+Dialogue: 0,0:00:18.15,0:00:18.49,Default,,0,0,0,,Each {\c&H0064D5FF&\fscx108\fscy108}actor{\r} runs its
+Dialogue: 0,0:00:18.49,0:00:18.76,Default,,0,0,0,,Each actor {\c&H0064D5FF&\fscx108\fscy108}runs{\r} its
+Dialogue: 0,0:00:18.76,0:00:18.95,Default,,0,0,0,,Each actor runs {\c&H0064D5FF&\fscx108\fscy108}its{\r}
+Dialogue: 0,0:00:18.97,0:00:19.17,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}own{\r} rig, collider, cloth
+Dialogue: 0,0:00:19.17,0:00:19.55,Default,,0,0,0,,own {\c&H0064D5FF&\fscx108\fscy108}rig,{\r} collider, cloth
+Dialogue: 0,0:00:19.55,0:00:20.27,Default,,0,0,0,,own rig, {\c&H0064D5FF&\fscx108\fscy108}collider,{\r} cloth
+Dialogue: 0,0:00:20.27,0:00:20.59,Default,,0,0,0,,own rig, collider, {\c&H0064D5FF&\fscx108\fscy108}cloth{\r}
+Dialogue: 0,0:00:20.61,0:00:21.26,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}physics,{\r} and voice.
+Dialogue: 0,0:00:21.26,0:00:21.47,Default,,0,0,0,,physics, {\c&H0064D5FF&\fscx108\fscy108}and{\r} voice.
+Dialogue: 0,0:00:21.47,0:00:21.96,Default,,0,0,0,,physics, and {\c&H0064D5FF&\fscx108\fscy108}voice.{\r}
+Dialogue: 0,0:00:21.98,0:00:22.39,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Shared{\r} world targets line
+Dialogue: 0,0:00:22.39,0:00:22.73,Default,,0,0,0,,Shared {\c&H0064D5FF&\fscx108\fscy108}world{\r} targets line
+Dialogue: 0,0:00:22.73,0:00:23.21,Default,,0,0,0,,Shared world {\c&H0064D5FF&\fscx108\fscy108}targets{\r} line
+Dialogue: 0,0:00:23.21,0:00:23.46,Default,,0,0,0,,Shared world targets {\c&H0064D5FF&\fscx108\fscy108}line{\r}
+Dialogue: 0,0:00:23.48,0:00:23.62,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}up{\r} handshakes, and
+Dialogue: 0,0:00:23.62,0:00:24.48,Default,,0,0,0,,up {\c&H0064D5FF&\fscx108\fscy108}handshakes,{\r} and
+Dialogue: 0,0:00:24.48,0:00:24.66,Default,,0,0,0,,up handshakes, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:24.68,0:00:25.23,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}transfer{\r} locks swap
+Dialogue: 0,0:00:25.23,0:00:25.57,Default,,0,0,0,,transfer {\c&H0064D5FF&\fscx108\fscy108}locks{\r} swap
+Dialogue: 0,0:00:25.57,0:00:25.82,Default,,0,0,0,,transfer locks {\c&H0064D5FF&\fscx108\fscy108}swap{\r}
+Dialogue: 0,0:00:25.84,0:00:26.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}ownership{\r} in one atomic
+Dialogue: 0,0:00:26.46,0:00:26.60,Default,,0,0,0,,ownership {\c&H0064D5FF&\fscx108\fscy108}in{\r} one atomic
+Dialogue: 0,0:00:26.60,0:00:26.80,Default,,0,0,0,,ownership in {\c&H0064D5FF&\fscx108\fscy108}one{\r} atomic
+Dialogue: 0,0:00:26.80,0:00:27.19,Default,,0,0,0,,ownership in one {\c&H0064D5FF&\fscx108\fscy108}atomic{\r}
+Dialogue: 0,0:00:27.21,0:00:27.78,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}step.{\r}
+Dialogue: 0,0:00:28.78,0:00:29.03,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Kavi{\r} and Mira approached,
+Dialogue: 0,0:00:29.03,0:00:29.22,Default,,0,0,0,,Kavi {\c&H0064D5FF&\fscx108\fscy108}and{\r} Mira approached,
+Dialogue: 0,0:00:29.22,0:00:29.47,Default,,0,0,0,,Kavi and {\c&H0064D5FF&\fscx108\fscy108}Mira{\r} approached,
+Dialogue: 0,0:00:29.47,0:00:30.24,Default,,0,0,0,,Kavi and Mira {\c&H0064D5FF&\fscx108\fscy108}approached,{\r}
+Dialogue: 0,0:00:30.26,0:00:30.51,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}kept{\r} natural
+Dialogue: 0,0:00:30.51,0:00:30.93,Default,,0,0,0,,kept {\c&H0064D5FF&\fscx108\fscy108}natural{\r}
+Dialogue: 0,0:00:30.95,0:00:31.83,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}conversational{\r} spacing,
+Dialogue: 0,0:00:31.83,0:00:32.41,Default,,0,0,0,,conversational {\c&H0064D5FF&\fscx108\fscy108}spacing,{\r}
+Dialogue: 0,0:00:32.43,0:00:33.00,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}exchanged{\r} a package with
+Dialogue: 0,0:00:33.00,0:00:33.12,Default,,0,0,0,,exchanged {\c&H0064D5FF&\fscx108\fscy108}a{\r} package with
+Dialogue: 0,0:00:33.12,0:00:33.57,Default,,0,0,0,,exchanged a {\c&H0064D5FF&\fscx108\fscy108}package{\r} with
+Dialogue: 0,0:00:33.57,0:00:33.80,Default,,0,0,0,,exchanged a package {\c&H0064D5FF&\fscx108\fscy108}with{\r}
+Dialogue: 0,0:00:33.82,0:00:34.07,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}zero{\r} dual ownership,
+Dialogue: 0,0:00:34.07,0:00:34.32,Default,,0,0,0,,zero {\c&H0064D5FF&\fscx108\fscy108}dual{\r} ownership,
+Dialogue: 0,0:00:34.32,0:00:35.03,Default,,0,0,0,,zero dual {\c&H0064D5FF&\fscx108\fscy108}ownership,{\r}
+Dialogue: 0,0:00:35.05,0:00:35.43,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}walked{\r} together, and
+Dialogue: 0,0:00:35.43,0:00:36.09,Default,,0,0,0,,walked {\c&H0064D5FF&\fscx108\fscy108}together,{\r} and
+Dialogue: 0,0:00:36.09,0:00:36.26,Default,,0,0,0,,walked together, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:36.28,0:00:36.66,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}pushed{\r} a crate jointly.
+Dialogue: 0,0:00:36.66,0:00:36.78,Default,,0,0,0,,pushed {\c&H0064D5FF&\fscx108\fscy108}a{\r} crate jointly.
+Dialogue: 0,0:00:36.78,0:00:37.10,Default,,0,0,0,,pushed a {\c&H0064D5FF&\fscx108\fscy108}crate{\r} jointly.
+Dialogue: 0,0:00:37.10,0:00:37.82,Default,,0,0,0,,pushed a crate {\c&H0064D5FF&\fscx108\fscy108}jointly.{\r}
+Dialogue: 0,0:00:38.95,0:00:39.36,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Caveat:{\r}
+Dialogue: 0,0:00:39.38,0:00:39.67,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Mira{\r} currently uses a
+Dialogue: 0,0:00:39.67,0:00:40.32,Default,,0,0,0,,Mira {\c&H0064D5FF&\fscx108\fscy108}currently{\r} uses a
+Dialogue: 0,0:00:40.32,0:00:40.61,Default,,0,0,0,,Mira currently {\c&H0064D5FF&\fscx108\fscy108}uses{\r} a
+Dialogue: 0,0:00:40.61,0:00:40.74,Default,,0,0,0,,Mira currently uses {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:40.76,0:00:41.19,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}single{\r} neutral sprite
+Dialogue: 0,0:00:41.19,0:00:41.70,Default,,0,0,0,,single {\c&H0064D5FF&\fscx108\fscy108}neutral{\r} sprite
+Dialogue: 0,0:00:41.70,0:00:42.11,Default,,0,0,0,,single neutral {\c&H0064D5FF&\fscx108\fscy108}sprite{\r}
+Dialogue: 0,0:00:42.13,0:00:42.49,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}while{\r} Kavi has multi-view
+Dialogue: 0,0:00:42.49,0:00:42.78,Default,,0,0,0,,while {\c&H0064D5FF&\fscx108\fscy108}Kavi{\r} has multi-view
+Dialogue: 0,0:00:42.78,0:00:43.00,Default,,0,0,0,,while Kavi {\c&H0064D5FF&\fscx108\fscy108}has{\r} multi-view
+Dialogue: 0,0:00:43.00,0:00:43.63,Default,,0,0,0,,while Kavi has {\c&H0064D5FF&\fscx108\fscy108}multi-view{\r}
+Dialogue: 0,0:00:43.65,0:00:44.24,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}assets.{\r}
+Dialogue: 0,0:00:44.26,0:00:44.73,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} let's give
+Dialogue: 0,0:00:44.73,0:00:45.02,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}let's{\r} give
+Dialogue: 0,0:00:45.02,0:00:45.29,Default,,0,0,0,,Next, let's {\c&H0064D5FF&\fscx108\fscy108}give{\r}
+Dialogue: 0,0:00:45.31,0:00:46.03,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}characters{\r} pathfinding!
+Dialogue: 0,0:00:46.03,0:00:47.01,Default,,0,0,0,,characters {\c&H0064D5FF&\fscx108\fscy108}pathfinding!{\r}

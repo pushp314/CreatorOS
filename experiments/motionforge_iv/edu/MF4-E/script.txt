@@ -1,0 +1,9 @@
+[hook] When a crate blocks the walkway, how does a character choose a smart detour without calling a giant AI model every frame?
+
+[problem] Language models are slow and unpredictable for real-time footwork. Deterministic math handles obstacles in under a millisecond.
+
+[method] We divide the rooftop into cells, run eight-connected A-star search with corner protection, replan automatically when blocked, and blend smooth arrival steering.
+
+[comparison] You can literally watch explored blue nodes flood around the red wall before locking onto the shortest green route, plus separation when two agents cross.
+
+[conclusion] Grid cells create slightly boxy corners unless smoothed. Next, we compare two solvers for flags, ropes, and curtains!

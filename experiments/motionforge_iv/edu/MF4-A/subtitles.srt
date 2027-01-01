@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:01,271
+Why do animated
+objects
+
+2
+00:00:01,291 --> 00:00:02,627
+sometimes pass
+straight
+
+3
+00:00:02,647 --> 00:00:03,564
+through walls?
+
+4
+00:00:03,584 --> 00:00:04,791
+Because an image alone
+
+5
+00:00:04,811 --> 00:00:05,953
+does not define solid
+
+6
+00:00:05,973 --> 00:00:06,780
+boundaries.
+
+7
+00:00:08,100 --> 00:00:10,116
+Checking every pair
+among
+
+8
+00:00:10,136 --> 00:00:11,966
+250 objects takes
+31125
+
+9
+00:00:11,986 --> 00:00:13,585
+tests per step, and
+
+10
+00:00:13,605 --> 00:00:15,621
+fast projectiles can
+jump
+
+11
+00:00:15,641 --> 00:00:17,286
+straight across thin
+
+12
+00:00:17,306 --> 00:00:18,000
+walls.
+
+13
+00:00:19,200 --> 00:00:20,544
+We grouped shapes into
+
+14
+00:00:20,564 --> 00:00:22,231
+spatial hash cells,
+added
+
+15
+00:00:22,251 --> 00:00:23,595
+exact Separating Axis
+
+16
+00:00:23,615 --> 00:00:25,246
+Theorem checks for
+rotated
+
+17
+00:00:25,266 --> 00:00:26,646
+boxes, and swept fast
+
+18
+00:00:26,666 --> 00:00:28,010
+objects to catch every
+
+19
+00:00:28,030 --> 00:00:28,640
+impact.
+
+20
+00:00:29,875 --> 00:00:32,121
+At 250 objects,
+spatial
+
+21
+00:00:32,141 --> 00:00:34,123
+hashing cut candidate
+
+22
+00:00:34,143 --> 00:00:36,125
+checks from 31125 down
+
+23
+00:00:36,145 --> 00:00:36,863
+to 220 —
+
+24
+00:00:36,883 --> 00:00:38,760
+22.0 times faster with
+
+25
+00:00:38,780 --> 00:00:40,835
+identical contacts!
+
+26
+00:00:42,125 --> 00:00:42,675
+One limit:
+
+27
+00:00:42,695 --> 00:00:44,244
+our capsule check
+samples
+
+28
+00:00:44,264 --> 00:00:45,669
+points rather than
+full
+
+29
+00:00:45,689 --> 00:00:47,131
+analytical distance.
+
+30
+00:00:47,151 --> 00:00:48,663
+Next, we make
+colliding
+
+31
+00:00:48,683 --> 00:00:50,089
+objects react with
+real
+
+32
+00:00:50,109 --> 00:00:51,285
+mass and gravity!

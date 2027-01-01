@@ -1,0 +1,47 @@
+{
+  "character_id": "mira",
+  "license": "Apache-2.0 (flux2-klein-4b-mflux-q4 + Depth-Anything-V2-Small-hf)",
+  "raw_path": "experiments/motionforge_iv/assets/mira/mira_raw.png",
+  "sprite_path": "experiments/motionforge_iv/assets/mira/mira_neutral.png",
+  "mask_path": "experiments/motionforge_iv/assets/mira/mask_mira_neutral.png",
+  "sprite_size": [
+    260,
+    879
+  ],
+  "sha256": "00f4060a1467be753f9613216ad8a9a60d47b5c159696a63891db07a4049177b",
+  "generation": {
+    "reused": false,
+    "model": "mflux-community/flux2-klein-4b-mflux-q4",
+    "license": "Apache-2.0",
+    "seed": 4201,
+    "prompt": "2D cel-shaded anime young woman courier character standing neutral three-quarter view facing LEFT, distinct original character design, short dark auburn hair tied in a low ponytail, bright hazel eyes, mustard-amber cropped utility jacket #D4A03D over dark charcoal tee, slim off-white scarf #E9EEF2, indigo-slate cargo pants #2E3A59, dark teal-grey sneakers #2B3B47, crisp clean black ink outlines, full body head to toe completely visible with generous white margins, relaxed arms slightly away from torso, flat solid pale grey studio background #F4F6F9, no ground shadow, no text, no watermark, no bags covering limbs",
+    "elapsed_s": 60.81,
+    "peak_mlx_gb": 2.873,
+    "peak_rss_gb": 1.064,
+    "swap_delta_mb": 0.0,
+    "thermal_after": "cool"
+  },
+  "segmentation": {
+    "orig_size": [
+      512,
+      896
+    ],
+    "crop_bbox": [
+      130,
+      13,
+      390,
+      892
+    ],
+    "sprite_size": [
+      260,
+      879
+    ],
+    "foot_y_in_crop": 869,
+    "fg_coverage_pct": 30.87,
+    "bg_lab_median": [
+      230.0,
+      128.0,
+      129.0
+    ]
+  }
+}

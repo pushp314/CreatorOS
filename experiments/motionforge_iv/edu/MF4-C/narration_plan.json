@@ -1,0 +1,559 @@
+{
+  "edu_id": "MF4-C_edu",
+  "total_duration_s": 44.275,
+  "narration_wav": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-C/narration_full.wav",
+  "audio_master_m4a": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-C/audio_master.m4a",
+  "srt_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-C/subtitles.srt",
+  "ass_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-C/subtitles.ass",
+  "script_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-C/script.txt",
+  "audio_config_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-C/audio_config.json",
+  "segments": [
+    {
+      "id": "s1",
+      "beat": "hook",
+      "expression": "curiosity",
+      "heading": "How Do Hands Grab Moving Props?",
+      "caption_note": "",
+      "text": "How can an animated hand accurately reach, pick up, push, and carry an object without redrawing every frame?",
+      "start_s": 0.0,
+      "end_s": 7.425,
+      "duration_s": 7.425,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-C/tts/s1.wav"
+    },
+    {
+      "id": "s2",
+      "beat": "problem",
+      "expression": "neutral",
+      "heading": "Hardcoded Offsets Drift",
+      "caption_note": "",
+      "text": "Hardcoded sprite offsets miss the prop whenever the body leans, and carrying a heavy crate upright looks completely weightless.",
+      "start_s": 7.425,
+      "end_s": 15.4,
+      "duration_s": 7.975,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-C/tts/s2.wav"
+    },
+    {
+      "id": "s3",
+      "beat": "method",
+      "expression": "happy",
+      "heading": "Two-Bone Arm IK + Ownership Lock",
+      "caption_note": "",
+      "text": "We added analytical two-bone arm inverse kinematics, reach checks, torso weight lean for heavy boxes, and strict single-owner locks so props never duplicate.",
+      "start_s": 15.4,
+      "end_s": 25.875,
+      "duration_s": 10.475,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-C/tts/s3.wav"
+    },
+    {
+      "id": "s4",
+      "beat": "comparison",
+      "expression": "happy",
+      "heading": "Offset vs Basic Attach vs Coordinated IK",
+      "caption_note": "",
+      "text": "Coordinated IK cut hand-to-object anchor error sharply over hardcoded offsets while adding believable lean during heavy pushes and carries.",
+      "start_s": 25.875,
+      "end_s": 35.625,
+      "duration_s": 9.75,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-C/tts/s4.wav"
+    },
+    {
+      "id": "s5",
+      "beat": "conclusion",
+      "expression": "neutral",
+      "heading": "Limits & Next Test",
+      "caption_note": "",
+      "text": "This is still a 2D posture approximation, not full biomechanics. Next, we bring in a second original character!",
+      "start_s": 35.625,
+      "end_s": 43.675,
+      "duration_s": 8.05,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-C/tts/s5.wav"
+    }
+  ],
+  "words": [
+    {
+      "word": "How",
+      "start": 0.0,
+      "end": 0.194
+    },
+    {
+      "word": "can",
+      "start": 0.194,
+      "end": 0.388
+    },
+    {
+      "word": "an",
+      "start": 0.388,
+      "end": 0.518
+    },
+    {
+      "word": "animated",
+      "start": 0.518,
+      "end": 1.036
+    },
+    {
+      "word": "hand",
+      "start": 1.036,
+      "end": 1.295
+    },
+    {
+      "word": "accurately",
+      "start": 1.295,
+      "end": 1.942
+    },
+    {
+      "word": "reach,",
+      "start": 1.942,
+      "end": 2.428
+    },
+    {
+      "word": "pick",
+      "start": 2.428,
+      "end": 2.687
+    },
+    {
+      "word": "up,",
+      "start": 2.687,
+      "end": 2.978
+    },
+    {
+      "word": "push,",
+      "start": 2.978,
+      "end": 3.399
+    },
+    {
+      "word": "and",
+      "start": 3.399,
+      "end": 3.593
+    },
+    {
+      "word": "carry",
+      "start": 3.593,
+      "end": 3.917
+    },
+    {
+      "word": "an",
+      "start": 3.917,
+      "end": 4.046
+    },
+    {
+      "word": "object",
+      "start": 4.046,
+      "end": 4.435
+    },
+    {
+      "word": "without",
+      "start": 4.435,
+      "end": 4.888
+    },
+    {
+      "word": "redrawing",
+      "start": 4.888,
+      "end": 5.471
+    },
+    {
+      "word": "every",
+      "start": 5.471,
+      "end": 5.794
+    },
+    {
+      "word": "frame?",
+      "start": 5.794,
+      "end": 6.28
+    },
+    {
+      "word": "Hardcoded",
+      "start": 7.425,
+      "end": 7.981
+    },
+    {
+      "word": "sprite",
+      "start": 7.981,
+      "end": 8.352
+    },
+    {
+      "word": "offsets",
+      "start": 8.352,
+      "end": 8.784
+    },
+    {
+      "word": "miss",
+      "start": 8.784,
+      "end": 9.031
+    },
+    {
+      "word": "the",
+      "start": 9.031,
+      "end": 9.216
+    },
+    {
+      "word": "prop",
+      "start": 9.216,
+      "end": 9.463
+    },
+    {
+      "word": "whenever",
+      "start": 9.463,
+      "end": 9.958
+    },
+    {
+      "word": "the",
+      "start": 9.958,
+      "end": 10.143
+    },
+    {
+      "word": "body",
+      "start": 10.143,
+      "end": 10.39
+    },
+    {
+      "word": "leans,",
+      "start": 10.39,
+      "end": 10.853
+    },
+    {
+      "word": "and",
+      "start": 10.853,
+      "end": 11.039
+    },
+    {
+      "word": "carrying",
+      "start": 11.039,
+      "end": 11.533
+    },
+    {
+      "word": "a",
+      "start": 11.533,
+      "end": 11.656
+    },
+    {
+      "word": "heavy",
+      "start": 11.656,
+      "end": 11.965
+    },
+    {
+      "word": "crate",
+      "start": 11.965,
+      "end": 12.274
+    },
+    {
+      "word": "upright",
+      "start": 12.274,
+      "end": 12.706
+    },
+    {
+      "word": "looks",
+      "start": 12.706,
+      "end": 13.015
+    },
+    {
+      "word": "completely",
+      "start": 13.015,
+      "end": 13.633
+    },
+    {
+      "word": "weightless.",
+      "start": 13.633,
+      "end": 14.405
+    },
+    {
+      "word": "We",
+      "start": 15.4,
+      "end": 15.532
+    },
+    {
+      "word": "added",
+      "start": 15.532,
+      "end": 15.861
+    },
+    {
+      "word": "analytical",
+      "start": 15.861,
+      "end": 16.52
+    },
+    {
+      "word": "two-bone",
+      "start": 16.52,
+      "end": 16.982
+    },
+    {
+      "word": "arm",
+      "start": 16.982,
+      "end": 17.179
+    },
+    {
+      "word": "inverse",
+      "start": 17.179,
+      "end": 17.641
+    },
+    {
+      "word": "kinematics,",
+      "start": 17.641,
+      "end": 18.464
+    },
+    {
+      "word": "reach",
+      "start": 18.464,
+      "end": 18.794
+    },
+    {
+      "word": "checks,",
+      "start": 18.794,
+      "end": 19.354
+    },
+    {
+      "word": "torso",
+      "start": 19.354,
+      "end": 19.683
+    },
+    {
+      "word": "weight",
+      "start": 19.683,
+      "end": 20.079
+    },
+    {
+      "word": "lean",
+      "start": 20.079,
+      "end": 20.342
+    },
+    {
+      "word": "for",
+      "start": 20.342,
+      "end": 20.54
+    },
+    {
+      "word": "heavy",
+      "start": 20.54,
+      "end": 20.87
+    },
+    {
+      "word": "boxes,",
+      "start": 20.87,
+      "end": 21.364
+    },
+    {
+      "word": "and",
+      "start": 21.364,
+      "end": 21.562
+    },
+    {
+      "word": "strict",
+      "start": 21.562,
+      "end": 21.957
+    },
+    {
+      "word": "single-owner",
+      "start": 21.957,
+      "end": 22.682
+    },
+    {
+      "word": "locks",
+      "start": 22.682,
+      "end": 23.011
+    },
+    {
+      "word": "so",
+      "start": 23.011,
+      "end": 23.143
+    },
+    {
+      "word": "props",
+      "start": 23.143,
+      "end": 23.473
+    },
+    {
+      "word": "never",
+      "start": 23.473,
+      "end": 23.802
+    },
+    {
+      "word": "duplicate.",
+      "start": 23.802,
+      "end": 24.56
+    },
+    {
+      "word": "Coordinated",
+      "start": 25.875,
+      "end": 26.653
+    },
+    {
+      "word": "IK",
+      "start": 26.653,
+      "end": 26.794
+    },
+    {
+      "word": "cut",
+      "start": 26.794,
+      "end": 27.006
+    },
+    {
+      "word": "hand-to-object",
+      "start": 27.006,
+      "end": 27.855
+    },
+    {
+      "word": "anchor",
+      "start": 27.855,
+      "end": 28.279
+    },
+    {
+      "word": "error",
+      "start": 28.279,
+      "end": 28.633
+    },
+    {
+      "word": "sharply",
+      "start": 28.633,
+      "end": 29.127
+    },
+    {
+      "word": "over",
+      "start": 29.127,
+      "end": 29.41
+    },
+    {
+      "word": "hardcoded",
+      "start": 29.41,
+      "end": 30.047
+    },
+    {
+      "word": "offsets",
+      "start": 30.047,
+      "end": 30.542
+    },
+    {
+      "word": "while",
+      "start": 30.542,
+      "end": 30.895
+    },
+    {
+      "word": "adding",
+      "start": 30.895,
+      "end": 31.319
+    },
+    {
+      "word": "believable",
+      "start": 31.319,
+      "end": 32.026
+    },
+    {
+      "word": "lean",
+      "start": 32.026,
+      "end": 32.309
+    },
+    {
+      "word": "during",
+      "start": 32.309,
+      "end": 32.733
+    },
+    {
+      "word": "heavy",
+      "start": 32.733,
+      "end": 33.087
+    },
+    {
+      "word": "pushes",
+      "start": 33.087,
+      "end": 33.511
+    },
+    {
+      "word": "and",
+      "start": 33.511,
+      "end": 33.723
+    },
+    {
+      "word": "carries.",
+      "start": 33.723,
+      "end": 34.395
+    },
+    {
+      "word": "This",
+      "start": 35.625,
+      "end": 35.894
+    },
+    {
+      "word": "is",
+      "start": 35.894,
+      "end": 36.029
+    },
+    {
+      "word": "still",
+      "start": 36.029,
+      "end": 36.365
+    },
+    {
+      "word": "a",
+      "start": 36.365,
+      "end": 36.499
+    },
+    {
+      "word": "2D",
+      "start": 36.499,
+      "end": 36.634
+    },
+    {
+      "word": "posture",
+      "start": 36.634,
+      "end": 37.105
+    },
+    {
+      "word": "approximation,",
+      "start": 37.105,
+      "end": 38.147
+    },
+    {
+      "word": "not",
+      "start": 38.147,
+      "end": 38.349
+    },
+    {
+      "word": "full",
+      "start": 38.349,
+      "end": 38.618
+    },
+    {
+      "word": "biomechanics.",
+      "start": 38.618,
+      "end": 39.593
+    },
+    {
+      "word": "Next,",
+      "start": 39.593,
+      "end": 40.03
+    },
+    {
+      "word": "we",
+      "start": 40.03,
+      "end": 40.165
+    },
+    {
+      "word": "bring",
+      "start": 40.165,
+      "end": 40.501
+    },
+    {
+      "word": "in",
+      "start": 40.501,
+      "end": 40.635
+    },
+    {
+      "word": "a",
+      "start": 40.635,
+      "end": 40.77
+    },
+    {
+      "word": "second",
+      "start": 40.77,
+      "end": 41.174
+    },
+    {
+      "word": "original",
+      "start": 41.174,
+      "end": 41.712
+    },
+    {
+      "word": "character!",
+      "start": 41.712,
+      "end": 42.485
+    }
+  ]
+}

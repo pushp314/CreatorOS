@@ -1,0 +1,33 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "How can an animated hand accurately reach, pick up, push, and carry an object without redrawing every frame?",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s2",
+      "narration": "Hardcoded sprite offsets miss the prop whenever the body leans, and carrying a heavy crate upright looks completely weightless.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s3",
+      "narration": "We added analytical two-bone arm inverse kinematics, reach checks, torso weight lean for heavy boxes, and strict single-owner locks so props never duplicate.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s4",
+      "narration": "Coordinated eye kay cut hand-to-object anchor error sharply over hardcoded offsets while adding believable lean during heavy pushes and carries.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s5",
+      "narration": "This is still a 2D posture approximation, not full biomechanics. Next, we bring in a second original character!",
+      "pause_after": 0.25
+    }
+  ]
+}

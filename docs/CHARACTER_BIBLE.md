@@ -56,7 +56,18 @@ Reusable character specification for **Kavi**, CreatorOS's Render Sandbox R&D te
 
 ---
 
-## 4. Excluded Characters (DO NOT Mix With Render Sandbox)
+## 4. Mira — Original Secondary Courier (`EXP-35`, MotionForge IV)
+
+- **Role:** Rooftop courier partner to Kavi in multi-character coordination and dialogue scenes (`MF4-D`, `MF4-I`).
+- **Origin / License:** Generated locally using `mflux-community/flux2-klein-4b-mflux-q4` (`txt2img`, `seed=4201`, `60.81s`, `2.873 GB` MLX peak, **Apache-2.0**, `COMMERCIAL_SAFE`).
+- **Asset:** `experiments/motionforge_iv/assets/mira/mira_neutral.png` (`260×879` RGBA, facing LEFT natively; flip horizontally when facing RIGHT) + `experiments/motionforge_iv/characters/mira/character.json`.
+- **Palette:** Mustard-amber utility jacket `#D4A03D` `(212, 160, 61)`, indigo-slate cargo pants `#2E3A59`, short dark auburn ponytail, white scarf `#E9EEF2`, teal-grey sneakers `#2B3B47`.
+- **Voice Profile (`[PROPOSED — PENDING FOUNDER LISTENING SIGN-OFF]`):** `kokoro / af_heart` (Apache-2.0, distinct from Kavi's `am_puck`).
+- **Current Rig Scope (Honest Caveat):** Single neutral sprite puppet with grounded bob/tilt/breath + edge-trimmed outline + matched mustard-amber articulated forearm reach overlay. Multi-view turnaround (`front`, `side`, `rear`) and 14-part mesh cutting remain queued for MotionForge V.
+
+---
+
+## 5. Excluded Characters (DO NOT Mix With Render Sandbox)
 
 - **Pip** (`WitLap / Pip Check`) — separate brand.
 - **Veer & Kaal** (`Ash & Thunder`) — separate dark shonen IP.

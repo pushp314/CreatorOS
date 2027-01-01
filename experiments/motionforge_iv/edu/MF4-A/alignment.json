@@ -1,0 +1,531 @@
+{
+  "words": [
+    {
+      "word": "Why",
+      "start": 0.0,
+      "end": 0.194
+    },
+    {
+      "word": "do",
+      "start": 0.194,
+      "end": 0.323
+    },
+    {
+      "word": "animated",
+      "start": 0.323,
+      "end": 0.839
+    },
+    {
+      "word": "objects",
+      "start": 0.839,
+      "end": 1.291
+    },
+    {
+      "word": "sometimes",
+      "start": 1.291,
+      "end": 1.873
+    },
+    {
+      "word": "pass",
+      "start": 1.873,
+      "end": 2.131
+    },
+    {
+      "word": "straight",
+      "start": 2.131,
+      "end": 2.647
+    },
+    {
+      "word": "through",
+      "start": 2.647,
+      "end": 3.099
+    },
+    {
+      "word": "walls?",
+      "start": 3.099,
+      "end": 3.584
+    },
+    {
+      "word": "Because",
+      "start": 3.584,
+      "end": 4.036
+    },
+    {
+      "word": "an",
+      "start": 4.036,
+      "end": 4.165
+    },
+    {
+      "word": "image",
+      "start": 4.165,
+      "end": 4.488
+    },
+    {
+      "word": "alone",
+      "start": 4.488,
+      "end": 4.811
+    },
+    {
+      "word": "does",
+      "start": 4.811,
+      "end": 5.069
+    },
+    {
+      "word": "not",
+      "start": 5.069,
+      "end": 5.263
+    },
+    {
+      "word": "define",
+      "start": 5.263,
+      "end": 5.65
+    },
+    {
+      "word": "solid",
+      "start": 5.65,
+      "end": 5.973
+    },
+    {
+      "word": "boundaries.",
+      "start": 5.973,
+      "end": 6.78
+    },
+    {
+      "word": "Checking",
+      "start": 8.1,
+      "end": 8.84
+    },
+    {
+      "word": "every",
+      "start": 8.84,
+      "end": 9.303
+    },
+    {
+      "word": "pair",
+      "start": 9.303,
+      "end": 9.673
+    },
+    {
+      "word": "among",
+      "start": 9.673,
+      "end": 10.136
+    },
+    {
+      "word": "250",
+      "start": 10.136,
+      "end": 10.413
+    },
+    {
+      "word": "objects",
+      "start": 10.413,
+      "end": 11.061
+    },
+    {
+      "word": "takes",
+      "start": 11.061,
+      "end": 11.523
+    },
+    {
+      "word": "31125",
+      "start": 11.523,
+      "end": 11.986
+    },
+    {
+      "word": "tests",
+      "start": 11.986,
+      "end": 12.449
+    },
+    {
+      "word": "per",
+      "start": 12.449,
+      "end": 12.726
+    },
+    {
+      "word": "step,",
+      "start": 12.726,
+      "end": 13.328
+    },
+    {
+      "word": "and",
+      "start": 13.328,
+      "end": 13.605
+    },
+    {
+      "word": "fast",
+      "start": 13.605,
+      "end": 13.975
+    },
+    {
+      "word": "projectiles",
+      "start": 13.975,
+      "end": 14.993
+    },
+    {
+      "word": "can",
+      "start": 14.993,
+      "end": 15.271
+    },
+    {
+      "word": "jump",
+      "start": 15.271,
+      "end": 15.641
+    },
+    {
+      "word": "straight",
+      "start": 15.641,
+      "end": 16.381
+    },
+    {
+      "word": "across",
+      "start": 16.381,
+      "end": 16.936
+    },
+    {
+      "word": "thin",
+      "start": 16.936,
+      "end": 17.306
+    },
+    {
+      "word": "walls.",
+      "start": 17.306,
+      "end": 18.0
+    },
+    {
+      "word": "We",
+      "start": 19.2,
+      "end": 19.344
+    },
+    {
+      "word": "grouped",
+      "start": 19.344,
+      "end": 19.846
+    },
+    {
+      "word": "shapes",
+      "start": 19.846,
+      "end": 20.277
+    },
+    {
+      "word": "into",
+      "start": 20.277,
+      "end": 20.564
+    },
+    {
+      "word": "spatial",
+      "start": 20.564,
+      "end": 21.066
+    },
+    {
+      "word": "hash",
+      "start": 21.066,
+      "end": 21.354
+    },
+    {
+      "word": "cells,",
+      "start": 21.354,
+      "end": 21.892
+    },
+    {
+      "word": "added",
+      "start": 21.892,
+      "end": 22.251
+    },
+    {
+      "word": "exact",
+      "start": 22.251,
+      "end": 22.61
+    },
+    {
+      "word": "Separating",
+      "start": 22.61,
+      "end": 23.328
+    },
+    {
+      "word": "Axis",
+      "start": 23.328,
+      "end": 23.615
+    },
+    {
+      "word": "Theorem",
+      "start": 23.615,
+      "end": 24.117
+    },
+    {
+      "word": "checks",
+      "start": 24.117,
+      "end": 24.548
+    },
+    {
+      "word": "for",
+      "start": 24.548,
+      "end": 24.763
+    },
+    {
+      "word": "rotated",
+      "start": 24.763,
+      "end": 25.266
+    },
+    {
+      "word": "boxes,",
+      "start": 25.266,
+      "end": 25.804
+    },
+    {
+      "word": "and",
+      "start": 25.804,
+      "end": 26.02
+    },
+    {
+      "word": "swept",
+      "start": 26.02,
+      "end": 26.379
+    },
+    {
+      "word": "fast",
+      "start": 26.379,
+      "end": 26.666
+    },
+    {
+      "word": "objects",
+      "start": 26.666,
+      "end": 27.168
+    },
+    {
+      "word": "to",
+      "start": 27.168,
+      "end": 27.312
+    },
+    {
+      "word": "catch",
+      "start": 27.312,
+      "end": 27.671
+    },
+    {
+      "word": "every",
+      "start": 27.671,
+      "end": 28.03
+    },
+    {
+      "word": "impact.",
+      "start": 28.03,
+      "end": 28.64
+    },
+    {
+      "word": "At",
+      "start": 29.875,
+      "end": 30.086
+    },
+    {
+      "word": "250",
+      "start": 30.086,
+      "end": 30.402
+    },
+    {
+      "word": "objects,",
+      "start": 30.402,
+      "end": 31.403
+    },
+    {
+      "word": "spatial",
+      "start": 31.403,
+      "end": 32.141
+    },
+    {
+      "word": "hashing",
+      "start": 32.141,
+      "end": 32.878
+    },
+    {
+      "word": "cut",
+      "start": 32.878,
+      "end": 33.195
+    },
+    {
+      "word": "candidate",
+      "start": 33.195,
+      "end": 34.143
+    },
+    {
+      "word": "checks",
+      "start": 34.143,
+      "end": 34.775
+    },
+    {
+      "word": "from",
+      "start": 34.775,
+      "end": 35.197
+    },
+    {
+      "word": "31125",
+      "start": 35.197,
+      "end": 35.724
+    },
+    {
+      "word": "down",
+      "start": 35.724,
+      "end": 36.145
+    },
+    {
+      "word": "to",
+      "start": 36.145,
+      "end": 36.356
+    },
+    {
+      "word": "220",
+      "start": 36.356,
+      "end": 36.672
+    },
+    {
+      "word": "\u2014",
+      "start": 36.672,
+      "end": 36.883
+    },
+    {
+      "word": "22.0",
+      "start": 36.883,
+      "end": 37.199
+    },
+    {
+      "word": "times",
+      "start": 37.199,
+      "end": 37.726
+    },
+    {
+      "word": "faster",
+      "start": 37.726,
+      "end": 38.358
+    },
+    {
+      "word": "with",
+      "start": 38.358,
+      "end": 38.78
+    },
+    {
+      "word": "identical",
+      "start": 38.78,
+      "end": 39.728
+    },
+    {
+      "word": "contacts!",
+      "start": 39.728,
+      "end": 40.835
+    },
+    {
+      "word": "One",
+      "start": 42.125,
+      "end": 42.339
+    },
+    {
+      "word": "limit:",
+      "start": 42.339,
+      "end": 42.695
+    },
+    {
+      "word": "our",
+      "start": 42.695,
+      "end": 42.909
+    },
+    {
+      "word": "capsule",
+      "start": 42.909,
+      "end": 43.408
+    },
+    {
+      "word": "check",
+      "start": 43.408,
+      "end": 43.765
+    },
+    {
+      "word": "samples",
+      "start": 43.765,
+      "end": 44.264
+    },
+    {
+      "word": "points",
+      "start": 44.264,
+      "end": 44.691
+    },
+    {
+      "word": "rather",
+      "start": 44.691,
+      "end": 45.119
+    },
+    {
+      "word": "than",
+      "start": 45.119,
+      "end": 45.404
+    },
+    {
+      "word": "full",
+      "start": 45.404,
+      "end": 45.689
+    },
+    {
+      "word": "analytical",
+      "start": 45.689,
+      "end": 46.402
+    },
+    {
+      "word": "distance.",
+      "start": 46.402,
+      "end": 47.151
+    },
+    {
+      "word": "Next,",
+      "start": 47.151,
+      "end": 47.614
+    },
+    {
+      "word": "we",
+      "start": 47.614,
+      "end": 47.756
+    },
+    {
+      "word": "make",
+      "start": 47.756,
+      "end": 48.042
+    },
+    {
+      "word": "colliding",
+      "start": 48.042,
+      "end": 48.683
+    },
+    {
+      "word": "objects",
+      "start": 48.683,
+      "end": 49.182
+    },
+    {
+      "word": "react",
+      "start": 49.182,
+      "end": 49.539
+    },
+    {
+      "word": "with",
+      "start": 49.539,
+      "end": 49.824
+    },
+    {
+      "word": "real",
+      "start": 49.824,
+      "end": 50.109
+    },
+    {
+      "word": "mass",
+      "start": 50.109,
+      "end": 50.394
+    },
+    {
+      "word": "and",
+      "start": 50.394,
+      "end": 50.608
+    },
+    {
+      "word": "gravity!",
+      "start": 50.608,
+      "end": 51.285
+    }
+  ],
+  "phrase_count": 32,
+  "event_count": 105
+}

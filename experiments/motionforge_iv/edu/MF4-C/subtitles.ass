@@ -1,0 +1,111 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.19,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}How{\r} can an animated
+Dialogue: 0,0:00:00.19,0:00:00.39,Default,,0,0,0,,How {\c&H0064D5FF&\fscx108\fscy108}can{\r} an animated
+Dialogue: 0,0:00:00.39,0:00:00.52,Default,,0,0,0,,How can {\c&H0064D5FF&\fscx108\fscy108}an{\r} animated
+Dialogue: 0,0:00:00.52,0:00:01.02,Default,,0,0,0,,How can an {\c&H0064D5FF&\fscx108\fscy108}animated{\r}
+Dialogue: 0,0:00:01.04,0:00:01.30,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}hand{\r} accurately reach,
+Dialogue: 0,0:00:01.30,0:00:01.94,Default,,0,0,0,,hand {\c&H0064D5FF&\fscx108\fscy108}accurately{\r} reach,
+Dialogue: 0,0:00:01.94,0:00:02.41,Default,,0,0,0,,hand accurately {\c&H0064D5FF&\fscx108\fscy108}reach,{\r}
+Dialogue: 0,0:00:02.43,0:00:02.69,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}pick{\r} up, push, and
+Dialogue: 0,0:00:02.69,0:00:02.98,Default,,0,0,0,,pick {\c&H0064D5FF&\fscx108\fscy108}up,{\r} push, and
+Dialogue: 0,0:00:02.98,0:00:03.40,Default,,0,0,0,,pick up, {\c&H0064D5FF&\fscx108\fscy108}push,{\r} and
+Dialogue: 0,0:00:03.40,0:00:03.57,Default,,0,0,0,,pick up, push, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:03.59,0:00:03.92,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}carry{\r} an object without
+Dialogue: 0,0:00:03.92,0:00:04.05,Default,,0,0,0,,carry {\c&H0064D5FF&\fscx108\fscy108}an{\r} object without
+Dialogue: 0,0:00:04.05,0:00:04.43,Default,,0,0,0,,carry an {\c&H0064D5FF&\fscx108\fscy108}object{\r} without
+Dialogue: 0,0:00:04.43,0:00:04.87,Default,,0,0,0,,carry an object {\c&H0064D5FF&\fscx108\fscy108}without{\r}
+Dialogue: 0,0:00:04.89,0:00:05.47,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}redrawing{\r} every frame?
+Dialogue: 0,0:00:05.47,0:00:05.79,Default,,0,0,0,,redrawing {\c&H0064D5FF&\fscx108\fscy108}every{\r} frame?
+Dialogue: 0,0:00:05.79,0:00:06.40,Default,,0,0,0,,redrawing every {\c&H0064D5FF&\fscx108\fscy108}frame?{\r}
+Dialogue: 0,0:00:07.42,0:00:07.98,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Hardcoded{\r} sprite offsets
+Dialogue: 0,0:00:07.98,0:00:08.35,Default,,0,0,0,,Hardcoded {\c&H0064D5FF&\fscx108\fscy108}sprite{\r} offsets
+Dialogue: 0,0:00:08.35,0:00:08.76,Default,,0,0,0,,Hardcoded sprite {\c&H0064D5FF&\fscx108\fscy108}offsets{\r}
+Dialogue: 0,0:00:08.78,0:00:09.03,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}miss{\r} the prop whenever
+Dialogue: 0,0:00:09.03,0:00:09.22,Default,,0,0,0,,miss {\c&H0064D5FF&\fscx108\fscy108}the{\r} prop whenever
+Dialogue: 0,0:00:09.22,0:00:09.46,Default,,0,0,0,,miss the {\c&H0064D5FF&\fscx108\fscy108}prop{\r} whenever
+Dialogue: 0,0:00:09.46,0:00:09.94,Default,,0,0,0,,miss the prop {\c&H0064D5FF&\fscx108\fscy108}whenever{\r}
+Dialogue: 0,0:00:09.96,0:00:10.14,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}the{\r} body leans, and
+Dialogue: 0,0:00:10.14,0:00:10.39,Default,,0,0,0,,the {\c&H0064D5FF&\fscx108\fscy108}body{\r} leans, and
+Dialogue: 0,0:00:10.39,0:00:10.85,Default,,0,0,0,,the body {\c&H0064D5FF&\fscx108\fscy108}leans,{\r} and
+Dialogue: 0,0:00:10.85,0:00:11.02,Default,,0,0,0,,the body leans, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:11.04,0:00:11.53,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}carrying{\r} a heavy crate
+Dialogue: 0,0:00:11.53,0:00:11.66,Default,,0,0,0,,carrying {\c&H0064D5FF&\fscx108\fscy108}a{\r} heavy crate
+Dialogue: 0,0:00:11.66,0:00:11.96,Default,,0,0,0,,carrying a {\c&H0064D5FF&\fscx108\fscy108}heavy{\r} crate
+Dialogue: 0,0:00:11.96,0:00:12.25,Default,,0,0,0,,carrying a heavy {\c&H0064D5FF&\fscx108\fscy108}crate{\r}
+Dialogue: 0,0:00:12.27,0:00:12.71,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}upright{\r} looks completely
+Dialogue: 0,0:00:12.71,0:00:13.02,Default,,0,0,0,,upright {\c&H0064D5FF&\fscx108\fscy108}looks{\r} completely
+Dialogue: 0,0:00:13.02,0:00:13.61,Default,,0,0,0,,upright looks {\c&H0064D5FF&\fscx108\fscy108}completely{\r}
+Dialogue: 0,0:00:13.63,0:00:14.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}weightless.{\r}
+Dialogue: 0,0:00:15.40,0:00:15.53,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} added analytical
+Dialogue: 0,0:00:15.53,0:00:15.86,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}added{\r} analytical
+Dialogue: 0,0:00:15.86,0:00:16.50,Default,,0,0,0,,We added {\c&H0064D5FF&\fscx108\fscy108}analytical{\r}
+Dialogue: 0,0:00:16.52,0:00:16.98,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}two-bone{\r} arm inverse
+Dialogue: 0,0:00:16.98,0:00:17.18,Default,,0,0,0,,two-bone {\c&H0064D5FF&\fscx108\fscy108}arm{\r} inverse
+Dialogue: 0,0:00:17.18,0:00:17.62,Default,,0,0,0,,two-bone arm {\c&H0064D5FF&\fscx108\fscy108}inverse{\r}
+Dialogue: 0,0:00:17.64,0:00:18.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}kinematics,{\r} reach checks,
+Dialogue: 0,0:00:18.46,0:00:18.79,Default,,0,0,0,,kinematics, {\c&H0064D5FF&\fscx108\fscy108}reach{\r} checks,
+Dialogue: 0,0:00:18.79,0:00:19.33,Default,,0,0,0,,kinematics, reach {\c&H0064D5FF&\fscx108\fscy108}checks,{\r}
+Dialogue: 0,0:00:19.35,0:00:19.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}torso{\r} weight lean for
+Dialogue: 0,0:00:19.68,0:00:20.08,Default,,0,0,0,,torso {\c&H0064D5FF&\fscx108\fscy108}weight{\r} lean for
+Dialogue: 0,0:00:20.08,0:00:20.34,Default,,0,0,0,,torso weight {\c&H0064D5FF&\fscx108\fscy108}lean{\r} for
+Dialogue: 0,0:00:20.34,0:00:20.52,Default,,0,0,0,,torso weight lean {\c&H0064D5FF&\fscx108\fscy108}for{\r}
+Dialogue: 0,0:00:20.54,0:00:20.87,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}heavy{\r} boxes, and strict
+Dialogue: 0,0:00:20.87,0:00:21.36,Default,,0,0,0,,heavy {\c&H0064D5FF&\fscx108\fscy108}boxes,{\r} and strict
+Dialogue: 0,0:00:21.36,0:00:21.56,Default,,0,0,0,,heavy boxes, {\c&H0064D5FF&\fscx108\fscy108}and{\r} strict
+Dialogue: 0,0:00:21.56,0:00:21.94,Default,,0,0,0,,heavy boxes, and {\c&H0064D5FF&\fscx108\fscy108}strict{\r}
+Dialogue: 0,0:00:21.96,0:00:22.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}single-owner{\r} locks so
+Dialogue: 0,0:00:22.68,0:00:23.01,Default,,0,0,0,,single-owner {\c&H0064D5FF&\fscx108\fscy108}locks{\r} so
+Dialogue: 0,0:00:23.01,0:00:23.12,Default,,0,0,0,,single-owner locks {\c&H0064D5FF&\fscx108\fscy108}so{\r}
+Dialogue: 0,0:00:23.14,0:00:23.47,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}props{\r} never duplicate.
+Dialogue: 0,0:00:23.47,0:00:23.80,Default,,0,0,0,,props {\c&H0064D5FF&\fscx108\fscy108}never{\r} duplicate.
+Dialogue: 0,0:00:23.80,0:00:24.68,Default,,0,0,0,,props never {\c&H0064D5FF&\fscx108\fscy108}duplicate.{\r}
+Dialogue: 0,0:00:25.88,0:00:26.65,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Coordinated{\r} IK cut
+Dialogue: 0,0:00:26.65,0:00:26.79,Default,,0,0,0,,Coordinated {\c&H0064D5FF&\fscx108\fscy108}IK{\r} cut
+Dialogue: 0,0:00:26.79,0:00:26.99,Default,,0,0,0,,Coordinated IK {\c&H0064D5FF&\fscx108\fscy108}cut{\r}
+Dialogue: 0,0:00:27.01,0:00:27.86,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}hand-to-object{\r} anchor
+Dialogue: 0,0:00:27.86,0:00:28.26,Default,,0,0,0,,hand-to-object {\c&H0064D5FF&\fscx108\fscy108}anchor{\r}
+Dialogue: 0,0:00:28.28,0:00:28.63,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}error{\r} sharply over
+Dialogue: 0,0:00:28.63,0:00:29.13,Default,,0,0,0,,error {\c&H0064D5FF&\fscx108\fscy108}sharply{\r} over
+Dialogue: 0,0:00:29.13,0:00:29.39,Default,,0,0,0,,error sharply {\c&H0064D5FF&\fscx108\fscy108}over{\r}
+Dialogue: 0,0:00:29.41,0:00:30.05,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}hardcoded{\r} offsets while
+Dialogue: 0,0:00:30.05,0:00:30.54,Default,,0,0,0,,hardcoded {\c&H0064D5FF&\fscx108\fscy108}offsets{\r} while
+Dialogue: 0,0:00:30.54,0:00:30.88,Default,,0,0,0,,hardcoded offsets {\c&H0064D5FF&\fscx108\fscy108}while{\r}
+Dialogue: 0,0:00:30.90,0:00:31.32,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}adding{\r} believable lean
+Dialogue: 0,0:00:31.32,0:00:32.03,Default,,0,0,0,,adding {\c&H0064D5FF&\fscx108\fscy108}believable{\r} lean
+Dialogue: 0,0:00:32.03,0:00:32.29,Default,,0,0,0,,adding believable {\c&H0064D5FF&\fscx108\fscy108}lean{\r}
+Dialogue: 0,0:00:32.31,0:00:32.73,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}during{\r} heavy pushes and
+Dialogue: 0,0:00:32.73,0:00:33.09,Default,,0,0,0,,during {\c&H0064D5FF&\fscx108\fscy108}heavy{\r} pushes and
+Dialogue: 0,0:00:33.09,0:00:33.51,Default,,0,0,0,,during heavy {\c&H0064D5FF&\fscx108\fscy108}pushes{\r} and
+Dialogue: 0,0:00:33.51,0:00:33.70,Default,,0,0,0,,during heavy pushes {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:33.72,0:00:34.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}carries.{\r}
+Dialogue: 0,0:00:35.62,0:00:35.89,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}This{\r} is still a
+Dialogue: 0,0:00:35.89,0:00:36.03,Default,,0,0,0,,This {\c&H0064D5FF&\fscx108\fscy108}is{\r} still a
+Dialogue: 0,0:00:36.03,0:00:36.36,Default,,0,0,0,,This is {\c&H0064D5FF&\fscx108\fscy108}still{\r} a
+Dialogue: 0,0:00:36.36,0:00:36.48,Default,,0,0,0,,This is still {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:36.50,0:00:36.63,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}2D{\r} posture approximation,
+Dialogue: 0,0:00:36.63,0:00:37.10,Default,,0,0,0,,2D {\c&H0064D5FF&\fscx108\fscy108}posture{\r} approximation,
+Dialogue: 0,0:00:37.10,0:00:38.13,Default,,0,0,0,,2D posture {\c&H0064D5FF&\fscx108\fscy108}approximation,{\r}
+Dialogue: 0,0:00:38.15,0:00:38.35,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}not{\r} full biomechanics.
+Dialogue: 0,0:00:38.35,0:00:38.62,Default,,0,0,0,,not {\c&H0064D5FF&\fscx108\fscy108}full{\r} biomechanics.
+Dialogue: 0,0:00:38.62,0:00:39.57,Default,,0,0,0,,not full {\c&H0064D5FF&\fscx108\fscy108}biomechanics.{\r}
+Dialogue: 0,0:00:39.59,0:00:40.03,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} we bring in
+Dialogue: 0,0:00:40.03,0:00:40.16,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}we{\r} bring in
+Dialogue: 0,0:00:40.16,0:00:40.50,Default,,0,0,0,,Next, we {\c&H0064D5FF&\fscx108\fscy108}bring{\r} in
+Dialogue: 0,0:00:40.50,0:00:40.61,Default,,0,0,0,,Next, we bring {\c&H0064D5FF&\fscx108\fscy108}in{\r}
+Dialogue: 0,0:00:40.64,0:00:40.77,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}a{\r} second original
+Dialogue: 0,0:00:40.77,0:00:41.17,Default,,0,0,0,,a {\c&H0064D5FF&\fscx108\fscy108}second{\r} original
+Dialogue: 0,0:00:41.17,0:00:41.69,Default,,0,0,0,,a second {\c&H0064D5FF&\fscx108\fscy108}original{\r}
+Dialogue: 0,0:00:41.71,0:00:42.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}character!{\r}

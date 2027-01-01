@@ -1,0 +1,46 @@
+{
+  "provider": "kokoro",
+  "model": "hexgrad/Kokoro-82M",
+  "license": "Apache-2.0",
+  "voice_id": "am_puck",
+  "device": "mps",
+  "speed": 1.02,
+  "segments": [
+    {
+      "id": "s1",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-G/tts/s1.wav",
+      "sample_rate": 24000,
+      "duration": 8.35,
+      "peak_amp": 0.71
+    },
+    {
+      "id": "s2",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-G/tts/s2.wav",
+      "sample_rate": 24000,
+      "duration": 9.125,
+      "peak_amp": 0.71
+    },
+    {
+      "id": "s3",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-G/tts/s3.wav",
+      "sample_rate": 24000,
+      "duration": 10.95,
+      "peak_amp": 0.71
+    },
+    {
+      "id": "s4",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-G/tts/s4.wav",
+      "sample_rate": 24000,
+      "duration": 8.1,
+      "peak_amp": 0.71
+    },
+    {
+      "id": "s5",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iv/edu/MF4-G/tts/s5.wav",
+      "sample_rate": 24000,
+      "duration": 9.325,
+      "peak_amp": 0.71
+    }
+  ],
+  "elapsed_seconds": 27.09
+}

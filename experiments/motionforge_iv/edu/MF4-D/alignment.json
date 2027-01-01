@@ -1,0 +1,531 @@
+{
+  "words": [
+    {
+      "word": "Meet",
+      "start": 0.0,
+      "end": 0.256
+    },
+    {
+      "word": "Mira,",
+      "start": 0.256,
+      "end": 0.671
+    },
+    {
+      "word": "our",
+      "start": 0.671,
+      "end": 0.863
+    },
+    {
+      "word": "new",
+      "start": 0.863,
+      "end": 1.055
+    },
+    {
+      "word": "original",
+      "start": 1.055,
+      "end": 1.566
+    },
+    {
+      "word": "courier",
+      "start": 1.566,
+      "end": 2.014
+    },
+    {
+      "word": "character!",
+      "start": 2.014,
+      "end": 2.749
+    },
+    {
+      "word": "How",
+      "start": 2.749,
+      "end": 2.941
+    },
+    {
+      "word": "do",
+      "start": 2.941,
+      "end": 3.068
+    },
+    {
+      "word": "two",
+      "start": 3.068,
+      "end": 3.26
+    },
+    {
+      "word": "independent",
+      "start": 3.26,
+      "end": 3.963
+    },
+    {
+      "word": "rigs",
+      "start": 3.963,
+      "end": 4.219
+    },
+    {
+      "word": "shake",
+      "start": 4.219,
+      "end": 4.539
+    },
+    {
+      "word": "hands",
+      "start": 4.539,
+      "end": 4.858
+    },
+    {
+      "word": "and",
+      "start": 4.858,
+      "end": 5.05
+    },
+    {
+      "word": "pass",
+      "start": 5.05,
+      "end": 5.306
+    },
+    {
+      "word": "a",
+      "start": 5.306,
+      "end": 5.434
+    },
+    {
+      "word": "package",
+      "start": 5.434,
+      "end": 5.881
+    },
+    {
+      "word": "without",
+      "start": 5.881,
+      "end": 6.329
+    },
+    {
+      "word": "clipping?",
+      "start": 6.329,
+      "end": 7.0
+    },
+    {
+      "word": "Without",
+      "start": 8.25,
+      "end": 8.712
+    },
+    {
+      "word": "separation",
+      "start": 8.712,
+      "end": 9.371
+    },
+    {
+      "word": "forces",
+      "start": 9.371,
+      "end": 9.767
+    },
+    {
+      "word": "and",
+      "start": 9.767,
+      "end": 9.965
+    },
+    {
+      "word": "ownership",
+      "start": 9.965,
+      "end": 10.559
+    },
+    {
+      "word": "locks,",
+      "start": 10.559,
+      "end": 11.054
+    },
+    {
+      "word": "two",
+      "start": 11.054,
+      "end": 11.252
+    },
+    {
+      "word": "walking",
+      "start": 11.252,
+      "end": 11.713
+    },
+    {
+      "word": "characters",
+      "start": 11.713,
+      "end": 12.373
+    },
+    {
+      "word": "overlap",
+      "start": 12.373,
+      "end": 12.835
+    },
+    {
+      "word": "like",
+      "start": 12.835,
+      "end": 13.099
+    },
+    {
+      "word": "ghosts",
+      "start": 13.099,
+      "end": 13.494
+    },
+    {
+      "word": "or",
+      "start": 13.494,
+      "end": 13.626
+    },
+    {
+      "word": "accidentally",
+      "start": 13.626,
+      "end": 14.418
+    },
+    {
+      "word": "hold",
+      "start": 14.418,
+      "end": 14.682
+    },
+    {
+      "word": "the",
+      "start": 14.682,
+      "end": 14.88
+    },
+    {
+      "word": "same",
+      "start": 14.88,
+      "end": 15.144
+    },
+    {
+      "word": "box",
+      "start": 15.144,
+      "end": 15.342
+    },
+    {
+      "word": "simultaneously.",
+      "start": 15.342,
+      "end": 16.43
+    },
+    {
+      "word": "Each",
+      "start": 17.875,
+      "end": 18.149
+    },
+    {
+      "word": "actor",
+      "start": 18.149,
+      "end": 18.491
+    },
+    {
+      "word": "runs",
+      "start": 18.491,
+      "end": 18.764
+    },
+    {
+      "word": "its",
+      "start": 18.764,
+      "end": 18.969
+    },
+    {
+      "word": "own",
+      "start": 18.969,
+      "end": 19.174
+    },
+    {
+      "word": "rig,",
+      "start": 19.174,
+      "end": 19.551
+    },
+    {
+      "word": "collider,",
+      "start": 19.551,
+      "end": 20.269
+    },
+    {
+      "word": "cloth",
+      "start": 20.269,
+      "end": 20.611
+    },
+    {
+      "word": "physics,",
+      "start": 20.611,
+      "end": 21.26
+    },
+    {
+      "word": "and",
+      "start": 21.26,
+      "end": 21.466
+    },
+    {
+      "word": "voice.",
+      "start": 21.466,
+      "end": 21.978
+    },
+    {
+      "word": "Shared",
+      "start": 21.978,
+      "end": 22.389
+    },
+    {
+      "word": "world",
+      "start": 22.389,
+      "end": 22.731
+    },
+    {
+      "word": "targets",
+      "start": 22.731,
+      "end": 23.21
+    },
+    {
+      "word": "line",
+      "start": 23.21,
+      "end": 23.483
+    },
+    {
+      "word": "up",
+      "start": 23.483,
+      "end": 23.62
+    },
+    {
+      "word": "handshakes,",
+      "start": 23.62,
+      "end": 24.475
+    },
+    {
+      "word": "and",
+      "start": 24.475,
+      "end": 24.68
+    },
+    {
+      "word": "transfer",
+      "start": 24.68,
+      "end": 25.227
+    },
+    {
+      "word": "locks",
+      "start": 25.227,
+      "end": 25.569
+    },
+    {
+      "word": "swap",
+      "start": 25.569,
+      "end": 25.843
+    },
+    {
+      "word": "ownership",
+      "start": 25.843,
+      "end": 26.458
+    },
+    {
+      "word": "in",
+      "start": 26.458,
+      "end": 26.595
+    },
+    {
+      "word": "one",
+      "start": 26.595,
+      "end": 26.8
+    },
+    {
+      "word": "atomic",
+      "start": 26.8,
+      "end": 27.21
+    },
+    {
+      "word": "step.",
+      "start": 27.21,
+      "end": 27.655
+    },
+    {
+      "word": "Kavi",
+      "start": 28.775,
+      "end": 29.027
+    },
+    {
+      "word": "and",
+      "start": 29.027,
+      "end": 29.216
+    },
+    {
+      "word": "Mira",
+      "start": 29.216,
+      "end": 29.468
+    },
+    {
+      "word": "approached,",
+      "start": 29.468,
+      "end": 30.256
+    },
+    {
+      "word": "kept",
+      "start": 30.256,
+      "end": 30.509
+    },
+    {
+      "word": "natural",
+      "start": 30.509,
+      "end": 30.95
+    },
+    {
+      "word": "conversational",
+      "start": 30.95,
+      "end": 31.832
+    },
+    {
+      "word": "spacing,",
+      "start": 31.832,
+      "end": 32.431
+    },
+    {
+      "word": "exchanged",
+      "start": 32.431,
+      "end": 32.999
+    },
+    {
+      "word": "a",
+      "start": 32.999,
+      "end": 33.125
+    },
+    {
+      "word": "package",
+      "start": 33.125,
+      "end": 33.566
+    },
+    {
+      "word": "with",
+      "start": 33.566,
+      "end": 33.818
+    },
+    {
+      "word": "zero",
+      "start": 33.818,
+      "end": 34.07
+    },
+    {
+      "word": "dual",
+      "start": 34.07,
+      "end": 34.322
+    },
+    {
+      "word": "ownership,",
+      "start": 34.322,
+      "end": 35.047
+    },
+    {
+      "word": "walked",
+      "start": 35.047,
+      "end": 35.426
+    },
+    {
+      "word": "together,",
+      "start": 35.426,
+      "end": 36.088
+    },
+    {
+      "word": "and",
+      "start": 36.088,
+      "end": 36.277
+    },
+    {
+      "word": "pushed",
+      "start": 36.277,
+      "end": 36.655
+    },
+    {
+      "word": "a",
+      "start": 36.655,
+      "end": 36.781
+    },
+    {
+      "word": "crate",
+      "start": 36.781,
+      "end": 37.096
+    },
+    {
+      "word": "jointly.",
+      "start": 37.096,
+      "end": 37.695
+    },
+    {
+      "word": "Caveat:",
+      "start": 38.95,
+      "end": 39.384
+    },
+    {
+      "word": "Mira",
+      "start": 39.384,
+      "end": 39.673
+    },
+    {
+      "word": "currently",
+      "start": 39.673,
+      "end": 40.323
+    },
+    {
+      "word": "uses",
+      "start": 40.323,
+      "end": 40.613
+    },
+    {
+      "word": "a",
+      "start": 40.613,
+      "end": 40.757
+    },
+    {
+      "word": "single",
+      "start": 40.757,
+      "end": 41.191
+    },
+    {
+      "word": "neutral",
+      "start": 41.191,
+      "end": 41.697
+    },
+    {
+      "word": "sprite",
+      "start": 41.697,
+      "end": 42.131
+    },
+    {
+      "word": "while",
+      "start": 42.131,
+      "end": 42.492
+    },
+    {
+      "word": "Kavi",
+      "start": 42.492,
+      "end": 42.781
+    },
+    {
+      "word": "has",
+      "start": 42.781,
+      "end": 42.998
+    },
+    {
+      "word": "multi-view",
+      "start": 42.998,
+      "end": 43.649
+    },
+    {
+      "word": "assets.",
+      "start": 43.649,
+      "end": 44.263
+    },
+    {
+      "word": "Next,",
+      "start": 44.263,
+      "end": 44.733
+    },
+    {
+      "word": "let's",
+      "start": 44.733,
+      "end": 45.022
+    },
+    {
+      "word": "give",
+      "start": 45.022,
+      "end": 45.311
+    },
+    {
+      "word": "characters",
+      "start": 45.311,
+      "end": 46.034
+    },
+    {
+      "word": "pathfinding!",
+      "start": 46.034,
+      "end": 47.01
+    }
+  ],
+  "phrase_count": 35,
+  "event_count": 105
+}

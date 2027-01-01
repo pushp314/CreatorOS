@@ -1,0 +1,9 @@
+[hook] Meet Mira, our new original courier character! How do two independent rigs shake hands and pass a package without clipping?
+
+[problem] Without separation forces and ownership locks, two walking characters overlap like ghosts or accidentally hold the same box simultaneously.
+
+[method] Each actor runs its own rig, collider, cloth physics, and voice. Shared world targets line up handshakes, and transfer locks swap ownership in one atomic step.
+
+[results] Kavi and Mira approached, kept natural conversational spacing, exchanged a package with zero dual ownership, walked together, and pushed a crate jointly.
+
+[conclusion] Caveat: Mira currently uses a single neutral sprite while Kavi has multi-view assets. Next, let's give characters pathfinding!

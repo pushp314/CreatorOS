@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF4-B_edu",
+  "title": "Heavy vs Light Objects in 2D Physics",
+  "raw_source": "experiments/motionforge_iv/videos/MF4-B.mp4",
+  "total_duration_s": 46.45,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 8.325,
+      "heading": "Why Do Heavy Boxes Barely Budge?",
+      "expression": "surprise",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 8.325,
+      "end_s": 16.875,
+      "heading": "Impulse & Friction Together",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 16.875,
+      "end_s": 26.25,
+      "heading": "240 Hz Semi-Implicit Euler",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 26.25,
+      "end_s": 36.5,
+      "heading": "Controlled Physics Verification",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 36.5,
+      "end_s": 45.85,
+      "heading": "Honest Caveats",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

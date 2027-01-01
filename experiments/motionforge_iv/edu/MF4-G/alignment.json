@@ -1,0 +1,526 @@
+{
+  "words": [
+    {
+      "word": "Have",
+      "start": 0.0,
+      "end": 0.25
+    },
+    {
+      "word": "you",
+      "start": 0.25,
+      "end": 0.437
+    },
+    {
+      "word": "ever",
+      "start": 0.437,
+      "end": 0.687
+    },
+    {
+      "word": "watched",
+      "start": 0.687,
+      "end": 1.124
+    },
+    {
+      "word": "rain",
+      "start": 1.124,
+      "end": 1.374
+    },
+    {
+      "word": "fall",
+      "start": 1.374,
+      "end": 1.623
+    },
+    {
+      "word": "straight",
+      "start": 1.623,
+      "end": 2.123
+    },
+    {
+      "word": "down",
+      "start": 2.123,
+      "end": 2.373
+    },
+    {
+      "word": "while",
+      "start": 2.373,
+      "end": 2.685
+    },
+    {
+      "word": "a",
+      "start": 2.685,
+      "end": 2.81
+    },
+    {
+      "word": "character's",
+      "start": 2.81,
+      "end": 3.434
+    },
+    {
+      "word": "scarf",
+      "start": 3.434,
+      "end": 3.746
+    },
+    {
+      "word": "whips",
+      "start": 3.746,
+      "end": 4.058
+    },
+    {
+      "word": "sideways?",
+      "start": 4.058,
+      "end": 4.714
+    },
+    {
+      "word": "Disconnected",
+      "start": 4.714,
+      "end": 5.463
+    },
+    {
+      "word": "effects",
+      "start": 5.463,
+      "end": 5.9
+    },
+    {
+      "word": "give",
+      "start": 5.9,
+      "end": 6.15
+    },
+    {
+      "word": "fake",
+      "start": 6.15,
+      "end": 6.4
+    },
+    {
+      "word": "worlds",
+      "start": 6.4,
+      "end": 6.774
+    },
+    {
+      "word": "away.",
+      "start": 6.774,
+      "end": 7.18
+    },
+    {
+      "word": "We",
+      "start": 8.35,
+      "end": 8.479
+    },
+    {
+      "word": "built",
+      "start": 8.479,
+      "end": 8.8
+    },
+    {
+      "word": "one",
+      "start": 8.8,
+      "end": 8.993
+    },
+    {
+      "word": "shared",
+      "start": 8.993,
+      "end": 9.379
+    },
+    {
+      "word": "wind",
+      "start": 9.379,
+      "end": 9.636
+    },
+    {
+      "word": "field",
+      "start": 9.636,
+      "end": 9.958
+    },
+    {
+      "word": "that",
+      "start": 9.958,
+      "end": 10.215
+    },
+    {
+      "word": "feeds",
+      "start": 10.215,
+      "end": 10.536
+    },
+    {
+      "word": "rain",
+      "start": 10.536,
+      "end": 10.794
+    },
+    {
+      "word": "slant,",
+      "start": 10.794,
+      "end": 11.276
+    },
+    {
+      "word": "drifting",
+      "start": 11.276,
+      "end": 11.79
+    },
+    {
+      "word": "leaves,",
+      "start": 11.79,
+      "end": 12.337
+    },
+    {
+      "word": "rooftop",
+      "start": 12.337,
+      "end": 12.787
+    },
+    {
+      "word": "dust,",
+      "start": 12.787,
+      "end": 13.205
+    },
+    {
+      "word": "flags,",
+      "start": 13.205,
+      "end": 13.687
+    },
+    {
+      "word": "and",
+      "start": 13.687,
+      "end": 13.88
+    },
+    {
+      "word": "character",
+      "start": 13.88,
+      "end": 14.459
+    },
+    {
+      "word": "scarves",
+      "start": 14.459,
+      "end": 14.909
+    },
+    {
+      "word": "simultaneously.",
+      "start": 14.909,
+      "end": 15.97
+    },
+    {
+      "word": "Instead",
+      "start": 17.475,
+      "end": 17.941
+    },
+    {
+      "word": "of",
+      "start": 17.941,
+      "end": 18.075
+    },
+    {
+      "word": "spawning",
+      "start": 18.075,
+      "end": 18.608
+    },
+    {
+      "word": "thousands",
+      "start": 18.608,
+      "end": 19.207
+    },
+    {
+      "word": "of",
+      "start": 19.207,
+      "end": 19.34
+    },
+    {
+      "word": "Python",
+      "start": 19.34,
+      "end": 19.74
+    },
+    {
+      "word": "objects,",
+      "start": 19.74,
+      "end": 20.373
+    },
+    {
+      "word": "NumPy",
+      "start": 20.373,
+      "end": 20.706
+    },
+    {
+      "word": "arrays",
+      "start": 20.706,
+      "end": 21.106
+    },
+    {
+      "word": "pool",
+      "start": 21.106,
+      "end": 21.372
+    },
+    {
+      "word": "up",
+      "start": 21.372,
+      "end": 21.506
+    },
+    {
+      "word": "to",
+      "start": 21.506,
+      "end": 21.639
+    },
+    {
+      "word": "one",
+      "start": 21.639,
+      "end": 21.839
+    },
+    {
+      "word": "thousand",
+      "start": 21.839,
+      "end": 22.372
+    },
+    {
+      "word": "particles,",
+      "start": 22.372,
+      "end": 23.138
+    },
+    {
+      "word": "track",
+      "start": 23.138,
+      "end": 23.471
+    },
+    {
+      "word": "depth",
+      "start": 23.471,
+      "end": 23.804
+    },
+    {
+      "word": "scale,",
+      "start": 23.804,
+      "end": 24.304
+    },
+    {
+      "word": "and",
+      "start": 24.304,
+      "end": 24.503
+    },
+    {
+      "word": "trigger",
+      "start": 24.503,
+      "end": 24.97
+    },
+    {
+      "word": "expanding",
+      "start": 24.97,
+      "end": 25.569
+    },
+    {
+      "word": "puddle",
+      "start": 25.569,
+      "end": 25.969
+    },
+    {
+      "word": "ripples",
+      "start": 25.969,
+      "end": 26.435
+    },
+    {
+      "word": "on",
+      "start": 26.435,
+      "end": 26.569
+    },
+    {
+      "word": "impact.",
+      "start": 26.569,
+      "end": 27.135
+    },
+    {
+      "word": "Every",
+      "start": 28.425,
+      "end": 28.753
+    },
+    {
+      "word": "rain",
+      "start": 28.753,
+      "end": 29.015
+    },
+    {
+      "word": "streak,",
+      "start": 29.015,
+      "end": 29.573
+    },
+    {
+      "word": "leaf,",
+      "start": 29.573,
+      "end": 29.999
+    },
+    {
+      "word": "and",
+      "start": 29.999,
+      "end": 30.196
+    },
+    {
+      "word": "scarf",
+      "start": 30.196,
+      "end": 30.524
+    },
+    {
+      "word": "tilts",
+      "start": 30.524,
+      "end": 30.852
+    },
+    {
+      "word": "with",
+      "start": 30.852,
+      "end": 31.114
+    },
+    {
+      "word": "the",
+      "start": 31.114,
+      "end": 31.311
+    },
+    {
+      "word": "exact",
+      "start": 31.311,
+      "end": 31.639
+    },
+    {
+      "word": "same",
+      "start": 31.639,
+      "end": 31.901
+    },
+    {
+      "word": "gust",
+      "start": 31.901,
+      "end": 32.164
+    },
+    {
+      "word": "vector",
+      "start": 32.164,
+      "end": 32.557
+    },
+    {
+      "word": "in",
+      "start": 32.557,
+      "end": 32.689
+    },
+    {
+      "word": "under",
+      "start": 32.689,
+      "end": 33.016
+    },
+    {
+      "word": "a",
+      "start": 33.016,
+      "end": 33.148
+    },
+    {
+      "word": "millisecond",
+      "start": 33.148,
+      "end": 33.869
+    },
+    {
+      "word": "of",
+      "start": 33.869,
+      "end": 34.0
+    },
+    {
+      "word": "simulation",
+      "start": 34.0,
+      "end": 34.656
+    },
+    {
+      "word": "per",
+      "start": 34.656,
+      "end": 34.853
+    },
+    {
+      "word": "frame.",
+      "start": 34.853,
+      "end": 35.345
+    },
+    {
+      "word": "Limitation:",
+      "start": 36.525,
+      "end": 37.232
+    },
+    {
+      "word": "puddle",
+      "start": 37.232,
+      "end": 37.656
+    },
+    {
+      "word": "ripples",
+      "start": 37.656,
+      "end": 38.151
+    },
+    {
+      "word": "are",
+      "start": 38.151,
+      "end": 38.363
+    },
+    {
+      "word": "lightweight",
+      "start": 38.363,
+      "end": 39.141
+    },
+    {
+      "word": "2D",
+      "start": 39.141,
+      "end": 39.282
+    },
+    {
+      "word": "ellipses,",
+      "start": 39.282,
+      "end": 40.024
+    },
+    {
+      "word": "not",
+      "start": 40.024,
+      "end": 40.236
+    },
+    {
+      "word": "full",
+      "start": 40.236,
+      "end": 40.519
+    },
+    {
+      "word": "fluid",
+      "start": 40.519,
+      "end": 40.872
+    },
+    {
+      "word": "simulations.",
+      "start": 40.872,
+      "end": 41.827
+    },
+    {
+      "word": "Next,",
+      "start": 41.827,
+      "end": 42.286
+    },
+    {
+      "word": "let's",
+      "start": 42.286,
+      "end": 42.569
+    },
+    {
+      "word": "tie",
+      "start": 42.569,
+      "end": 42.781
+    },
+    {
+      "word": "every",
+      "start": 42.781,
+      "end": 43.134
+    },
+    {
+      "word": "physical",
+      "start": 43.134,
+      "end": 43.7
+    },
+    {
+      "word": "event",
+      "start": 43.7,
+      "end": 44.053
+    },
+    {
+      "word": "to",
+      "start": 44.053,
+      "end": 44.195
+    },
+    {
+      "word": "sound!",
+      "start": 44.195,
+      "end": 44.725
+    }
+  ],
+  "phrase_count": 33,
+  "event_count": 104
+}

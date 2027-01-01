@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF4-C_edu",
+  "title": "Teaching an Animated Hand to Hold Objects",
+  "raw_source": "experiments/motionforge_iv/videos/MF4-C.mp4",
+  "total_duration_s": 44.275,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 7.425,
+      "heading": "How Do Hands Grab Moving Props?",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 7.425,
+      "end_s": 15.4,
+      "heading": "Hardcoded Offsets Drift",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 15.4,
+      "end_s": 25.875,
+      "heading": "Two-Bone Arm IK + Ownership Lock",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "comparison",
+      "start_s": 25.875,
+      "end_s": 35.625,
+      "heading": "Offset vs Basic Attach vs Coordinated IK",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 35.625,
+      "end_s": 43.675,
+      "heading": "Limits & Next Test",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

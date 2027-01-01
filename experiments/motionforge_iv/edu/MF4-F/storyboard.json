@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF4-F_edu",
+  "title": "Flags, Ropes & Curtains With XPBD Math",
+  "raw_source": "experiments/motionforge_iv/videos/MF4-F.mp4",
+  "total_duration_s": 49.15,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 6.65,
+      "heading": "Why Do Spring Ropes Stretch Like Rubber?",
+      "expression": "surprise",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 6.65,
+      "end_s": 17.425,
+      "heading": "Damped Springs Fight Stiffness",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 17.425,
+      "end_s": 27.375,
+      "heading": "Extended Position-Based Dynamics",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "comparison",
+      "start_s": 27.375,
+      "end_s": 39.225,
+      "heading": "Measured Stretch Reduction",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 39.225,
+      "end_s": 48.55,
+      "heading": "Limits & Next Test",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

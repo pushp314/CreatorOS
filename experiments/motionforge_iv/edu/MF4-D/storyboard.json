@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF4-D_edu",
+  "title": "Coordinating Two Animated Characters",
+  "raw_source": "experiments/motionforge_iv/videos/MF4-D.mp4",
+  "total_duration_s": 48.775,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 8.25,
+      "heading": "Meet Mira \u2014 Two Rigs, One Scene!",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 8.25,
+      "end_s": 17.875,
+      "heading": "Shared Space Conflicts",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 17.875,
+      "end_s": 28.775,
+      "heading": "Reservations + Atomic Handoff",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 28.775,
+      "end_s": 38.95,
+      "heading": "Clean Approach, Handshake & Pass",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 38.95,
+      "end_s": 48.175,
+      "heading": "Honest Asset Caveat",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

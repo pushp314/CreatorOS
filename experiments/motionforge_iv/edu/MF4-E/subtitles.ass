@@ -1,0 +1,118 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.25,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}When{\r} a crate blocks
+Dialogue: 0,0:00:00.25,0:00:00.38,Default,,0,0,0,,When {\c&H0064D5FF&\fscx108\fscy108}a{\r} crate blocks
+Dialogue: 0,0:00:00.38,0:00:00.70,Default,,0,0,0,,When a {\c&H0064D5FF&\fscx108\fscy108}crate{\r} blocks
+Dialogue: 0,0:00:00.70,0:00:01.06,Default,,0,0,0,,When a crate {\c&H0064D5FF&\fscx108\fscy108}blocks{\r}
+Dialogue: 0,0:00:01.08,0:00:01.27,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}the{\r} walkway, how does
+Dialogue: 0,0:00:01.27,0:00:01.87,Default,,0,0,0,,the {\c&H0064D5FF&\fscx108\fscy108}walkway,{\r} how does
+Dialogue: 0,0:00:01.87,0:00:02.06,Default,,0,0,0,,the walkway, {\c&H0064D5FF&\fscx108\fscy108}how{\r} does
+Dialogue: 0,0:00:02.06,0:00:02.29,Default,,0,0,0,,the walkway, how {\c&H0064D5FF&\fscx108\fscy108}does{\r}
+Dialogue: 0,0:00:02.31,0:00:02.44,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}a{\r} character choose a
+Dialogue: 0,0:00:02.44,0:00:03.01,Default,,0,0,0,,a {\c&H0064D5FF&\fscx108\fscy108}character{\r} choose a
+Dialogue: 0,0:00:03.01,0:00:03.39,Default,,0,0,0,,a character {\c&H0064D5FF&\fscx108\fscy108}choose{\r} a
+Dialogue: 0,0:00:03.39,0:00:03.50,Default,,0,0,0,,a character choose {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:03.52,0:00:03.83,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}smart{\r} detour without
+Dialogue: 0,0:00:03.83,0:00:04.21,Default,,0,0,0,,smart {\c&H0064D5FF&\fscx108\fscy108}detour{\r} without
+Dialogue: 0,0:00:04.21,0:00:04.64,Default,,0,0,0,,smart detour {\c&H0064D5FF&\fscx108\fscy108}without{\r}
+Dialogue: 0,0:00:04.66,0:00:05.10,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}calling{\r} a giant AI
+Dialogue: 0,0:00:05.10,0:00:05.23,Default,,0,0,0,,calling {\c&H0064D5FF&\fscx108\fscy108}a{\r} giant AI
+Dialogue: 0,0:00:05.23,0:00:05.54,Default,,0,0,0,,calling a {\c&H0064D5FF&\fscx108\fscy108}giant{\r} AI
+Dialogue: 0,0:00:05.54,0:00:05.65,Default,,0,0,0,,calling a giant {\c&H0064D5FF&\fscx108\fscy108}AI{\r}
+Dialogue: 0,0:00:05.67,0:00:05.99,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}model{\r} every frame?
+Dialogue: 0,0:00:05.99,0:00:06.30,Default,,0,0,0,,model {\c&H0064D5FF&\fscx108\fscy108}every{\r} frame?
+Dialogue: 0,0:00:06.30,0:00:06.90,Default,,0,0,0,,model every {\c&H0064D5FF&\fscx108\fscy108}frame?{\r}
+Dialogue: 0,0:00:07.98,0:00:08.56,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Language{\r} models are slow
+Dialogue: 0,0:00:08.56,0:00:08.99,Default,,0,0,0,,Language {\c&H0064D5FF&\fscx108\fscy108}models{\r} are slow
+Dialogue: 0,0:00:08.99,0:00:09.21,Default,,0,0,0,,Language models {\c&H0064D5FF&\fscx108\fscy108}are{\r} slow
+Dialogue: 0,0:00:09.21,0:00:09.48,Default,,0,0,0,,Language models are {\c&H0064D5FF&\fscx108\fscy108}slow{\r}
+Dialogue: 0,0:00:09.50,0:00:09.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} unpredictable for
+Dialogue: 0,0:00:09.72,0:00:10.66,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}unpredictable{\r} for
+Dialogue: 0,0:00:10.66,0:00:10.86,Default,,0,0,0,,and unpredictable {\c&H0064D5FF&\fscx108\fscy108}for{\r}
+Dialogue: 0,0:00:10.88,0:00:11.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}real-time{\r} footwork.
+Dialogue: 0,0:00:11.46,0:00:12.20,Default,,0,0,0,,real-time {\c&H0064D5FF&\fscx108\fscy108}footwork.{\r}
+Dialogue: 0,0:00:12.22,0:00:13.17,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Deterministic{\r} math handles
+Dialogue: 0,0:00:13.17,0:00:13.46,Default,,0,0,0,,Deterministic {\c&H0064D5FF&\fscx108\fscy108}math{\r} handles
+Dialogue: 0,0:00:13.46,0:00:13.95,Default,,0,0,0,,Deterministic math {\c&H0064D5FF&\fscx108\fscy108}handles{\r}
+Dialogue: 0,0:00:13.97,0:00:14.62,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}obstacles{\r} in under a
+Dialogue: 0,0:00:14.62,0:00:14.77,Default,,0,0,0,,obstacles {\c&H0064D5FF&\fscx108\fscy108}in{\r} under a
+Dialogue: 0,0:00:14.77,0:00:15.13,Default,,0,0,0,,obstacles in {\c&H0064D5FF&\fscx108\fscy108}under{\r} a
+Dialogue: 0,0:00:15.13,0:00:15.25,Default,,0,0,0,,obstacles in under {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:15.27,0:00:16.38,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}millisecond.{\r}
+Dialogue: 0,0:00:17.25,0:00:17.37,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} divide the rooftop
+Dialogue: 0,0:00:17.37,0:00:17.74,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}divide{\r} the rooftop
+Dialogue: 0,0:00:17.74,0:00:17.93,Default,,0,0,0,,We divide {\c&H0064D5FF&\fscx108\fscy108}the{\r} rooftop
+Dialogue: 0,0:00:17.93,0:00:18.34,Default,,0,0,0,,We divide the {\c&H0064D5FF&\fscx108\fscy108}rooftop{\r}
+Dialogue: 0,0:00:18.36,0:00:18.61,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}into{\r} cells, run
+Dialogue: 0,0:00:18.61,0:00:19.07,Default,,0,0,0,,into {\c&H0064D5FF&\fscx108\fscy108}cells,{\r} run
+Dialogue: 0,0:00:19.07,0:00:19.24,Default,,0,0,0,,into cells, {\c&H0064D5FF&\fscx108\fscy108}run{\r}
+Dialogue: 0,0:00:19.26,0:00:20.12,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}eight-connected{\r} A-star
+Dialogue: 0,0:00:20.12,0:00:20.41,Default,,0,0,0,,eight-connected {\c&H0064D5FF&\fscx108\fscy108}A-star{\r}
+Dialogue: 0,0:00:20.43,0:00:20.80,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}search{\r} with corner
+Dialogue: 0,0:00:20.80,0:00:21.05,Default,,0,0,0,,search {\c&H0064D5FF&\fscx108\fscy108}with{\r} corner
+Dialogue: 0,0:00:21.05,0:00:21.40,Default,,0,0,0,,search with {\c&H0064D5FF&\fscx108\fscy108}corner{\r}
+Dialogue: 0,0:00:21.42,0:00:22.19,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}protection,{\r} replan
+Dialogue: 0,0:00:22.19,0:00:22.54,Default,,0,0,0,,protection, {\c&H0064D5FF&\fscx108\fscy108}replan{\r}
+Dialogue: 0,0:00:22.56,0:00:23.37,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}automatically{\r} when
+Dialogue: 0,0:00:23.37,0:00:23.60,Default,,0,0,0,,automatically {\c&H0064D5FF&\fscx108\fscy108}when{\r}
+Dialogue: 0,0:00:23.62,0:00:24.20,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}blocked,{\r} and blend smooth
+Dialogue: 0,0:00:24.20,0:00:24.39,Default,,0,0,0,,blocked, {\c&H0064D5FF&\fscx108\fscy108}and{\r} blend smooth
+Dialogue: 0,0:00:24.39,0:00:24.70,Default,,0,0,0,,blocked, and {\c&H0064D5FF&\fscx108\fscy108}blend{\r} smooth
+Dialogue: 0,0:00:24.70,0:00:25.05,Default,,0,0,0,,blocked, and blend {\c&H0064D5FF&\fscx108\fscy108}smooth{\r}
+Dialogue: 0,0:00:25.07,0:00:25.50,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}arrival{\r} steering.
+Dialogue: 0,0:00:25.50,0:00:26.27,Default,,0,0,0,,arrival {\c&H0064D5FF&\fscx108\fscy108}steering.{\r}
+Dialogue: 0,0:00:27.42,0:00:27.62,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}You{\r} can literally watch
+Dialogue: 0,0:00:27.62,0:00:27.82,Default,,0,0,0,,You {\c&H0064D5FF&\fscx108\fscy108}can{\r} literally watch
+Dialogue: 0,0:00:27.82,0:00:28.42,Default,,0,0,0,,You can {\c&H0064D5FF&\fscx108\fscy108}literally{\r} watch
+Dialogue: 0,0:00:28.42,0:00:28.73,Default,,0,0,0,,You can literally {\c&H0064D5FF&\fscx108\fscy108}watch{\r}
+Dialogue: 0,0:00:28.75,0:00:29.28,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}explored{\r} blue nodes flood
+Dialogue: 0,0:00:29.28,0:00:29.54,Default,,0,0,0,,explored {\c&H0064D5FF&\fscx108\fscy108}blue{\r} nodes flood
+Dialogue: 0,0:00:29.54,0:00:29.87,Default,,0,0,0,,explored blue {\c&H0064D5FF&\fscx108\fscy108}nodes{\r} flood
+Dialogue: 0,0:00:29.87,0:00:30.18,Default,,0,0,0,,explored blue nodes {\c&H0064D5FF&\fscx108\fscy108}flood{\r}
+Dialogue: 0,0:00:30.20,0:00:30.60,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}around{\r} the red wall
+Dialogue: 0,0:00:30.60,0:00:30.80,Default,,0,0,0,,around {\c&H0064D5FF&\fscx108\fscy108}the{\r} red wall
+Dialogue: 0,0:00:30.80,0:00:31.00,Default,,0,0,0,,around the {\c&H0064D5FF&\fscx108\fscy108}red{\r} wall
+Dialogue: 0,0:00:31.00,0:00:31.24,Default,,0,0,0,,around the red {\c&H0064D5FF&\fscx108\fscy108}wall{\r}
+Dialogue: 0,0:00:31.26,0:00:31.66,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}before{\r} locking onto the
+Dialogue: 0,0:00:31.66,0:00:32.12,Default,,0,0,0,,before {\c&H0064D5FF&\fscx108\fscy108}locking{\r} onto the
+Dialogue: 0,0:00:32.12,0:00:32.39,Default,,0,0,0,,before locking {\c&H0064D5FF&\fscx108\fscy108}onto{\r} the
+Dialogue: 0,0:00:32.39,0:00:32.57,Default,,0,0,0,,before locking onto {\c&H0064D5FF&\fscx108\fscy108}the{\r}
+Dialogue: 0,0:00:32.59,0:00:33.12,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}shortest{\r} green route, plus
+Dialogue: 0,0:00:33.12,0:00:33.45,Default,,0,0,0,,shortest {\c&H0064D5FF&\fscx108\fscy108}green{\r} route, plus
+Dialogue: 0,0:00:33.45,0:00:33.94,Default,,0,0,0,,shortest green {\c&H0064D5FF&\fscx108\fscy108}route,{\r} plus
+Dialogue: 0,0:00:33.94,0:00:34.19,Default,,0,0,0,,shortest green route, {\c&H0064D5FF&\fscx108\fscy108}plus{\r}
+Dialogue: 0,0:00:34.21,0:00:34.87,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}separation{\r} when two agents
+Dialogue: 0,0:00:34.87,0:00:35.13,Default,,0,0,0,,separation {\c&H0064D5FF&\fscx108\fscy108}when{\r} two agents
+Dialogue: 0,0:00:35.13,0:00:35.33,Default,,0,0,0,,separation when {\c&H0064D5FF&\fscx108\fscy108}two{\r} agents
+Dialogue: 0,0:00:35.33,0:00:35.71,Default,,0,0,0,,separation when two {\c&H0064D5FF&\fscx108\fscy108}agents{\r}
+Dialogue: 0,0:00:35.73,0:00:36.34,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}cross.{\r}
+Dialogue: 0,0:00:37.30,0:00:37.57,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Grid{\r} cells create slightly
+Dialogue: 0,0:00:37.57,0:00:37.90,Default,,0,0,0,,Grid {\c&H0064D5FF&\fscx108\fscy108}cells{\r} create slightly
+Dialogue: 0,0:00:37.90,0:00:38.30,Default,,0,0,0,,Grid cells {\c&H0064D5FF&\fscx108\fscy108}create{\r} slightly
+Dialogue: 0,0:00:38.30,0:00:38.81,Default,,0,0,0,,Grid cells create {\c&H0064D5FF&\fscx108\fscy108}slightly{\r}
+Dialogue: 0,0:00:38.83,0:00:39.09,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}boxy{\r} corners unless
+Dialogue: 0,0:00:39.09,0:00:39.56,Default,,0,0,0,,boxy {\c&H0064D5FF&\fscx108\fscy108}corners{\r} unless
+Dialogue: 0,0:00:39.56,0:00:39.94,Default,,0,0,0,,boxy corners {\c&H0064D5FF&\fscx108\fscy108}unless{\r}
+Dialogue: 0,0:00:39.96,0:00:40.63,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}smoothed.{\r}
+Dialogue: 0,0:00:40.65,0:00:41.09,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} we compare two
+Dialogue: 0,0:00:41.09,0:00:41.22,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}we{\r} compare two
+Dialogue: 0,0:00:41.22,0:00:41.68,Default,,0,0,0,,Next, we {\c&H0064D5FF&\fscx108\fscy108}compare{\r} two
+Dialogue: 0,0:00:41.68,0:00:41.86,Default,,0,0,0,,Next, we compare {\c&H0064D5FF&\fscx108\fscy108}two{\r}
+Dialogue: 0,0:00:41.88,0:00:42.35,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}solvers{\r} for flags, ropes,
+Dialogue: 0,0:00:42.35,0:00:42.55,Default,,0,0,0,,solvers {\c&H0064D5FF&\fscx108\fscy108}for{\r} flags, ropes,
+Dialogue: 0,0:00:42.55,0:00:43.04,Default,,0,0,0,,solvers for {\c&H0064D5FF&\fscx108\fscy108}flags,{\r} ropes,
+Dialogue: 0,0:00:43.04,0:00:43.52,Default,,0,0,0,,solvers for flags, {\c&H0064D5FF&\fscx108\fscy108}ropes,{\r}
+Dialogue: 0,0:00:43.54,0:00:43.74,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} curtains!
+Dialogue: 0,0:00:43.74,0:00:44.44,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}curtains!{\r}

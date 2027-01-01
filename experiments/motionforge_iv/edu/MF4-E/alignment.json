@@ -1,0 +1,526 @@
+{
+  "words": [
+    {
+      "word": "When",
+      "start": 0.0,
+      "end": 0.253
+    },
+    {
+      "word": "a",
+      "start": 0.253,
+      "end": 0.38
+    },
+    {
+      "word": "crate",
+      "start": 0.38,
+      "end": 0.697
+    },
+    {
+      "word": "blocks",
+      "start": 0.697,
+      "end": 1.077
+    },
+    {
+      "word": "the",
+      "start": 1.077,
+      "end": 1.267
+    },
+    {
+      "word": "walkway,",
+      "start": 1.267,
+      "end": 1.869
+    },
+    {
+      "word": "how",
+      "start": 1.869,
+      "end": 2.059
+    },
+    {
+      "word": "does",
+      "start": 2.059,
+      "end": 2.313
+    },
+    {
+      "word": "a",
+      "start": 2.313,
+      "end": 2.44
+    },
+    {
+      "word": "character",
+      "start": 2.44,
+      "end": 3.01
+    },
+    {
+      "word": "choose",
+      "start": 3.01,
+      "end": 3.39
+    },
+    {
+      "word": "a",
+      "start": 3.39,
+      "end": 3.517
+    },
+    {
+      "word": "smart",
+      "start": 3.517,
+      "end": 3.834
+    },
+    {
+      "word": "detour",
+      "start": 3.834,
+      "end": 4.214
+    },
+    {
+      "word": "without",
+      "start": 4.214,
+      "end": 4.657
+    },
+    {
+      "word": "calling",
+      "start": 4.657,
+      "end": 5.101
+    },
+    {
+      "word": "a",
+      "start": 5.101,
+      "end": 5.228
+    },
+    {
+      "word": "giant",
+      "start": 5.228,
+      "end": 5.544
+    },
+    {
+      "word": "AI",
+      "start": 5.544,
+      "end": 5.671
+    },
+    {
+      "word": "model",
+      "start": 5.671,
+      "end": 5.988
+    },
+    {
+      "word": "every",
+      "start": 5.988,
+      "end": 6.305
+    },
+    {
+      "word": "frame?",
+      "start": 6.305,
+      "end": 6.78
+    },
+    {
+      "word": "Language",
+      "start": 7.975,
+      "end": 8.556
+    },
+    {
+      "word": "models",
+      "start": 8.556,
+      "end": 8.992
+    },
+    {
+      "word": "are",
+      "start": 8.992,
+      "end": 9.21
+    },
+    {
+      "word": "slow",
+      "start": 9.21,
+      "end": 9.5
+    },
+    {
+      "word": "and",
+      "start": 9.5,
+      "end": 9.718
+    },
+    {
+      "word": "unpredictable",
+      "start": 9.718,
+      "end": 10.662
+    },
+    {
+      "word": "for",
+      "start": 10.662,
+      "end": 10.88
+    },
+    {
+      "word": "real-time",
+      "start": 10.88,
+      "end": 11.461
+    },
+    {
+      "word": "footwork.",
+      "start": 11.461,
+      "end": 12.224
+    },
+    {
+      "word": "Deterministic",
+      "start": 12.224,
+      "end": 13.168
+    },
+    {
+      "word": "math",
+      "start": 13.168,
+      "end": 13.459
+    },
+    {
+      "word": "handles",
+      "start": 13.459,
+      "end": 13.967
+    },
+    {
+      "word": "obstacles",
+      "start": 13.967,
+      "end": 14.621
+    },
+    {
+      "word": "in",
+      "start": 14.621,
+      "end": 14.766
+    },
+    {
+      "word": "under",
+      "start": 14.766,
+      "end": 15.129
+    },
+    {
+      "word": "a",
+      "start": 15.129,
+      "end": 15.274
+    },
+    {
+      "word": "millisecond.",
+      "start": 15.274,
+      "end": 16.255
+    },
+    {
+      "word": "We",
+      "start": 17.25,
+      "end": 17.374
+    },
+    {
+      "word": "divide",
+      "start": 17.374,
+      "end": 17.744
+    },
+    {
+      "word": "the",
+      "start": 17.744,
+      "end": 17.93
+    },
+    {
+      "word": "rooftop",
+      "start": 17.93,
+      "end": 18.362
+    },
+    {
+      "word": "into",
+      "start": 18.362,
+      "end": 18.61
+    },
+    {
+      "word": "cells,",
+      "start": 18.61,
+      "end": 19.073
+    },
+    {
+      "word": "run",
+      "start": 19.073,
+      "end": 19.259
+    },
+    {
+      "word": "eight-connected",
+      "start": 19.259,
+      "end": 20.124
+    },
+    {
+      "word": "A-star",
+      "start": 20.124,
+      "end": 20.433
+    },
+    {
+      "word": "search",
+      "start": 20.433,
+      "end": 20.804
+    },
+    {
+      "word": "with",
+      "start": 20.804,
+      "end": 21.051
+    },
+    {
+      "word": "corner",
+      "start": 21.051,
+      "end": 21.422
+    },
+    {
+      "word": "protection,",
+      "start": 21.422,
+      "end": 22.194
+    },
+    {
+      "word": "replan",
+      "start": 22.194,
+      "end": 22.565
+    },
+    {
+      "word": "automatically",
+      "start": 22.565,
+      "end": 23.369
+    },
+    {
+      "word": "when",
+      "start": 23.369,
+      "end": 23.616
+    },
+    {
+      "word": "blocked,",
+      "start": 23.616,
+      "end": 24.203
+    },
+    {
+      "word": "and",
+      "start": 24.203,
+      "end": 24.389
+    },
+    {
+      "word": "blend",
+      "start": 24.389,
+      "end": 24.698
+    },
+    {
+      "word": "smooth",
+      "start": 24.698,
+      "end": 25.068
+    },
+    {
+      "word": "arrival",
+      "start": 25.068,
+      "end": 25.501
+    },
+    {
+      "word": "steering.",
+      "start": 25.501,
+      "end": 26.15
+    },
+    {
+      "word": "You",
+      "start": 27.425,
+      "end": 27.623
+    },
+    {
+      "word": "can",
+      "start": 27.623,
+      "end": 27.822
+    },
+    {
+      "word": "literally",
+      "start": 27.822,
+      "end": 28.417
+    },
+    {
+      "word": "watch",
+      "start": 28.417,
+      "end": 28.748
+    },
+    {
+      "word": "explored",
+      "start": 28.748,
+      "end": 29.278
+    },
+    {
+      "word": "blue",
+      "start": 29.278,
+      "end": 29.542
+    },
+    {
+      "word": "nodes",
+      "start": 29.542,
+      "end": 29.873
+    },
+    {
+      "word": "flood",
+      "start": 29.873,
+      "end": 30.204
+    },
+    {
+      "word": "around",
+      "start": 30.204,
+      "end": 30.601
+    },
+    {
+      "word": "the",
+      "start": 30.601,
+      "end": 30.799
+    },
+    {
+      "word": "red",
+      "start": 30.799,
+      "end": 30.998
+    },
+    {
+      "word": "wall",
+      "start": 30.998,
+      "end": 31.263
+    },
+    {
+      "word": "before",
+      "start": 31.263,
+      "end": 31.66
+    },
+    {
+      "word": "locking",
+      "start": 31.66,
+      "end": 32.123
+    },
+    {
+      "word": "onto",
+      "start": 32.123,
+      "end": 32.387
+    },
+    {
+      "word": "the",
+      "start": 32.387,
+      "end": 32.586
+    },
+    {
+      "word": "shortest",
+      "start": 32.586,
+      "end": 33.115
+    },
+    {
+      "word": "green",
+      "start": 33.115,
+      "end": 33.446
+    },
+    {
+      "word": "route,",
+      "start": 33.446,
+      "end": 33.942
+    },
+    {
+      "word": "plus",
+      "start": 33.942,
+      "end": 34.207
+    },
+    {
+      "word": "separation",
+      "start": 34.207,
+      "end": 34.869
+    },
+    {
+      "word": "when",
+      "start": 34.869,
+      "end": 35.133
+    },
+    {
+      "word": "two",
+      "start": 35.133,
+      "end": 35.332
+    },
+    {
+      "word": "agents",
+      "start": 35.332,
+      "end": 35.729
+    },
+    {
+      "word": "cross.",
+      "start": 35.729,
+      "end": 36.225
+    },
+    {
+      "word": "Grid",
+      "start": 37.3,
+      "end": 37.566
+    },
+    {
+      "word": "cells",
+      "start": 37.566,
+      "end": 37.898
+    },
+    {
+      "word": "create",
+      "start": 37.898,
+      "end": 38.296
+    },
+    {
+      "word": "slightly",
+      "start": 38.296,
+      "end": 38.828
+    },
+    {
+      "word": "boxy",
+      "start": 38.828,
+      "end": 39.093
+    },
+    {
+      "word": "corners",
+      "start": 39.093,
+      "end": 39.558
+    },
+    {
+      "word": "unless",
+      "start": 39.558,
+      "end": 39.957
+    },
+    {
+      "word": "smoothed.",
+      "start": 39.957,
+      "end": 40.654
+    },
+    {
+      "word": "Next,",
+      "start": 40.654,
+      "end": 41.086
+    },
+    {
+      "word": "we",
+      "start": 41.086,
+      "end": 41.219
+    },
+    {
+      "word": "compare",
+      "start": 41.219,
+      "end": 41.684
+    },
+    {
+      "word": "two",
+      "start": 41.684,
+      "end": 41.883
+    },
+    {
+      "word": "solvers",
+      "start": 41.883,
+      "end": 42.348
+    },
+    {
+      "word": "for",
+      "start": 42.348,
+      "end": 42.547
+    },
+    {
+      "word": "flags,",
+      "start": 42.547,
+      "end": 43.045
+    },
+    {
+      "word": "ropes,",
+      "start": 43.045,
+      "end": 43.543
+    },
+    {
+      "word": "and",
+      "start": 43.543,
+      "end": 43.743
+    },
+    {
+      "word": "curtains!",
+      "start": 43.743,
+      "end": 44.44
+    }
+  ],
+  "phrase_count": 33,
+  "event_count": 104
+}

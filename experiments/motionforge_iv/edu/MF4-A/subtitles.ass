@@ -1,0 +1,119 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.19,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Why{\r} do animated objects
+Dialogue: 0,0:00:00.19,0:00:00.32,Default,,0,0,0,,Why {\c&H0064D5FF&\fscx108\fscy108}do{\r} animated objects
+Dialogue: 0,0:00:00.32,0:00:00.84,Default,,0,0,0,,Why do {\c&H0064D5FF&\fscx108\fscy108}animated{\r} objects
+Dialogue: 0,0:00:00.84,0:00:01.27,Default,,0,0,0,,Why do animated {\c&H0064D5FF&\fscx108\fscy108}objects{\r}
+Dialogue: 0,0:00:01.29,0:00:01.87,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}sometimes{\r} pass straight
+Dialogue: 0,0:00:01.87,0:00:02.13,Default,,0,0,0,,sometimes {\c&H0064D5FF&\fscx108\fscy108}pass{\r} straight
+Dialogue: 0,0:00:02.13,0:00:02.63,Default,,0,0,0,,sometimes pass {\c&H0064D5FF&\fscx108\fscy108}straight{\r}
+Dialogue: 0,0:00:02.65,0:00:03.10,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}through{\r} walls?
+Dialogue: 0,0:00:03.10,0:00:03.56,Default,,0,0,0,,through {\c&H0064D5FF&\fscx108\fscy108}walls?{\r}
+Dialogue: 0,0:00:03.58,0:00:04.04,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Because{\r} an image alone
+Dialogue: 0,0:00:04.04,0:00:04.16,Default,,0,0,0,,Because {\c&H0064D5FF&\fscx108\fscy108}an{\r} image alone
+Dialogue: 0,0:00:04.16,0:00:04.49,Default,,0,0,0,,Because an {\c&H0064D5FF&\fscx108\fscy108}image{\r} alone
+Dialogue: 0,0:00:04.49,0:00:04.79,Default,,0,0,0,,Because an image {\c&H0064D5FF&\fscx108\fscy108}alone{\r}
+Dialogue: 0,0:00:04.81,0:00:05.07,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}does{\r} not define solid
+Dialogue: 0,0:00:05.07,0:00:05.26,Default,,0,0,0,,does {\c&H0064D5FF&\fscx108\fscy108}not{\r} define solid
+Dialogue: 0,0:00:05.26,0:00:05.65,Default,,0,0,0,,does not {\c&H0064D5FF&\fscx108\fscy108}define{\r} solid
+Dialogue: 0,0:00:05.65,0:00:05.95,Default,,0,0,0,,does not define {\c&H0064D5FF&\fscx108\fscy108}solid{\r}
+Dialogue: 0,0:00:05.97,0:00:06.90,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}boundaries.{\r}
+Dialogue: 0,0:00:08.10,0:00:08.84,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Checking{\r} every pair among
+Dialogue: 0,0:00:08.84,0:00:09.30,Default,,0,0,0,,Checking {\c&H0064D5FF&\fscx108\fscy108}every{\r} pair among
+Dialogue: 0,0:00:09.30,0:00:09.67,Default,,0,0,0,,Checking every {\c&H0064D5FF&\fscx108\fscy108}pair{\r} among
+Dialogue: 0,0:00:09.67,0:00:10.12,Default,,0,0,0,,Checking every pair {\c&H0064D5FF&\fscx108\fscy108}among{\r}
+Dialogue: 0,0:00:10.14,0:00:10.41,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}250{\r} objects takes 31125
+Dialogue: 0,0:00:10.41,0:00:11.06,Default,,0,0,0,,250 {\c&H0064D5FF&\fscx108\fscy108}objects{\r} takes 31125
+Dialogue: 0,0:00:11.06,0:00:11.52,Default,,0,0,0,,250 objects {\c&H0064D5FF&\fscx108\fscy108}takes{\r} 31125
+Dialogue: 0,0:00:11.52,0:00:11.97,Default,,0,0,0,,250 objects takes {\c&H0064D5FF&\fscx108\fscy108}31125{\r}
+Dialogue: 0,0:00:11.99,0:00:12.45,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}tests{\r} per step, and
+Dialogue: 0,0:00:12.45,0:00:12.73,Default,,0,0,0,,tests {\c&H0064D5FF&\fscx108\fscy108}per{\r} step, and
+Dialogue: 0,0:00:12.73,0:00:13.33,Default,,0,0,0,,tests per {\c&H0064D5FF&\fscx108\fscy108}step,{\r} and
+Dialogue: 0,0:00:13.33,0:00:13.58,Default,,0,0,0,,tests per step, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:13.60,0:00:13.98,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}fast{\r} projectiles can jump
+Dialogue: 0,0:00:13.98,0:00:14.99,Default,,0,0,0,,fast {\c&H0064D5FF&\fscx108\fscy108}projectiles{\r} can jump
+Dialogue: 0,0:00:14.99,0:00:15.27,Default,,0,0,0,,fast projectiles {\c&H0064D5FF&\fscx108\fscy108}can{\r} jump
+Dialogue: 0,0:00:15.27,0:00:15.62,Default,,0,0,0,,fast projectiles can {\c&H0064D5FF&\fscx108\fscy108}jump{\r}
+Dialogue: 0,0:00:15.64,0:00:16.38,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}straight{\r} across thin
+Dialogue: 0,0:00:16.38,0:00:16.94,Default,,0,0,0,,straight {\c&H0064D5FF&\fscx108\fscy108}across{\r} thin
+Dialogue: 0,0:00:16.94,0:00:17.29,Default,,0,0,0,,straight across {\c&H0064D5FF&\fscx108\fscy108}thin{\r}
+Dialogue: 0,0:00:17.31,0:00:18.12,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}walls.{\r}
+Dialogue: 0,0:00:19.20,0:00:19.34,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} grouped shapes into
+Dialogue: 0,0:00:19.34,0:00:19.85,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}grouped{\r} shapes into
+Dialogue: 0,0:00:19.85,0:00:20.28,Default,,0,0,0,,We grouped {\c&H0064D5FF&\fscx108\fscy108}shapes{\r} into
+Dialogue: 0,0:00:20.28,0:00:20.54,Default,,0,0,0,,We grouped shapes {\c&H0064D5FF&\fscx108\fscy108}into{\r}
+Dialogue: 0,0:00:20.56,0:00:21.07,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}spatial{\r} hash cells, added
+Dialogue: 0,0:00:21.07,0:00:21.35,Default,,0,0,0,,spatial {\c&H0064D5FF&\fscx108\fscy108}hash{\r} cells, added
+Dialogue: 0,0:00:21.35,0:00:21.89,Default,,0,0,0,,spatial hash {\c&H0064D5FF&\fscx108\fscy108}cells,{\r} added
+Dialogue: 0,0:00:21.89,0:00:22.23,Default,,0,0,0,,spatial hash cells, {\c&H0064D5FF&\fscx108\fscy108}added{\r}
+Dialogue: 0,0:00:22.25,0:00:22.61,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}exact{\r} Separating Axis
+Dialogue: 0,0:00:22.61,0:00:23.33,Default,,0,0,0,,exact {\c&H0064D5FF&\fscx108\fscy108}Separating{\r} Axis
+Dialogue: 0,0:00:23.33,0:00:23.60,Default,,0,0,0,,exact Separating {\c&H0064D5FF&\fscx108\fscy108}Axis{\r}
+Dialogue: 0,0:00:23.62,0:00:24.12,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Theorem{\r} checks for rotated
+Dialogue: 0,0:00:24.12,0:00:24.55,Default,,0,0,0,,Theorem {\c&H0064D5FF&\fscx108\fscy108}checks{\r} for rotated
+Dialogue: 0,0:00:24.55,0:00:24.76,Default,,0,0,0,,Theorem checks {\c&H0064D5FF&\fscx108\fscy108}for{\r} rotated
+Dialogue: 0,0:00:24.76,0:00:25.25,Default,,0,0,0,,Theorem checks for {\c&H0064D5FF&\fscx108\fscy108}rotated{\r}
+Dialogue: 0,0:00:25.27,0:00:25.80,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}boxes,{\r} and swept fast
+Dialogue: 0,0:00:25.80,0:00:26.02,Default,,0,0,0,,boxes, {\c&H0064D5FF&\fscx108\fscy108}and{\r} swept fast
+Dialogue: 0,0:00:26.02,0:00:26.38,Default,,0,0,0,,boxes, and {\c&H0064D5FF&\fscx108\fscy108}swept{\r} fast
+Dialogue: 0,0:00:26.38,0:00:26.65,Default,,0,0,0,,boxes, and swept {\c&H0064D5FF&\fscx108\fscy108}fast{\r}
+Dialogue: 0,0:00:26.67,0:00:27.17,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}objects{\r} to catch every
+Dialogue: 0,0:00:27.17,0:00:27.31,Default,,0,0,0,,objects {\c&H0064D5FF&\fscx108\fscy108}to{\r} catch every
+Dialogue: 0,0:00:27.31,0:00:27.67,Default,,0,0,0,,objects to {\c&H0064D5FF&\fscx108\fscy108}catch{\r} every
+Dialogue: 0,0:00:27.67,0:00:28.01,Default,,0,0,0,,objects to catch {\c&H0064D5FF&\fscx108\fscy108}every{\r}
+Dialogue: 0,0:00:28.03,0:00:28.76,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}impact.{\r}
+Dialogue: 0,0:00:29.88,0:00:30.09,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}At{\r} 250 objects, spatial
+Dialogue: 0,0:00:30.09,0:00:30.40,Default,,0,0,0,,At {\c&H0064D5FF&\fscx108\fscy108}250{\r} objects, spatial
+Dialogue: 0,0:00:30.40,0:00:31.40,Default,,0,0,0,,At 250 {\c&H0064D5FF&\fscx108\fscy108}objects,{\r} spatial
+Dialogue: 0,0:00:31.40,0:00:32.12,Default,,0,0,0,,At 250 objects, {\c&H0064D5FF&\fscx108\fscy108}spatial{\r}
+Dialogue: 0,0:00:32.14,0:00:32.88,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}hashing{\r} cut candidate
+Dialogue: 0,0:00:32.88,0:00:33.20,Default,,0,0,0,,hashing {\c&H0064D5FF&\fscx108\fscy108}cut{\r} candidate
+Dialogue: 0,0:00:33.20,0:00:34.12,Default,,0,0,0,,hashing cut {\c&H0064D5FF&\fscx108\fscy108}candidate{\r}
+Dialogue: 0,0:00:34.14,0:00:34.78,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}checks{\r} from 31125 down
+Dialogue: 0,0:00:34.78,0:00:35.20,Default,,0,0,0,,checks {\c&H0064D5FF&\fscx108\fscy108}from{\r} 31125 down
+Dialogue: 0,0:00:35.20,0:00:35.72,Default,,0,0,0,,checks from {\c&H0064D5FF&\fscx108\fscy108}31125{\r} down
+Dialogue: 0,0:00:35.72,0:00:36.12,Default,,0,0,0,,checks from 31125 {\c&H0064D5FF&\fscx108\fscy108}down{\r}
+Dialogue: 0,0:00:36.15,0:00:36.36,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}to{\r} 220 —
+Dialogue: 0,0:00:36.36,0:00:36.67,Default,,0,0,0,,to {\c&H0064D5FF&\fscx108\fscy108}220{\r} —
+Dialogue: 0,0:00:36.67,0:00:36.86,Default,,0,0,0,,to 220 {\c&H0064D5FF&\fscx108\fscy108}—{\r}
+Dialogue: 0,0:00:36.88,0:00:37.20,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}22.0{\r} times faster with
+Dialogue: 0,0:00:37.20,0:00:37.73,Default,,0,0,0,,22.0 {\c&H0064D5FF&\fscx108\fscy108}times{\r} faster with
+Dialogue: 0,0:00:37.73,0:00:38.36,Default,,0,0,0,,22.0 times {\c&H0064D5FF&\fscx108\fscy108}faster{\r} with
+Dialogue: 0,0:00:38.36,0:00:38.76,Default,,0,0,0,,22.0 times faster {\c&H0064D5FF&\fscx108\fscy108}with{\r}
+Dialogue: 0,0:00:38.78,0:00:39.73,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}identical{\r} contacts!
+Dialogue: 0,0:00:39.73,0:00:40.96,Default,,0,0,0,,identical {\c&H0064D5FF&\fscx108\fscy108}contacts!{\r}
+Dialogue: 0,0:00:42.12,0:00:42.34,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}One{\r} limit:
+Dialogue: 0,0:00:42.34,0:00:42.68,Default,,0,0,0,,One {\c&H0064D5FF&\fscx108\fscy108}limit:{\r}
+Dialogue: 0,0:00:42.70,0:00:42.91,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}our{\r} capsule check samples
+Dialogue: 0,0:00:42.91,0:00:43.41,Default,,0,0,0,,our {\c&H0064D5FF&\fscx108\fscy108}capsule{\r} check samples
+Dialogue: 0,0:00:43.41,0:00:43.76,Default,,0,0,0,,our capsule {\c&H0064D5FF&\fscx108\fscy108}check{\r} samples
+Dialogue: 0,0:00:43.76,0:00:44.24,Default,,0,0,0,,our capsule check {\c&H0064D5FF&\fscx108\fscy108}samples{\r}
+Dialogue: 0,0:00:44.26,0:00:44.69,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}points{\r} rather than full
+Dialogue: 0,0:00:44.69,0:00:45.12,Default,,0,0,0,,points {\c&H0064D5FF&\fscx108\fscy108}rather{\r} than full
+Dialogue: 0,0:00:45.12,0:00:45.40,Default,,0,0,0,,points rather {\c&H0064D5FF&\fscx108\fscy108}than{\r} full
+Dialogue: 0,0:00:45.40,0:00:45.67,Default,,0,0,0,,points rather than {\c&H0064D5FF&\fscx108\fscy108}full{\r}
+Dialogue: 0,0:00:45.69,0:00:46.40,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}analytical{\r} distance.
+Dialogue: 0,0:00:46.40,0:00:47.13,Default,,0,0,0,,analytical {\c&H0064D5FF&\fscx108\fscy108}distance.{\r}
+Dialogue: 0,0:00:47.15,0:00:47.61,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} we make colliding
+Dialogue: 0,0:00:47.61,0:00:47.76,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}we{\r} make colliding
+Dialogue: 0,0:00:47.76,0:00:48.04,Default,,0,0,0,,Next, we {\c&H0064D5FF&\fscx108\fscy108}make{\r} colliding
+Dialogue: 0,0:00:48.04,0:00:48.66,Default,,0,0,0,,Next, we make {\c&H0064D5FF&\fscx108\fscy108}colliding{\r}
+Dialogue: 0,0:00:48.68,0:00:49.18,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}objects{\r} react with real
+Dialogue: 0,0:00:49.18,0:00:49.54,Default,,0,0,0,,objects {\c&H0064D5FF&\fscx108\fscy108}react{\r} with real
+Dialogue: 0,0:00:49.54,0:00:49.82,Default,,0,0,0,,objects react {\c&H0064D5FF&\fscx108\fscy108}with{\r} real
+Dialogue: 0,0:00:49.82,0:00:50.09,Default,,0,0,0,,objects react with {\c&H0064D5FF&\fscx108\fscy108}real{\r}
+Dialogue: 0,0:00:50.11,0:00:50.39,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}mass{\r} and gravity!
+Dialogue: 0,0:00:50.39,0:00:50.61,Default,,0,0,0,,mass {\c&H0064D5FF&\fscx108\fscy108}and{\r} gravity!
+Dialogue: 0,0:00:50.61,0:00:51.28,Default,,0,0,0,,mass and {\c&H0064D5FF&\fscx108\fscy108}gravity!{\r}

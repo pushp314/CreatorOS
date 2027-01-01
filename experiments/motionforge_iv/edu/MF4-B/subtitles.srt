@@ -1,0 +1,141 @@
+1
+00:00:00,000 --> 00:00:00,891
+Why does a light
+
+2
+00:00:00,911 --> 00:00:02,063
+ball bounce right off
+
+3
+00:00:02,083 --> 00:00:03,007
+a heavy crate?
+
+4
+00:00:03,027 --> 00:00:04,113
+Mass changes how the
+
+5
+00:00:04,133 --> 00:00:05,285
+exact same collision
+
+6
+00:00:05,305 --> 00:00:06,717
+impulse accelerates
+each
+
+7
+00:00:06,737 --> 00:00:07,160
+body.
+
+8
+00:00:08,325 --> 00:00:09,878
+Without angular
+momentum,
+
+9
+00:00:09,898 --> 00:00:11,194
+Coulomb friction, and
+
+10
+00:00:11,214 --> 00:00:12,511
+sleeping thresholds,
+
+11
+00:00:12,531 --> 00:00:13,891
+stacked boxes sink,
+tip
+
+12
+00:00:13,911 --> 00:00:15,015
+weirdly, or jitter
+
+13
+00:00:15,035 --> 00:00:15,645
+forever.
+
+14
+00:00:16,875 --> 00:00:18,101
+We built a lightweight
+
+15
+00:00:18,121 --> 00:00:19,285
+rigid body solver with
+
+16
+00:00:19,305 --> 00:00:20,780
+mass, moment of
+inertia,
+
+17
+00:00:20,800 --> 00:00:22,276
+restitution, friction,
+
+18
+00:00:22,296 --> 00:00:23,740
+position correction,
+and
+
+19
+00:00:23,760 --> 00:00:24,975
+automatic sleeping.
+
+20
+00:00:26,250 --> 00:00:27,540
+Boxes fell and settled
+
+21
+00:00:27,560 --> 00:00:29,023
+cleanly, high-friction
+
+22
+00:00:29,043 --> 00:00:30,609
+slides stopped faster
+than
+
+23
+00:00:30,629 --> 00:00:32,229
+ice, rolling spheres
+spun
+
+24
+00:00:32,249 --> 00:00:33,712
+down ramps, and
+elastic
+
+25
+00:00:33,732 --> 00:00:35,490
+momentum stayed
+conserved.
+
+26
+00:00:36,500 --> 00:00:37,194
+Limitation:
+
+27
+00:00:37,214 --> 00:00:38,050
+we do not claim
+
+28
+00:00:38,070 --> 00:00:39,477
+energy conservation in
+
+29
+00:00:39,497 --> 00:00:40,833
+dissipative friction
+
+30
+00:00:40,853 --> 00:00:41,369
+demos.
+
+31
+00:00:41,389 --> 00:00:42,832
+Next, let's teach
+Kavi's
+
+32
+00:00:42,852 --> 00:00:43,902
+hands to grab real
+
+33
+00:00:43,922 --> 00:00:44,600
+objects!

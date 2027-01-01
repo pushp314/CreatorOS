@@ -1,0 +1,33 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "Why do animated objects sometimes pass straight through walls? Because an image alone does not define solid boundaries.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s2",
+      "narration": "Checking every pair among 250 objects takes 31125 tests per step, and fast projectiles can jump straight across thin walls.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s3",
+      "narration": "We grouped shapes into spatial hash cells, added exact Separating Axis Theorem checks for rotated boxes, and swept fast objects to catch every impact.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s4",
+      "narration": "At 250 objects, spatial hashing cut candidate checks from 31125 down to 220 \u2014 22.0 times faster with identical contacts!",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s5",
+      "narration": "One limit: our capsule check samples points rather than full analytical distance. Next, we make colliding objects react with real mass and gravity!",
+      "pause_after": 0.25
+    }
+  ]
+}

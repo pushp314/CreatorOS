@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF4-G_edu",
+  "title": "One Wind Field Driving Rain, Leaves & Cloth",
+  "raw_source": "experiments/motionforge_iv/videos/MF4-G.mp4",
+  "total_duration_s": 46.45,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 8.35,
+      "heading": "Why Does Fake Rain Feel Disconnected?",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 8.35,
+      "end_s": 17.475,
+      "heading": "Shared Environmental Truth",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 17.475,
+      "end_s": 28.425,
+      "heading": "Vectorized Pooled Particles",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 28.425,
+      "end_s": 36.525,
+      "heading": "Smooth & Consistent on Apple M4",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 36.525,
+      "end_s": 45.85,
+      "heading": "Limits & Next Test",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

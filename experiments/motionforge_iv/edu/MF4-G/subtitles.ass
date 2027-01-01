@@ -1,0 +1,118 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.25,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Have{\r} you ever watched
+Dialogue: 0,0:00:00.25,0:00:00.44,Default,,0,0,0,,Have {\c&H0064D5FF&\fscx108\fscy108}you{\r} ever watched
+Dialogue: 0,0:00:00.44,0:00:00.69,Default,,0,0,0,,Have you {\c&H0064D5FF&\fscx108\fscy108}ever{\r} watched
+Dialogue: 0,0:00:00.69,0:00:01.10,Default,,0,0,0,,Have you ever {\c&H0064D5FF&\fscx108\fscy108}watched{\r}
+Dialogue: 0,0:00:01.12,0:00:01.37,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}rain{\r} fall straight down
+Dialogue: 0,0:00:01.37,0:00:01.62,Default,,0,0,0,,rain {\c&H0064D5FF&\fscx108\fscy108}fall{\r} straight down
+Dialogue: 0,0:00:01.62,0:00:02.12,Default,,0,0,0,,rain fall {\c&H0064D5FF&\fscx108\fscy108}straight{\r} down
+Dialogue: 0,0:00:02.12,0:00:02.35,Default,,0,0,0,,rain fall straight {\c&H0064D5FF&\fscx108\fscy108}down{\r}
+Dialogue: 0,0:00:02.37,0:00:02.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}while{\r} a character's scarf
+Dialogue: 0,0:00:02.68,0:00:02.81,Default,,0,0,0,,while {\c&H0064D5FF&\fscx108\fscy108}a{\r} character's scarf
+Dialogue: 0,0:00:02.81,0:00:03.43,Default,,0,0,0,,while a {\c&H0064D5FF&\fscx108\fscy108}character's{\r} scarf
+Dialogue: 0,0:00:03.43,0:00:03.73,Default,,0,0,0,,while a character's {\c&H0064D5FF&\fscx108\fscy108}scarf{\r}
+Dialogue: 0,0:00:03.75,0:00:04.06,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}whips{\r} sideways?
+Dialogue: 0,0:00:04.06,0:00:04.69,Default,,0,0,0,,whips {\c&H0064D5FF&\fscx108\fscy108}sideways?{\r}
+Dialogue: 0,0:00:04.71,0:00:05.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Disconnected{\r} effects give
+Dialogue: 0,0:00:05.46,0:00:05.90,Default,,0,0,0,,Disconnected {\c&H0064D5FF&\fscx108\fscy108}effects{\r} give
+Dialogue: 0,0:00:05.90,0:00:06.13,Default,,0,0,0,,Disconnected effects {\c&H0064D5FF&\fscx108\fscy108}give{\r}
+Dialogue: 0,0:00:06.15,0:00:06.40,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}fake{\r} worlds away.
+Dialogue: 0,0:00:06.40,0:00:06.77,Default,,0,0,0,,fake {\c&H0064D5FF&\fscx108\fscy108}worlds{\r} away.
+Dialogue: 0,0:00:06.77,0:00:07.30,Default,,0,0,0,,fake worlds {\c&H0064D5FF&\fscx108\fscy108}away.{\r}
+Dialogue: 0,0:00:08.35,0:00:08.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} built one shared
+Dialogue: 0,0:00:08.48,0:00:08.80,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}built{\r} one shared
+Dialogue: 0,0:00:08.80,0:00:08.99,Default,,0,0,0,,We built {\c&H0064D5FF&\fscx108\fscy108}one{\r} shared
+Dialogue: 0,0:00:08.99,0:00:09.36,Default,,0,0,0,,We built one {\c&H0064D5FF&\fscx108\fscy108}shared{\r}
+Dialogue: 0,0:00:09.38,0:00:09.64,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}wind{\r} field that feeds
+Dialogue: 0,0:00:09.64,0:00:09.96,Default,,0,0,0,,wind {\c&H0064D5FF&\fscx108\fscy108}field{\r} that feeds
+Dialogue: 0,0:00:09.96,0:00:10.22,Default,,0,0,0,,wind field {\c&H0064D5FF&\fscx108\fscy108}that{\r} feeds
+Dialogue: 0,0:00:10.22,0:00:10.52,Default,,0,0,0,,wind field that {\c&H0064D5FF&\fscx108\fscy108}feeds{\r}
+Dialogue: 0,0:00:10.54,0:00:10.79,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}rain{\r} slant, drifting
+Dialogue: 0,0:00:10.79,0:00:11.28,Default,,0,0,0,,rain {\c&H0064D5FF&\fscx108\fscy108}slant,{\r} drifting
+Dialogue: 0,0:00:11.28,0:00:11.77,Default,,0,0,0,,rain slant, {\c&H0064D5FF&\fscx108\fscy108}drifting{\r}
+Dialogue: 0,0:00:11.79,0:00:12.34,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}leaves,{\r} rooftop dust,
+Dialogue: 0,0:00:12.34,0:00:12.79,Default,,0,0,0,,leaves, {\c&H0064D5FF&\fscx108\fscy108}rooftop{\r} dust,
+Dialogue: 0,0:00:12.79,0:00:13.18,Default,,0,0,0,,leaves, rooftop {\c&H0064D5FF&\fscx108\fscy108}dust,{\r}
+Dialogue: 0,0:00:13.20,0:00:13.69,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}flags,{\r} and character
+Dialogue: 0,0:00:13.69,0:00:13.88,Default,,0,0,0,,flags, {\c&H0064D5FF&\fscx108\fscy108}and{\r} character
+Dialogue: 0,0:00:13.88,0:00:14.44,Default,,0,0,0,,flags, and {\c&H0064D5FF&\fscx108\fscy108}character{\r}
+Dialogue: 0,0:00:14.46,0:00:14.91,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}scarves{\r} simultaneously.
+Dialogue: 0,0:00:14.91,0:00:16.09,Default,,0,0,0,,scarves {\c&H0064D5FF&\fscx108\fscy108}simultaneously.{\r}
+Dialogue: 0,0:00:17.48,0:00:17.94,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Instead{\r} of spawning
+Dialogue: 0,0:00:17.94,0:00:18.08,Default,,0,0,0,,Instead {\c&H0064D5FF&\fscx108\fscy108}of{\r} spawning
+Dialogue: 0,0:00:18.08,0:00:18.59,Default,,0,0,0,,Instead of {\c&H0064D5FF&\fscx108\fscy108}spawning{\r}
+Dialogue: 0,0:00:18.61,0:00:19.21,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}thousands{\r} of Python
+Dialogue: 0,0:00:19.21,0:00:19.34,Default,,0,0,0,,thousands {\c&H0064D5FF&\fscx108\fscy108}of{\r} Python
+Dialogue: 0,0:00:19.34,0:00:19.72,Default,,0,0,0,,thousands of {\c&H0064D5FF&\fscx108\fscy108}Python{\r}
+Dialogue: 0,0:00:19.74,0:00:20.37,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}objects,{\r} NumPy arrays pool
+Dialogue: 0,0:00:20.37,0:00:20.71,Default,,0,0,0,,objects, {\c&H0064D5FF&\fscx108\fscy108}NumPy{\r} arrays pool
+Dialogue: 0,0:00:20.71,0:00:21.11,Default,,0,0,0,,objects, NumPy {\c&H0064D5FF&\fscx108\fscy108}arrays{\r} pool
+Dialogue: 0,0:00:21.11,0:00:21.35,Default,,0,0,0,,objects, NumPy arrays {\c&H0064D5FF&\fscx108\fscy108}pool{\r}
+Dialogue: 0,0:00:21.37,0:00:21.51,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}up{\r} to one thousand
+Dialogue: 0,0:00:21.51,0:00:21.64,Default,,0,0,0,,up {\c&H0064D5FF&\fscx108\fscy108}to{\r} one thousand
+Dialogue: 0,0:00:21.64,0:00:21.84,Default,,0,0,0,,up to {\c&H0064D5FF&\fscx108\fscy108}one{\r} thousand
+Dialogue: 0,0:00:21.84,0:00:22.35,Default,,0,0,0,,up to one {\c&H0064D5FF&\fscx108\fscy108}thousand{\r}
+Dialogue: 0,0:00:22.37,0:00:23.14,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}particles,{\r} track depth
+Dialogue: 0,0:00:23.14,0:00:23.47,Default,,0,0,0,,particles, {\c&H0064D5FF&\fscx108\fscy108}track{\r} depth
+Dialogue: 0,0:00:23.47,0:00:23.78,Default,,0,0,0,,particles, track {\c&H0064D5FF&\fscx108\fscy108}depth{\r}
+Dialogue: 0,0:00:23.80,0:00:24.30,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}scale,{\r} and trigger
+Dialogue: 0,0:00:24.30,0:00:24.50,Default,,0,0,0,,scale, {\c&H0064D5FF&\fscx108\fscy108}and{\r} trigger
+Dialogue: 0,0:00:24.50,0:00:24.95,Default,,0,0,0,,scale, and {\c&H0064D5FF&\fscx108\fscy108}trigger{\r}
+Dialogue: 0,0:00:24.97,0:00:25.57,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}expanding{\r} puddle ripples
+Dialogue: 0,0:00:25.57,0:00:25.97,Default,,0,0,0,,expanding {\c&H0064D5FF&\fscx108\fscy108}puddle{\r} ripples
+Dialogue: 0,0:00:25.97,0:00:26.42,Default,,0,0,0,,expanding puddle {\c&H0064D5FF&\fscx108\fscy108}ripples{\r}
+Dialogue: 0,0:00:26.44,0:00:26.57,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}on{\r} impact.
+Dialogue: 0,0:00:26.57,0:00:27.26,Default,,0,0,0,,on {\c&H0064D5FF&\fscx108\fscy108}impact.{\r}
+Dialogue: 0,0:00:28.42,0:00:28.75,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Every{\r} rain streak, leaf,
+Dialogue: 0,0:00:28.75,0:00:29.02,Default,,0,0,0,,Every {\c&H0064D5FF&\fscx108\fscy108}rain{\r} streak, leaf,
+Dialogue: 0,0:00:29.02,0:00:29.57,Default,,0,0,0,,Every rain {\c&H0064D5FF&\fscx108\fscy108}streak,{\r} leaf,
+Dialogue: 0,0:00:29.57,0:00:29.98,Default,,0,0,0,,Every rain streak, {\c&H0064D5FF&\fscx108\fscy108}leaf,{\r}
+Dialogue: 0,0:00:30.00,0:00:30.20,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} scarf tilts with
+Dialogue: 0,0:00:30.20,0:00:30.52,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}scarf{\r} tilts with
+Dialogue: 0,0:00:30.52,0:00:30.85,Default,,0,0,0,,and scarf {\c&H0064D5FF&\fscx108\fscy108}tilts{\r} with
+Dialogue: 0,0:00:30.85,0:00:31.09,Default,,0,0,0,,and scarf tilts {\c&H0064D5FF&\fscx108\fscy108}with{\r}
+Dialogue: 0,0:00:31.11,0:00:31.31,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}the{\r} exact same gust
+Dialogue: 0,0:00:31.31,0:00:31.64,Default,,0,0,0,,the {\c&H0064D5FF&\fscx108\fscy108}exact{\r} same gust
+Dialogue: 0,0:00:31.64,0:00:31.90,Default,,0,0,0,,the exact {\c&H0064D5FF&\fscx108\fscy108}same{\r} gust
+Dialogue: 0,0:00:31.90,0:00:32.14,Default,,0,0,0,,the exact same {\c&H0064D5FF&\fscx108\fscy108}gust{\r}
+Dialogue: 0,0:00:32.16,0:00:32.56,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}vector{\r} in under a
+Dialogue: 0,0:00:32.56,0:00:32.69,Default,,0,0,0,,vector {\c&H0064D5FF&\fscx108\fscy108}in{\r} under a
+Dialogue: 0,0:00:32.69,0:00:33.02,Default,,0,0,0,,vector in {\c&H0064D5FF&\fscx108\fscy108}under{\r} a
+Dialogue: 0,0:00:33.02,0:00:33.13,Default,,0,0,0,,vector in under {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:33.15,0:00:33.87,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}millisecond{\r} of simulation
+Dialogue: 0,0:00:33.87,0:00:34.00,Default,,0,0,0,,millisecond {\c&H0064D5FF&\fscx108\fscy108}of{\r} simulation
+Dialogue: 0,0:00:34.00,0:00:34.64,Default,,0,0,0,,millisecond of {\c&H0064D5FF&\fscx108\fscy108}simulation{\r}
+Dialogue: 0,0:00:34.66,0:00:34.85,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}per{\r} frame.
+Dialogue: 0,0:00:34.85,0:00:35.46,Default,,0,0,0,,per {\c&H0064D5FF&\fscx108\fscy108}frame.{\r}
+Dialogue: 0,0:00:36.52,0:00:37.21,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Limitation:{\r}
+Dialogue: 0,0:00:37.23,0:00:37.66,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}puddle{\r} ripples are
+Dialogue: 0,0:00:37.66,0:00:38.15,Default,,0,0,0,,puddle {\c&H0064D5FF&\fscx108\fscy108}ripples{\r} are
+Dialogue: 0,0:00:38.15,0:00:38.34,Default,,0,0,0,,puddle ripples {\c&H0064D5FF&\fscx108\fscy108}are{\r}
+Dialogue: 0,0:00:38.36,0:00:39.14,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}lightweight{\r} 2D ellipses,
+Dialogue: 0,0:00:39.14,0:00:39.28,Default,,0,0,0,,lightweight {\c&H0064D5FF&\fscx108\fscy108}2D{\r} ellipses,
+Dialogue: 0,0:00:39.28,0:00:40.00,Default,,0,0,0,,lightweight 2D {\c&H0064D5FF&\fscx108\fscy108}ellipses,{\r}
+Dialogue: 0,0:00:40.02,0:00:40.24,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}not{\r} full fluid
+Dialogue: 0,0:00:40.24,0:00:40.52,Default,,0,0,0,,not {\c&H0064D5FF&\fscx108\fscy108}full{\r} fluid
+Dialogue: 0,0:00:40.52,0:00:40.85,Default,,0,0,0,,not full {\c&H0064D5FF&\fscx108\fscy108}fluid{\r}
+Dialogue: 0,0:00:40.87,0:00:41.81,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}simulations.{\r}
+Dialogue: 0,0:00:41.83,0:00:42.29,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} let's tie every
+Dialogue: 0,0:00:42.29,0:00:42.57,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}let's{\r} tie every
+Dialogue: 0,0:00:42.57,0:00:42.78,Default,,0,0,0,,Next, let's {\c&H0064D5FF&\fscx108\fscy108}tie{\r} every
+Dialogue: 0,0:00:42.78,0:00:43.11,Default,,0,0,0,,Next, let's tie {\c&H0064D5FF&\fscx108\fscy108}every{\r}
+Dialogue: 0,0:00:43.13,0:00:43.70,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}physical{\r} event to sound!
+Dialogue: 0,0:00:43.70,0:00:44.05,Default,,0,0,0,,physical {\c&H0064D5FF&\fscx108\fscy108}event{\r} to sound!
+Dialogue: 0,0:00:44.05,0:00:44.20,Default,,0,0,0,,physical event {\c&H0064D5FF&\fscx108\fscy108}to{\r} sound!
+Dialogue: 0,0:00:44.20,0:00:44.72,Default,,0,0,0,,physical event to {\c&H0064D5FF&\fscx108\fscy108}sound!{\r}

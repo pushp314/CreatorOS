@@ -1,0 +1,48 @@
+{
+  "experiment_id": "MF4-I",
+  "video": "experiments/motionforge_iv/videos/MF4-I.mp4",
+  "sheet": "experiments/motionforge_iv/results/sheet_MF4-I.jpg",
+  "strip": "experiments/motionforge_iv/results/strip_MF4-I.jpg",
+  "plot": "experiments/motionforge_iv/results/plot_MF4-I.png",
+  "sha256": "8d98e6c04c98782fa2d1e6010eecb9d0541cf317951726ca17b72affcfa4a38f",
+  "file_size_bytes": 16109500,
+  "duration_s": 28.0,
+  "sim_time_s": 22.933,
+  "render_time_s": 210.46,
+  "effective_fps": 3.99,
+  "qa": {
+    "passed": true,
+    "file_size_mb": 15.36,
+    "format_duration_s": 28.0,
+    "video_duration_s": 28.0,
+    "audio_duration_s": 27.947,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -17.9,
+    "true_peak_dbfs": -2.5,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  },
+  "scene_json": "experiments/motionforge_iv/scenes/rooftop_delivery.json",
+  "final_owner": "mira",
+  "invalid_owners": 0,
+  "voices": [
+    "kokoro/af_heart",
+    "kokoro/am_puck"
+  ]
+}
