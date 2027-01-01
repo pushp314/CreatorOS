@@ -1,0 +1,33 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "If a character jumps straight from neutral to shocked in one frame, your brain instantly feels the pop.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s2",
+      "narration": "Real acting relies on subtle intensity \u2014 a gentle thirty percent smile looks far more natural than constant exaggeration.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s3",
+      "narration": "We built fifteen reusable presets from neutral to amused, each adjustable from zero to one hundred percent with cubic transitions that blend smoothly even when interrupted.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s4",
+      "narration": "Across transitions on both Kavi and Mira, the maximum per-frame jump stayed at 0.226 \u2014 silky smooth with Mira's white sticker halo completely removed!",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s5",
+      "narration": "Caveat: these are hand-tuned animation presets, not motion-captured human acting. Next, let's fix lip sync with real speech phonemes!",
+      "pause_after": 0.24
+    }
+  ]
+}

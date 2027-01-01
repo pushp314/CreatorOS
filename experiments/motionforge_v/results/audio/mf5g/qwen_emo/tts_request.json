@@ -1,0 +1,13 @@
+{
+  "voice_id": "aiden",
+  "lang_code": "a",
+  "speed": 1.0,
+  "instruct": "Speak with genuine surprised curiosity, slight pause after 'Wait a second', rising warmth at the end.",
+  "segments": [
+    {
+      "id": "q_emo",
+      "narration": "Wait a second... you actually built this entire animation rig on a laptop?!",
+      "pause_after": 0.1
+    }
+  ]
+}

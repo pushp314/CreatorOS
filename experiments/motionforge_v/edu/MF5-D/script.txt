@@ -1,0 +1,9 @@
+[hook] Real scenes are rarely just one label like angry or sad. Sometimes a character is thrilled and slightly nervous together.
+
+[problem] Snapping between isolated mood labels breaks continuity across lines and ignores how emotions fade slowly back toward calm.
+
+[method] We track valence, arousal, confidence, tension, attention, and engagement as smooth design sliders — not psychological diagnoses — driving brows, blush, smiles, and posture lean.
+
+[results] Transitions flow through curiosity, surprise, embarrassed happiness, worry, and relief with continuous posture adjustment.
+
+[conclusion] Note: these sliders are artistic controls, not human emotion measurements. Next, let's bring the eyes to life!

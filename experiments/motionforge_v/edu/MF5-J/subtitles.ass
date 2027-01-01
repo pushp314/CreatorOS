@@ -1,0 +1,105 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:00.44,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}If{\r} every character needed
+Dialogue: 0,0:00:00.44,0:00:00.82,Default,,0,0,0,,If {\c&H0064D5FF&\fscx108\fscy108}every{\r} character needed
+Dialogue: 0,0:00:00.82,0:00:01.14,Default,,0,0,0,,If every {\c&H0064D5FF&\fscx108\fscy108}character{\r} needed
+Dialogue: 0,0:00:01.14,0:00:01.50,Default,,0,0,0,,If every character {\c&H0064D5FF&\fscx108\fscy108}needed{\r}
+Dialogue: 0,0:00:01.52,0:00:01.70,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}a{\r} giant video diffusion
+Dialogue: 0,0:00:01.70,0:00:02.06,Default,,0,0,0,,a {\c&H0064D5FF&\fscx108\fscy108}giant{\r} video diffusion
+Dialogue: 0,0:00:02.06,0:00:02.44,Default,,0,0,0,,a giant {\c&H0064D5FF&\fscx108\fscy108}video{\r} diffusion
+Dialogue: 0,0:00:02.44,0:00:02.90,Default,,0,0,0,,a giant video {\c&H0064D5FF&\fscx108\fscy108}diffusion{\r}
+Dialogue: 0,0:00:02.92,0:00:03.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}model,{\r} dialogue scenes
+Dialogue: 0,0:00:03.68,0:00:03.82,Default,,0,0,0,,model, {\c&H0064D5FF&\fscx108\fscy108}dialogue{\r} scenes
+Dialogue: 0,0:00:03.82,0:00:04.32,Default,,0,0,0,,model, dialogue {\c&H0064D5FF&\fscx108\fscy108}scenes{\r}
+Dialogue: 0,0:00:04.34,0:00:04.66,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}would{\r} crawl.
+Dialogue: 0,0:00:04.66,0:00:05.12,Default,,0,0,0,,would {\c&H0064D5FF&\fscx108\fscy108}crawl.{\r}
+Dialogue: 0,0:00:05.32,0:00:05.58,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Watch{\r} how fast lightweight
+Dialogue: 0,0:00:05.58,0:00:05.88,Default,,0,0,0,,Watch {\c&H0064D5FF&\fscx108\fscy108}how{\r} fast lightweight
+Dialogue: 0,0:00:05.88,0:00:06.22,Default,,0,0,0,,Watch how {\c&H0064D5FF&\fscx108\fscy108}fast{\r} lightweight
+Dialogue: 0,0:00:06.22,0:00:06.60,Default,,0,0,0,,Watch how fast {\c&H0064D5FF&\fscx108\fscy108}lightweight{\r}
+Dialogue: 0,0:00:06.62,0:00:07.12,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}procedural{\r} acting scales!
+Dialogue: 0,0:00:07.12,0:00:07.44,Default,,0,0,0,,procedural {\c&H0064D5FF&\fscx108\fscy108}acting{\r} scales!
+Dialogue: 0,0:00:07.44,0:00:07.94,Default,,0,0,0,,procedural acting {\c&H0064D5FF&\fscx108\fscy108}scales!{\r}
+Dialogue: 0,0:00:09.07,0:00:09.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} split lip sync,
+Dialogue: 0,0:00:09.52,0:00:09.78,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}split{\r} lip sync,
+Dialogue: 0,0:00:09.78,0:00:10.06,Default,,0,0,0,,We split {\c&H0064D5FF&\fscx108\fscy108}lip{\r} sync,
+Dialogue: 0,0:00:10.06,0:00:10.44,Default,,0,0,0,,We split lip {\c&H0064D5FF&\fscx108\fscy108}sync,{\r}
+Dialogue: 0,0:00:10.46,0:00:11.08,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}emotion,{\r}
+Dialogue: 0,0:00:11.70,0:00:12.02,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}expressions,{\r} eyes, acting,
+Dialogue: 0,0:00:12.02,0:00:12.68,Default,,0,0,0,,expressions, {\c&H0064D5FF&\fscx108\fscy108}eyes,{\r} acting,
+Dialogue: 0,0:00:12.68,0:00:12.98,Default,,0,0,0,,expressions, eyes, {\c&H0064D5FF&\fscx108\fscy108}acting,{\r}
+Dialogue: 0,0:00:13.04,0:00:13.14,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} rendering into clean
+Dialogue: 0,0:00:13.14,0:00:13.48,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}rendering{\r} into clean
+Dialogue: 0,0:00:13.48,0:00:13.80,Default,,0,0,0,,and rendering {\c&H0064D5FF&\fscx108\fscy108}into{\r} clean
+Dialogue: 0,0:00:13.80,0:00:14.14,Default,,0,0,0,,and rendering into {\c&H0064D5FF&\fscx108\fscy108}clean{\r}
+Dialogue: 0,0:00:14.16,0:00:14.62,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}reusable{\r} modules with JSON
+Dialogue: 0,0:00:14.62,0:00:15.04,Default,,0,0,0,,reusable {\c&H0064D5FF&\fscx108\fscy108}modules{\r} with JSON
+Dialogue: 0,0:00:15.04,0:00:15.44,Default,,0,0,0,,reusable modules {\c&H0064D5FF&\fscx108\fscy108}with{\r} JSON
+Dialogue: 0,0:00:15.44,0:00:16.14,Default,,0,0,0,,reusable modules with {\c&H0064D5FF&\fscx108\fscy108}JSON{\r}
+Dialogue: 0,0:00:16.16,0:00:16.94,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}configs.{\r}
+Dialogue: 0,0:00:17.84,0:00:18.40,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}One{\r} live hybrid rig
+Dialogue: 0,0:00:18.40,0:00:18.73,Default,,0,0,0,,One {\c&H0064D5FF&\fscx108\fscy108}live{\r} hybrid rig
+Dialogue: 0,0:00:18.73,0:00:19.14,Default,,0,0,0,,One live {\c&H0064D5FF&\fscx108\fscy108}hybrid{\r} rig
+Dialogue: 0,0:00:19.14,0:00:19.44,Default,,0,0,0,,One live hybrid {\c&H0064D5FF&\fscx108\fscy108}rig{\r}
+Dialogue: 0,0:00:19.46,0:00:19.84,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}updates{\r} in 0.965
+Dialogue: 0,0:00:19.84,0:00:20.42,Default,,0,0,0,,updates {\c&H0064D5FF&\fscx108\fscy108}in{\r} 0.965
+Dialogue: 0,0:00:20.42,0:00:21.76,Default,,0,0,0,,updates in {\c&H0064D5FF&\fscx108\fscy108}0.965{\r}
+Dialogue: 0,0:00:21.78,0:00:22.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}milliseconds.{\r}
+Dialogue: 0,0:00:23.02,0:00:23.26,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Even{\r} eight simultaneous
+Dialogue: 0,0:00:23.26,0:00:23.60,Default,,0,0,0,,Even {\c&H0064D5FF&\fscx108\fscy108}eight{\r} simultaneous
+Dialogue: 0,0:00:23.60,0:00:24.24,Default,,0,0,0,,Even eight {\c&H0064D5FF&\fscx108\fscy108}simultaneous{\r}
+Dialogue: 0,0:00:24.26,0:00:24.90,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Kavi{\r} and Mira heads
+Dialogue: 0,0:00:24.90,0:00:25.16,Default,,0,0,0,,Kavi {\c&H0064D5FF&\fscx108\fscy108}and{\r} Mira heads
+Dialogue: 0,0:00:25.16,0:00:25.46,Default,,0,0,0,,Kavi and {\c&H0064D5FF&\fscx108\fscy108}Mira{\r} heads
+Dialogue: 0,0:00:25.46,0:00:25.72,Default,,0,0,0,,Kavi and Mira {\c&H0064D5FF&\fscx108\fscy108}heads{\r}
+Dialogue: 0,0:00:25.74,0:00:26.06,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}run{\r} in 7.306 milliseconds
+Dialogue: 0,0:00:26.06,0:00:26.38,Default,,0,0,0,,run {\c&H0064D5FF&\fscx108\fscy108}in{\r} 7.306 milliseconds
+Dialogue: 0,0:00:26.38,0:00:27.72,Default,,0,0,0,,run in {\c&H0064D5FF&\fscx108\fscy108}7.306{\r} milliseconds
+Dialogue: 0,0:00:27.72,0:00:28.42,Default,,0,0,0,,run in 7.306 {\c&H0064D5FF&\fscx108\fscy108}milliseconds{\r}
+Dialogue: 0,0:00:28.44,0:00:28.86,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}per{\r} frame —
+Dialogue: 0,0:00:28.86,0:00:29.24,Default,,0,0,0,,per {\c&H0064D5FF&\fscx108\fscy108}frame{\r} —
+Dialogue: 0,0:00:29.24,0:00:29.66,Default,,0,0,0,,per frame {\c&H0064D5FF&\fscx108\fscy108}—{\r}
+Dialogue: 0,0:00:29.68,0:00:29.90,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}over{\r} 137 frames per
+Dialogue: 0,0:00:29.90,0:00:30.58,Default,,0,0,0,,over {\c&H0064D5FF&\fscx108\fscy108}137{\r} frames per
+Dialogue: 0,0:00:30.58,0:00:31.20,Default,,0,0,0,,over 137 {\c&H0064D5FF&\fscx108\fscy108}frames{\r} per
+Dialogue: 0,0:00:31.20,0:00:31.48,Default,,0,0,0,,over 137 frames {\c&H0064D5FF&\fscx108\fscy108}per{\r}
+Dialogue: 0,0:00:31.50,0:00:31.88,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}second{\r} CPU-only!
+Dialogue: 0,0:00:31.88,0:00:33.88,Default,,0,0,0,,second {\c&H0064D5FF&\fscx108\fscy108}CPU-only!{\r}
+Dialogue: 0,0:00:33.90,0:00:34.43,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Clean{\r} extension hooks are
+Dialogue: 0,0:00:34.43,0:00:34.95,Default,,0,0,0,,Clean {\c&H0064D5FF&\fscx108\fscy108}extension{\r} hooks are
+Dialogue: 0,0:00:34.95,0:00:35.27,Default,,0,0,0,,Clean extension {\c&H0064D5FF&\fscx108\fscy108}hooks{\r} are
+Dialogue: 0,0:00:35.27,0:00:35.49,Default,,0,0,0,,Clean extension hooks {\c&H0064D5FF&\fscx108\fscy108}are{\r}
+Dialogue: 0,0:00:35.51,0:00:35.69,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}ready{\r} for VoiceForge,
+Dialogue: 0,0:00:35.69,0:00:35.95,Default,,0,0,0,,ready {\c&H0064D5FF&\fscx108\fscy108}for{\r} VoiceForge,
+Dialogue: 0,0:00:35.95,0:00:36.72,Default,,0,0,0,,ready for {\c&H0064D5FF&\fscx108\fscy108}VoiceForge,{\r}
+Dialogue: 0,0:00:36.74,0:00:37.54,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}SceneForge,{\r} StoryForge,
+Dialogue: 0,0:00:37.54,0:00:38.31,Default,,0,0,0,,SceneForge, {\c&H0064D5FF&\fscx108\fscy108}StoryForge,{\r}
+Dialogue: 0,0:00:38.33,0:00:38.61,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} DirectorForge without
+Dialogue: 0,0:00:38.61,0:00:39.35,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}DirectorForge{\r} without
+Dialogue: 0,0:00:39.35,0:00:39.75,Default,,0,0,0,,and DirectorForge {\c&H0064D5FF&\fscx108\fscy108}without{\r}
+Dialogue: 0,0:00:39.77,0:00:40.19,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}rewriting{\r} the core engine.
+Dialogue: 0,0:00:40.19,0:00:40.43,Default,,0,0,0,,rewriting {\c&H0064D5FF&\fscx108\fscy108}the{\r} core engine.
+Dialogue: 0,0:00:40.43,0:00:40.61,Default,,0,0,0,,rewriting the {\c&H0064D5FF&\fscx108\fscy108}core{\r} engine.
+Dialogue: 0,0:00:40.61,0:00:41.03,Default,,0,0,0,,rewriting the core {\c&H0064D5FF&\fscx108\fscy108}engine.{\r}
+Dialogue: 0,0:00:42.09,0:00:42.64,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Watch{\r} every module work
+Dialogue: 0,0:00:42.64,0:00:42.98,Default,,0,0,0,,Watch {\c&H0064D5FF&\fscx108\fscy108}every{\r} module work
+Dialogue: 0,0:00:42.98,0:00:43.22,Default,,0,0,0,,Watch every {\c&H0064D5FF&\fscx108\fscy108}module{\r} work
+Dialogue: 0,0:00:43.22,0:00:43.58,Default,,0,0,0,,Watch every module {\c&H0064D5FF&\fscx108\fscy108}work{\r}
+Dialogue: 0,0:00:43.60,0:00:43.96,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}together{\r} right now in
+Dialogue: 0,0:00:43.96,0:00:44.34,Default,,0,0,0,,together {\c&H0064D5FF&\fscx108\fscy108}right{\r} now in
+Dialogue: 0,0:00:44.34,0:00:44.58,Default,,0,0,0,,together right {\c&H0064D5FF&\fscx108\fscy108}now{\r} in
+Dialogue: 0,0:00:44.58,0:00:44.68,Default,,0,0,0,,together right now {\c&H0064D5FF&\fscx108\fscy108}in{\r}
+Dialogue: 0,0:00:44.70,0:00:45.24,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}The{\r} Explanation!
+Dialogue: 0,0:00:45.24,0:00:45.32,Default,,0,0,0,,The {\c&H0064D5FF&\fscx108\fscy108}Explanation!{\r}

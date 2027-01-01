@@ -1,0 +1,144 @@
+1
+00:00:00,030 --> 00:00:01,320
+If a character jumps
+
+2
+00:00:01,340 --> 00:00:02,480
+straight from neutral
+to
+
+3
+00:00:02,500 --> 00:00:03,600
+shocked in one frame,
+
+4
+00:00:03,940 --> 00:00:05,240
+your brain instantly
+feels
+
+5
+00:00:05,260 --> 00:00:05,680
+the pop.
+
+6
+00:00:06,770 --> 00:00:08,600
+Real acting relies on
+
+7
+00:00:08,620 --> 00:00:09,920
+subtle intensity —
+
+8
+00:00:09,940 --> 00:00:11,180
+a gentle thirty
+percent
+
+9
+00:00:11,200 --> 00:00:12,360
+smile looks far more
+
+10
+00:00:12,380 --> 00:00:13,580
+natural than constant
+
+11
+00:00:13,600 --> 00:00:14,200
+exaggeration.
+
+12
+00:00:15,535 --> 00:00:17,305
+We built fifteen
+reusable
+
+13
+00:00:17,325 --> 00:00:18,825
+presets from neutral
+to
+
+14
+00:00:18,845 --> 00:00:20,285
+amused, each
+adjustable
+
+15
+00:00:20,305 --> 00:00:21,545
+from zero to one
+
+16
+00:00:21,565 --> 00:00:22,645
+hundred percent with
+cubic
+
+17
+00:00:22,665 --> 00:00:23,945
+transitions that blend
+
+18
+00:00:23,965 --> 00:00:25,205
+smoothly even when
+
+19
+00:00:25,225 --> 00:00:25,645
+interrupted.
+
+20
+00:00:26,975 --> 00:00:28,825
+Across transitions on
+both
+
+21
+00:00:28,845 --> 00:00:30,385
+Kavi and Mira, the
+
+22
+00:00:30,405 --> 00:00:31,465
+maximum per-frame jump
+
+23
+00:00:31,485 --> 00:00:33,705
+stayed at 0.226 —
+
+24
+00:00:33,725 --> 00:00:35,485
+silky smooth with
+Mira's
+
+25
+00:00:35,505 --> 00:00:36,285
+white sticker halo
+
+26
+00:00:36,305 --> 00:00:37,325
+completely removed!
+
+27
+00:00:38,615 --> 00:00:39,225
+Caveat:
+
+28
+00:00:39,605 --> 00:00:40,585
+these are hand-tuned
+
+29
+00:00:40,605 --> 00:00:42,035
+animation presets, not
+
+30
+00:00:42,055 --> 00:00:43,205
+motion-captured human
+
+31
+00:00:43,225 --> 00:00:43,605
+acting.
+
+32
+00:00:44,285 --> 00:00:45,205
+Next, let's fix lip
+
+33
+00:00:45,225 --> 00:00:46,305
+sync with real speech
+
+34
+00:00:46,325 --> 00:00:47,005
+phonemes!

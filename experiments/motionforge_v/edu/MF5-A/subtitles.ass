@@ -1,0 +1,103 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:00.38,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Have{\r} you ever wondered
+Dialogue: 0,0:00:00.38,0:00:00.80,Default,,0,0,0,,Have {\c&H0064D5FF&\fscx108\fscy108}you{\r} ever wondered
+Dialogue: 0,0:00:00.80,0:00:00.85,Default,,0,0,0,,Have you {\c&H0064D5FF&\fscx108\fscy108}ever{\r} wondered
+Dialogue: 0,0:00:00.80,0:00:01.04,Default,,0,0,0,,Have you ever {\c&H0064D5FF&\fscx108\fscy108}wondered{\r}
+Dialogue: 0,0:00:01.06,0:00:01.54,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}how{\r} anime rigs change
+Dialogue: 0,0:00:01.54,0:00:01.82,Default,,0,0,0,,how {\c&H0064D5FF&\fscx108\fscy108}anime{\r} rigs change
+Dialogue: 0,0:00:01.82,0:00:02.18,Default,,0,0,0,,how anime {\c&H0064D5FF&\fscx108\fscy108}rigs{\r} change
+Dialogue: 0,0:00:02.18,0:00:02.62,Default,,0,0,0,,how anime rigs {\c&H0064D5FF&\fscx108\fscy108}change{\r}
+Dialogue: 0,0:00:02.64,0:00:03.30,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}expressions{\r} smoothly
+Dialogue: 0,0:00:03.30,0:00:03.88,Default,,0,0,0,,expressions {\c&H0064D5FF&\fscx108\fscy108}smoothly{\r}
+Dialogue: 0,0:00:03.90,0:00:04.40,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}without{\r} redrawing fifteen
+Dialogue: 0,0:00:04.40,0:00:04.92,Default,,0,0,0,,without {\c&H0064D5FF&\fscx108\fscy108}redrawing{\r} fifteen
+Dialogue: 0,0:00:04.92,0:00:05.42,Default,,0,0,0,,without redrawing {\c&H0064D5FF&\fscx108\fscy108}fifteen{\r}
+Dialogue: 0,0:00:05.44,0:00:05.80,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}separate{\r} faces?
+Dialogue: 0,0:00:05.80,0:00:06.30,Default,,0,0,0,,separate {\c&H0064D5FF&\fscx108\fscy108}faces?{\r}
+Dialogue: 0,0:00:07.40,0:00:08.04,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Switching{\r} whole expression
+Dialogue: 0,0:00:08.04,0:00:08.32,Default,,0,0,0,,Switching {\c&H0064D5FF&\fscx108\fscy108}whole{\r} expression
+Dialogue: 0,0:00:08.32,0:00:08.83,Default,,0,0,0,,Switching whole {\c&H0064D5FF&\fscx108\fscy108}expression{\r}
+Dialogue: 0,0:00:08.85,0:00:09.30,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}images{\r} pops abruptly and
+Dialogue: 0,0:00:09.30,0:00:09.64,Default,,0,0,0,,images {\c&H0064D5FF&\fscx108\fscy108}pops{\r} abruptly and
+Dialogue: 0,0:00:09.64,0:00:10.16,Default,,0,0,0,,images pops {\c&H0064D5FF&\fscx108\fscy108}abruptly{\r} and
+Dialogue: 0,0:00:10.16,0:00:10.50,Default,,0,0,0,,images pops abruptly {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:10.52,0:00:10.74,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}risks{\r} changing the
+Dialogue: 0,0:00:10.74,0:00:11.24,Default,,0,0,0,,risks {\c&H0064D5FF&\fscx108\fscy108}changing{\r} the
+Dialogue: 0,0:00:11.24,0:00:11.68,Default,,0,0,0,,risks changing {\c&H0064D5FF&\fscx108\fscy108}the{\r}
+Dialogue: 0,0:00:11.70,0:00:12.02,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}character's{\r} identity every
+Dialogue: 0,0:00:12.02,0:00:12.42,Default,,0,0,0,,character's {\c&H0064D5FF&\fscx108\fscy108}identity{\r} every
+Dialogue: 0,0:00:12.42,0:00:12.78,Default,,0,0,0,,character's identity {\c&H0064D5FF&\fscx108\fscy108}every{\r}
+Dialogue: 0,0:00:12.80,0:00:13.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}time.{\r}
+Dialogue: 0,0:00:14.26,0:00:14.67,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} built a reusable
+Dialogue: 0,0:00:14.67,0:00:14.95,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}built{\r} a reusable
+Dialogue: 0,0:00:14.95,0:00:15.19,Default,,0,0,0,,We built {\c&H0064D5FF&\fscx108\fscy108}a{\r} reusable
+Dialogue: 0,0:00:15.19,0:00:15.57,Default,,0,0,0,,We built a {\c&H0064D5FF&\fscx108\fscy108}reusable{\r}
+Dialogue: 0,0:00:15.59,0:00:16.63,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}JSON{\r} facial rig combining
+Dialogue: 0,0:00:16.63,0:00:17.07,Default,,0,0,0,,JSON {\c&H0064D5FF&\fscx108\fscy108}facial{\r} rig combining
+Dialogue: 0,0:00:17.07,0:00:17.39,Default,,0,0,0,,JSON facial {\c&H0064D5FF&\fscx108\fscy108}rig{\r} combining
+Dialogue: 0,0:00:17.39,0:00:17.85,Default,,0,0,0,,JSON facial rig {\c&H0064D5FF&\fscx108\fscy108}combining{\r}
+Dialogue: 0,0:00:17.87,0:00:18.33,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}layered{\r} brows, eyelids,
+Dialogue: 0,0:00:18.33,0:00:19.13,Default,,0,0,0,,layered {\c&H0064D5FF&\fscx108\fscy108}brows,{\r} eyelids,
+Dialogue: 0,0:00:19.13,0:00:19.63,Default,,0,0,0,,layered brows, {\c&H0064D5FF&\fscx108\fscy108}eyelids,{\r}
+Dialogue: 0,0:00:19.69,0:00:20.21,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}pupils,{\r} blush, and mouths
+Dialogue: 0,0:00:20.21,0:00:20.61,Default,,0,0,0,,pupils, {\c&H0064D5FF&\fscx108\fscy108}blush,{\r} and mouths
+Dialogue: 0,0:00:20.61,0:00:20.73,Default,,0,0,0,,pupils, blush, {\c&H0064D5FF&\fscx108\fscy108}and{\r} mouths
+Dialogue: 0,0:00:20.73,0:00:20.95,Default,,0,0,0,,pupils, blush, and {\c&H0064D5FF&\fscx108\fscy108}mouths{\r}
+Dialogue: 0,0:00:20.97,0:00:21.29,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}with{\r} localized jaw warping
+Dialogue: 0,0:00:21.29,0:00:21.75,Default,,0,0,0,,with {\c&H0064D5FF&\fscx108\fscy108}localized{\r} jaw warping
+Dialogue: 0,0:00:21.75,0:00:22.25,Default,,0,0,0,,with localized {\c&H0064D5FF&\fscx108\fscy108}jaw{\r} warping
+Dialogue: 0,0:00:22.25,0:00:22.65,Default,,0,0,0,,with localized jaw {\c&H0064D5FF&\fscx108\fscy108}warping{\r}
+Dialogue: 0,0:00:22.67,0:00:22.97,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}below{\r} the cheekbones.
+Dialogue: 0,0:00:22.97,0:00:23.19,Default,,0,0,0,,below {\c&H0064D5FF&\fscx108\fscy108}the{\r} cheekbones.
+Dialogue: 0,0:00:23.19,0:00:23.79,Default,,0,0,0,,below the {\c&H0064D5FF&\fscx108\fscy108}cheekbones.{\r}
+Dialogue: 0,0:00:24.95,0:00:25.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}One{\r} head runs in
+Dialogue: 0,0:00:25.52,0:00:25.76,Default,,0,0,0,,One {\c&H0064D5FF&\fscx108\fscy108}head{\r} runs in
+Dialogue: 0,0:00:25.76,0:00:26.04,Default,,0,0,0,,One head {\c&H0064D5FF&\fscx108\fscy108}runs{\r} in
+Dialogue: 0,0:00:26.04,0:00:26.42,Default,,0,0,0,,One head runs {\c&H0064D5FF&\fscx108\fscy108}in{\r}
+Dialogue: 0,0:00:26.44,0:00:27.96,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}0.965{\r} milliseconds on
+Dialogue: 0,0:00:27.96,0:00:28.46,Default,,0,0,0,,0.965 {\c&H0064D5FF&\fscx108\fscy108}milliseconds{\r} on
+Dialogue: 0,0:00:28.46,0:00:28.94,Default,,0,0,0,,0.965 milliseconds {\c&H0064D5FF&\fscx108\fscy108}on{\r}
+Dialogue: 0,0:00:28.96,0:00:29.24,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Apple{\r} M4 CPU while
+Dialogue: 0,0:00:29.24,0:00:29.98,Default,,0,0,0,,Apple {\c&H0064D5FF&\fscx108\fscy108}M4{\r} CPU while
+Dialogue: 0,0:00:29.98,0:00:30.78,Default,,0,0,0,,Apple M4 {\c&H0064D5FF&\fscx108\fscy108}CPU{\r} while
+Dialogue: 0,0:00:30.78,0:00:30.88,Default,,0,0,0,,Apple M4 CPU {\c&H0064D5FF&\fscx108\fscy108}while{\r}
+Dialogue: 0,0:00:30.90,0:00:31.26,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}keeping{\r} Kavi and Mira's
+Dialogue: 0,0:00:31.26,0:00:31.80,Default,,0,0,0,,keeping {\c&H0064D5FF&\fscx108\fscy108}Kavi{\r} and Mira's
+Dialogue: 0,0:00:31.80,0:00:31.96,Default,,0,0,0,,keeping Kavi {\c&H0064D5FF&\fscx108\fscy108}and{\r} Mira's
+Dialogue: 0,0:00:31.96,0:00:32.76,Default,,0,0,0,,keeping Kavi and {\c&H0064D5FF&\fscx108\fscy108}Mira's{\r}
+Dialogue: 0,0:00:32.78,0:00:32.83,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}original{\r} line art
+Dialogue: 0,0:00:32.82,0:00:33.18,Default,,0,0,0,,original {\c&H0064D5FF&\fscx108\fscy108}line{\r} art
+Dialogue: 0,0:00:33.18,0:00:33.50,Default,,0,0,0,,original line {\c&H0064D5FF&\fscx108\fscy108}art{\r}
+Dialogue: 0,0:00:33.52,0:00:33.90,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}completely{\r} intact.
+Dialogue: 0,0:00:33.90,0:00:34.48,Default,,0,0,0,,completely {\c&H0064D5FF&\fscx108\fscy108}intact.{\r}
+Dialogue: 0,0:00:35.62,0:00:36.58,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Limitation:{\r}
+Dialogue: 0,0:00:36.80,0:00:36.85,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}this{\r} is a 2D
+Dialogue: 0,0:00:36.84,0:00:37.04,Default,,0,0,0,,this {\c&H0064D5FF&\fscx108\fscy108}is{\r} a 2D
+Dialogue: 0,0:00:37.04,0:00:37.16,Default,,0,0,0,,this is {\c&H0064D5FF&\fscx108\fscy108}a{\r} 2D
+Dialogue: 0,0:00:37.16,0:00:37.66,Default,,0,0,0,,this is a {\c&H0064D5FF&\fscx108\fscy108}2D{\r}
+Dialogue: 0,0:00:37.68,0:00:38.02,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}layered{\r} rig, not full
+Dialogue: 0,0:00:38.02,0:00:38.66,Default,,0,0,0,,layered {\c&H0064D5FF&\fscx108\fscy108}rig,{\r} not full
+Dialogue: 0,0:00:38.66,0:00:38.71,Default,,0,0,0,,layered rig, {\c&H0064D5FF&\fscx108\fscy108}not{\r} full
+Dialogue: 0,0:00:38.68,0:00:38.92,Default,,0,0,0,,layered rig, not {\c&H0064D5FF&\fscx108\fscy108}full{\r}
+Dialogue: 0,0:00:38.94,0:00:39.47,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}3D{\r} mesh topology.
+Dialogue: 0,0:00:39.47,0:00:39.65,Default,,0,0,0,,3D {\c&H0064D5FF&\fscx108\fscy108}mesh{\r} topology.
+Dialogue: 0,0:00:39.65,0:00:40.36,Default,,0,0,0,,3D mesh {\c&H0064D5FF&\fscx108\fscy108}topology.{\r}
+Dialogue: 0,0:00:40.74,0:00:41.04,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} let's build fifteen
+Dialogue: 0,0:00:41.04,0:00:41.30,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}let's{\r} build fifteen
+Dialogue: 0,0:00:41.30,0:00:41.52,Default,,0,0,0,,Next, let's {\c&H0064D5FF&\fscx108\fscy108}build{\r} fifteen
+Dialogue: 0,0:00:41.52,0:00:42.02,Default,,0,0,0,,Next, let's build {\c&H0064D5FF&\fscx108\fscy108}fifteen{\r}
+Dialogue: 0,0:00:42.04,0:00:42.38,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}blended{\r} expressions!
+Dialogue: 0,0:00:42.38,0:00:42.98,Default,,0,0,0,,blended {\c&H0064D5FF&\fscx108\fscy108}expressions!{\r}

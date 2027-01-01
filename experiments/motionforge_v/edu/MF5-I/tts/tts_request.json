@@ -1,0 +1,33 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "When two animated characters talk, they need independent faces, separate voices, and clean handoffs between speaking turns.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s2",
+      "narration": "Without a turn director, characters talk over each other, steal the wrong voice, or react identically on the exact same frame.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s3",
+      "narration": "Our director validates voice identities, enforces delayed non-identical reactions, and runs an automated negative test that catches overlapping speech immediately.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s4",
+      "narration": "From greetings and explanations to disagreement and encouragement, Kavi and Mira stay visually distinct and strictly synchronized.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s5",
+      "narration": "Next, let's benchmark scaling the entire performance engine from one to eight live characters!",
+      "pause_after": 0.24
+    }
+  ]
+}

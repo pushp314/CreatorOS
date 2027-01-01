@@ -1,0 +1,604 @@
+{
+  "edu_id": "MF5-C_edu",
+  "total_duration_s": 47.875,
+  "narration_wav": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-C/narration_full.wav",
+  "audio_master_m4a": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-C/audio_master.m4a",
+  "srt_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-C/subtitles.srt",
+  "ass_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-C/subtitles.ass",
+  "script_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-C/script.txt",
+  "audio_config_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-C/audio_config.json",
+  "segments": [
+    {
+      "id": "s1",
+      "beat": "hook",
+      "expression": "curiosity",
+      "heading": "Why Does Moving the Mouth Still Look Fake?",
+      "text": "Have you noticed animated mouths moving with sound, yet still missing closed lips on words like maybe and five?",
+      "start_s": 0.0,
+      "end_s": 7.315,
+      "duration_s": 7.315,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-C/tts/s1.wav"
+    },
+    {
+      "id": "s2",
+      "beat": "problem",
+      "expression": "neutral",
+      "heading": "Looping Flaps During Silence",
+      "text": "A repeating mouth loop flapped 81.0 percent of the time during complete silence, and volume alone only shows four vague shapes.",
+      "start_s": 7.315,
+      "end_s": 15.83,
+      "duration_s": 8.515,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-C/tts/s2.wav"
+    },
+    {
+      "id": "s3",
+      "beat": "method",
+      "expression": "happy",
+      "heading": "IPA Phonemes + DP Timing + Coarticulation",
+      "text": "We fed our script through local espeak-ng to extract real IPA phonemes, aligned words via dynamic programming, gated silence to zero, and blended neighboring shapes early.",
+      "start_s": 15.83,
+      "end_s": 27.995,
+      "duration_s": 12.165,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-C/tts/s3.wav"
+    },
+    {
+      "id": "s4",
+      "beat": "results",
+      "expression": "happy",
+      "heading": "9 Visemes & 100% Bilabial Closure",
+      "text": "Silence flapping fell to zero percent, all nine visemes triggered clearly, and closed M, B, P lips hit 100 percent accuracy.",
+      "start_s": 27.995,
+      "end_s": 37.41,
+      "duration_s": 9.415,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-C/tts/s4.wav"
+    },
+    {
+      "id": "s5",
+      "beat": "conclusion",
+      "expression": "neutral",
+      "heading": "Limits & Next Step",
+      "text": "Limitation: word timing still relies on Whisper tiny, not neural phoneme forced alignment. Next, let's build a continuous emotion engine!",
+      "start_s": 37.41,
+      "end_s": 47.275,
+      "duration_s": 9.865,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-C/tts/s5.wav"
+    }
+  ],
+  "words": [
+    {
+      "word": "Have",
+      "start": 0.03,
+      "end": 0.46
+    },
+    {
+      "word": "you",
+      "start": 0.46,
+      "end": 0.62
+    },
+    {
+      "word": "noticed",
+      "start": 0.62,
+      "end": 0.94
+    },
+    {
+      "word": "animated",
+      "start": 0.94,
+      "end": 1.4
+    },
+    {
+      "word": "mouths",
+      "start": 1.4,
+      "end": 1.86
+    },
+    {
+      "word": "moving",
+      "start": 1.86,
+      "end": 2.26
+    },
+    {
+      "word": "with",
+      "start": 2.26,
+      "end": 2.58
+    },
+    {
+      "word": "sound,",
+      "start": 2.58,
+      "end": 2.92
+    },
+    {
+      "word": "yet",
+      "start": 3.14,
+      "end": 3.4
+    },
+    {
+      "word": "still",
+      "start": 3.4,
+      "end": 3.66
+    },
+    {
+      "word": "missing",
+      "start": 3.66,
+      "end": 4.0
+    },
+    {
+      "word": "closed",
+      "start": 4.0,
+      "end": 4.38
+    },
+    {
+      "word": "lips",
+      "start": 4.38,
+      "end": 4.62
+    },
+    {
+      "word": "on",
+      "start": 4.62,
+      "end": 4.86
+    },
+    {
+      "word": "words",
+      "start": 4.86,
+      "end": 5.1
+    },
+    {
+      "word": "like",
+      "start": 5.1,
+      "end": 5.42
+    },
+    {
+      "word": "maybe",
+      "start": 5.42,
+      "end": 5.72
+    },
+    {
+      "word": "and",
+      "start": 5.72,
+      "end": 5.92
+    },
+    {
+      "word": "five?",
+      "start": 5.92,
+      "end": 6.26
+    },
+    {
+      "word": "A",
+      "start": 7.345,
+      "end": 7.795
+    },
+    {
+      "word": "repeating",
+      "start": 7.795,
+      "end": 8.135
+    },
+    {
+      "word": "mouth",
+      "start": 8.135,
+      "end": 8.435
+    },
+    {
+      "word": "loop",
+      "start": 8.435,
+      "end": 8.675
+    },
+    {
+      "word": "flapped",
+      "start": 8.675,
+      "end": 9.135
+    },
+    {
+      "word": "81.0",
+      "start": 9.135,
+      "end": 9.595
+    },
+    {
+      "word": "percent",
+      "start": 9.595,
+      "end": 10.055
+    },
+    {
+      "word": "of",
+      "start": 10.055,
+      "end": 10.135
+    },
+    {
+      "word": "the",
+      "start": 10.135,
+      "end": 10.335
+    },
+    {
+      "word": "time",
+      "start": 10.335,
+      "end": 10.535
+    },
+    {
+      "word": "during",
+      "start": 10.535,
+      "end": 10.895
+    },
+    {
+      "word": "complete",
+      "start": 10.895,
+      "end": 11.295
+    },
+    {
+      "word": "silence,",
+      "start": 11.295,
+      "end": 11.795
+    },
+    {
+      "word": "and",
+      "start": 11.795,
+      "end": 12.275
+    },
+    {
+      "word": "volume",
+      "start": 12.275,
+      "end": 12.475
+    },
+    {
+      "word": "alone",
+      "start": 12.475,
+      "end": 13.035
+    },
+    {
+      "word": "only",
+      "start": 13.035,
+      "end": 13.395
+    },
+    {
+      "word": "shows",
+      "start": 13.395,
+      "end": 13.755
+    },
+    {
+      "word": "four",
+      "start": 13.755,
+      "end": 14.095
+    },
+    {
+      "word": "vague",
+      "start": 14.095,
+      "end": 14.295
+    },
+    {
+      "word": "shapes.",
+      "start": 14.295,
+      "end": 14.615
+    },
+    {
+      "word": "We",
+      "start": 15.86,
+      "end": 16.29
+    },
+    {
+      "word": "fed",
+      "start": 16.29,
+      "end": 16.43
+    },
+    {
+      "word": "our",
+      "start": 16.43,
+      "end": 16.69
+    },
+    {
+      "word": "script",
+      "start": 16.69,
+      "end": 16.93
+    },
+    {
+      "word": "through",
+      "start": 16.93,
+      "end": 17.27
+    },
+    {
+      "word": "local",
+      "start": 17.27,
+      "end": 17.63
+    },
+    {
+      "word": "espeak-ng",
+      "start": 17.63,
+      "end": 18.39
+    },
+    {
+      "word": "to",
+      "start": 18.39,
+      "end": 18.79
+    },
+    {
+      "word": "extract",
+      "start": 18.79,
+      "end": 19.19
+    },
+    {
+      "word": "real",
+      "start": 19.19,
+      "end": 19.59
+    },
+    {
+      "word": "IPA",
+      "start": 19.59,
+      "end": 20.07
+    },
+    {
+      "word": "phonemes,",
+      "start": 20.07,
+      "end": 21.03
+    },
+    {
+      "word": "aligned",
+      "start": 21.15,
+      "end": 21.41
+    },
+    {
+      "word": "words",
+      "start": 21.41,
+      "end": 21.83
+    },
+    {
+      "word": "via",
+      "start": 21.83,
+      "end": 22.15
+    },
+    {
+      "word": "dynamic",
+      "start": 22.15,
+      "end": 22.59
+    },
+    {
+      "word": "programming,",
+      "start": 22.59,
+      "end": 23.21
+    },
+    {
+      "word": "gated",
+      "start": 23.65,
+      "end": 23.87
+    },
+    {
+      "word": "silence",
+      "start": 23.87,
+      "end": 24.27
+    },
+    {
+      "word": "to",
+      "start": 24.27,
+      "end": 24.65
+    },
+    {
+      "word": "zero,",
+      "start": 24.65,
+      "end": 25.01
+    },
+    {
+      "word": "and",
+      "start": 25.23,
+      "end": 25.29
+    },
+    {
+      "word": "blended",
+      "start": 25.29,
+      "end": 25.63
+    },
+    {
+      "word": "neighboring",
+      "start": 25.63,
+      "end": 26.09
+    },
+    {
+      "word": "shapes",
+      "start": 26.09,
+      "end": 26.45
+    },
+    {
+      "word": "early.",
+      "start": 26.45,
+      "end": 26.77
+    },
+    {
+      "word": "Silence",
+      "start": 28.025,
+      "end": 28.675
+    },
+    {
+      "word": "flapping",
+      "start": 28.675,
+      "end": 29.175
+    },
+    {
+      "word": "fell",
+      "start": 29.175,
+      "end": 29.435
+    },
+    {
+      "word": "to",
+      "start": 29.435,
+      "end": 29.655
+    },
+    {
+      "word": "zero",
+      "start": 29.655,
+      "end": 29.935
+    },
+    {
+      "word": "percent,",
+      "start": 29.935,
+      "end": 30.435
+    },
+    {
+      "word": "all",
+      "start": 30.575,
+      "end": 30.775
+    },
+    {
+      "word": "nine",
+      "start": 30.775,
+      "end": 31.095
+    },
+    {
+      "word": "visemes",
+      "start": 31.095,
+      "end": 31.635
+    },
+    {
+      "word": "triggered",
+      "start": 31.635,
+      "end": 31.935
+    },
+    {
+      "word": "clearly,",
+      "start": 31.935,
+      "end": 32.555
+    },
+    {
+      "word": "and",
+      "start": 32.835,
+      "end": 32.885
+    },
+    {
+      "word": "closed",
+      "start": 32.835,
+      "end": 33.175
+    },
+    {
+      "word": "M,",
+      "start": 33.175,
+      "end": 33.225
+    },
+    {
+      "word": "B,",
+      "start": 33.175,
+      "end": 33.775
+    },
+    {
+      "word": "P",
+      "start": 34.115,
+      "end": 34.395
+    },
+    {
+      "word": "lips",
+      "start": 34.435,
+      "end": 34.635
+    },
+    {
+      "word": "hit",
+      "start": 34.635,
+      "end": 34.955
+    },
+    {
+      "word": "100",
+      "start": 34.955,
+      "end": 35.415
+    },
+    {
+      "word": "percent",
+      "start": 35.415,
+      "end": 35.775
+    },
+    {
+      "word": "accuracy.",
+      "start": 35.775,
+      "end": 36.155
+    },
+    {
+      "word": "Limitation:",
+      "start": 37.44,
+      "end": 38.37
+    },
+    {
+      "word": "word",
+      "start": 38.79,
+      "end": 38.84
+    },
+    {
+      "word": "timing",
+      "start": 38.79,
+      "end": 39.09
+    },
+    {
+      "word": "still",
+      "start": 39.09,
+      "end": 39.57
+    },
+    {
+      "word": "relies",
+      "start": 39.57,
+      "end": 39.87
+    },
+    {
+      "word": "on",
+      "start": 39.87,
+      "end": 40.21
+    },
+    {
+      "word": "Whisper",
+      "start": 40.21,
+      "end": 40.55
+    },
+    {
+      "word": "tiny,",
+      "start": 40.55,
+      "end": 40.93
+    },
+    {
+      "word": "not",
+      "start": 41.27,
+      "end": 41.33
+    },
+    {
+      "word": "neural",
+      "start": 41.33,
+      "end": 41.71
+    },
+    {
+      "word": "phoneme",
+      "start": 41.71,
+      "end": 42.25
+    },
+    {
+      "word": "forced",
+      "start": 42.25,
+      "end": 42.57
+    },
+    {
+      "word": "alignment.",
+      "start": 42.57,
+      "end": 43.13
+    },
+    {
+      "word": "Next,",
+      "start": 43.87,
+      "end": 43.92
+    },
+    {
+      "word": "let's",
+      "start": 44.05,
+      "end": 44.29
+    },
+    {
+      "word": "build",
+      "start": 44.29,
+      "end": 44.53
+    },
+    {
+      "word": "a",
+      "start": 44.53,
+      "end": 44.77
+    },
+    {
+      "word": "continuous",
+      "start": 44.77,
+      "end": 45.19
+    },
+    {
+      "word": "emotion",
+      "start": 45.19,
+      "end": 45.73
+    },
+    {
+      "word": "engine!",
+      "start": 45.73,
+      "end": 46.11
+    }
+  ]
+}

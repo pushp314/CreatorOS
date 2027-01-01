@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF5-E_edu",
+  "title": "Why Responsive Eyes Stop Dead Stares",
+  "raw_source": "experiments/motionforge_v/videos/MF5-E.mp4",
+  "total_duration_s": 44.825,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 7.24,
+      "heading": "Why Do Static Eyes Feel Lifeless?",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 7.24,
+      "end_s": 15.655,
+      "heading": "Eyes Move Before the Head",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 15.655,
+      "end_s": 26.07,
+      "heading": "Saccades, Asymmetric Blinks & Micro-Beats",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 26.07,
+      "end_s": 34.11,
+      "heading": "Live Split Comparison",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 34.11,
+      "end_s": 44.225,
+      "heading": "Limits & Next Step",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

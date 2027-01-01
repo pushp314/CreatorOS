@@ -1,0 +1,108 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:00.60,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Real{\r} scenes are rarely
+Dialogue: 0,0:00:00.60,0:00:01.00,Default,,0,0,0,,Real {\c&H0064D5FF&\fscx108\fscy108}scenes{\r} are rarely
+Dialogue: 0,0:00:01.00,0:00:01.34,Default,,0,0,0,,Real scenes {\c&H0064D5FF&\fscx108\fscy108}are{\r} rarely
+Dialogue: 0,0:00:01.34,0:00:01.66,Default,,0,0,0,,Real scenes are {\c&H0064D5FF&\fscx108\fscy108}rarely{\r}
+Dialogue: 0,0:00:01.68,0:00:02.04,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}just{\r} one label like
+Dialogue: 0,0:00:02.04,0:00:02.34,Default,,0,0,0,,just {\c&H0064D5FF&\fscx108\fscy108}one{\r} label like
+Dialogue: 0,0:00:02.34,0:00:02.56,Default,,0,0,0,,just one {\c&H0064D5FF&\fscx108\fscy108}label{\r} like
+Dialogue: 0,0:00:02.56,0:00:02.92,Default,,0,0,0,,just one label {\c&H0064D5FF&\fscx108\fscy108}like{\r}
+Dialogue: 0,0:00:02.94,0:00:03.24,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}angry{\r} or sad.
+Dialogue: 0,0:00:03.24,0:00:03.64,Default,,0,0,0,,angry {\c&H0064D5FF&\fscx108\fscy108}or{\r} sad.
+Dialogue: 0,0:00:03.64,0:00:04.18,Default,,0,0,0,,angry or {\c&H0064D5FF&\fscx108\fscy108}sad.{\r}
+Dialogue: 0,0:00:04.50,0:00:04.76,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Sometimes{\r} a character is
+Dialogue: 0,0:00:04.76,0:00:05.06,Default,,0,0,0,,Sometimes {\c&H0064D5FF&\fscx108\fscy108}a{\r} character is
+Dialogue: 0,0:00:05.06,0:00:05.30,Default,,0,0,0,,Sometimes a {\c&H0064D5FF&\fscx108\fscy108}character{\r} is
+Dialogue: 0,0:00:05.30,0:00:05.66,Default,,0,0,0,,Sometimes a character {\c&H0064D5FF&\fscx108\fscy108}is{\r}
+Dialogue: 0,0:00:05.68,0:00:06.06,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}thrilled{\r} and slightly
+Dialogue: 0,0:00:06.06,0:00:06.38,Default,,0,0,0,,thrilled {\c&H0064D5FF&\fscx108\fscy108}and{\r} slightly
+Dialogue: 0,0:00:06.38,0:00:06.70,Default,,0,0,0,,thrilled and {\c&H0064D5FF&\fscx108\fscy108}slightly{\r}
+Dialogue: 0,0:00:06.72,0:00:07.04,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}nervous{\r} together.
+Dialogue: 0,0:00:07.04,0:00:07.52,Default,,0,0,0,,nervous {\c&H0064D5FF&\fscx108\fscy108}together.{\r}
+Dialogue: 0,0:00:08.64,0:00:09.32,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Snapping{\r} between isolated
+Dialogue: 0,0:00:09.32,0:00:09.76,Default,,0,0,0,,Snapping {\c&H0064D5FF&\fscx108\fscy108}between{\r} isolated
+Dialogue: 0,0:00:09.76,0:00:10.24,Default,,0,0,0,,Snapping between {\c&H0064D5FF&\fscx108\fscy108}isolated{\r}
+Dialogue: 0,0:00:10.26,0:00:10.66,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}mood{\r} labels breaks
+Dialogue: 0,0:00:10.66,0:00:11.04,Default,,0,0,0,,mood {\c&H0064D5FF&\fscx108\fscy108}labels{\r} breaks
+Dialogue: 0,0:00:11.04,0:00:11.50,Default,,0,0,0,,mood labels {\c&H0064D5FF&\fscx108\fscy108}breaks{\r}
+Dialogue: 0,0:00:11.52,0:00:12.10,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}continuity{\r} across lines
+Dialogue: 0,0:00:12.10,0:00:12.70,Default,,0,0,0,,continuity {\c&H0064D5FF&\fscx108\fscy108}across{\r} lines
+Dialogue: 0,0:00:12.70,0:00:13.10,Default,,0,0,0,,continuity across {\c&H0064D5FF&\fscx108\fscy108}lines{\r}
+Dialogue: 0,0:00:13.12,0:00:13.40,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} ignores how emotions
+Dialogue: 0,0:00:13.40,0:00:13.76,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}ignores{\r} how emotions
+Dialogue: 0,0:00:13.76,0:00:14.12,Default,,0,0,0,,and ignores {\c&H0064D5FF&\fscx108\fscy108}how{\r} emotions
+Dialogue: 0,0:00:14.12,0:00:14.62,Default,,0,0,0,,and ignores how {\c&H0064D5FF&\fscx108\fscy108}emotions{\r}
+Dialogue: 0,0:00:14.64,0:00:15.00,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}fade{\r} slowly back toward
+Dialogue: 0,0:00:15.00,0:00:15.44,Default,,0,0,0,,fade {\c&H0064D5FF&\fscx108\fscy108}slowly{\r} back toward
+Dialogue: 0,0:00:15.44,0:00:15.80,Default,,0,0,0,,fade slowly {\c&H0064D5FF&\fscx108\fscy108}back{\r} toward
+Dialogue: 0,0:00:15.80,0:00:16.04,Default,,0,0,0,,fade slowly back {\c&H0064D5FF&\fscx108\fscy108}toward{\r}
+Dialogue: 0,0:00:16.06,0:00:16.64,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}calm.{\r}
+Dialogue: 0,0:00:17.56,0:00:17.97,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} track valence, arousal,
+Dialogue: 0,0:00:17.97,0:00:18.23,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}track{\r} valence, arousal,
+Dialogue: 0,0:00:18.23,0:00:18.99,Default,,0,0,0,,We track {\c&H0064D5FF&\fscx108\fscy108}valence,{\r} arousal,
+Dialogue: 0,0:00:18.99,0:00:19.45,Default,,0,0,0,,We track valence, {\c&H0064D5FF&\fscx108\fscy108}arousal,{\r}
+Dialogue: 0,0:00:20.09,0:00:20.26,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}confidence,{\r}
+Dialogue: 0,0:00:20.75,0:00:20.91,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}tension,{\r} attention, and
+Dialogue: 0,0:00:20.91,0:00:21.69,Default,,0,0,0,,tension, {\c&H0064D5FF&\fscx108\fscy108}attention,{\r} and
+Dialogue: 0,0:00:21.69,0:00:21.77,Default,,0,0,0,,tension, attention, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:21.69,0:00:22.13,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}engagement{\r} as smooth
+Dialogue: 0,0:00:22.13,0:00:22.59,Default,,0,0,0,,engagement {\c&H0064D5FF&\fscx108\fscy108}as{\r} smooth
+Dialogue: 0,0:00:22.59,0:00:22.91,Default,,0,0,0,,engagement as {\c&H0064D5FF&\fscx108\fscy108}smooth{\r}
+Dialogue: 0,0:00:22.93,0:00:23.39,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}design{\r} sliders —
+Dialogue: 0,0:00:23.39,0:00:23.81,Default,,0,0,0,,design {\c&H0064D5FF&\fscx108\fscy108}sliders{\r} —
+Dialogue: 0,0:00:23.81,0:00:24.21,Default,,0,0,0,,design sliders {\c&H0064D5FF&\fscx108\fscy108}—{\r}
+Dialogue: 0,0:00:24.23,0:00:24.31,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}not{\r} psychological
+Dialogue: 0,0:00:24.31,0:00:24.93,Default,,0,0,0,,not {\c&H0064D5FF&\fscx108\fscy108}psychological{\r}
+Dialogue: 0,0:00:24.95,0:00:25.67,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}diagnoses{\r} —
+Dialogue: 0,0:00:25.67,0:00:26.41,Default,,0,0,0,,diagnoses {\c&H0064D5FF&\fscx108\fscy108}—{\r}
+Dialogue: 0,0:00:26.43,0:00:26.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}driving{\r} brows, blush,
+Dialogue: 0,0:00:26.45,0:00:27.45,Default,,0,0,0,,driving {\c&H0064D5FF&\fscx108\fscy108}brows,{\r} blush,
+Dialogue: 0,0:00:27.45,0:00:27.59,Default,,0,0,0,,driving brows, {\c&H0064D5FF&\fscx108\fscy108}blush,{\r}
+Dialogue: 0,0:00:27.61,0:00:28.15,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}smiles,{\r} and posture lean.
+Dialogue: 0,0:00:28.15,0:00:28.39,Default,,0,0,0,,smiles, {\c&H0064D5FF&\fscx108\fscy108}and{\r} posture lean.
+Dialogue: 0,0:00:28.39,0:00:28.61,Default,,0,0,0,,smiles, and {\c&H0064D5FF&\fscx108\fscy108}posture{\r} lean.
+Dialogue: 0,0:00:28.61,0:00:29.05,Default,,0,0,0,,smiles, and posture {\c&H0064D5FF&\fscx108\fscy108}lean.{\r}
+Dialogue: 0,0:00:30.15,0:00:31.06,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Transitions{\r} flow through
+Dialogue: 0,0:00:31.06,0:00:31.38,Default,,0,0,0,,Transitions {\c&H0064D5FF&\fscx108\fscy108}flow{\r} through
+Dialogue: 0,0:00:31.38,0:00:31.64,Default,,0,0,0,,Transitions flow {\c&H0064D5FF&\fscx108\fscy108}through{\r}
+Dialogue: 0,0:00:31.66,0:00:32.70,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}curiosity,{\r} surprise,
+Dialogue: 0,0:00:32.70,0:00:33.28,Default,,0,0,0,,curiosity, {\c&H0064D5FF&\fscx108\fscy108}surprise,{\r}
+Dialogue: 0,0:00:33.86,0:00:33.91,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}embarrassed{\r} happiness,
+Dialogue: 0,0:00:33.88,0:00:34.48,Default,,0,0,0,,embarrassed {\c&H0064D5FF&\fscx108\fscy108}happiness,{\r}
+Dialogue: 0,0:00:34.64,0:00:35.10,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}worry,{\r} and relief with
+Dialogue: 0,0:00:35.10,0:00:35.18,Default,,0,0,0,,worry, {\c&H0064D5FF&\fscx108\fscy108}and{\r} relief with
+Dialogue: 0,0:00:35.18,0:00:35.48,Default,,0,0,0,,worry, and {\c&H0064D5FF&\fscx108\fscy108}relief{\r} with
+Dialogue: 0,0:00:35.48,0:00:36.28,Default,,0,0,0,,worry, and relief {\c&H0064D5FF&\fscx108\fscy108}with{\r}
+Dialogue: 0,0:00:36.30,0:00:36.35,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}continuous{\r} posture
+Dialogue: 0,0:00:36.30,0:00:36.74,Default,,0,0,0,,continuous {\c&H0064D5FF&\fscx108\fscy108}posture{\r}
+Dialogue: 0,0:00:36.76,0:00:37.32,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}adjustment.{\r}
+Dialogue: 0,0:00:38.44,0:00:39.13,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Note:{\r}
+Dialogue: 0,0:00:39.35,0:00:39.40,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}these{\r} sliders are artistic
+Dialogue: 0,0:00:39.37,0:00:39.67,Default,,0,0,0,,these {\c&H0064D5FF&\fscx108\fscy108}sliders{\r} are artistic
+Dialogue: 0,0:00:39.67,0:00:40.07,Default,,0,0,0,,these sliders {\c&H0064D5FF&\fscx108\fscy108}are{\r} artistic
+Dialogue: 0,0:00:40.07,0:00:40.43,Default,,0,0,0,,these sliders are {\c&H0064D5FF&\fscx108\fscy108}artistic{\r}
+Dialogue: 0,0:00:40.45,0:00:41.43,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}controls,{\r} not human
+Dialogue: 0,0:00:41.43,0:00:41.49,Default,,0,0,0,,controls, {\c&H0064D5FF&\fscx108\fscy108}not{\r} human
+Dialogue: 0,0:00:41.49,0:00:41.77,Default,,0,0,0,,controls, not {\c&H0064D5FF&\fscx108\fscy108}human{\r}
+Dialogue: 0,0:00:41.79,0:00:42.23,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}emotion{\r} measurements.
+Dialogue: 0,0:00:42.23,0:00:42.93,Default,,0,0,0,,emotion {\c&H0064D5FF&\fscx108\fscy108}measurements.{\r}
+Dialogue: 0,0:00:43.21,0:00:43.71,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} let's bring the
+Dialogue: 0,0:00:43.71,0:00:43.95,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}let's{\r} bring the
+Dialogue: 0,0:00:43.95,0:00:44.13,Default,,0,0,0,,Next, let's {\c&H0064D5FF&\fscx108\fscy108}bring{\r} the
+Dialogue: 0,0:00:44.13,0:00:44.31,Default,,0,0,0,,Next, let's bring {\c&H0064D5FF&\fscx108\fscy108}the{\r}
+Dialogue: 0,0:00:44.33,0:00:44.53,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}eyes{\r} to life!
+Dialogue: 0,0:00:44.53,0:00:44.79,Default,,0,0,0,,eyes {\c&H0064D5FF&\fscx108\fscy108}to{\r} life!
+Dialogue: 0,0:00:44.79,0:00:45.09,Default,,0,0,0,,eyes to {\c&H0064D5FF&\fscx108\fscy108}life!{\r}

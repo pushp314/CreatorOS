@@ -1,0 +1,9 @@
+[hook] Have you ever wondered how anime rigs change expressions smoothly without redrawing fifteen separate faces?
+
+[problem] Switching whole expression images pops abruptly and risks changing the character's identity every time.
+
+[method] We built a reusable JSON facial rig combining layered brows, eyelids, pupils, blush, and mouths with localized jaw warping below the cheekbones.
+
+[results] One head runs in 0.965 milliseconds on Apple M4 CPU while keeping Kavi and Mira's original line art completely intact.
+
+[conclusion] Limitation: this is a 2D layered rig, not full 3D mesh topology. Next, let's build fifteen blended expressions!

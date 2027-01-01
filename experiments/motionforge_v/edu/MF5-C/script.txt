@@ -1,0 +1,9 @@
+[hook] Have you noticed animated mouths moving with sound, yet still missing closed lips on words like maybe and five?
+
+[problem] A repeating mouth loop flapped 81.0 percent of the time during complete silence, and volume alone only shows four vague shapes.
+
+[method] We fed our script through local espeak-ng to extract real IPA phonemes, aligned words via dynamic programming, gated silence to zero, and blended neighboring shapes early.
+
+[results] Silence flapping fell to zero percent, all nine visemes triggered clearly, and closed M, B, P lips hit 100 percent accuracy.
+
+[conclusion] Limitation: word timing still relies on Whisper tiny, not neural phoneme forced alignment. Next, let's build a continuous emotion engine!

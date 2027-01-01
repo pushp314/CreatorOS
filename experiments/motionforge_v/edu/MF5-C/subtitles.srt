@@ -1,0 +1,138 @@
+1
+00:00:00,030 --> 00:00:01,380
+Have you noticed
+animated
+
+2
+00:00:01,400 --> 00:00:02,920
+mouths moving with
+sound,
+
+3
+00:00:03,140 --> 00:00:04,360
+yet still missing
+closed
+
+4
+00:00:04,380 --> 00:00:05,400
+lips on words like
+
+5
+00:00:05,420 --> 00:00:06,260
+maybe and five?
+
+6
+00:00:07,345 --> 00:00:08,655
+A repeating mouth loop
+
+7
+00:00:08,675 --> 00:00:10,115
+flapped 81.0 percent
+of
+
+8
+00:00:10,135 --> 00:00:11,275
+the time during
+complete
+
+9
+00:00:11,295 --> 00:00:13,015
+silence, and volume
+alone
+
+10
+00:00:13,035 --> 00:00:14,275
+only shows four vague
+
+11
+00:00:14,295 --> 00:00:14,615
+shapes.
+
+12
+00:00:15,860 --> 00:00:16,910
+We fed our script
+
+13
+00:00:16,930 --> 00:00:18,770
+through local espeak-
+ng to
+
+14
+00:00:18,790 --> 00:00:21,030
+extract real IPA
+phonemes,
+
+15
+00:00:21,150 --> 00:00:22,570
+aligned words via
+dynamic
+
+16
+00:00:22,590 --> 00:00:24,250
+programming, gated
+silence
+
+17
+00:00:24,270 --> 00:00:25,610
+to zero, and blended
+
+18
+00:00:25,630 --> 00:00:26,770
+neighboring shapes
+early.
+
+19
+00:00:28,025 --> 00:00:29,635
+Silence flapping fell
+to
+
+20
+00:00:29,655 --> 00:00:31,075
+zero percent, all nine
+
+21
+00:00:31,095 --> 00:00:32,555
+visemes triggered
+clearly,
+
+22
+00:00:32,835 --> 00:00:33,775
+and closed M, B,
+
+23
+00:00:34,115 --> 00:00:35,395
+P lips hit 100
+
+24
+00:00:35,415 --> 00:00:36,155
+percent accuracy.
+
+25
+00:00:37,440 --> 00:00:38,370
+Limitation:
+
+26
+00:00:38,790 --> 00:00:39,850
+word timing still
+relies
+
+27
+00:00:39,870 --> 00:00:41,310
+on Whisper tiny, not
+
+28
+00:00:41,330 --> 00:00:42,550
+neural phoneme forced
+
+29
+00:00:42,570 --> 00:00:43,130
+alignment.
+
+30
+00:00:43,870 --> 00:00:44,750
+Next, let's build a
+
+31
+00:00:44,770 --> 00:00:46,110
+continuous emotion
+engine!

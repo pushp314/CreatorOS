@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF5-D_edu",
+  "title": "6D Emotional State & Mixed Moods",
+  "raw_source": "experiments/motionforge_v/videos/MF5-D.mp4",
+  "total_duration_s": 46.65,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 8.615,
+      "heading": "Can Characters Feel Happy and Nervous at Once?",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 8.615,
+      "end_s": 17.53,
+      "heading": "Binary Moods Feel Mechanical",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 17.53,
+      "end_s": 30.12,
+      "heading": "Six Smooth Animation Variables",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 30.12,
+      "end_s": 38.41,
+      "heading": "Organic Persistence & Decay",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 38.41,
+      "end_s": 46.05,
+      "heading": "Limits & Next Step",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF5-K_edu",
+  "title": "The Explanation \u2014 Full Dialogue Breakdown",
+  "raw_source": "experiments/motionforge_v/videos/MF5-K.mp4",
+  "total_duration_s": 50.975,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 9.965,
+      "heading": "Kavi & Mira in One Real Conversation",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 9.965,
+      "end_s": 19.805,
+      "heading": "Every Beat Coordinates Automatically",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 19.805,
+      "end_s": 31.295,
+      "heading": "Zero Overlap & DP Clean Captions",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 31.295,
+      "end_s": 39.71,
+      "heading": "Measured on Apple M4 Eco 4 GB",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 39.71,
+      "end_s": 50.375,
+      "heading": "Next Stop: VoiceForge!",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

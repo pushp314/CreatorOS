@@ -1,0 +1,18 @@
+{
+  "provider": "kokoro",
+  "model": "hexgrad/Kokoro-82M",
+  "license": "Apache-2.0",
+  "voice_id": "af_heart",
+  "device": "mps",
+  "speed": 1.02,
+  "segments": [
+    {
+      "id": "t4",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/results/audio/mf5k/t4/t4.wav",
+      "sample_rate": 24000,
+      "duration": 4.8,
+      "peak_amp": 0.71
+    }
+  ],
+  "elapsed_seconds": 4.378
+}

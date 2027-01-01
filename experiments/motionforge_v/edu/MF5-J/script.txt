@@ -1,0 +1,9 @@
+[hook] If every character needed a giant video diffusion model, dialogue scenes would crawl. Watch how fast lightweight procedural acting scales!
+
+[problem] We split lip sync, emotion, expressions, eyes, acting, and rendering into clean reusable modules with JSON configs.
+
+[method] One live hybrid rig updates in 0.965 milliseconds. Even eight simultaneous Kavi and Mira heads run in 7.306 milliseconds per frame — over 137 frames per second CPU-only!
+
+[results] Clean extension hooks are ready for VoiceForge, SceneForge, StoryForge, and DirectorForge without rewriting the core engine.
+
+[conclusion] Watch every module work together right now in The Explanation!

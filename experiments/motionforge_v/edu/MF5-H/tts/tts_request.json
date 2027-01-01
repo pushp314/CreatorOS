@@ -1,0 +1,33 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "In a great conversation, the listener is acting just as much as the speaker \u2014 nodding, pondering, or raising a brow.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s2",
+      "narration": "Bad rigs either leave listeners frozen like statues or flap their mouths awkwardly while someone else is talking.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s3",
+      "narration": "We built ten reusable listening states on Mira \u2014 attentive, curious, confused, agreeing, disagreeing, surprised, concerned, amused, distracted, and thinking \u2014 with delayed reaction onset and closed mouths.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s4",
+      "narration": "Even with zero audio cues, you can immediately tell whether Mira agrees, doubts, or needs a clearer explanation.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s5",
+      "narration": "Next, let's put Kavi and Mira together across nine emotional scenarios!",
+      "pause_after": 0.24
+    }
+  ]
+}

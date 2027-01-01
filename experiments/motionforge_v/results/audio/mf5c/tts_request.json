@@ -1,0 +1,18 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.01,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "c1",
+      "narration": "Maybe five thick bees buzzed over bright blue roofs.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "c2",
+      "narration": "Pause, breathe, and watch the lips close cleanly.",
+      "pause_after": 0.0
+    }
+  ]
+}

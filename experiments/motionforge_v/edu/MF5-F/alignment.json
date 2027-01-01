@@ -1,0 +1,456 @@
+{
+  "words": [
+    {
+      "word": "A",
+      "start": 0.03,
+      "end": 0.48
+    },
+    {
+      "word": "curious",
+      "start": 0.48,
+      "end": 0.86
+    },
+    {
+      "word": "brow",
+      "start": 0.86,
+      "end": 1.16
+    },
+    {
+      "word": "lift",
+      "start": 1.16,
+      "end": 1.48
+    },
+    {
+      "word": "hits",
+      "start": 1.48,
+      "end": 1.78
+    },
+    {
+      "word": "twice",
+      "start": 1.78,
+      "end": 2.12
+    },
+    {
+      "word": "as",
+      "start": 2.12,
+      "end": 2.38
+    },
+    {
+      "word": "hard",
+      "start": 2.38,
+      "end": 2.62
+    },
+    {
+      "word": "when",
+      "start": 2.62,
+      "end": 2.78
+    },
+    {
+      "word": "it",
+      "start": 2.78,
+      "end": 2.98
+    },
+    {
+      "word": "pairs",
+      "start": 2.98,
+      "end": 3.2
+    },
+    {
+      "word": "with",
+      "start": 3.2,
+      "end": 3.48
+    },
+    {
+      "word": "a",
+      "start": 3.48,
+      "end": 3.6
+    },
+    {
+      "word": "gentle",
+      "start": 3.6,
+      "end": 3.9
+    },
+    {
+      "word": "head",
+      "start": 3.9,
+      "end": 4.2
+    },
+    {
+      "word": "tilt",
+      "start": 4.2,
+      "end": 4.52
+    },
+    {
+      "word": "and",
+      "start": 4.52,
+      "end": 4.88
+    },
+    {
+      "word": "a",
+      "start": 4.88,
+      "end": 4.98
+    },
+    {
+      "word": "slight",
+      "start": 4.98,
+      "end": 5.26
+    },
+    {
+      "word": "forward",
+      "start": 5.26,
+      "end": 5.56
+    },
+    {
+      "word": "lean.",
+      "start": 5.56,
+      "end": 5.94
+    },
+    {
+      "word": "When",
+      "start": 7.02,
+      "end": 7.45
+    },
+    {
+      "word": "emotion,",
+      "start": 7.45,
+      "end": 7.87
+    },
+    {
+      "word": "blinking,",
+      "start": 7.87,
+      "end": 8.53
+    },
+    {
+      "word": "gestures,",
+      "start": 8.53,
+      "end": 9.09
+    },
+    {
+      "word": "and",
+      "start": 9.09,
+      "end": 9.37
+    },
+    {
+      "word": "lip",
+      "start": 9.37,
+      "end": 9.57
+    },
+    {
+      "word": "sync",
+      "start": 9.57,
+      "end": 9.83
+    },
+    {
+      "word": "all",
+      "start": 9.83,
+      "end": 10.19
+    },
+    {
+      "word": "fight",
+      "start": 10.19,
+      "end": 10.39
+    },
+    {
+      "word": "over",
+      "start": 10.39,
+      "end": 10.65
+    },
+    {
+      "word": "the",
+      "start": 10.65,
+      "end": 10.89
+    },
+    {
+      "word": "same",
+      "start": 10.89,
+      "end": 11.07
+    },
+    {
+      "word": "face",
+      "start": 11.07,
+      "end": 11.39
+    },
+    {
+      "word": "channels,",
+      "start": 11.39,
+      "end": 11.83
+    },
+    {
+      "word": "rigs",
+      "start": 12.23,
+      "end": 12.39
+    },
+    {
+      "word": "flicker",
+      "start": 12.39,
+      "end": 12.69
+    },
+    {
+      "word": "and",
+      "start": 12.69,
+      "end": 12.97
+    },
+    {
+      "word": "snap.",
+      "start": 12.97,
+      "end": 13.21
+    },
+    {
+      "word": "We",
+      "start": 14.335,
+      "end": 14.725
+    },
+    {
+      "word": "built",
+      "start": 14.725,
+      "end": 14.965
+    },
+    {
+      "word": "a",
+      "start": 14.965,
+      "end": 15.265
+    },
+    {
+      "word": "seven-layer",
+      "start": 15.265,
+      "end": 15.805
+    },
+    {
+      "word": "priority",
+      "start": 15.805,
+      "end": 16.365
+    },
+    {
+      "word": "stack",
+      "start": 16.365,
+      "end": 16.725
+    },
+    {
+      "word": "combining",
+      "start": 16.725,
+      "end": 17.125
+    },
+    {
+      "word": "emotion,",
+      "start": 17.125,
+      "end": 18.225
+    },
+    {
+      "word": "listening",
+      "start": 18.225,
+      "end": 18.275
+    },
+    {
+      "word": "state,",
+      "start": 18.245,
+      "end": 18.925
+    },
+    {
+      "word": "acting",
+      "start": 19.305,
+      "end": 19.355
+    },
+    {
+      "word": "patterns,",
+      "start": 19.305,
+      "end": 19.805
+    },
+    {
+      "word": "scripted",
+      "start": 20.285,
+      "end": 20.405
+    },
+    {
+      "word": "mood,",
+      "start": 20.405,
+      "end": 20.865
+    },
+    {
+      "word": "micro-cues,",
+      "start": 20.865,
+      "end": 21.545
+    },
+    {
+      "word": "viseme",
+      "start": 21.545,
+      "end": 22.225
+    },
+    {
+      "word": "mouth,",
+      "start": 22.225,
+      "end": 22.585
+    },
+    {
+      "word": "and",
+      "start": 22.585,
+      "end": 22.825
+    },
+    {
+      "word": "blink",
+      "start": 22.825,
+      "end": 23.125
+    },
+    {
+      "word": "overrides",
+      "start": 23.125,
+      "end": 23.665
+    },
+    {
+      "word": "cleanly.",
+      "start": 23.665,
+      "end": 24.145
+    },
+    {
+      "word": "Curious,",
+      "start": 25.3,
+      "end": 26.07
+    },
+    {
+      "word": "confident,",
+      "start": 26.21,
+      "end": 26.63
+    },
+    {
+      "word": "nervous,",
+      "start": 27.31,
+      "end": 27.36
+    },
+    {
+      "word": "happy,",
+      "start": 27.77,
+      "end": 27.82
+    },
+    {
+      "word": "and",
+      "start": 28.47,
+      "end": 28.52
+    },
+    {
+      "word": "disappointed",
+      "start": 28.47,
+      "end": 28.52
+    },
+    {
+      "word": "patterns",
+      "start": 28.47,
+      "end": 28.93
+    },
+    {
+      "word": "coordinate",
+      "start": 28.93,
+      "end": 29.51
+    },
+    {
+      "word": "nods,",
+      "start": 29.51,
+      "end": 29.97
+    },
+    {
+      "word": "shakes,",
+      "start": 30.67,
+      "end": 30.72
+    },
+    {
+      "word": "lean,",
+      "start": 30.79,
+      "end": 31.05
+    },
+    {
+      "word": "and",
+      "start": 31.21,
+      "end": 31.43
+    },
+    {
+      "word": "expression",
+      "start": 31.43,
+      "end": 31.73
+    },
+    {
+      "word": "with",
+      "start": 31.73,
+      "end": 32.09
+    },
+    {
+      "word": "zero",
+      "start": 32.09,
+      "end": 32.51
+    },
+    {
+      "word": "channel",
+      "start": 32.51,
+      "end": 32.87
+    },
+    {
+      "word": "collisions.",
+      "start": 32.87,
+      "end": 33.19
+    },
+    {
+      "word": "Next,",
+      "start": 34.59,
+      "end": 35.2
+    },
+    {
+      "word": "let's",
+      "start": 35.46,
+      "end": 35.52
+    },
+    {
+      "word": "test",
+      "start": 35.52,
+      "end": 35.92
+    },
+    {
+      "word": "expressive",
+      "start": 35.92,
+      "end": 36.42
+    },
+    {
+      "word": "speech",
+      "start": 36.42,
+      "end": 36.82
+    },
+    {
+      "word": "models",
+      "start": 36.82,
+      "end": 37.18
+    },
+    {
+      "word": "honestly",
+      "start": 37.18,
+      "end": 37.86
+    },
+    {
+      "word": "\u2014",
+      "start": 37.86,
+      "end": 38.17
+    },
+    {
+      "word": "Kokoro",
+      "start": 38.17,
+      "end": 38.48
+    },
+    {
+      "word": "versus",
+      "start": 38.48,
+      "end": 38.9
+    },
+    {
+      "word": "Qwen3-TTS",
+      "start": 38.9,
+      "end": 40.22
+    },
+    {
+      "word": "instruct",
+      "start": 40.22,
+      "end": 40.72
+    },
+    {
+      "word": "prompts!",
+      "start": 40.72,
+      "end": 41.16
+    }
+  ],
+  "phrase_count": 30,
+  "event_count": 90
+}

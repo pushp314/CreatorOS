@@ -1,0 +1,33 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "We tested two cached Apache-2.0 voice models on the exact same surprised question without using any fake pitch shifting.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s2",
+      "narration": "Kokoro relies on punctuation and pacing alone, while Qwen3-TTS zero point six billion accepts a natural text instruction describing the emotion.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s3",
+      "narration": "Kokoro Puck synthesized in 4.52 seconds on M4. Qwen3-TTS Aiden finished in 12.44 seconds using an explicit surprised-curiosity prompt.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s4",
+      "narration": "We keep each character's voice identity locked and leave deeper prosody and multilingual synthesis for our upcoming VoiceForge programme.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s5",
+      "narration": "Honest caveat: automated timing passed, but subjective emotional quality still requires human listening review.",
+      "pause_after": 0.24
+    }
+  ]
+}

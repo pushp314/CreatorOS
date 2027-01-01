@@ -1,0 +1,498 @@
+{
+  "total_duration_s": 36.27,
+  "turns": [
+    {
+      "turn_id": "t1",
+      "speaker_id": "kavi",
+      "voice": "kokoro/am_puck",
+      "start_s": 0.4,
+      "duration_s": 5.3,
+      "text": "Hey Mira! I finally got lip sync running offline using real speech phonemes.",
+      "speaker_emotion": "happy",
+      "listener_state": "curious",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/results/audio/mf5k/t1/t1.wav",
+      "words": [
+        {
+          "word": "Hey",
+          "start": 0.43,
+          "end": 0.5
+        },
+        {
+          "word": "Mira!",
+          "start": 0.5,
+          "end": 1.12
+        },
+        {
+          "word": "I",
+          "start": 1.12,
+          "end": 1.26
+        },
+        {
+          "word": "finally",
+          "start": 1.26,
+          "end": 1.5
+        },
+        {
+          "word": "got",
+          "start": 1.5,
+          "end": 1.8
+        },
+        {
+          "word": "lip",
+          "start": 1.8,
+          "end": 2.02
+        },
+        {
+          "word": "sync",
+          "start": 2.02,
+          "end": 2.3
+        },
+        {
+          "word": "running",
+          "start": 2.3,
+          "end": 2.62
+        },
+        {
+          "word": "offline",
+          "start": 2.62,
+          "end": 3.0
+        },
+        {
+          "word": "using",
+          "start": 3.0,
+          "end": 3.46
+        },
+        {
+          "word": "real",
+          "start": 3.46,
+          "end": 3.76
+        },
+        {
+          "word": "speech",
+          "start": 3.76,
+          "end": 4.06
+        },
+        {
+          "word": "phonemes.",
+          "start": 4.06,
+          "end": 4.78
+        }
+      ]
+    },
+    {
+      "turn_id": "t2",
+      "speaker_id": "mira",
+      "voice": "kokoro/af_heart",
+      "start_s": 6.12,
+      "duration_s": 4.675,
+      "text": "Hold on... phonemes? Why not just bounce the mouth up and down with volume?",
+      "speaker_emotion": "confused",
+      "listener_state": "attentive",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/results/audio/mf5k/t2/t2.wav",
+      "words": [
+        {
+          "word": "Hold",
+          "start": 6.15,
+          "end": 0.58
+        },
+        {
+          "word": "on...",
+          "start": 6.15,
+          "end": 1.02
+        },
+        {
+          "word": "phonemes?",
+          "start": 6.15,
+          "end": 1.88
+        },
+        {
+          "word": "Why",
+          "start": 6.15,
+          "end": 2.14
+        },
+        {
+          "word": "not",
+          "start": 6.15,
+          "end": 2.3
+        },
+        {
+          "word": "just",
+          "start": 6.15,
+          "end": 2.54
+        },
+        {
+          "word": "bounce",
+          "start": 6.15,
+          "end": 2.7
+        },
+        {
+          "word": "the",
+          "start": 6.15,
+          "end": 2.88
+        },
+        {
+          "word": "mouth",
+          "start": 6.15,
+          "end": 3.1
+        },
+        {
+          "word": "up",
+          "start": 6.15,
+          "end": 3.28
+        },
+        {
+          "word": "and",
+          "start": 6.15,
+          "end": 3.42
+        },
+        {
+          "word": "down",
+          "start": 6.15,
+          "end": 3.62
+        },
+        {
+          "word": "with",
+          "start": 6.15,
+          "end": 3.84
+        },
+        {
+          "word": "volume?",
+          "start": 6.15,
+          "end": 4.06
+        }
+      ]
+    },
+    {
+      "turn_id": "t3",
+      "speaker_id": "kavi",
+      "voice": "kokoro/am_puck",
+      "start_s": 11.215,
+      "duration_s": 5.825,
+      "text": "Good catch! Watch what happens when you say maybe or five \u2014 volume alone misses closed lips!",
+      "speaker_emotion": "curious",
+      "listener_state": "curious",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/results/audio/mf5k/t3/t3.wav",
+      "words": [
+        {
+          "word": "Good",
+          "start": 11.245,
+          "end": 0.48
+        },
+        {
+          "word": "catch!",
+          "start": 11.245,
+          "end": 0.74
+        },
+        {
+          "word": "Watch",
+          "start": 11.245,
+          "end": 1.07
+        },
+        {
+          "word": "what",
+          "start": 11.245,
+          "end": 1.28
+        },
+        {
+          "word": "happens",
+          "start": 11.245,
+          "end": 1.52
+        },
+        {
+          "word": "when",
+          "start": 11.245,
+          "end": 1.72
+        },
+        {
+          "word": "you",
+          "start": 11.245,
+          "end": 1.9
+        },
+        {
+          "word": "say",
+          "start": 11.245,
+          "end": 2.12
+        },
+        {
+          "word": "maybe",
+          "start": 11.245,
+          "end": 2.44
+        },
+        {
+          "word": "or",
+          "start": 11.245,
+          "end": 2.66
+        },
+        {
+          "word": "five",
+          "start": 11.245,
+          "end": 3.2
+        },
+        {
+          "word": "\u2014",
+          "start": 3.2,
+          "end": 11.245
+        },
+        {
+          "word": "volume",
+          "start": 11.245,
+          "end": 3.61
+        },
+        {
+          "word": "alone",
+          "start": 11.245,
+          "end": 4.04
+        },
+        {
+          "word": "misses",
+          "start": 11.245,
+          "end": 4.34
+        },
+        {
+          "word": "closed",
+          "start": 11.245,
+          "end": 4.72
+        },
+        {
+          "word": "lips!",
+          "start": 11.245,
+          "end": 5.0
+        }
+      ]
+    },
+    {
+      "turn_id": "t4",
+      "speaker_id": "mira",
+      "voice": "kokoro/af_heart",
+      "start_s": 17.46,
+      "duration_s": 4.8,
+      "text": "Whoa! So the M, B, and P sounds actually shut the mouth completely?",
+      "speaker_emotion": "surprised",
+      "listener_state": "agreeing",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/results/audio/mf5k/t4/t4.wav",
+      "words": [
+        {
+          "word": "Whoa!",
+          "start": 17.49,
+          "end": 0.8
+        },
+        {
+          "word": "So",
+          "start": 17.49,
+          "end": 0.96
+        },
+        {
+          "word": "the",
+          "start": 17.49,
+          "end": 1.16
+        },
+        {
+          "word": "M,",
+          "start": 17.49,
+          "end": 1.48
+        },
+        {
+          "word": "B,",
+          "start": 17.49,
+          "end": 1.9
+        },
+        {
+          "word": "and",
+          "start": 17.49,
+          "end": 2.3
+        },
+        {
+          "word": "P",
+          "start": 17.49,
+          "end": 2.48
+        },
+        {
+          "word": "sounds",
+          "start": 17.49,
+          "end": 2.7
+        },
+        {
+          "word": "actually",
+          "start": 17.49,
+          "end": 3.22
+        },
+        {
+          "word": "shut",
+          "start": 17.49,
+          "end": 3.42
+        },
+        {
+          "word": "the",
+          "start": 17.49,
+          "end": 3.56
+        },
+        {
+          "word": "mouth",
+          "start": 17.49,
+          "end": 3.78
+        },
+        {
+          "word": "completely?",
+          "start": 17.49,
+          "end": 4.2
+        }
+      ]
+    },
+    {
+      "turn_id": "t5",
+      "speaker_id": "kavi",
+      "voice": "kokoro/am_puck",
+      "start_s": 22.68,
+      "duration_s": 6.575,
+      "text": "Exactly! Plus blinking, eye gaze, and delayed listening reactions make conversations feel alive.",
+      "speaker_emotion": "excited",
+      "listener_state": "amused",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/results/audio/mf5k/t5/t5.wav",
+      "words": [
+        {
+          "word": "Exactly!",
+          "start": 22.71,
+          "end": 0.72
+        },
+        {
+          "word": "Plus",
+          "start": 22.71,
+          "end": 1.27
+        },
+        {
+          "word": "blinking,",
+          "start": 22.71,
+          "end": 1.66
+        },
+        {
+          "word": "eye",
+          "start": 22.71,
+          "end": 2.08
+        },
+        {
+          "word": "gaze,",
+          "start": 22.71,
+          "end": 2.44
+        },
+        {
+          "word": "and",
+          "start": 22.71,
+          "end": 2.83
+        },
+        {
+          "word": "delayed",
+          "start": 22.71,
+          "end": 3.08
+        },
+        {
+          "word": "listening",
+          "start": 22.71,
+          "end": 3.42
+        },
+        {
+          "word": "reactions",
+          "start": 22.71,
+          "end": 4.0
+        },
+        {
+          "word": "make",
+          "start": 22.71,
+          "end": 4.4
+        },
+        {
+          "word": "conversations",
+          "start": 22.71,
+          "end": 4.98
+        },
+        {
+          "word": "feel",
+          "start": 22.71,
+          "end": 5.36
+        },
+        {
+          "word": "alive.",
+          "start": 22.71,
+          "end": 5.8
+        }
+      ]
+    },
+    {
+      "turn_id": "t6",
+      "speaker_id": "mira",
+      "voice": "kokoro/af_heart",
+      "start_s": 29.675,
+      "duration_s": 4.975,
+      "text": "That feels so much more natural. Now let's explain it to everyone watching!",
+      "speaker_emotion": "happy",
+      "listener_state": "happy",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/results/audio/mf5k/t6/t6.wav",
+      "words": [
+        {
+          "word": "That",
+          "start": 29.705,
+          "end": 0.62
+        },
+        {
+          "word": "feels",
+          "start": 29.705,
+          "end": 0.88
+        },
+        {
+          "word": "so",
+          "start": 29.705,
+          "end": 1.2
+        },
+        {
+          "word": "much",
+          "start": 29.705,
+          "end": 1.4
+        },
+        {
+          "word": "more",
+          "start": 29.705,
+          "end": 1.62
+        },
+        {
+          "word": "natural.",
+          "start": 29.705,
+          "end": 2.04
+        },
+        {
+          "word": "Now",
+          "start": 29.705,
+          "end": 2.72
+        },
+        {
+          "word": "let's",
+          "start": 29.705,
+          "end": 3.04
+        },
+        {
+          "word": "explain",
+          "start": 29.705,
+          "end": 3.28
+        },
+        {
+          "word": "it",
+          "start": 29.705,
+          "end": 3.52
+        },
+        {
+          "word": "to",
+          "start": 29.705,
+          "end": 3.78
+        },
+        {
+          "word": "everyone",
+          "start": 29.705,
+          "end": 4.0
+        },
+        {
+          "word": "watching!",
+          "start": 29.705,
+          "end": 4.42
+        }
+      ]
+    }
+  ]
+}

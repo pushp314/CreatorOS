@@ -1,0 +1,132 @@
+1
+00:00:00,030 --> 00:00:01,320
+In a great
+conversation,
+
+2
+00:00:01,560 --> 00:00:02,520
+the listener is acting
+
+3
+00:00:02,540 --> 00:00:03,480
+just as much as
+
+4
+00:00:03,500 --> 00:00:04,440
+the speaker —
+
+5
+00:00:04,460 --> 00:00:05,680
+nodding, pondering, or
+
+6
+00:00:05,700 --> 00:00:06,320
+raising a brow.
+
+7
+00:00:07,545 --> 00:00:08,955
+Bad rigs either leave
+
+8
+00:00:08,975 --> 00:00:10,195
+listeners frozen like
+
+9
+00:00:10,215 --> 00:00:11,575
+statues or flap their
+
+10
+00:00:11,595 --> 00:00:12,755
+mouths awkwardly while
+
+11
+00:00:12,775 --> 00:00:13,775
+someone else is
+talking.
+
+12
+00:00:14,910 --> 00:00:16,320
+We built ten reusable
+
+13
+00:00:16,340 --> 00:00:17,940
+listening states on
+Mira
+
+14
+00:00:17,960 --> 00:00:18,480
+—
+
+15
+00:00:18,500 --> 00:00:18,550
+attentive,
+
+16
+00:00:19,220 --> 00:00:19,960
+curious, confused,
+
+17
+00:00:20,720 --> 00:00:21,580
+agreeing, disagreeing,
+
+18
+00:00:22,260 --> 00:00:22,310
+surprised,
+
+19
+00:00:23,000 --> 00:00:23,050
+concerned,
+
+20
+00:00:23,600 --> 00:00:23,650
+amused,
+
+21
+00:00:24,240 --> 00:00:25,260
+distracted, and
+thinking —
+
+22
+00:00:25,280 --> 00:00:26,240
+with delayed reaction
+
+23
+00:00:26,260 --> 00:00:27,700
+onset and closed
+mouths.
+
+24
+00:00:28,950 --> 00:00:30,520
+Even with zero audio
+
+25
+00:00:30,540 --> 00:00:31,840
+cues, you can
+immediately
+
+26
+00:00:31,860 --> 00:00:33,560
+tell whether Mira
+agrees,
+
+27
+00:00:33,760 --> 00:00:34,780
+doubts, or needs a
+
+28
+00:00:34,800 --> 00:00:35,700
+clearer explanation.
+
+29
+00:00:36,915 --> 00:00:38,285
+Next, let's put Kavi
+
+30
+00:00:38,305 --> 00:00:39,665
+and Mira together
+across
+
+31
+00:00:39,685 --> 00:00:40,905
+nine emotional
+scenarios!

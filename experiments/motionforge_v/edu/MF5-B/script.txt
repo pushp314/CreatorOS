@@ -1,0 +1,9 @@
+[hook] If a character jumps straight from neutral to shocked in one frame, your brain instantly feels the pop.
+
+[problem] Real acting relies on subtle intensity — a gentle thirty percent smile looks far more natural than constant exaggeration.
+
+[method] We built fifteen reusable presets from neutral to amused, each adjustable from zero to one hundred percent with cubic transitions that blend smoothly even when interrupted.
+
+[results] Across transitions on both Kavi and Mira, the maximum per-frame jump stayed at 0.226 — silky smooth with Mira's white sticker halo completely removed!
+
+[conclusion] Caveat: these are hand-tuned animation presets, not motion-captured human acting. Next, let's fix lip sync with real speech phonemes!

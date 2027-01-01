@@ -1,0 +1,33 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "Two distinct voices, nine real speech visemes, delayed listening reactions, eye gaze, blinking, and smooth emotions \u2014 built locally for zero dollars!",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s2",
+      "narration": "Mira looks confused when Kavi mentions phonemes, Kavi reacts with curiosity, and Mira's mouth stays strictly closed until her turn starts.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s3",
+      "narration": "We used Kokoro Puck and Kokoro Heart offline, espeak-ng IPA phonemes, DP script-forced subtitles with zero typos, and the seven-layer priority stack.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s4",
+      "narration": "Zero dual mouth-open frames, zero overlapping turns, crisp halo-free Mira cutout, and broadcast-safe stereo audio.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s5",
+      "narration": "Honest caveats: neural lip-sync weights remain absent and human listening review is pending. Next up in our roadmap: VoiceForge for richer emotional speech!",
+      "pause_after": 0.24
+    }
+  ]
+}

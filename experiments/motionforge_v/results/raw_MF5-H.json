@@ -1,0 +1,41 @@
+{
+  "experiment_id": "MF5-H",
+  "video": "experiments/motionforge_v/videos/MF5-H.mp4",
+  "sheet": "experiments/motionforge_v/results/sheet_MF5-H.jpg",
+  "strip": "experiments/motionforge_v/results/strip_MF5-H.jpg",
+  "plot": "experiments/motionforge_v/results/plot_MF5-H.png",
+  "sha256": "a34cefbe60a81e0d1cadd31c38960b1b0f2eb77d6f61c9f6214b5d5f7e39714c",
+  "file_size_bytes": 4689946,
+  "duration_s": 15.0,
+  "sim_time_s": 0.0,
+  "render_time_s": 107.849,
+  "effective_fps": 4.17,
+  "qa": {
+    "passed": true,
+    "file_size_mb": 4.47,
+    "format_duration_s": 15.0,
+    "video_duration_s": 15.0,
+    "audio_duration_s": 14.955,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -17.2,
+    "true_peak_dbfs": -1.7,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "provider": "kokoro",
+  "model": "hexgrad/Kokoro-82M",
+  "license": "Apache-2.0",
+  "voice_id": "am_puck",
+  "device": "mps",
+  "speed": 1.01,
+  "segments": [
+    {
+      "id": "c1",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/results/audio/mf5c/c1.wav",
+      "sample_rate": 24000,
+      "duration": 3.3,
+      "peak_amp": 0.71
+    },
+    {
+      "id": "c2",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/results/audio/mf5c/c2.wav",
+      "sample_rate": 24000,
+      "duration": 2.975,
+      "peak_amp": 0.71
+    }
+  ],
+  "elapsed_seconds": 6.792
+}

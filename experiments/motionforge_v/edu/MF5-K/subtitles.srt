@@ -1,0 +1,158 @@
+1
+00:00:00,030 --> 00:00:01,360
+Two distinct voices,
+
+2
+00:00:01,820 --> 00:00:03,280
+nine real speech
+visemes,
+
+3
+00:00:03,300 --> 00:00:03,860
+delayed listening
+
+4
+00:00:03,880 --> 00:00:05,320
+reactions, eye gaze,
+
+5
+00:00:05,500 --> 00:00:06,360
+blinking, and smooth
+
+6
+00:00:06,380 --> 00:00:07,220
+emotions —
+
+7
+00:00:07,240 --> 00:00:08,972
+built locally for zero
+
+8
+00:00:08,992 --> 00:00:09,885
+dollars!
+
+9
+00:00:09,995 --> 00:00:11,785
+Mira looks confused
+when
+
+10
+00:00:11,805 --> 00:00:13,305
+Kavi mentions
+phonemes,
+
+11
+00:00:13,625 --> 00:00:14,445
+Kavi reacts with
+
+12
+00:00:14,465 --> 00:00:15,885
+curiosity, and Mira's
+
+13
+00:00:15,905 --> 00:00:17,045
+mouth stays strictly
+
+14
+00:00:17,065 --> 00:00:18,225
+closed until her turn
+
+15
+00:00:18,245 --> 00:00:18,605
+starts.
+
+16
+00:00:19,835 --> 00:00:21,305
+We used Kokoro Puck
+
+17
+00:00:21,325 --> 00:00:22,665
+and Kokoro Heart
+offline,
+
+18
+00:00:22,685 --> 00:00:25,145
+espeak-ng IPA
+phonemes,
+
+19
+00:00:25,605 --> 00:00:26,785
+DP script-forced
+subtitles
+
+20
+00:00:26,805 --> 00:00:28,485
+with zero typos, and
+
+21
+00:00:28,505 --> 00:00:29,745
+the seven-layer
+priority
+
+22
+00:00:29,765 --> 00:00:30,105
+stack.
+
+23
+00:00:31,325 --> 00:00:32,735
+Zero dual mouth-open
+
+24
+00:00:32,755 --> 00:00:33,215
+frames,
+
+25
+00:00:33,755 --> 00:00:34,895
+zero overlapping
+turns,
+
+26
+00:00:35,235 --> 00:00:36,255
+crisp halo-free Mira
+
+27
+00:00:36,275 --> 00:00:37,735
+cutout, and broadcast-
+safe
+
+28
+00:00:37,755 --> 00:00:38,475
+stereo audio.
+
+29
+00:00:39,740 --> 00:00:40,810
+Honest caveats:
+
+30
+00:00:41,330 --> 00:00:42,150
+neural lip-sync
+weights
+
+31
+00:00:42,170 --> 00:00:43,710
+remain absent and
+human
+
+32
+00:00:43,730 --> 00:00:44,830
+listening review is
+
+33
+00:00:44,850 --> 00:00:45,370
+pending.
+
+34
+00:00:45,910 --> 00:00:46,450
+Next up in our
+
+35
+00:00:46,470 --> 00:00:46,790
+roadmap:
+
+36
+00:00:47,330 --> 00:00:48,270
+VoiceForge for richer
+
+37
+00:00:48,290 --> 00:00:49,210
+emotional speech!

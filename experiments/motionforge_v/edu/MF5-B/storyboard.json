@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF5-B_edu",
+  "title": "15 Expressions & Smooth Blendshape Mixing",
+  "raw_source": "experiments/motionforge_v/videos/MF5-B.mp4",
+  "total_duration_s": 48.6,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 6.74,
+      "heading": "Why Do Face Swaps Look Robotic?",
+      "expression": "surprise",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 6.74,
+      "end_s": 15.505,
+      "heading": "Subtlety Matters More Than Volume",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 15.505,
+      "end_s": 26.945,
+      "heading": "15 Presets + Interruption Blending",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 26.945,
+      "end_s": 38.585,
+      "heading": "Zero Popping Verified",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 38.585,
+      "end_s": 48.0,
+      "heading": "Limits & Next Step",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

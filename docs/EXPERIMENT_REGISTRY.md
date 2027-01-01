@@ -85,4 +85,34 @@
 | `RS-0063` | `MF4-I` | raw | NP | `HOLD` | 28.0 | 253.40 | 0.388 | null | True |
 | `RS-0064` | `MF4-I` | edu | RS | `ALLOW_PUBLIC` | 51.7 | 191.25 | 2.415 | `RS-0063` | True |
 
-**Current Totals:** `30` videos in main `RS` · `34` videos in `Non_Publishable/` · **`64` total archived (`RS-0001..RS-0064`, next expected: `RS-0065`).**
+**Updated Totals (MF4):** `30` videos in main `RS` · `34` videos in `Non_Publishable/` · `64` total archived (`RS-0001..RS-0064`).
+
+## MotionForge V Archive (`RS-0065`–`RS-0086`, 2027-01-01)
+
+| RS ID | Group | Variant | Drive | Policy | Dur (s) | Render (s) | Peak RSS (GB) | Parent | Tech QA |
+|---|---|---|---|---|---:|---:|---:|---|---|
+| `RS-0065` | `MF5-A` | raw | NP (`SYNCED`) | `HOLD` | 14.0 | 55.29 | 0.245 | null | True |
+| `RS-0066` | `MF5-A` | edu | RS (`SYNCED`) | `ALLOW_PUBLIC` | 44.8 | 149.47 | 1.296 | `RS-0065` | True |
+| `RS-0067` | `MF5-B` | raw | NP (`SYNCED`, 1 dup) | `HOLD` | 16.0 | 52.14 | 0.240 | null | True |
+| `RS-0068` | `MF5-B` | edu | RS (`SYNCED`) | `ALLOW_PUBLIC` | 48.6 | 156.38 | 1.449 | `RS-0067` | True |
+| `RS-0069` | `MF5-C` | raw | NP (`SYNCED`) | `HOLD` | 9.5 | 41.18 | 0.213 | null | True |
+| `RS-0070` | `MF5-C` | edu | RS (local*) | `ALLOW_PUBLIC` | 47.9 | 149.35 | 1.219 | `RS-0069` | True |
+| `RS-0071` | `MF5-D` | raw | NP (local*) | `HOLD` | 15.0 | 41.67 | 0.239 | null | True |
+| `RS-0072` | `MF5-D` | edu | RS (local*) | `ALLOW_PUBLIC` | 46.7 | 146.48 | 1.376 | `RS-0071` | True |
+| `RS-0073` | `MF5-E` | raw | NP (local*) | `HOLD` | 14.0 | 37.72 | 0.237 | null | True |
+| `RS-0074` | `MF5-E` | edu | RS (local*) | `ALLOW_PUBLIC` | 44.8 | 140.35 | 1.296 | `RS-0073` | True |
+| `RS-0075` | `MF5-F` | raw | NP (local*) | `HOLD` | 14.0 | 36.85 | 0.233 | null | True |
+| `RS-0076` | `MF5-F` | edu | RS (local*) | `ALLOW_PUBLIC` | 42.9 | 127.60 | 1.297 | `RS-0075` | True |
+| `RS-0077` | `MF5-G` | raw | NP (local*) | `HOLD` | 13.6 | 47.52 | 0.226 | null | True |
+| `RS-0078` | `MF5-G` | edu | RS (local*) | `ALLOW_PUBLIC` | 50.3 | 160.93 | 1.264 | `RS-0077` | True |
+| `RS-0079` | `MF5-H` | raw | NP (local*) | `HOLD` | 15.0 | 117.84 | 0.245 | null | True |
+| `RS-0080` | `MF5-H` | edu | RS (local*) | `ALLOW_PUBLIC` | 42.7 | 159.86 | 1.382 | `RS-0079` | True |
+| `RS-0081` | `MF5-I` | raw | NP (local*) | `HOLD` | 16.0 | 45.97 | 0.241 | null | True |
+| `RS-0082` | `MF5-I` | edu | RS (local*) | `ALLOW_PUBLIC` | 43.3 | 159.19 | 1.457 | `RS-0081` | True |
+| `RS-0083` | `MF5-J` | raw | NP (local*) | `HOLD` | 14.0 | 67.27 | 0.241 | null | True |
+| `RS-0084` | `MF5-J` | edu | RS (local*) | `ALLOW_PUBLIC` | 47.0 | 143.56 | 0.961 | `RS-0083` | True |
+| `RS-0085` | `MF5-K` | raw | NP (local*) | `HOLD` | 36.3 | 150.14 | 0.269 | null | True |
+| `RS-0086` | `MF5-K` | edu | RS (local*) | `ALLOW_PUBLIC` | 51.0 | 161.02 | 1.451 | `RS-0085` | True |
+
+*\*`local*` = atomically archived & QA-verified locally; pending resume of `archive_mf5.py --skip-remote-check` after shared Drive quota reset (`403 RATE_LIMIT_EXCEEDED`).*  
+**Current Totals:** `86` local archived (`RS-0001..RS-0086`, next expected: **`RS-0087`**) · `69` synced on Drive (`32` main `RS`, `37` `Non_Publishable/`).

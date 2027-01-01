@@ -1,0 +1,11 @@
+{
+  "edu_id": "MF5-E_edu",
+  "provider": "kokoro",
+  "voice_id": "am_puck",
+  "subtitle_mode": "dp_script_forced_whisper",
+  "license": "Apache-2.0",
+  "target_lufs": -14.5,
+  "true_peak_limit": 0.76,
+  "duration_s": 44.825,
+  "word_count": 94
+}

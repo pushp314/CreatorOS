@@ -1,0 +1,134 @@
+1
+00:00:00,030 --> 00:00:01,200
+When two animated
+
+2
+00:00:01,220 --> 00:00:02,800
+characters talk, they
+need
+
+3
+00:00:02,820 --> 00:00:03,820
+independent faces,
+
+4
+00:00:04,320 --> 00:00:05,360
+separate voices, and
+clean
+
+5
+00:00:05,380 --> 00:00:06,560
+handoffs between
+speaking
+
+6
+00:00:06,580 --> 00:00:07,020
+turns.
+
+7
+00:00:08,220 --> 00:00:09,630
+Without a turn
+director,
+
+8
+00:00:09,990 --> 00:00:10,930
+characters talk over
+each
+
+9
+00:00:10,950 --> 00:00:12,190
+other, steal the wrong
+
+10
+00:00:12,210 --> 00:00:13,250
+voice, or react
+
+11
+00:00:13,270 --> 00:00:14,750
+identically on the
+exact
+
+12
+00:00:14,770 --> 00:00:15,390
+same frame.
+
+13
+00:00:16,560 --> 00:00:18,010
+Our director validates
+
+14
+00:00:18,030 --> 00:00:19,810
+voice identities,
+enforces
+
+15
+00:00:19,830 --> 00:00:21,150
+delayed non-identical
+
+16
+00:00:21,170 --> 00:00:22,930
+reactions, and runs an
+
+17
+00:00:22,950 --> 00:00:24,110
+automated negative
+test
+
+18
+00:00:24,130 --> 00:00:25,410
+that catches
+overlapping
+
+19
+00:00:25,430 --> 00:00:26,470
+speech immediately.
+
+20
+00:00:27,825 --> 00:00:29,035
+From greetings and
+
+21
+00:00:29,055 --> 00:00:30,055
+explanations to
+
+22
+00:00:30,075 --> 00:00:30,855
+disagreement and
+
+23
+00:00:30,875 --> 00:00:32,235
+encouragement, Kavi
+and
+
+24
+00:00:32,255 --> 00:00:33,415
+Mira stay visually
+
+25
+00:00:33,435 --> 00:00:34,655
+distinct and strictly
+
+26
+00:00:34,675 --> 00:00:35,075
+synchronized.
+
+27
+00:00:36,440 --> 00:00:37,670
+Next, let's benchmark
+
+28
+00:00:37,690 --> 00:00:38,830
+scaling the entire
+
+29
+00:00:38,850 --> 00:00:40,110
+performance engine
+from
+
+30
+00:00:40,130 --> 00:00:41,070
+one to eight live
+
+31
+00:00:41,090 --> 00:00:41,490
+characters!

@@ -1,0 +1,9 @@
+[hook] Even with perfect lip sync, a character that stares straight ahead without blinking looks instantly unsettling.
+
+[problem] People shift their pupils in fast ballistic jumps called saccades, and the head follows softly a fraction of a second later.
+
+[method] We implemented fast eye jumps, lagged head follow, seeded asymmetric blinking, thinking gaze aversion, surprise blink suppression, and brief brow flash cues.
+
+[results] Next to static staring eyes, the responsive side tracks targets naturally and feels noticeably present during pauses.
+
+[conclusion] Caveat: these microexpressions are designed animation cues, not psychological detection. Next, let's coordinate head, face, and body together!

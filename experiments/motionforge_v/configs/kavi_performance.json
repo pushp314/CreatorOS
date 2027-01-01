@@ -1,0 +1,19 @@
+{
+  "character_id": "kavi",
+  "facial_rig_config_path": "experiments/motionforge_v/configs/kavi_face.json",
+  "voice_provider": "kokoro",
+  "voice_id": "am_puck",
+  "voice_speed": 1.01,
+  "default_emotion": "neutral",
+  "blink_interval_s": [
+    2.6,
+    4.9
+  ],
+  "reaction_delay_s": 0.26,
+  "extension_hooks": {
+    "voiceforge": "swap audio synthesis provider via voice_provider/voice_id",
+    "sceneforge": "attach PerformanceTimeline to InteractiveScene entity",
+    "storyforge": "author DialogueTurn + emotion beats declaratively in JSON",
+    "directorforge": "drive wide/OTS/close-up cuts from active speaker turns"
+  }
+}

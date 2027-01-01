@@ -1,0 +1,121 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:00.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Have{\r} you noticed animated
+Dialogue: 0,0:00:00.46,0:00:00.62,Default,,0,0,0,,Have {\c&H0064D5FF&\fscx108\fscy108}you{\r} noticed animated
+Dialogue: 0,0:00:00.62,0:00:00.94,Default,,0,0,0,,Have you {\c&H0064D5FF&\fscx108\fscy108}noticed{\r} animated
+Dialogue: 0,0:00:00.94,0:00:01.38,Default,,0,0,0,,Have you noticed {\c&H0064D5FF&\fscx108\fscy108}animated{\r}
+Dialogue: 0,0:00:01.40,0:00:01.86,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}mouths{\r} moving with sound,
+Dialogue: 0,0:00:01.86,0:00:02.26,Default,,0,0,0,,mouths {\c&H0064D5FF&\fscx108\fscy108}moving{\r} with sound,
+Dialogue: 0,0:00:02.26,0:00:02.58,Default,,0,0,0,,mouths moving {\c&H0064D5FF&\fscx108\fscy108}with{\r} sound,
+Dialogue: 0,0:00:02.58,0:00:03.04,Default,,0,0,0,,mouths moving with {\c&H0064D5FF&\fscx108\fscy108}sound,{\r}
+Dialogue: 0,0:00:03.14,0:00:03.40,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}yet{\r} still missing closed
+Dialogue: 0,0:00:03.40,0:00:03.66,Default,,0,0,0,,yet {\c&H0064D5FF&\fscx108\fscy108}still{\r} missing closed
+Dialogue: 0,0:00:03.66,0:00:04.00,Default,,0,0,0,,yet still {\c&H0064D5FF&\fscx108\fscy108}missing{\r} closed
+Dialogue: 0,0:00:04.00,0:00:04.36,Default,,0,0,0,,yet still missing {\c&H0064D5FF&\fscx108\fscy108}closed{\r}
+Dialogue: 0,0:00:04.38,0:00:04.62,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}lips{\r} on words like
+Dialogue: 0,0:00:04.62,0:00:04.86,Default,,0,0,0,,lips {\c&H0064D5FF&\fscx108\fscy108}on{\r} words like
+Dialogue: 0,0:00:04.86,0:00:05.10,Default,,0,0,0,,lips on {\c&H0064D5FF&\fscx108\fscy108}words{\r} like
+Dialogue: 0,0:00:05.10,0:00:05.40,Default,,0,0,0,,lips on words {\c&H0064D5FF&\fscx108\fscy108}like{\r}
+Dialogue: 0,0:00:05.42,0:00:05.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}maybe{\r} and five?
+Dialogue: 0,0:00:05.72,0:00:05.92,Default,,0,0,0,,maybe {\c&H0064D5FF&\fscx108\fscy108}and{\r} five?
+Dialogue: 0,0:00:05.92,0:00:06.38,Default,,0,0,0,,maybe and {\c&H0064D5FF&\fscx108\fscy108}five?{\r}
+Dialogue: 0,0:00:07.34,0:00:07.80,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}A{\r} repeating mouth loop
+Dialogue: 0,0:00:07.80,0:00:08.14,Default,,0,0,0,,A {\c&H0064D5FF&\fscx108\fscy108}repeating{\r} mouth loop
+Dialogue: 0,0:00:08.14,0:00:08.44,Default,,0,0,0,,A repeating {\c&H0064D5FF&\fscx108\fscy108}mouth{\r} loop
+Dialogue: 0,0:00:08.44,0:00:08.66,Default,,0,0,0,,A repeating mouth {\c&H0064D5FF&\fscx108\fscy108}loop{\r}
+Dialogue: 0,0:00:08.68,0:00:09.14,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}flapped{\r} 81.0 percent of
+Dialogue: 0,0:00:09.14,0:00:09.60,Default,,0,0,0,,flapped {\c&H0064D5FF&\fscx108\fscy108}81.0{\r} percent of
+Dialogue: 0,0:00:09.60,0:00:10.06,Default,,0,0,0,,flapped 81.0 {\c&H0064D5FF&\fscx108\fscy108}percent{\r} of
+Dialogue: 0,0:00:10.06,0:00:10.14,Default,,0,0,0,,flapped 81.0 percent {\c&H0064D5FF&\fscx108\fscy108}of{\r}
+Dialogue: 0,0:00:10.14,0:00:10.34,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}the{\r} time during complete
+Dialogue: 0,0:00:10.34,0:00:10.54,Default,,0,0,0,,the {\c&H0064D5FF&\fscx108\fscy108}time{\r} during complete
+Dialogue: 0,0:00:10.54,0:00:10.90,Default,,0,0,0,,the time {\c&H0064D5FF&\fscx108\fscy108}during{\r} complete
+Dialogue: 0,0:00:10.90,0:00:11.28,Default,,0,0,0,,the time during {\c&H0064D5FF&\fscx108\fscy108}complete{\r}
+Dialogue: 0,0:00:11.30,0:00:11.80,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}silence,{\r} and volume alone
+Dialogue: 0,0:00:11.80,0:00:12.28,Default,,0,0,0,,silence, {\c&H0064D5FF&\fscx108\fscy108}and{\r} volume alone
+Dialogue: 0,0:00:12.28,0:00:12.48,Default,,0,0,0,,silence, and {\c&H0064D5FF&\fscx108\fscy108}volume{\r} alone
+Dialogue: 0,0:00:12.48,0:00:13.02,Default,,0,0,0,,silence, and volume {\c&H0064D5FF&\fscx108\fscy108}alone{\r}
+Dialogue: 0,0:00:13.04,0:00:13.40,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}only{\r} shows four vague
+Dialogue: 0,0:00:13.40,0:00:13.76,Default,,0,0,0,,only {\c&H0064D5FF&\fscx108\fscy108}shows{\r} four vague
+Dialogue: 0,0:00:13.76,0:00:14.10,Default,,0,0,0,,only shows {\c&H0064D5FF&\fscx108\fscy108}four{\r} vague
+Dialogue: 0,0:00:14.10,0:00:14.28,Default,,0,0,0,,only shows four {\c&H0064D5FF&\fscx108\fscy108}vague{\r}
+Dialogue: 0,0:00:14.30,0:00:14.74,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}shapes.{\r}
+Dialogue: 0,0:00:15.86,0:00:16.29,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} fed our script
+Dialogue: 0,0:00:16.29,0:00:16.43,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}fed{\r} our script
+Dialogue: 0,0:00:16.43,0:00:16.69,Default,,0,0,0,,We fed {\c&H0064D5FF&\fscx108\fscy108}our{\r} script
+Dialogue: 0,0:00:16.69,0:00:16.91,Default,,0,0,0,,We fed our {\c&H0064D5FF&\fscx108\fscy108}script{\r}
+Dialogue: 0,0:00:16.93,0:00:17.27,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}through{\r} local espeak-ng to
+Dialogue: 0,0:00:17.27,0:00:17.63,Default,,0,0,0,,through {\c&H0064D5FF&\fscx108\fscy108}local{\r} espeak-ng to
+Dialogue: 0,0:00:17.63,0:00:18.39,Default,,0,0,0,,through local {\c&H0064D5FF&\fscx108\fscy108}espeak-ng{\r} to
+Dialogue: 0,0:00:18.39,0:00:18.77,Default,,0,0,0,,through local espeak-ng {\c&H0064D5FF&\fscx108\fscy108}to{\r}
+Dialogue: 0,0:00:18.79,0:00:19.19,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}extract{\r} real IPA phonemes,
+Dialogue: 0,0:00:19.19,0:00:19.59,Default,,0,0,0,,extract {\c&H0064D5FF&\fscx108\fscy108}real{\r} IPA phonemes,
+Dialogue: 0,0:00:19.59,0:00:20.07,Default,,0,0,0,,extract real {\c&H0064D5FF&\fscx108\fscy108}IPA{\r} phonemes,
+Dialogue: 0,0:00:20.07,0:00:21.13,Default,,0,0,0,,extract real IPA {\c&H0064D5FF&\fscx108\fscy108}phonemes,{\r}
+Dialogue: 0,0:00:21.15,0:00:21.41,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}aligned{\r} words via dynamic
+Dialogue: 0,0:00:21.41,0:00:21.83,Default,,0,0,0,,aligned {\c&H0064D5FF&\fscx108\fscy108}words{\r} via dynamic
+Dialogue: 0,0:00:21.83,0:00:22.15,Default,,0,0,0,,aligned words {\c&H0064D5FF&\fscx108\fscy108}via{\r} dynamic
+Dialogue: 0,0:00:22.15,0:00:22.57,Default,,0,0,0,,aligned words via {\c&H0064D5FF&\fscx108\fscy108}dynamic{\r}
+Dialogue: 0,0:00:22.59,0:00:23.65,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}programming,{\r} gated silence
+Dialogue: 0,0:00:23.65,0:00:23.87,Default,,0,0,0,,programming, {\c&H0064D5FF&\fscx108\fscy108}gated{\r} silence
+Dialogue: 0,0:00:23.87,0:00:24.25,Default,,0,0,0,,programming, gated {\c&H0064D5FF&\fscx108\fscy108}silence{\r}
+Dialogue: 0,0:00:24.27,0:00:24.65,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}to{\r} zero, and blended
+Dialogue: 0,0:00:24.65,0:00:25.23,Default,,0,0,0,,to {\c&H0064D5FF&\fscx108\fscy108}zero,{\r} and blended
+Dialogue: 0,0:00:25.23,0:00:25.29,Default,,0,0,0,,to zero, {\c&H0064D5FF&\fscx108\fscy108}and{\r} blended
+Dialogue: 0,0:00:25.29,0:00:25.61,Default,,0,0,0,,to zero, and {\c&H0064D5FF&\fscx108\fscy108}blended{\r}
+Dialogue: 0,0:00:25.63,0:00:26.09,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}neighboring{\r} shapes early.
+Dialogue: 0,0:00:26.09,0:00:26.45,Default,,0,0,0,,neighboring {\c&H0064D5FF&\fscx108\fscy108}shapes{\r} early.
+Dialogue: 0,0:00:26.45,0:00:26.89,Default,,0,0,0,,neighboring shapes {\c&H0064D5FF&\fscx108\fscy108}early.{\r}
+Dialogue: 0,0:00:28.02,0:00:28.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Silence{\r} flapping fell to
+Dialogue: 0,0:00:28.68,0:00:29.18,Default,,0,0,0,,Silence {\c&H0064D5FF&\fscx108\fscy108}flapping{\r} fell to
+Dialogue: 0,0:00:29.18,0:00:29.44,Default,,0,0,0,,Silence flapping {\c&H0064D5FF&\fscx108\fscy108}fell{\r} to
+Dialogue: 0,0:00:29.44,0:00:29.64,Default,,0,0,0,,Silence flapping fell {\c&H0064D5FF&\fscx108\fscy108}to{\r}
+Dialogue: 0,0:00:29.66,0:00:29.94,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}zero{\r} percent, all nine
+Dialogue: 0,0:00:29.94,0:00:30.58,Default,,0,0,0,,zero {\c&H0064D5FF&\fscx108\fscy108}percent,{\r} all nine
+Dialogue: 0,0:00:30.58,0:00:30.78,Default,,0,0,0,,zero percent, {\c&H0064D5FF&\fscx108\fscy108}all{\r} nine
+Dialogue: 0,0:00:30.78,0:00:31.08,Default,,0,0,0,,zero percent, all {\c&H0064D5FF&\fscx108\fscy108}nine{\r}
+Dialogue: 0,0:00:31.10,0:00:31.64,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}visemes{\r} triggered clearly,
+Dialogue: 0,0:00:31.64,0:00:31.94,Default,,0,0,0,,visemes {\c&H0064D5FF&\fscx108\fscy108}triggered{\r} clearly,
+Dialogue: 0,0:00:31.94,0:00:32.67,Default,,0,0,0,,visemes triggered {\c&H0064D5FF&\fscx108\fscy108}clearly,{\r}
+Dialogue: 0,0:00:32.84,0:00:32.88,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} closed M, B,
+Dialogue: 0,0:00:32.84,0:00:33.17,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}closed{\r} M, B,
+Dialogue: 0,0:00:33.17,0:00:33.22,Default,,0,0,0,,and closed {\c&H0064D5FF&\fscx108\fscy108}M,{\r} B,
+Dialogue: 0,0:00:33.17,0:00:33.89,Default,,0,0,0,,and closed M, {\c&H0064D5FF&\fscx108\fscy108}B,{\r}
+Dialogue: 0,0:00:34.12,0:00:34.44,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}P{\r} lips hit 100
+Dialogue: 0,0:00:34.44,0:00:34.64,Default,,0,0,0,,P {\c&H0064D5FF&\fscx108\fscy108}lips{\r} hit 100
+Dialogue: 0,0:00:34.64,0:00:34.96,Default,,0,0,0,,P lips {\c&H0064D5FF&\fscx108\fscy108}hit{\r} 100
+Dialogue: 0,0:00:34.96,0:00:35.39,Default,,0,0,0,,P lips hit {\c&H0064D5FF&\fscx108\fscy108}100{\r}
+Dialogue: 0,0:00:35.42,0:00:35.78,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}percent{\r} accuracy.
+Dialogue: 0,0:00:35.78,0:00:36.28,Default,,0,0,0,,percent {\c&H0064D5FF&\fscx108\fscy108}accuracy.{\r}
+Dialogue: 0,0:00:37.44,0:00:38.49,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Limitation:{\r}
+Dialogue: 0,0:00:38.79,0:00:38.84,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}word{\r} timing still relies
+Dialogue: 0,0:00:38.79,0:00:39.09,Default,,0,0,0,,word {\c&H0064D5FF&\fscx108\fscy108}timing{\r} still relies
+Dialogue: 0,0:00:39.09,0:00:39.57,Default,,0,0,0,,word timing {\c&H0064D5FF&\fscx108\fscy108}still{\r} relies
+Dialogue: 0,0:00:39.57,0:00:39.85,Default,,0,0,0,,word timing still {\c&H0064D5FF&\fscx108\fscy108}relies{\r}
+Dialogue: 0,0:00:39.87,0:00:40.21,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}on{\r} Whisper tiny, not
+Dialogue: 0,0:00:40.21,0:00:40.55,Default,,0,0,0,,on {\c&H0064D5FF&\fscx108\fscy108}Whisper{\r} tiny, not
+Dialogue: 0,0:00:40.55,0:00:41.27,Default,,0,0,0,,on Whisper {\c&H0064D5FF&\fscx108\fscy108}tiny,{\r} not
+Dialogue: 0,0:00:41.27,0:00:41.35,Default,,0,0,0,,on Whisper tiny, {\c&H0064D5FF&\fscx108\fscy108}not{\r}
+Dialogue: 0,0:00:41.33,0:00:41.71,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}neural{\r} phoneme forced
+Dialogue: 0,0:00:41.71,0:00:42.25,Default,,0,0,0,,neural {\c&H0064D5FF&\fscx108\fscy108}phoneme{\r} forced
+Dialogue: 0,0:00:42.25,0:00:42.55,Default,,0,0,0,,neural phoneme {\c&H0064D5FF&\fscx108\fscy108}forced{\r}
+Dialogue: 0,0:00:42.57,0:00:43.25,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}alignment.{\r}
+Dialogue: 0,0:00:43.87,0:00:44.05,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} let's build a
+Dialogue: 0,0:00:44.05,0:00:44.29,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}let's{\r} build a
+Dialogue: 0,0:00:44.29,0:00:44.53,Default,,0,0,0,,Next, let's {\c&H0064D5FF&\fscx108\fscy108}build{\r} a
+Dialogue: 0,0:00:44.53,0:00:44.75,Default,,0,0,0,,Next, let's build {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:44.77,0:00:45.19,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}continuous{\r} emotion engine!
+Dialogue: 0,0:00:45.19,0:00:45.73,Default,,0,0,0,,continuous {\c&H0064D5FF&\fscx108\fscy108}emotion{\r} engine!
+Dialogue: 0,0:00:45.73,0:00:46.11,Default,,0,0,0,,continuous emotion {\c&H0064D5FF&\fscx108\fscy108}engine!{\r}

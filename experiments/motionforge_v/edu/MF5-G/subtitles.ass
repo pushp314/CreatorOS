@@ -1,0 +1,106 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:00.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} tested two cached
+Dialogue: 0,0:00:00.46,0:00:00.76,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}tested{\r} two cached
+Dialogue: 0,0:00:00.76,0:00:01.14,Default,,0,0,0,,We tested {\c&H0064D5FF&\fscx108\fscy108}two{\r} cached
+Dialogue: 0,0:00:01.14,0:00:01.89,Default,,0,0,0,,We tested two {\c&H0064D5FF&\fscx108\fscy108}cached{\r}
+Dialogue: 0,0:00:01.91,0:00:02.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Apache-2.0{\r} voice models on
+Dialogue: 0,0:00:02.68,0:00:03.02,Default,,0,0,0,,Apache-2.0 {\c&H0064D5FF&\fscx108\fscy108}voice{\r} models on
+Dialogue: 0,0:00:03.02,0:00:03.34,Default,,0,0,0,,Apache-2.0 voice {\c&H0064D5FF&\fscx108\fscy108}models{\r} on
+Dialogue: 0,0:00:03.34,0:00:03.62,Default,,0,0,0,,Apache-2.0 voice models {\c&H0064D5FF&\fscx108\fscy108}on{\r}
+Dialogue: 0,0:00:03.64,0:00:03.84,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}the{\r} exact same surprised
+Dialogue: 0,0:00:03.84,0:00:04.26,Default,,0,0,0,,the {\c&H0064D5FF&\fscx108\fscy108}exact{\r} same surprised
+Dialogue: 0,0:00:04.26,0:00:04.60,Default,,0,0,0,,the exact {\c&H0064D5FF&\fscx108\fscy108}same{\r} surprised
+Dialogue: 0,0:00:04.60,0:00:05.06,Default,,0,0,0,,the exact same {\c&H0064D5FF&\fscx108\fscy108}surprised{\r}
+Dialogue: 0,0:00:05.08,0:00:05.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}question{\r} without using any
+Dialogue: 0,0:00:05.68,0:00:06.00,Default,,0,0,0,,question {\c&H0064D5FF&\fscx108\fscy108}without{\r} using any
+Dialogue: 0,0:00:06.00,0:00:06.36,Default,,0,0,0,,question without {\c&H0064D5FF&\fscx108\fscy108}using{\r} any
+Dialogue: 0,0:00:06.36,0:00:06.68,Default,,0,0,0,,question without using {\c&H0064D5FF&\fscx108\fscy108}any{\r}
+Dialogue: 0,0:00:06.70,0:00:07.02,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}fake{\r} pitch shifting.
+Dialogue: 0,0:00:07.02,0:00:07.32,Default,,0,0,0,,fake {\c&H0064D5FF&\fscx108\fscy108}pitch{\r} shifting.
+Dialogue: 0,0:00:07.32,0:00:07.76,Default,,0,0,0,,fake pitch {\c&H0064D5FF&\fscx108\fscy108}shifting.{\r}
+Dialogue: 0,0:00:08.90,0:00:09.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Kokoro{\r} relies on
+Dialogue: 0,0:00:09.68,0:00:10.10,Default,,0,0,0,,Kokoro {\c&H0064D5FF&\fscx108\fscy108}relies{\r} on
+Dialogue: 0,0:00:10.10,0:00:10.42,Default,,0,0,0,,Kokoro relies {\c&H0064D5FF&\fscx108\fscy108}on{\r}
+Dialogue: 0,0:00:10.44,0:00:11.14,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}punctuation{\r} and pacing
+Dialogue: 0,0:00:11.14,0:00:11.54,Default,,0,0,0,,punctuation {\c&H0064D5FF&\fscx108\fscy108}and{\r} pacing
+Dialogue: 0,0:00:11.54,0:00:11.74,Default,,0,0,0,,punctuation and {\c&H0064D5FF&\fscx108\fscy108}pacing{\r}
+Dialogue: 0,0:00:11.76,0:00:12.54,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}alone,{\r} while Qwen3-TTS
+Dialogue: 0,0:00:12.54,0:00:12.64,Default,,0,0,0,,alone, {\c&H0064D5FF&\fscx108\fscy108}while{\r} Qwen3-TTS
+Dialogue: 0,0:00:12.64,0:00:13.24,Default,,0,0,0,,alone, while {\c&H0064D5FF&\fscx108\fscy108}Qwen3-TTS{\r}
+Dialogue: 0,0:00:13.26,0:00:13.88,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}zero{\r} point six billion
+Dialogue: 0,0:00:13.88,0:00:14.50,Default,,0,0,0,,zero {\c&H0064D5FF&\fscx108\fscy108}point{\r} six billion
+Dialogue: 0,0:00:14.50,0:00:15.12,Default,,0,0,0,,zero point {\c&H0064D5FF&\fscx108\fscy108}six{\r} billion
+Dialogue: 0,0:00:15.12,0:00:15.50,Default,,0,0,0,,zero point six {\c&H0064D5FF&\fscx108\fscy108}billion{\r}
+Dialogue: 0,0:00:15.52,0:00:15.94,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}accepts{\r} a natural text
+Dialogue: 0,0:00:15.94,0:00:16.39,Default,,0,0,0,,accepts {\c&H0064D5FF&\fscx108\fscy108}a{\r} natural text
+Dialogue: 0,0:00:16.39,0:00:16.62,Default,,0,0,0,,accepts a {\c&H0064D5FF&\fscx108\fscy108}natural{\r} text
+Dialogue: 0,0:00:16.62,0:00:16.92,Default,,0,0,0,,accepts a natural {\c&H0064D5FF&\fscx108\fscy108}text{\r}
+Dialogue: 0,0:00:16.94,0:00:17.58,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}instruction{\r} describing the
+Dialogue: 0,0:00:17.58,0:00:18.24,Default,,0,0,0,,instruction {\c&H0064D5FF&\fscx108\fscy108}describing{\r} the
+Dialogue: 0,0:00:18.24,0:00:18.50,Default,,0,0,0,,instruction describing {\c&H0064D5FF&\fscx108\fscy108}the{\r}
+Dialogue: 0,0:00:18.52,0:00:18.94,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}emotion.{\r}
+Dialogue: 0,0:00:20.11,0:00:20.86,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Kokoro{\r} Puck synthesized in
+Dialogue: 0,0:00:20.86,0:00:21.18,Default,,0,0,0,,Kokoro {\c&H0064D5FF&\fscx108\fscy108}Puck{\r} synthesized in
+Dialogue: 0,0:00:21.18,0:00:21.90,Default,,0,0,0,,Kokoro Puck {\c&H0064D5FF&\fscx108\fscy108}synthesized{\r} in
+Dialogue: 0,0:00:21.90,0:00:22.20,Default,,0,0,0,,Kokoro Puck synthesized {\c&H0064D5FF&\fscx108\fscy108}in{\r}
+Dialogue: 0,0:00:22.22,0:00:23.20,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}4.52{\r} seconds on M4.
+Dialogue: 0,0:00:23.20,0:00:23.82,Default,,0,0,0,,4.52 {\c&H0064D5FF&\fscx108\fscy108}seconds{\r} on M4.
+Dialogue: 0,0:00:23.82,0:00:24.06,Default,,0,0,0,,4.52 seconds {\c&H0064D5FF&\fscx108\fscy108}on{\r} M4.
+Dialogue: 0,0:00:24.06,0:00:24.80,Default,,0,0,0,,4.52 seconds on {\c&H0064D5FF&\fscx108\fscy108}M4.{\r}
+Dialogue: 0,0:00:24.82,0:00:25.82,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Qwen3-TTS{\r} Aiden finished
+Dialogue: 0,0:00:25.82,0:00:26.82,Default,,0,0,0,,Qwen3-TTS {\c&H0064D5FF&\fscx108\fscy108}Aiden{\r} finished
+Dialogue: 0,0:00:26.82,0:00:27.10,Default,,0,0,0,,Qwen3-TTS Aiden {\c&H0064D5FF&\fscx108\fscy108}finished{\r}
+Dialogue: 0,0:00:27.12,0:00:27.42,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}in{\r} 12.44 seconds using
+Dialogue: 0,0:00:27.42,0:00:28.46,Default,,0,0,0,,in {\c&H0064D5FF&\fscx108\fscy108}12.44{\r} seconds using
+Dialogue: 0,0:00:28.46,0:00:29.08,Default,,0,0,0,,in 12.44 {\c&H0064D5FF&\fscx108\fscy108}seconds{\r} using
+Dialogue: 0,0:00:29.08,0:00:29.42,Default,,0,0,0,,in 12.44 seconds {\c&H0064D5FF&\fscx108\fscy108}using{\r}
+Dialogue: 0,0:00:29.44,0:00:29.70,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}an{\r} explicit
+Dialogue: 0,0:00:29.70,0:00:30.00,Default,,0,0,0,,an {\c&H0064D5FF&\fscx108\fscy108}explicit{\r}
+Dialogue: 0,0:00:30.02,0:00:31.28,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}surprised-curiosity{\r} prompt.
+Dialogue: 0,0:00:31.28,0:00:31.78,Default,,0,0,0,,surprised-curiosity {\c&H0064D5FF&\fscx108\fscy108}prompt.{\r}
+Dialogue: 0,0:00:32.85,0:00:33.28,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} keep each character's
+Dialogue: 0,0:00:33.28,0:00:33.50,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}keep{\r} each character's
+Dialogue: 0,0:00:33.50,0:00:33.82,Default,,0,0,0,,We keep {\c&H0064D5FF&\fscx108\fscy108}each{\r} character's
+Dialogue: 0,0:00:33.82,0:00:34.36,Default,,0,0,0,,We keep each {\c&H0064D5FF&\fscx108\fscy108}character's{\r}
+Dialogue: 0,0:00:34.38,0:00:34.70,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}voice{\r} identity locked and
+Dialogue: 0,0:00:34.70,0:00:35.22,Default,,0,0,0,,voice {\c&H0064D5FF&\fscx108\fscy108}identity{\r} locked and
+Dialogue: 0,0:00:35.22,0:00:35.66,Default,,0,0,0,,voice identity {\c&H0064D5FF&\fscx108\fscy108}locked{\r} and
+Dialogue: 0,0:00:35.66,0:00:35.92,Default,,0,0,0,,voice identity locked {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:35.94,0:00:36.18,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}leave{\r} deeper prosody and
+Dialogue: 0,0:00:36.18,0:00:36.58,Default,,0,0,0,,leave {\c&H0064D5FF&\fscx108\fscy108}deeper{\r} prosody and
+Dialogue: 0,0:00:36.58,0:00:36.63,Default,,0,0,0,,leave deeper {\c&H0064D5FF&\fscx108\fscy108}prosody{\r} and
+Dialogue: 0,0:00:36.58,0:00:37.30,Default,,0,0,0,,leave deeper prosody {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:37.32,0:00:38.12,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}multilingual{\r} synthesis for
+Dialogue: 0,0:00:38.12,0:00:38.48,Default,,0,0,0,,multilingual {\c&H0064D5FF&\fscx108\fscy108}synthesis{\r} for
+Dialogue: 0,0:00:38.48,0:00:38.94,Default,,0,0,0,,multilingual synthesis {\c&H0064D5FF&\fscx108\fscy108}for{\r}
+Dialogue: 0,0:00:38.96,0:00:39.02,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}our{\r} upcoming VoiceForge
+Dialogue: 0,0:00:39.02,0:00:39.34,Default,,0,0,0,,our {\c&H0064D5FF&\fscx108\fscy108}upcoming{\r} VoiceForge
+Dialogue: 0,0:00:39.34,0:00:40.02,Default,,0,0,0,,our upcoming {\c&H0064D5FF&\fscx108\fscy108}VoiceForge{\r}
+Dialogue: 0,0:00:40.04,0:00:41.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}programme.{\r}
+Dialogue: 0,0:00:41.74,0:00:42.37,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Honest{\r} caveat:
+Dialogue: 0,0:00:42.37,0:00:42.95,Default,,0,0,0,,Honest {\c&H0064D5FF&\fscx108\fscy108}caveat:{\r}
+Dialogue: 0,0:00:43.53,0:00:43.58,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}automated{\r} timing passed,
+Dialogue: 0,0:00:43.53,0:00:43.97,Default,,0,0,0,,automated {\c&H0064D5FF&\fscx108\fscy108}timing{\r} passed,
+Dialogue: 0,0:00:43.97,0:00:44.55,Default,,0,0,0,,automated timing {\c&H0064D5FF&\fscx108\fscy108}passed,{\r}
+Dialogue: 0,0:00:44.81,0:00:44.86,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}but{\r} subjective emotional
+Dialogue: 0,0:00:44.85,0:00:45.23,Default,,0,0,0,,but {\c&H0064D5FF&\fscx108\fscy108}subjective{\r} emotional
+Dialogue: 0,0:00:45.23,0:00:45.85,Default,,0,0,0,,but subjective {\c&H0064D5FF&\fscx108\fscy108}emotional{\r}
+Dialogue: 0,0:00:45.87,0:00:46.27,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}quality{\r} still requires
+Dialogue: 0,0:00:46.27,0:00:46.81,Default,,0,0,0,,quality {\c&H0064D5FF&\fscx108\fscy108}still{\r} requires
+Dialogue: 0,0:00:46.81,0:00:47.31,Default,,0,0,0,,quality still {\c&H0064D5FF&\fscx108\fscy108}requires{\r}
+Dialogue: 0,0:00:47.33,0:00:47.71,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}human{\r} listening review.
+Dialogue: 0,0:00:47.71,0:00:48.09,Default,,0,0,0,,human {\c&H0064D5FF&\fscx108\fscy108}listening{\r} review.
+Dialogue: 0,0:00:48.09,0:00:48.47,Default,,0,0,0,,human listening {\c&H0064D5FF&\fscx108\fscy108}review.{\r}

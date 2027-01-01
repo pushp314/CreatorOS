@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF5-G_edu",
+  "title": "Kokoro vs Qwen3-TTS Emotion Conditioning",
+  "raw_source": "experiments/motionforge_v/videos/MF5-G.mp4",
+  "total_duration_s": 50.3,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 8.865,
+      "heading": "Can Open Local TTS Act With Emotion?",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 8.865,
+      "end_s": 20.08,
+      "heading": "Speed vs Expressive Control",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 20.08,
+      "end_s": 32.82,
+      "heading": "Honest Local Apples-to-Apples Run",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 32.82,
+      "end_s": 41.71,
+      "heading": "Zero Fake Tricks",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 41.71,
+      "end_s": 49.7,
+      "heading": "Human Listening Still Required",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:00.54,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Even{\r} with perfect lip
+Dialogue: 0,0:00:00.54,0:00:00.82,Default,,0,0,0,,Even {\c&H0064D5FF&\fscx108\fscy108}with{\r} perfect lip
+Dialogue: 0,0:00:00.82,0:00:01.26,Default,,0,0,0,,Even with {\c&H0064D5FF&\fscx108\fscy108}perfect{\r} lip
+Dialogue: 0,0:00:01.26,0:00:01.50,Default,,0,0,0,,Even with perfect {\c&H0064D5FF&\fscx108\fscy108}lip{\r}
+Dialogue: 0,0:00:01.52,0:00:02.06,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}sync,{\r} a character that
+Dialogue: 0,0:00:02.06,0:00:02.16,Default,,0,0,0,,sync, {\c&H0064D5FF&\fscx108\fscy108}a{\r} character that
+Dialogue: 0,0:00:02.16,0:00:02.46,Default,,0,0,0,,sync, a {\c&H0064D5FF&\fscx108\fscy108}character{\r} that
+Dialogue: 0,0:00:02.46,0:00:02.86,Default,,0,0,0,,sync, a character {\c&H0064D5FF&\fscx108\fscy108}that{\r}
+Dialogue: 0,0:00:02.88,0:00:03.12,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}stares{\r} straight ahead
+Dialogue: 0,0:00:03.12,0:00:03.48,Default,,0,0,0,,stares {\c&H0064D5FF&\fscx108\fscy108}straight{\r} ahead
+Dialogue: 0,0:00:03.48,0:00:03.80,Default,,0,0,0,,stares straight {\c&H0064D5FF&\fscx108\fscy108}ahead{\r}
+Dialogue: 0,0:00:03.82,0:00:04.20,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}without{\r} blinking looks
+Dialogue: 0,0:00:04.20,0:00:04.54,Default,,0,0,0,,without {\c&H0064D5FF&\fscx108\fscy108}blinking{\r} looks
+Dialogue: 0,0:00:04.54,0:00:04.90,Default,,0,0,0,,without blinking {\c&H0064D5FF&\fscx108\fscy108}looks{\r}
+Dialogue: 0,0:00:04.92,0:00:05.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}instantly{\r} unsettling.
+Dialogue: 0,0:00:05.52,0:00:06.20,Default,,0,0,0,,instantly {\c&H0064D5FF&\fscx108\fscy108}unsettling.{\r}
+Dialogue: 0,0:00:07.27,0:00:07.80,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}People{\r} shift their pupils
+Dialogue: 0,0:00:07.80,0:00:08.14,Default,,0,0,0,,People {\c&H0064D5FF&\fscx108\fscy108}shift{\r} their pupils
+Dialogue: 0,0:00:08.14,0:00:08.46,Default,,0,0,0,,People shift {\c&H0064D5FF&\fscx108\fscy108}their{\r} pupils
+Dialogue: 0,0:00:08.46,0:00:08.74,Default,,0,0,0,,People shift their {\c&H0064D5FF&\fscx108\fscy108}pupils{\r}
+Dialogue: 0,0:00:08.76,0:00:09.42,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}in{\r} fast ballistic jumps
+Dialogue: 0,0:00:09.42,0:00:09.52,Default,,0,0,0,,in {\c&H0064D5FF&\fscx108\fscy108}fast{\r} ballistic jumps
+Dialogue: 0,0:00:09.52,0:00:09.92,Default,,0,0,0,,in fast {\c&H0064D5FF&\fscx108\fscy108}ballistic{\r} jumps
+Dialogue: 0,0:00:09.92,0:00:10.34,Default,,0,0,0,,in fast ballistic {\c&H0064D5FF&\fscx108\fscy108}jumps{\r}
+Dialogue: 0,0:00:10.36,0:00:10.76,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}called{\r} saccades, and the
+Dialogue: 0,0:00:10.76,0:00:11.76,Default,,0,0,0,,called {\c&H0064D5FF&\fscx108\fscy108}saccades,{\r} and the
+Dialogue: 0,0:00:11.76,0:00:11.81,Default,,0,0,0,,called saccades, {\c&H0064D5FF&\fscx108\fscy108}and{\r} the
+Dialogue: 0,0:00:11.76,0:00:11.84,Default,,0,0,0,,called saccades, and {\c&H0064D5FF&\fscx108\fscy108}the{\r}
+Dialogue: 0,0:00:11.84,0:00:12.14,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}head{\r} follows softly a
+Dialogue: 0,0:00:12.14,0:00:12.46,Default,,0,0,0,,head {\c&H0064D5FF&\fscx108\fscy108}follows{\r} softly a
+Dialogue: 0,0:00:12.46,0:00:12.96,Default,,0,0,0,,head follows {\c&H0064D5FF&\fscx108\fscy108}softly{\r} a
+Dialogue: 0,0:00:12.96,0:00:13.16,Default,,0,0,0,,head follows softly {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:13.18,0:00:13.50,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}fraction{\r} of a second
+Dialogue: 0,0:00:13.50,0:00:13.82,Default,,0,0,0,,fraction {\c&H0064D5FF&\fscx108\fscy108}of{\r} a second
+Dialogue: 0,0:00:13.82,0:00:13.92,Default,,0,0,0,,fraction of {\c&H0064D5FF&\fscx108\fscy108}a{\r} second
+Dialogue: 0,0:00:13.92,0:00:14.14,Default,,0,0,0,,fraction of a {\c&H0064D5FF&\fscx108\fscy108}second{\r}
+Dialogue: 0,0:00:14.16,0:00:14.58,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}later.{\r}
+Dialogue: 0,0:00:15.68,0:00:16.16,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} implemented fast eye
+Dialogue: 0,0:00:16.16,0:00:16.56,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}implemented{\r} fast eye
+Dialogue: 0,0:00:16.56,0:00:17.04,Default,,0,0,0,,We implemented {\c&H0064D5FF&\fscx108\fscy108}fast{\r} eye
+Dialogue: 0,0:00:17.04,0:00:17.32,Default,,0,0,0,,We implemented fast {\c&H0064D5FF&\fscx108\fscy108}eye{\r}
+Dialogue: 0,0:00:17.34,0:00:17.98,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}jumps,{\r} lagged head follow,
+Dialogue: 0,0:00:17.98,0:00:18.18,Default,,0,0,0,,jumps, {\c&H0064D5FF&\fscx108\fscy108}lagged{\r} head follow,
+Dialogue: 0,0:00:18.18,0:00:18.50,Default,,0,0,0,,jumps, lagged {\c&H0064D5FF&\fscx108\fscy108}head{\r} follow,
+Dialogue: 0,0:00:18.50,0:00:18.84,Default,,0,0,0,,jumps, lagged head {\c&H0064D5FF&\fscx108\fscy108}follow,{\r}
+Dialogue: 0,0:00:18.86,0:00:19.34,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}seeded{\r} asymmetric
+Dialogue: 0,0:00:19.34,0:00:20.02,Default,,0,0,0,,seeded {\c&H0064D5FF&\fscx108\fscy108}asymmetric{\r}
+Dialogue: 0,0:00:20.04,0:00:20.62,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}blinking,{\r}
+Dialogue: 0,0:00:21.02,0:00:21.06,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}thinking{\r} gaze aversion,
+Dialogue: 0,0:00:21.02,0:00:21.30,Default,,0,0,0,,thinking {\c&H0064D5FF&\fscx108\fscy108}gaze{\r} aversion,
+Dialogue: 0,0:00:21.30,0:00:21.94,Default,,0,0,0,,thinking gaze {\c&H0064D5FF&\fscx108\fscy108}aversion,{\r}
+Dialogue: 0,0:00:22.44,0:00:22.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}surprise{\r} blink
+Dialogue: 0,0:00:22.52,0:00:22.74,Default,,0,0,0,,surprise {\c&H0064D5FF&\fscx108\fscy108}blink{\r}
+Dialogue: 0,0:00:22.76,0:00:23.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}suppression,{\r} and brief
+Dialogue: 0,0:00:23.52,0:00:23.64,Default,,0,0,0,,suppression, {\c&H0064D5FF&\fscx108\fscy108}and{\r} brief
+Dialogue: 0,0:00:23.64,0:00:23.88,Default,,0,0,0,,suppression, and {\c&H0064D5FF&\fscx108\fscy108}brief{\r}
+Dialogue: 0,0:00:23.90,0:00:24.22,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}brow{\r} flash cues.
+Dialogue: 0,0:00:24.22,0:00:24.60,Default,,0,0,0,,brow {\c&H0064D5FF&\fscx108\fscy108}flash{\r} cues.
+Dialogue: 0,0:00:24.60,0:00:25.04,Default,,0,0,0,,brow flash {\c&H0064D5FF&\fscx108\fscy108}cues.{\r}
+Dialogue: 0,0:00:26.10,0:00:26.63,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next{\r} to static staring
+Dialogue: 0,0:00:26.63,0:00:27.13,Default,,0,0,0,,Next {\c&H0064D5FF&\fscx108\fscy108}to{\r} static staring
+Dialogue: 0,0:00:27.13,0:00:27.21,Default,,0,0,0,,Next to {\c&H0064D5FF&\fscx108\fscy108}static{\r} staring
+Dialogue: 0,0:00:27.21,0:00:27.53,Default,,0,0,0,,Next to static {\c&H0064D5FF&\fscx108\fscy108}staring{\r}
+Dialogue: 0,0:00:27.55,0:00:28.29,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}eyes,{\r} the responsive side
+Dialogue: 0,0:00:28.29,0:00:28.34,Default,,0,0,0,,eyes, {\c&H0064D5FF&\fscx108\fscy108}the{\r} responsive side
+Dialogue: 0,0:00:28.29,0:00:28.77,Default,,0,0,0,,eyes, the {\c&H0064D5FF&\fscx108\fscy108}responsive{\r} side
+Dialogue: 0,0:00:28.77,0:00:29.17,Default,,0,0,0,,eyes, the responsive {\c&H0064D5FF&\fscx108\fscy108}side{\r}
+Dialogue: 0,0:00:29.19,0:00:29.55,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}tracks{\r} targets naturally
+Dialogue: 0,0:00:29.55,0:00:29.95,Default,,0,0,0,,tracks {\c&H0064D5FF&\fscx108\fscy108}targets{\r} naturally
+Dialogue: 0,0:00:29.95,0:00:30.49,Default,,0,0,0,,tracks targets {\c&H0064D5FF&\fscx108\fscy108}naturally{\r}
+Dialogue: 0,0:00:30.51,0:00:30.93,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} feels noticeably
+Dialogue: 0,0:00:30.93,0:00:31.23,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}feels{\r} noticeably
+Dialogue: 0,0:00:31.23,0:00:31.73,Default,,0,0,0,,and feels {\c&H0064D5FF&\fscx108\fscy108}noticeably{\r}
+Dialogue: 0,0:00:31.75,0:00:32.17,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}present{\r} during pauses.
+Dialogue: 0,0:00:32.17,0:00:32.53,Default,,0,0,0,,present {\c&H0064D5FF&\fscx108\fscy108}during{\r} pauses.
+Dialogue: 0,0:00:32.53,0:00:32.99,Default,,0,0,0,,present during {\c&H0064D5FF&\fscx108\fscy108}pauses.{\r}
+Dialogue: 0,0:00:34.14,0:00:34.73,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Caveat:{\r}
+Dialogue: 0,0:00:34.75,0:00:35.31,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}these{\r} microexpressions are
+Dialogue: 0,0:00:35.31,0:00:36.09,Default,,0,0,0,,these {\c&H0064D5FF&\fscx108\fscy108}microexpressions{\r} are
+Dialogue: 0,0:00:36.09,0:00:36.43,Default,,0,0,0,,these microexpressions {\c&H0064D5FF&\fscx108\fscy108}are{\r}
+Dialogue: 0,0:00:36.45,0:00:36.91,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}designed{\r} animation cues,
+Dialogue: 0,0:00:36.91,0:00:37.39,Default,,0,0,0,,designed {\c&H0064D5FF&\fscx108\fscy108}animation{\r} cues,
+Dialogue: 0,0:00:37.39,0:00:38.09,Default,,0,0,0,,designed animation {\c&H0064D5FF&\fscx108\fscy108}cues,{\r}
+Dialogue: 0,0:00:38.33,0:00:38.39,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}not{\r} psychological
+Dialogue: 0,0:00:38.39,0:00:38.95,Default,,0,0,0,,not {\c&H0064D5FF&\fscx108\fscy108}psychological{\r}
+Dialogue: 0,0:00:38.97,0:00:39.79,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}detection.{\r}
+Dialogue: 0,0:00:40.39,0:00:40.63,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} let's coordinate
+Dialogue: 0,0:00:40.63,0:00:40.87,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}let's{\r} coordinate
+Dialogue: 0,0:00:40.87,0:00:41.19,Default,,0,0,0,,Next, let's {\c&H0064D5FF&\fscx108\fscy108}coordinate{\r}
+Dialogue: 0,0:00:41.21,0:00:41.91,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}head,{\r} face, and body
+Dialogue: 0,0:00:41.91,0:00:42.23,Default,,0,0,0,,head, {\c&H0064D5FF&\fscx108\fscy108}face,{\r} and body
+Dialogue: 0,0:00:42.23,0:00:42.47,Default,,0,0,0,,head, face, {\c&H0064D5FF&\fscx108\fscy108}and{\r} body
+Dialogue: 0,0:00:42.47,0:00:42.67,Default,,0,0,0,,head, face, and {\c&H0064D5FF&\fscx108\fscy108}body{\r}
+Dialogue: 0,0:00:42.69,0:00:43.05,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}together!{\r}

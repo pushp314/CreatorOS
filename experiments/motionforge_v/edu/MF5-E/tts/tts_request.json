@@ -1,0 +1,33 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "Even with perfect lip sync, a character that stares straight ahead without blinking looks instantly unsettling.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s2",
+      "narration": "People shift their pupils in fast ballistic jumps called saccades, and the head follows softly a fraction of a second later.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s3",
+      "narration": "We implemented fast eye jumps, lagged head follow, seeded asymmetric blinking, thinking gaze aversion, surprise blink suppression, and brief brow flash cues.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s4",
+      "narration": "Next to static staring eyes, the responsive side tracks targets naturally and feels noticeably present during pauses.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s5",
+      "narration": "Caveat: these microexpressions are designed animation cues, not psychological detection. Next, let's coordinate head, face, and body together!",
+      "pause_after": 0.24
+    }
+  ]
+}

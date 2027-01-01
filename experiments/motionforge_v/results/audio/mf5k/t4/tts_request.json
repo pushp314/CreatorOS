@@ -1,0 +1,13 @@
+{
+  "voice_id": "af_heart",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "t4",
+      "narration": "Whoa! So the M, B, and P sounds actually shut the mouth completely?",
+      "pause_after": 0.0
+    }
+  ]
+}

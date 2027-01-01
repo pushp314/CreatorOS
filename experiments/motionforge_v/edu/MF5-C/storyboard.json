@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF5-C_edu",
+  "title": "Real Phoneme Lip Sync With espeak-ng IPA",
+  "raw_source": "experiments/motionforge_v/videos/MF5-C.mp4",
+  "total_duration_s": 47.875,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 7.315,
+      "heading": "Why Does Moving the Mouth Still Look Fake?",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 7.315,
+      "end_s": 15.83,
+      "heading": "Looping Flaps During Silence",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 15.83,
+      "end_s": 27.995,
+      "heading": "IPA Phonemes + DP Timing + Coarticulation",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 27.995,
+      "end_s": 37.41,
+      "heading": "9 Visemes & 100% Bilabial Closure",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 37.41,
+      "end_s": 47.275,
+      "heading": "Limits & Next Step",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "edu_id": "MF5-K_edu",
+  "video": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/videos/MF5-K_edu.mp4",
+  "sheet": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/results/sheet_MF5-K_edu.jpg",
+  "duration_s": 50.975,
+  "word_count": 103,
+  "mean_mouth_open": 0.3207,
+  "talking_frames_pct": 72.8,
+  "qa": {
+    "passed": true,
+    "file_size_mb": 14.43,
+    "format_duration_s": 50.967,
+    "video_duration_s": 50.967,
+    "audio_duration_s": 50.926,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -14.5,
+    "true_peak_dbfs": -2.3,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  },
+  "sha256": "05b6927c316957422ca014f512e9533951d4b4a3eaf4e3c9c464e1750bf1933c",
+  "file_size_bytes": 15129293
+}

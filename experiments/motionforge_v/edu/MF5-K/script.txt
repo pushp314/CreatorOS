@@ -1,0 +1,9 @@
+[hook] Two distinct voices, nine real speech visemes, delayed listening reactions, eye gaze, blinking, and smooth emotions — built locally for zero dollars!
+
+[problem] Mira looks confused when Kavi mentions phonemes, Kavi reacts with curiosity, and Mira's mouth stays strictly closed until her turn starts.
+
+[method] We used Kokoro Puck and Kokoro Heart offline, espeak-ng IPA phonemes, DP script-forced subtitles with zero typos, and the seven-layer priority stack.
+
+[results] Zero dual mouth-open frames, zero overlapping turns, crisp halo-free Mira cutout, and broadcast-safe stereo audio.
+
+[conclusion] Honest caveats: neural lip-sync weights remain absent and human listening review is pending. Next up in our roadmap: VoiceForge for richer emotional speech!

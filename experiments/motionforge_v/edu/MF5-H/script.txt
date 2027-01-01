@@ -1,0 +1,9 @@
+[hook] In a great conversation, the listener is acting just as much as the speaker — nodding, pondering, or raising a brow.
+
+[problem] Bad rigs either leave listeners frozen like statues or flap their mouths awkwardly while someone else is talking.
+
+[method] We built ten reusable listening states on Mira — attentive, curious, confused, agreeing, disagreeing, surprised, concerned, amused, distracted, and thinking — with delayed reaction onset and closed mouths.
+
+[results] Even with zero audio cues, you can immediately tell whether Mira agrees, doubts, or needs a clearer explanation.
+
+[conclusion] Next, let's put Kavi and Mira together across nine emotional scenarios!

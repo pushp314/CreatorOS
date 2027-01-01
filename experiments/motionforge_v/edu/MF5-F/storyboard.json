@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF5-F_edu",
+  "title": "Coordinating Face, Head & Body Acting",
+  "raw_source": "experiments/motionforge_v/videos/MF5-F.mp4",
+  "total_duration_s": 42.875,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 6.99,
+      "heading": "Acting Does Not Stop at the Neck",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 6.99,
+      "end_s": 14.305,
+      "heading": "Conflicting Commands Break Performance",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 14.305,
+      "end_s": 25.27,
+      "heading": "Priority-Resolved Performance Timeline",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 25.27,
+      "end_s": 34.56,
+      "heading": "Five Editable Acting Blueprints",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 34.56,
+      "end_s": 42.275,
+      "heading": "Limits & Next Step",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

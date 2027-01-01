@@ -1,0 +1,66 @@
+{
+  "character_id": "mira",
+  "display_name": "Mira",
+  "head_image_path": "experiments/motionforge_v/assets/mira_head_clean.png",
+  "facing_sign": -1,
+  "eye_l": [
+    0.275,
+    0.525
+  ],
+  "eye_r": [
+    0.458,
+    0.52
+  ],
+  "brow_l": [
+    0.26,
+    0.432
+  ],
+  "brow_r": [
+    0.452,
+    0.435
+  ],
+  "mouth": [
+    0.358,
+    0.7
+  ],
+  "cheek_l": [
+    0.255,
+    0.618
+  ],
+  "cheek_r": [
+    0.47,
+    0.618
+  ],
+  "eye_r_norm_l": 0.042,
+  "eye_r_norm_r": 0.064,
+  "eye_h_norm": 0.054,
+  "mouth_width_norm": 0.14,
+  "jaw_y_range": [
+    0.72,
+    0.815
+  ],
+  "skin_rgb": [
+    248,
+    224,
+    206
+  ],
+  "hair_rgb": [
+    82,
+    34,
+    38
+  ],
+  "iris_rgb": [
+    192,
+    128,
+    32
+  ],
+  "capabilities": {
+    "brows": true,
+    "eyelids": true,
+    "pupils": true,
+    "mouth": true,
+    "jaw_warp": true,
+    "cheek_blush": true,
+    "head_pose": true
+  }
+}

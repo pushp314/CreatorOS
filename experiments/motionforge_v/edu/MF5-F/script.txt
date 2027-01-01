@@ -1,0 +1,9 @@
+[hook] A curious brow lift hits twice as hard when it pairs with a gentle head tilt and a slight forward lean.
+
+[problem] When emotion, blinking, gestures, and lip sync all fight over the same face channels, rigs flicker and snap.
+
+[method] We built a seven-layer priority stack combining emotion, listening state, acting patterns, scripted mood, micro-cues, viseme mouth, and blink overrides cleanly.
+
+[results] Curious, confident, nervous, happy, and disappointed patterns coordinate nods, shakes, lean, and expression with zero channel collisions.
+
+[conclusion] Next, let's test expressive speech models honestly — Kokoro versus Qwen3-TTS instruct prompts!

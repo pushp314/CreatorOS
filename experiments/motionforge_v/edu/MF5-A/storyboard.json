@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF5-A_edu",
+  "title": "Why Animated Faces Need Rigs Not Just Sprites",
+  "raw_source": "experiments/motionforge_v/videos/MF5-A.mp4",
+  "total_duration_s": 44.825,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 7.365,
+      "heading": "How Do You Animate Any Emotion Without Redrawing?",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 7.365,
+      "end_s": 14.23,
+      "heading": "Sprites Pop and Drift",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 14.23,
+      "end_s": 24.92,
+      "heading": "14-Channel Hybrid 2D Rig",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 24.92,
+      "end_s": 35.585,
+      "heading": "Fast & Identity-Locked",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 35.585,
+      "end_s": 44.225,
+      "heading": "Limits & Next Step",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

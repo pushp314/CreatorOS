@@ -1,0 +1,524 @@
+{
+  "edu_id": "MF5-J_edu",
+  "total_duration_s": 46.975,
+  "narration_wav": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-J/narration_full.wav",
+  "audio_master_m4a": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-J/audio_master.m4a",
+  "srt_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-J/subtitles.srt",
+  "ass_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-J/subtitles.ass",
+  "script_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-J/script.txt",
+  "audio_config_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-J/audio_config.json",
+  "segments": [
+    {
+      "id": "s1",
+      "beat": "hook",
+      "expression": "happy",
+      "heading": "How Fast Can 8 Expressive Heads Run?",
+      "text": "If every character needed a giant video diffusion model, dialogue scenes would crawl. Watch how fast lightweight procedural acting scales!",
+      "start_s": 0.0,
+      "end_s": 9.04,
+      "duration_s": 9.04,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-J/tts/s1.wav"
+    },
+    {
+      "id": "s2",
+      "beat": "problem",
+      "expression": "neutral",
+      "heading": "Modular Beats Monolithic",
+      "text": "We split lip sync, emotion, expressions, eyes, acting, and rendering into clean reusable modules with JSON configs.",
+      "start_s": 9.04,
+      "end_s": 17.805,
+      "duration_s": 8.765,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-J/tts/s2.wav"
+    },
+    {
+      "id": "s3",
+      "beat": "method",
+      "expression": "curiosity",
+      "heading": "Measured M4 CPU Throughput",
+      "text": "One live hybrid rig updates in 0.965 milliseconds. Even eight simultaneous Kavi and Mira heads run in 7.306 milliseconds per frame \u2014 over 137 frames per second CPU-only!",
+      "start_s": 17.805,
+      "end_s": 33.87,
+      "duration_s": 16.065,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-J/tts/s3.wav"
+    },
+    {
+      "id": "s4",
+      "beat": "results",
+      "expression": "happy",
+      "heading": "Ready for Future Forge Tools",
+      "text": "Clean extension hooks are ready for VoiceForge, SceneForge, StoryForge, and DirectorForge without rewriting the core engine.",
+      "start_s": 33.87,
+      "end_s": 42.06,
+      "duration_s": 8.19,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-J/tts/s4.wav"
+    },
+    {
+      "id": "s5",
+      "beat": "conclusion",
+      "expression": "neutral",
+      "heading": "Final Showcase Next!",
+      "text": "Watch every module work together right now in The Explanation!",
+      "start_s": 42.06,
+      "end_s": 46.375,
+      "duration_s": 4.315,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/edu/MF5-J/tts/s5.wav"
+    }
+  ],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.03,
+      "end": 0.44
+    },
+    {
+      "word": "every",
+      "start": 0.44,
+      "end": 0.82
+    },
+    {
+      "word": "character",
+      "start": 0.82,
+      "end": 1.14
+    },
+    {
+      "word": "needed",
+      "start": 1.14,
+      "end": 1.52
+    },
+    {
+      "word": "a",
+      "start": 1.52,
+      "end": 1.7
+    },
+    {
+      "word": "giant",
+      "start": 1.7,
+      "end": 2.06
+    },
+    {
+      "word": "video",
+      "start": 2.06,
+      "end": 2.44
+    },
+    {
+      "word": "diffusion",
+      "start": 2.44,
+      "end": 2.92
+    },
+    {
+      "word": "model,",
+      "start": 2.92,
+      "end": 3.42
+    },
+    {
+      "word": "dialogue",
+      "start": 3.68,
+      "end": 3.82
+    },
+    {
+      "word": "scenes",
+      "start": 3.82,
+      "end": 4.34
+    },
+    {
+      "word": "would",
+      "start": 4.34,
+      "end": 4.66
+    },
+    {
+      "word": "crawl.",
+      "start": 4.66,
+      "end": 5.0
+    },
+    {
+      "word": "Watch",
+      "start": 5.32,
+      "end": 5.58
+    },
+    {
+      "word": "how",
+      "start": 5.58,
+      "end": 5.88
+    },
+    {
+      "word": "fast",
+      "start": 5.88,
+      "end": 6.22
+    },
+    {
+      "word": "lightweight",
+      "start": 6.22,
+      "end": 6.62
+    },
+    {
+      "word": "procedural",
+      "start": 6.62,
+      "end": 7.12
+    },
+    {
+      "word": "acting",
+      "start": 7.12,
+      "end": 7.44
+    },
+    {
+      "word": "scales!",
+      "start": 7.44,
+      "end": 7.82
+    },
+    {
+      "word": "We",
+      "start": 9.07,
+      "end": 9.52
+    },
+    {
+      "word": "split",
+      "start": 9.52,
+      "end": 9.78
+    },
+    {
+      "word": "lip",
+      "start": 9.78,
+      "end": 10.06
+    },
+    {
+      "word": "sync,",
+      "start": 10.06,
+      "end": 10.38
+    },
+    {
+      "word": "emotion,",
+      "start": 10.46,
+      "end": 10.96
+    },
+    {
+      "word": "expressions,",
+      "start": 11.7,
+      "end": 11.75
+    },
+    {
+      "word": "eyes,",
+      "start": 12.02,
+      "end": 12.3
+    },
+    {
+      "word": "acting,",
+      "start": 12.68,
+      "end": 12.86
+    },
+    {
+      "word": "and",
+      "start": 13.04,
+      "end": 13.14
+    },
+    {
+      "word": "rendering",
+      "start": 13.14,
+      "end": 13.48
+    },
+    {
+      "word": "into",
+      "start": 13.48,
+      "end": 13.8
+    },
+    {
+      "word": "clean",
+      "start": 13.8,
+      "end": 14.16
+    },
+    {
+      "word": "reusable",
+      "start": 14.16,
+      "end": 14.62
+    },
+    {
+      "word": "modules",
+      "start": 14.62,
+      "end": 15.04
+    },
+    {
+      "word": "with",
+      "start": 15.04,
+      "end": 15.44
+    },
+    {
+      "word": "JSON",
+      "start": 15.44,
+      "end": 16.16
+    },
+    {
+      "word": "configs.",
+      "start": 16.16,
+      "end": 16.82
+    },
+    {
+      "word": "One",
+      "start": 17.835,
+      "end": 18.405
+    },
+    {
+      "word": "live",
+      "start": 18.405,
+      "end": 18.725
+    },
+    {
+      "word": "hybrid",
+      "start": 18.725,
+      "end": 19.145
+    },
+    {
+      "word": "rig",
+      "start": 19.145,
+      "end": 19.465
+    },
+    {
+      "word": "updates",
+      "start": 19.465,
+      "end": 19.845
+    },
+    {
+      "word": "in",
+      "start": 19.845,
+      "end": 20.425
+    },
+    {
+      "word": "0.965",
+      "start": 20.425,
+      "end": 21.785
+    },
+    {
+      "word": "milliseconds.",
+      "start": 21.785,
+      "end": 22.345
+    },
+    {
+      "word": "Even",
+      "start": 23.025,
+      "end": 23.265
+    },
+    {
+      "word": "eight",
+      "start": 23.265,
+      "end": 23.605
+    },
+    {
+      "word": "simultaneous",
+      "start": 23.605,
+      "end": 24.265
+    },
+    {
+      "word": "Kavi",
+      "start": 24.265,
+      "end": 24.905
+    },
+    {
+      "word": "and",
+      "start": 24.905,
+      "end": 25.165
+    },
+    {
+      "word": "Mira",
+      "start": 25.165,
+      "end": 25.465
+    },
+    {
+      "word": "heads",
+      "start": 25.465,
+      "end": 25.745
+    },
+    {
+      "word": "run",
+      "start": 25.745,
+      "end": 26.065
+    },
+    {
+      "word": "in",
+      "start": 26.065,
+      "end": 26.385
+    },
+    {
+      "word": "7.306",
+      "start": 26.385,
+      "end": 27.725
+    },
+    {
+      "word": "milliseconds",
+      "start": 27.725,
+      "end": 28.445
+    },
+    {
+      "word": "per",
+      "start": 28.445,
+      "end": 28.865
+    },
+    {
+      "word": "frame",
+      "start": 28.865,
+      "end": 29.245
+    },
+    {
+      "word": "\u2014",
+      "start": 29.245,
+      "end": 29.685
+    },
+    {
+      "word": "over",
+      "start": 29.685,
+      "end": 29.905
+    },
+    {
+      "word": "137",
+      "start": 29.905,
+      "end": 30.585
+    },
+    {
+      "word": "frames",
+      "start": 30.585,
+      "end": 31.205
+    },
+    {
+      "word": "per",
+      "start": 31.205,
+      "end": 31.505
+    },
+    {
+      "word": "second",
+      "start": 31.505,
+      "end": 31.885
+    },
+    {
+      "word": "CPU-only!",
+      "start": 31.885,
+      "end": 33.79
+    },
+    {
+      "word": "Clean",
+      "start": 33.9,
+      "end": 34.43
+    },
+    {
+      "word": "extension",
+      "start": 34.43,
+      "end": 34.95
+    },
+    {
+      "word": "hooks",
+      "start": 34.95,
+      "end": 35.27
+    },
+    {
+      "word": "are",
+      "start": 35.27,
+      "end": 35.51
+    },
+    {
+      "word": "ready",
+      "start": 35.51,
+      "end": 35.69
+    },
+    {
+      "word": "for",
+      "start": 35.69,
+      "end": 35.95
+    },
+    {
+      "word": "VoiceForge,",
+      "start": 35.95,
+      "end": 36.743
+    },
+    {
+      "word": "SceneForge,",
+      "start": 36.743,
+      "end": 37.537
+    },
+    {
+      "word": "StoryForge,",
+      "start": 37.537,
+      "end": 38.33
+    },
+    {
+      "word": "and",
+      "start": 38.33,
+      "end": 38.61
+    },
+    {
+      "word": "DirectorForge",
+      "start": 38.61,
+      "end": 39.35
+    },
+    {
+      "word": "without",
+      "start": 39.35,
+      "end": 39.77
+    },
+    {
+      "word": "rewriting",
+      "start": 39.77,
+      "end": 40.19
+    },
+    {
+      "word": "the",
+      "start": 40.19,
+      "end": 40.43
+    },
+    {
+      "word": "core",
+      "start": 40.43,
+      "end": 40.61
+    },
+    {
+      "word": "engine.",
+      "start": 40.61,
+      "end": 40.91
+    },
+    {
+      "word": "Watch",
+      "start": 42.09,
+      "end": 42.64
+    },
+    {
+      "word": "every",
+      "start": 42.64,
+      "end": 42.98
+    },
+    {
+      "word": "module",
+      "start": 42.98,
+      "end": 43.22
+    },
+    {
+      "word": "work",
+      "start": 43.22,
+      "end": 43.6
+    },
+    {
+      "word": "together",
+      "start": 43.6,
+      "end": 43.96
+    },
+    {
+      "word": "right",
+      "start": 43.96,
+      "end": 44.34
+    },
+    {
+      "word": "now",
+      "start": 44.34,
+      "end": 44.58
+    },
+    {
+      "word": "in",
+      "start": 44.58,
+      "end": 44.7
+    },
+    {
+      "word": "The",
+      "start": 44.7,
+      "end": 45.24
+    },
+    {
+      "word": "Explanation!",
+      "start": 45.24,
+      "end": 45.29
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "Real scenes are rarely just one label like angry or sad. Sometimes a character is thrilled and slightly nervous together.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s2",
+      "narration": "Snapping between isolated mood labels breaks continuity across lines and ignores how emotions fade slowly back toward calm.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s3",
+      "narration": "We track valence, arousal, confidence, tension, attention, and engagement as smooth design sliders \u2014 not psychological diagnoses \u2014 driving brows, blush, smiles, and posture lean.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s4",
+      "narration": "Transitions flow through curiosity, surprise, embarrassed happiness, worry, and relief with continuous posture adjustment.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s5",
+      "narration": "Note: these sliders are artistic controls, not human emotion measurements. Next, let's bring the eyes to life!",
+      "pause_after": 0.24
+    }
+  ]
+}

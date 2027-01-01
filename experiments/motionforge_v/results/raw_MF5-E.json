@@ -1,0 +1,43 @@
+{
+  "experiment_id": "MF5-E",
+  "video": "experiments/motionforge_v/videos/MF5-E.mp4",
+  "sheet": "experiments/motionforge_v/results/sheet_MF5-E.jpg",
+  "strip": "experiments/motionforge_v/results/strip_MF5-E.jpg",
+  "plot": "experiments/motionforge_v/results/plot_MF5-E.png",
+  "sha256": "7d4039cbced69d84a53530b00a32ee42adbe6c8f74e76a1da7fd05ca863f3b74",
+  "file_size_bytes": 2895613,
+  "duration_s": 14.0,
+  "sim_time_s": 0.053,
+  "render_time_s": 28.958,
+  "effective_fps": 14.5,
+  "qa": {
+    "passed": true,
+    "file_size_mb": 2.76,
+    "format_duration_s": 14.0,
+    "video_duration_s": 14.0,
+    "audio_duration_s": 13.952,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -17.7,
+    "true_peak_dbfs": -2.0,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  },
+  "blink_count": 8,
+  "mean_gaze_err": 0.0293
+}

@@ -1,0 +1,66 @@
+{
+  "character_id": "kavi",
+  "display_name": "Kavi",
+  "head_image_path": "experiments/motionforge_ii/parts/head.png",
+  "facing_sign": 1,
+  "eye_l": [
+    0.555,
+    0.545
+  ],
+  "eye_r": [
+    0.735,
+    0.555
+  ],
+  "brow_l": [
+    0.54,
+    0.452
+  ],
+  "brow_r": [
+    0.72,
+    0.46
+  ],
+  "mouth": [
+    0.66,
+    0.722
+  ],
+  "cheek_l": [
+    0.5,
+    0.64
+  ],
+  "cheek_r": [
+    0.73,
+    0.65
+  ],
+  "eye_r_norm_l": 0.068,
+  "eye_r_norm_r": 0.044,
+  "eye_h_norm": 0.056,
+  "mouth_width_norm": 0.145,
+  "jaw_y_range": [
+    0.735,
+    0.855
+  ],
+  "skin_rgb": [
+    254,
+    231,
+    210
+  ],
+  "hair_rgb": [
+    22,
+    26,
+    36
+  ],
+  "iris_rgb": [
+    228,
+    152,
+    24
+  ],
+  "capabilities": {
+    "brows": true,
+    "eyelids": true,
+    "pupils": true,
+    "mouth": true,
+    "jaw_warp": true,
+    "cheek_blush": true,
+    "head_pose": true
+  }
+}

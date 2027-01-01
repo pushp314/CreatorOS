@@ -1,0 +1,536 @@
+{
+  "words": [
+    {
+      "word": "If",
+      "start": 0.03,
+      "end": 0.44
+    },
+    {
+      "word": "a",
+      "start": 0.44,
+      "end": 0.6
+    },
+    {
+      "word": "character",
+      "start": 0.6,
+      "end": 0.88
+    },
+    {
+      "word": "jumps",
+      "start": 0.88,
+      "end": 1.34
+    },
+    {
+      "word": "straight",
+      "start": 1.34,
+      "end": 1.64
+    },
+    {
+      "word": "from",
+      "start": 1.64,
+      "end": 1.88
+    },
+    {
+      "word": "neutral",
+      "start": 1.88,
+      "end": 2.16
+    },
+    {
+      "word": "to",
+      "start": 2.16,
+      "end": 2.5
+    },
+    {
+      "word": "shocked",
+      "start": 2.5,
+      "end": 2.8
+    },
+    {
+      "word": "in",
+      "start": 2.8,
+      "end": 3.02
+    },
+    {
+      "word": "one",
+      "start": 3.02,
+      "end": 3.26
+    },
+    {
+      "word": "frame,",
+      "start": 3.26,
+      "end": 3.6
+    },
+    {
+      "word": "your",
+      "start": 3.94,
+      "end": 4.0
+    },
+    {
+      "word": "brain",
+      "start": 4.0,
+      "end": 4.36
+    },
+    {
+      "word": "instantly",
+      "start": 4.36,
+      "end": 4.92
+    },
+    {
+      "word": "feels",
+      "start": 4.92,
+      "end": 5.26
+    },
+    {
+      "word": "the",
+      "start": 5.26,
+      "end": 5.5
+    },
+    {
+      "word": "pop.",
+      "start": 5.5,
+      "end": 5.68
+    },
+    {
+      "word": "Real",
+      "start": 6.77,
+      "end": 7.34
+    },
+    {
+      "word": "acting",
+      "start": 7.34,
+      "end": 7.78
+    },
+    {
+      "word": "relies",
+      "start": 7.78,
+      "end": 8.24
+    },
+    {
+      "word": "on",
+      "start": 8.24,
+      "end": 8.62
+    },
+    {
+      "word": "subtle",
+      "start": 8.62,
+      "end": 8.9
+    },
+    {
+      "word": "intensity",
+      "start": 8.9,
+      "end": 9.5
+    },
+    {
+      "word": "\u2014",
+      "start": 9.5,
+      "end": 9.94
+    },
+    {
+      "word": "a",
+      "start": 9.94,
+      "end": 10.02
+    },
+    {
+      "word": "gentle",
+      "start": 10.02,
+      "end": 10.38
+    },
+    {
+      "word": "thirty",
+      "start": 10.38,
+      "end": 10.79
+    },
+    {
+      "word": "percent",
+      "start": 10.79,
+      "end": 11.2
+    },
+    {
+      "word": "smile",
+      "start": 11.2,
+      "end": 11.46
+    },
+    {
+      "word": "looks",
+      "start": 11.46,
+      "end": 11.86
+    },
+    {
+      "word": "far",
+      "start": 11.86,
+      "end": 12.18
+    },
+    {
+      "word": "more",
+      "start": 12.18,
+      "end": 12.38
+    },
+    {
+      "word": "natural",
+      "start": 12.38,
+      "end": 12.8
+    },
+    {
+      "word": "than",
+      "start": 12.8,
+      "end": 13.12
+    },
+    {
+      "word": "constant",
+      "start": 13.12,
+      "end": 13.6
+    },
+    {
+      "word": "exaggeration.",
+      "start": 13.6,
+      "end": 14.2
+    },
+    {
+      "word": "We",
+      "start": 15.535,
+      "end": 15.965
+    },
+    {
+      "word": "built",
+      "start": 15.965,
+      "end": 16.205
+    },
+    {
+      "word": "fifteen",
+      "start": 16.205,
+      "end": 16.765
+    },
+    {
+      "word": "reusable",
+      "start": 16.765,
+      "end": 17.325
+    },
+    {
+      "word": "presets",
+      "start": 17.325,
+      "end": 17.725
+    },
+    {
+      "word": "from",
+      "start": 17.725,
+      "end": 18.145
+    },
+    {
+      "word": "neutral",
+      "start": 18.145,
+      "end": 18.465
+    },
+    {
+      "word": "to",
+      "start": 18.465,
+      "end": 18.845
+    },
+    {
+      "word": "amused,",
+      "start": 18.845,
+      "end": 19.285
+    },
+    {
+      "word": "each",
+      "start": 19.285,
+      "end": 19.865
+    },
+    {
+      "word": "adjustable",
+      "start": 19.865,
+      "end": 20.305
+    },
+    {
+      "word": "from",
+      "start": 20.305,
+      "end": 20.725
+    },
+    {
+      "word": "zero",
+      "start": 20.725,
+      "end": 20.985
+    },
+    {
+      "word": "to",
+      "start": 20.985,
+      "end": 21.265
+    },
+    {
+      "word": "one",
+      "start": 21.265,
+      "end": 21.565
+    },
+    {
+      "word": "hundred",
+      "start": 21.565,
+      "end": 21.865
+    },
+    {
+      "word": "percent",
+      "start": 21.865,
+      "end": 22.165
+    },
+    {
+      "word": "with",
+      "start": 22.165,
+      "end": 22.425
+    },
+    {
+      "word": "cubic",
+      "start": 22.425,
+      "end": 22.665
+    },
+    {
+      "word": "transitions",
+      "start": 22.665,
+      "end": 23.325
+    },
+    {
+      "word": "that",
+      "start": 23.325,
+      "end": 23.725
+    },
+    {
+      "word": "blend",
+      "start": 23.725,
+      "end": 23.965
+    },
+    {
+      "word": "smoothly",
+      "start": 23.965,
+      "end": 24.625
+    },
+    {
+      "word": "even",
+      "start": 24.625,
+      "end": 24.985
+    },
+    {
+      "word": "when",
+      "start": 24.985,
+      "end": 25.225
+    },
+    {
+      "word": "interrupted.",
+      "start": 25.225,
+      "end": 25.645
+    },
+    {
+      "word": "Across",
+      "start": 26.975,
+      "end": 27.585
+    },
+    {
+      "word": "transitions",
+      "start": 27.585,
+      "end": 28.185
+    },
+    {
+      "word": "on",
+      "start": 28.185,
+      "end": 28.545
+    },
+    {
+      "word": "both",
+      "start": 28.545,
+      "end": 28.845
+    },
+    {
+      "word": "Kavi",
+      "start": 28.845,
+      "end": 29.205
+    },
+    {
+      "word": "and",
+      "start": 29.205,
+      "end": 29.505
+    },
+    {
+      "word": "Mira,",
+      "start": 29.505,
+      "end": 30.405
+    },
+    {
+      "word": "the",
+      "start": 30.405,
+      "end": 30.455
+    },
+    {
+      "word": "maximum",
+      "start": 30.405,
+      "end": 30.565
+    },
+    {
+      "word": "per-frame",
+      "start": 30.565,
+      "end": 31.105
+    },
+    {
+      "word": "jump",
+      "start": 31.105,
+      "end": 31.485
+    },
+    {
+      "word": "stayed",
+      "start": 31.485,
+      "end": 31.725
+    },
+    {
+      "word": "at",
+      "start": 31.725,
+      "end": 32.245
+    },
+    {
+      "word": "0.226",
+      "start": 32.245,
+      "end": 32.985
+    },
+    {
+      "word": "\u2014",
+      "start": 32.985,
+      "end": 33.725
+    },
+    {
+      "word": "silky",
+      "start": 33.725,
+      "end": 34.145
+    },
+    {
+      "word": "smooth",
+      "start": 34.145,
+      "end": 34.505
+    },
+    {
+      "word": "with",
+      "start": 34.505,
+      "end": 34.825
+    },
+    {
+      "word": "Mira's",
+      "start": 34.825,
+      "end": 35.505
+    },
+    {
+      "word": "white",
+      "start": 35.505,
+      "end": 35.625
+    },
+    {
+      "word": "sticker",
+      "start": 35.625,
+      "end": 35.925
+    },
+    {
+      "word": "halo",
+      "start": 35.925,
+      "end": 36.305
+    },
+    {
+      "word": "completely",
+      "start": 36.305,
+      "end": 36.845
+    },
+    {
+      "word": "removed!",
+      "start": 36.845,
+      "end": 37.325
+    },
+    {
+      "word": "Caveat:",
+      "start": 38.615,
+      "end": 39.225
+    },
+    {
+      "word": "these",
+      "start": 39.605,
+      "end": 39.655
+    },
+    {
+      "word": "are",
+      "start": 39.625,
+      "end": 39.865
+    },
+    {
+      "word": "hand-tuned",
+      "start": 39.865,
+      "end": 40.605
+    },
+    {
+      "word": "animation",
+      "start": 40.605,
+      "end": 41.145
+    },
+    {
+      "word": "presets,",
+      "start": 41.145,
+      "end": 41.585
+    },
+    {
+      "word": "not",
+      "start": 42.005,
+      "end": 42.055
+    },
+    {
+      "word": "motion-captured",
+      "start": 42.055,
+      "end": 42.865
+    },
+    {
+      "word": "human",
+      "start": 42.865,
+      "end": 43.225
+    },
+    {
+      "word": "acting.",
+      "start": 43.225,
+      "end": 43.605
+    },
+    {
+      "word": "Next,",
+      "start": 44.285,
+      "end": 44.425
+    },
+    {
+      "word": "let's",
+      "start": 44.605,
+      "end": 44.965
+    },
+    {
+      "word": "fix",
+      "start": 44.965,
+      "end": 45.015
+    },
+    {
+      "word": "lip",
+      "start": 44.965,
+      "end": 45.225
+    },
+    {
+      "word": "sync",
+      "start": 45.225,
+      "end": 45.485
+    },
+    {
+      "word": "with",
+      "start": 45.485,
+      "end": 45.745
+    },
+    {
+      "word": "real",
+      "start": 45.745,
+      "end": 46.025
+    },
+    {
+      "word": "speech",
+      "start": 46.025,
+      "end": 46.325
+    },
+    {
+      "word": "phonemes!",
+      "start": 46.325,
+      "end": 47.005
+    }
+  ],
+  "phrase_count": 34,
+  "event_count": 106
+}

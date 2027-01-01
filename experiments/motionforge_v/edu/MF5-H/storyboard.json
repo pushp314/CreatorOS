@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF5-H_edu",
+  "title": "10 Context-Aware Listening Reactions",
+  "raw_source": "experiments/motionforge_v/videos/MF5-H.mp4",
+  "total_duration_s": 42.65,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 7.515,
+      "heading": "What Should the Quiet Character Do?",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 7.515,
+      "end_s": 14.88,
+      "heading": "Mouth Flapping & Mirror Clones",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 14.88,
+      "end_s": 28.92,
+      "heading": "10 Delayed States + Strict Mouth Lock",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 28.92,
+      "end_s": 36.885,
+      "heading": "Believable Silent Feedback",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 36.885,
+      "end_s": 42.05,
+      "heading": "Limits & Next Step",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

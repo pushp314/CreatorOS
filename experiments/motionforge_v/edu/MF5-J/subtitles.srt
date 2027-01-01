@@ -1,0 +1,129 @@
+1
+00:00:00,030 --> 00:00:01,500
+If every character
+needed
+
+2
+00:00:01,520 --> 00:00:02,900
+a giant video
+diffusion
+
+3
+00:00:02,920 --> 00:00:04,320
+model, dialogue scenes
+
+4
+00:00:04,340 --> 00:00:05,000
+would crawl.
+
+5
+00:00:05,320 --> 00:00:06,600
+Watch how fast
+lightweight
+
+6
+00:00:06,620 --> 00:00:07,820
+procedural acting
+scales!
+
+7
+00:00:09,070 --> 00:00:10,380
+We split lip sync,
+
+8
+00:00:10,460 --> 00:00:10,960
+emotion,
+
+9
+00:00:11,700 --> 00:00:12,860
+expressions, eyes,
+acting,
+
+10
+00:00:13,040 --> 00:00:14,140
+and rendering into
+clean
+
+11
+00:00:14,160 --> 00:00:16,140
+reusable modules with
+JSON
+
+12
+00:00:16,160 --> 00:00:16,820
+configs.
+
+13
+00:00:17,835 --> 00:00:19,445
+One live hybrid rig
+
+14
+00:00:19,465 --> 00:00:21,765
+updates in 0.965
+
+15
+00:00:21,785 --> 00:00:22,345
+milliseconds.
+
+16
+00:00:23,025 --> 00:00:24,245
+Even eight
+simultaneous
+
+17
+00:00:24,265 --> 00:00:25,725
+Kavi and Mira heads
+
+18
+00:00:25,745 --> 00:00:28,425
+run in 7.306
+milliseconds
+
+19
+00:00:28,445 --> 00:00:29,665
+per frame —
+
+20
+00:00:29,685 --> 00:00:31,485
+over 137 frames per
+
+21
+00:00:31,505 --> 00:00:33,790
+second CPU-only!
+
+22
+00:00:33,900 --> 00:00:35,490
+Clean extension hooks
+are
+
+23
+00:00:35,510 --> 00:00:36,723
+ready for VoiceForge,
+
+24
+00:00:36,743 --> 00:00:38,310
+SceneForge,
+StoryForge,
+
+25
+00:00:38,330 --> 00:00:39,750
+and DirectorForge
+without
+
+26
+00:00:39,770 --> 00:00:40,910
+rewriting the core
+engine.
+
+27
+00:00:42,090 --> 00:00:43,580
+Watch every module
+work
+
+28
+00:00:43,600 --> 00:00:44,680
+together right now in
+
+29
+00:00:44,700 --> 00:00:45,290
+The Explanation!

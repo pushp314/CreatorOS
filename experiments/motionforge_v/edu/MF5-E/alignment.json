@@ -1,0 +1,476 @@
+{
+  "words": [
+    {
+      "word": "Even",
+      "start": 0.03,
+      "end": 0.54
+    },
+    {
+      "word": "with",
+      "start": 0.54,
+      "end": 0.82
+    },
+    {
+      "word": "perfect",
+      "start": 0.82,
+      "end": 1.26
+    },
+    {
+      "word": "lip",
+      "start": 1.26,
+      "end": 1.52
+    },
+    {
+      "word": "sync,",
+      "start": 1.52,
+      "end": 1.82
+    },
+    {
+      "word": "a",
+      "start": 2.06,
+      "end": 2.16
+    },
+    {
+      "word": "character",
+      "start": 2.16,
+      "end": 2.46
+    },
+    {
+      "word": "that",
+      "start": 2.46,
+      "end": 2.88
+    },
+    {
+      "word": "stares",
+      "start": 2.88,
+      "end": 3.12
+    },
+    {
+      "word": "straight",
+      "start": 3.12,
+      "end": 3.48
+    },
+    {
+      "word": "ahead",
+      "start": 3.48,
+      "end": 3.82
+    },
+    {
+      "word": "without",
+      "start": 3.82,
+      "end": 4.2
+    },
+    {
+      "word": "blinking",
+      "start": 4.2,
+      "end": 4.54
+    },
+    {
+      "word": "looks",
+      "start": 4.54,
+      "end": 4.92
+    },
+    {
+      "word": "instantly",
+      "start": 4.92,
+      "end": 5.52
+    },
+    {
+      "word": "unsettling.",
+      "start": 5.52,
+      "end": 6.08
+    },
+    {
+      "word": "People",
+      "start": 7.27,
+      "end": 7.8
+    },
+    {
+      "word": "shift",
+      "start": 7.8,
+      "end": 8.14
+    },
+    {
+      "word": "their",
+      "start": 8.14,
+      "end": 8.46
+    },
+    {
+      "word": "pupils",
+      "start": 8.46,
+      "end": 8.76
+    },
+    {
+      "word": "in",
+      "start": 8.76,
+      "end": 9.42
+    },
+    {
+      "word": "fast",
+      "start": 9.42,
+      "end": 9.52
+    },
+    {
+      "word": "ballistic",
+      "start": 9.52,
+      "end": 9.92
+    },
+    {
+      "word": "jumps",
+      "start": 9.92,
+      "end": 10.36
+    },
+    {
+      "word": "called",
+      "start": 10.36,
+      "end": 10.76
+    },
+    {
+      "word": "saccades,",
+      "start": 10.76,
+      "end": 11.32
+    },
+    {
+      "word": "and",
+      "start": 11.76,
+      "end": 11.81
+    },
+    {
+      "word": "the",
+      "start": 11.76,
+      "end": 11.84
+    },
+    {
+      "word": "head",
+      "start": 11.84,
+      "end": 12.14
+    },
+    {
+      "word": "follows",
+      "start": 12.14,
+      "end": 12.46
+    },
+    {
+      "word": "softly",
+      "start": 12.46,
+      "end": 12.96
+    },
+    {
+      "word": "a",
+      "start": 12.96,
+      "end": 13.18
+    },
+    {
+      "word": "fraction",
+      "start": 13.18,
+      "end": 13.5
+    },
+    {
+      "word": "of",
+      "start": 13.5,
+      "end": 13.82
+    },
+    {
+      "word": "a",
+      "start": 13.82,
+      "end": 13.92
+    },
+    {
+      "word": "second",
+      "start": 13.92,
+      "end": 14.16
+    },
+    {
+      "word": "later.",
+      "start": 14.16,
+      "end": 14.46
+    },
+    {
+      "word": "We",
+      "start": 15.685,
+      "end": 16.155
+    },
+    {
+      "word": "implemented",
+      "start": 16.155,
+      "end": 16.555
+    },
+    {
+      "word": "fast",
+      "start": 16.555,
+      "end": 17.035
+    },
+    {
+      "word": "eye",
+      "start": 17.035,
+      "end": 17.335
+    },
+    {
+      "word": "jumps,",
+      "start": 17.335,
+      "end": 17.635
+    },
+    {
+      "word": "lagged",
+      "start": 17.975,
+      "end": 18.175
+    },
+    {
+      "word": "head",
+      "start": 18.175,
+      "end": 18.495
+    },
+    {
+      "word": "follow,",
+      "start": 18.495,
+      "end": 18.855
+    },
+    {
+      "word": "seeded",
+      "start": 18.855,
+      "end": 19.335
+    },
+    {
+      "word": "asymmetric",
+      "start": 19.335,
+      "end": 20.035
+    },
+    {
+      "word": "blinking,",
+      "start": 20.035,
+      "end": 20.495
+    },
+    {
+      "word": "thinking",
+      "start": 21.015,
+      "end": 21.065
+    },
+    {
+      "word": "gaze",
+      "start": 21.015,
+      "end": 21.295
+    },
+    {
+      "word": "aversion,",
+      "start": 21.295,
+      "end": 21.815
+    },
+    {
+      "word": "surprise",
+      "start": 22.435,
+      "end": 22.515
+    },
+    {
+      "word": "blink",
+      "start": 22.515,
+      "end": 22.755
+    },
+    {
+      "word": "suppression,",
+      "start": 22.755,
+      "end": 23.215
+    },
+    {
+      "word": "and",
+      "start": 23.515,
+      "end": 23.635
+    },
+    {
+      "word": "brief",
+      "start": 23.635,
+      "end": 23.895
+    },
+    {
+      "word": "brow",
+      "start": 23.895,
+      "end": 24.215
+    },
+    {
+      "word": "flash",
+      "start": 24.215,
+      "end": 24.595
+    },
+    {
+      "word": "cues.",
+      "start": 24.595,
+      "end": 24.915
+    },
+    {
+      "word": "Next",
+      "start": 26.1,
+      "end": 26.63
+    },
+    {
+      "word": "to",
+      "start": 26.63,
+      "end": 27.13
+    },
+    {
+      "word": "static",
+      "start": 27.13,
+      "end": 27.21
+    },
+    {
+      "word": "staring",
+      "start": 27.21,
+      "end": 27.55
+    },
+    {
+      "word": "eyes,",
+      "start": 27.55,
+      "end": 27.93
+    },
+    {
+      "word": "the",
+      "start": 28.29,
+      "end": 28.34
+    },
+    {
+      "word": "responsive",
+      "start": 28.29,
+      "end": 28.77
+    },
+    {
+      "word": "side",
+      "start": 28.77,
+      "end": 29.19
+    },
+    {
+      "word": "tracks",
+      "start": 29.19,
+      "end": 29.55
+    },
+    {
+      "word": "targets",
+      "start": 29.55,
+      "end": 29.95
+    },
+    {
+      "word": "naturally",
+      "start": 29.95,
+      "end": 30.51
+    },
+    {
+      "word": "and",
+      "start": 30.51,
+      "end": 30.93
+    },
+    {
+      "word": "feels",
+      "start": 30.93,
+      "end": 31.23
+    },
+    {
+      "word": "noticeably",
+      "start": 31.23,
+      "end": 31.75
+    },
+    {
+      "word": "present",
+      "start": 31.75,
+      "end": 32.17
+    },
+    {
+      "word": "during",
+      "start": 32.17,
+      "end": 32.53
+    },
+    {
+      "word": "pauses.",
+      "start": 32.53,
+      "end": 32.87
+    },
+    {
+      "word": "Caveat:",
+      "start": 34.14,
+      "end": 34.75
+    },
+    {
+      "word": "these",
+      "start": 34.75,
+      "end": 35.31
+    },
+    {
+      "word": "microexpressions",
+      "start": 35.31,
+      "end": 36.09
+    },
+    {
+      "word": "are",
+      "start": 36.09,
+      "end": 36.45
+    },
+    {
+      "word": "designed",
+      "start": 36.45,
+      "end": 36.91
+    },
+    {
+      "word": "animation",
+      "start": 36.91,
+      "end": 37.39
+    },
+    {
+      "word": "cues,",
+      "start": 37.39,
+      "end": 37.97
+    },
+    {
+      "word": "not",
+      "start": 38.33,
+      "end": 38.39
+    },
+    {
+      "word": "psychological",
+      "start": 38.39,
+      "end": 38.97
+    },
+    {
+      "word": "detection.",
+      "start": 38.97,
+      "end": 39.67
+    },
+    {
+      "word": "Next,",
+      "start": 40.39,
+      "end": 40.44
+    },
+    {
+      "word": "let's",
+      "start": 40.63,
+      "end": 40.87
+    },
+    {
+      "word": "coordinate",
+      "start": 40.87,
+      "end": 41.21
+    },
+    {
+      "word": "head,",
+      "start": 41.21,
+      "end": 41.87
+    },
+    {
+      "word": "face,",
+      "start": 41.91,
+      "end": 42.23
+    },
+    {
+      "word": "and",
+      "start": 42.23,
+      "end": 42.47
+    },
+    {
+      "word": "body",
+      "start": 42.47,
+      "end": 42.69
+    },
+    {
+      "word": "together!",
+      "start": 42.69,
+      "end": 43.05
+    }
+  ],
+  "phrase_count": 32,
+  "event_count": 94
+}

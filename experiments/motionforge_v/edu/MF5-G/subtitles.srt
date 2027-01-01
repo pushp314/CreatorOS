@@ -1,0 +1,130 @@
+1
+00:00:00,030 --> 00:00:01,890
+We tested two cached
+
+2
+00:00:01,910 --> 00:00:03,620
+Apache-2.0 voice
+models on
+
+3
+00:00:03,640 --> 00:00:05,060
+the exact same
+surprised
+
+4
+00:00:05,080 --> 00:00:06,680
+question without using
+any
+
+5
+00:00:06,700 --> 00:00:07,640
+fake pitch shifting.
+
+6
+00:00:08,895 --> 00:00:10,425
+Kokoro relies on
+
+7
+00:00:10,445 --> 00:00:11,745
+punctuation and pacing
+
+8
+00:00:11,765 --> 00:00:13,245
+alone, while Qwen3-TTS
+
+9
+00:00:13,265 --> 00:00:15,505
+zero point six billion
+
+10
+00:00:15,525 --> 00:00:16,925
+accepts a natural text
+
+11
+00:00:16,945 --> 00:00:18,505
+instruction describing
+the
+
+12
+00:00:18,525 --> 00:00:18,825
+emotion.
+
+13
+00:00:20,110 --> 00:00:22,200
+Kokoro Puck
+synthesized in
+
+14
+00:00:22,220 --> 00:00:24,800
+4.52 seconds on M4.
+
+15
+00:00:24,820 --> 00:00:27,100
+Qwen3-TTS Aiden
+finished
+
+16
+00:00:27,120 --> 00:00:29,420
+in 12.44 seconds using
+
+17
+00:00:29,440 --> 00:00:30,000
+an explicit
+
+18
+00:00:30,020 --> 00:00:31,660
+surprised-curiosity
+prompt.
+
+19
+00:00:32,850 --> 00:00:34,360
+We keep each
+character's
+
+20
+00:00:34,380 --> 00:00:35,920
+voice identity locked
+and
+
+21
+00:00:35,940 --> 00:00:37,300
+leave deeper prosody
+and
+
+22
+00:00:37,320 --> 00:00:38,940
+multilingual synthesis
+for
+
+23
+00:00:38,960 --> 00:00:40,020
+our upcoming
+VoiceForge
+
+24
+00:00:40,040 --> 00:00:41,630
+programme.
+
+25
+00:00:41,740 --> 00:00:42,830
+Honest caveat:
+
+26
+00:00:43,530 --> 00:00:44,430
+automated timing
+passed,
+
+27
+00:00:44,810 --> 00:00:45,850
+but subjective
+emotional
+
+28
+00:00:45,870 --> 00:00:47,310
+quality still requires
+
+29
+00:00:47,330 --> 00:00:48,470
+human listening
+review.

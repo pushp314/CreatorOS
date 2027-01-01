@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF5-J_edu",
+  "title": "Scaling 8 Live Facial Rigs on Apple M4",
+  "raw_source": "experiments/motionforge_v/videos/MF5-J.mp4",
+  "total_duration_s": 46.975,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 9.04,
+      "heading": "How Fast Can 8 Expressive Heads Run?",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 9.04,
+      "end_s": 17.805,
+      "heading": "Modular Beats Monolithic",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 17.805,
+      "end_s": 33.87,
+      "heading": "Measured M4 CPU Throughput",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 33.87,
+      "end_s": 42.06,
+      "heading": "Ready for Future Forge Tools",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 42.06,
+      "end_s": 46.375,
+      "heading": "Final Showcase Next!",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

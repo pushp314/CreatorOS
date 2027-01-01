@@ -1,0 +1,21 @@
+{
+  "provider": "qwen3_tts",
+  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+  "license": "Apache-2.0",
+  "voice_id": "aiden",
+  "device": "mps",
+  "speed": 1.0,
+  "load_seconds": 2.835,
+  "gen_seconds": 5.459,
+  "segments": [
+    {
+      "id": "q_emo",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/results/audio/mf5g/qwen_emo/q_emo.wav",
+      "sample_rate": 24000,
+      "duration": 6.18,
+      "peak_amp": 0.71,
+      "text": "Wait a second... you actually built this entire animation rig on a laptop?!"
+    }
+  ],
+  "elapsed_seconds": 12.441
+}

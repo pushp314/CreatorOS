@@ -1,0 +1,9 @@
+[hook] When two animated characters talk, they need independent faces, separate voices, and clean handoffs between speaking turns.
+
+[problem] Without a turn director, characters talk over each other, steal the wrong voice, or react identically on the exact same frame.
+
+[method] Our director validates voice identities, enforces delayed non-identical reactions, and runs an automated negative test that catches overlapping speech immediately.
+
+[results] From greetings and explanations to disagreement and encouragement, Kavi and Mira stay visually distinct and strictly synchronized.
+
+[conclusion] Next, let's benchmark scaling the entire performance engine from one to eight live characters!

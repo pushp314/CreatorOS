@@ -1,0 +1,110 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:00.42,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}In{\r} a great conversation,
+Dialogue: 0,0:00:00.42,0:00:00.52,Default,,0,0,0,,In {\c&H0064D5FF&\fscx108\fscy108}a{\r} great conversation,
+Dialogue: 0,0:00:00.52,0:00:00.78,Default,,0,0,0,,In a {\c&H0064D5FF&\fscx108\fscy108}great{\r} conversation,
+Dialogue: 0,0:00:00.78,0:00:01.44,Default,,0,0,0,,In a great {\c&H0064D5FF&\fscx108\fscy108}conversation,{\r}
+Dialogue: 0,0:00:01.56,0:00:01.64,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}the{\r} listener is acting
+Dialogue: 0,0:00:01.64,0:00:01.88,Default,,0,0,0,,the {\c&H0064D5FF&\fscx108\fscy108}listener{\r} is acting
+Dialogue: 0,0:00:01.88,0:00:02.30,Default,,0,0,0,,the listener {\c&H0064D5FF&\fscx108\fscy108}is{\r} acting
+Dialogue: 0,0:00:02.30,0:00:02.52,Default,,0,0,0,,the listener is {\c&H0064D5FF&\fscx108\fscy108}acting{\r}
+Dialogue: 0,0:00:02.54,0:00:02.90,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}just{\r} as much as
+Dialogue: 0,0:00:02.90,0:00:03.08,Default,,0,0,0,,just {\c&H0064D5FF&\fscx108\fscy108}as{\r} much as
+Dialogue: 0,0:00:03.08,0:00:03.30,Default,,0,0,0,,just as {\c&H0064D5FF&\fscx108\fscy108}much{\r} as
+Dialogue: 0,0:00:03.30,0:00:03.48,Default,,0,0,0,,just as much {\c&H0064D5FF&\fscx108\fscy108}as{\r}
+Dialogue: 0,0:00:03.50,0:00:03.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}the{\r} speaker —
+Dialogue: 0,0:00:03.68,0:00:04.08,Default,,0,0,0,,the {\c&H0064D5FF&\fscx108\fscy108}speaker{\r} —
+Dialogue: 0,0:00:04.08,0:00:04.44,Default,,0,0,0,,the speaker {\c&H0064D5FF&\fscx108\fscy108}—{\r}
+Dialogue: 0,0:00:04.46,0:00:05.12,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}nodding,{\r} pondering, or
+Dialogue: 0,0:00:05.12,0:00:05.62,Default,,0,0,0,,nodding, {\c&H0064D5FF&\fscx108\fscy108}pondering,{\r} or
+Dialogue: 0,0:00:05.62,0:00:05.70,Default,,0,0,0,,nodding, pondering, {\c&H0064D5FF&\fscx108\fscy108}or{\r}
+Dialogue: 0,0:00:05.70,0:00:05.94,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}raising{\r} a brow.
+Dialogue: 0,0:00:05.94,0:00:06.16,Default,,0,0,0,,raising {\c&H0064D5FF&\fscx108\fscy108}a{\r} brow.
+Dialogue: 0,0:00:06.16,0:00:06.44,Default,,0,0,0,,raising a {\c&H0064D5FF&\fscx108\fscy108}brow.{\r}
+Dialogue: 0,0:00:07.54,0:00:08.07,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Bad{\r} rigs either leave
+Dialogue: 0,0:00:08.07,0:00:08.32,Default,,0,0,0,,Bad {\c&H0064D5FF&\fscx108\fscy108}rigs{\r} either leave
+Dialogue: 0,0:00:08.32,0:00:08.70,Default,,0,0,0,,Bad rigs {\c&H0064D5FF&\fscx108\fscy108}either{\r} leave
+Dialogue: 0,0:00:08.70,0:00:08.96,Default,,0,0,0,,Bad rigs either {\c&H0064D5FF&\fscx108\fscy108}leave{\r}
+Dialogue: 0,0:00:08.98,0:00:09.32,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}listeners{\r} frozen like
+Dialogue: 0,0:00:09.32,0:00:09.80,Default,,0,0,0,,listeners {\c&H0064D5FF&\fscx108\fscy108}frozen{\r} like
+Dialogue: 0,0:00:09.80,0:00:10.20,Default,,0,0,0,,listeners frozen {\c&H0064D5FF&\fscx108\fscy108}like{\r}
+Dialogue: 0,0:00:10.22,0:00:10.60,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}statues{\r} or flap their
+Dialogue: 0,0:00:10.60,0:00:11.08,Default,,0,0,0,,statues {\c&H0064D5FF&\fscx108\fscy108}or{\r} flap their
+Dialogue: 0,0:00:11.08,0:00:11.34,Default,,0,0,0,,statues or {\c&H0064D5FF&\fscx108\fscy108}flap{\r} their
+Dialogue: 0,0:00:11.34,0:00:11.58,Default,,0,0,0,,statues or flap {\c&H0064D5FF&\fscx108\fscy108}their{\r}
+Dialogue: 0,0:00:11.60,0:00:11.94,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}mouths{\r} awkwardly while
+Dialogue: 0,0:00:11.94,0:00:12.36,Default,,0,0,0,,mouths {\c&H0064D5FF&\fscx108\fscy108}awkwardly{\r} while
+Dialogue: 0,0:00:12.36,0:00:12.76,Default,,0,0,0,,mouths awkwardly {\c&H0064D5FF&\fscx108\fscy108}while{\r}
+Dialogue: 0,0:00:12.78,0:00:13.00,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}someone{\r} else is talking.
+Dialogue: 0,0:00:13.00,0:00:13.26,Default,,0,0,0,,someone {\c&H0064D5FF&\fscx108\fscy108}else{\r} is talking.
+Dialogue: 0,0:00:13.26,0:00:13.44,Default,,0,0,0,,someone else {\c&H0064D5FF&\fscx108\fscy108}is{\r} talking.
+Dialogue: 0,0:00:13.44,0:00:13.90,Default,,0,0,0,,someone else is {\c&H0064D5FF&\fscx108\fscy108}talking.{\r}
+Dialogue: 0,0:00:14.91,0:00:15.30,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} built ten reusable
+Dialogue: 0,0:00:15.30,0:00:15.54,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}built{\r} ten reusable
+Dialogue: 0,0:00:15.54,0:00:15.90,Default,,0,0,0,,We built {\c&H0064D5FF&\fscx108\fscy108}ten{\r} reusable
+Dialogue: 0,0:00:15.90,0:00:16.32,Default,,0,0,0,,We built ten {\c&H0064D5FF&\fscx108\fscy108}reusable{\r}
+Dialogue: 0,0:00:16.34,0:00:16.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}listening{\r} states on Mira
+Dialogue: 0,0:00:16.68,0:00:17.14,Default,,0,0,0,,listening {\c&H0064D5FF&\fscx108\fscy108}states{\r} on Mira
+Dialogue: 0,0:00:17.14,0:00:17.42,Default,,0,0,0,,listening states {\c&H0064D5FF&\fscx108\fscy108}on{\r} Mira
+Dialogue: 0,0:00:17.42,0:00:17.94,Default,,0,0,0,,listening states on {\c&H0064D5FF&\fscx108\fscy108}Mira{\r}
+Dialogue: 0,0:00:17.96,0:00:18.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}—{\r}
+Dialogue: 0,0:00:18.50,0:00:18.67,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}attentive,{\r}
+Dialogue: 0,0:00:19.22,0:00:19.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}curious,{\r} confused,
+Dialogue: 0,0:00:19.48,0:00:20.08,Default,,0,0,0,,curious, {\c&H0064D5FF&\fscx108\fscy108}confused,{\r}
+Dialogue: 0,0:00:20.72,0:00:21.02,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}agreeing,{\r} disagreeing,
+Dialogue: 0,0:00:21.02,0:00:21.70,Default,,0,0,0,,agreeing, {\c&H0064D5FF&\fscx108\fscy108}disagreeing,{\r}
+Dialogue: 0,0:00:22.26,0:00:22.43,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}surprised,{\r}
+Dialogue: 0,0:00:23.00,0:00:23.17,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}concerned,{\r}
+Dialogue: 0,0:00:23.60,0:00:23.77,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}amused,{\r}
+Dialogue: 0,0:00:24.24,0:00:24.40,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}distracted,{\r} and thinking —
+Dialogue: 0,0:00:24.40,0:00:24.50,Default,,0,0,0,,distracted, {\c&H0064D5FF&\fscx108\fscy108}and{\r} thinking —
+Dialogue: 0,0:00:24.50,0:00:24.86,Default,,0,0,0,,distracted, and {\c&H0064D5FF&\fscx108\fscy108}thinking{\r} —
+Dialogue: 0,0:00:24.86,0:00:25.26,Default,,0,0,0,,distracted, and thinking {\c&H0064D5FF&\fscx108\fscy108}—{\r}
+Dialogue: 0,0:00:25.28,0:00:25.42,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}with{\r} delayed reaction
+Dialogue: 0,0:00:25.42,0:00:25.74,Default,,0,0,0,,with {\c&H0064D5FF&\fscx108\fscy108}delayed{\r} reaction
+Dialogue: 0,0:00:25.74,0:00:26.24,Default,,0,0,0,,with delayed {\c&H0064D5FF&\fscx108\fscy108}reaction{\r}
+Dialogue: 0,0:00:26.26,0:00:26.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}onset{\r} and closed mouths.
+Dialogue: 0,0:00:26.68,0:00:27.02,Default,,0,0,0,,onset {\c&H0064D5FF&\fscx108\fscy108}and{\r} closed mouths.
+Dialogue: 0,0:00:27.02,0:00:27.34,Default,,0,0,0,,onset and {\c&H0064D5FF&\fscx108\fscy108}closed{\r} mouths.
+Dialogue: 0,0:00:27.34,0:00:27.82,Default,,0,0,0,,onset and closed {\c&H0064D5FF&\fscx108\fscy108}mouths.{\r}
+Dialogue: 0,0:00:28.95,0:00:29.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Even{\r} with zero audio
+Dialogue: 0,0:00:29.48,0:00:29.72,Default,,0,0,0,,Even {\c&H0064D5FF&\fscx108\fscy108}with{\r} zero audio
+Dialogue: 0,0:00:29.72,0:00:30.18,Default,,0,0,0,,Even with {\c&H0064D5FF&\fscx108\fscy108}zero{\r} audio
+Dialogue: 0,0:00:30.18,0:00:30.52,Default,,0,0,0,,Even with zero {\c&H0064D5FF&\fscx108\fscy108}audio{\r}
+Dialogue: 0,0:00:30.54,0:00:31.24,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}cues,{\r} you can immediately
+Dialogue: 0,0:00:31.24,0:00:31.29,Default,,0,0,0,,cues, {\c&H0064D5FF&\fscx108\fscy108}you{\r} can immediately
+Dialogue: 0,0:00:31.28,0:00:31.50,Default,,0,0,0,,cues, you {\c&H0064D5FF&\fscx108\fscy108}can{\r} immediately
+Dialogue: 0,0:00:31.50,0:00:31.84,Default,,0,0,0,,cues, you can {\c&H0064D5FF&\fscx108\fscy108}immediately{\r}
+Dialogue: 0,0:00:31.86,0:00:32.34,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}tell{\r} whether Mira agrees,
+Dialogue: 0,0:00:32.34,0:00:32.64,Default,,0,0,0,,tell {\c&H0064D5FF&\fscx108\fscy108}whether{\r} Mira agrees,
+Dialogue: 0,0:00:32.64,0:00:33.06,Default,,0,0,0,,tell whether {\c&H0064D5FF&\fscx108\fscy108}Mira{\r} agrees,
+Dialogue: 0,0:00:33.06,0:00:33.68,Default,,0,0,0,,tell whether Mira {\c&H0064D5FF&\fscx108\fscy108}agrees,{\r}
+Dialogue: 0,0:00:33.76,0:00:34.26,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}doubts,{\r} or needs a
+Dialogue: 0,0:00:34.26,0:00:34.36,Default,,0,0,0,,doubts, {\c&H0064D5FF&\fscx108\fscy108}or{\r} needs a
+Dialogue: 0,0:00:34.36,0:00:34.58,Default,,0,0,0,,doubts, or {\c&H0064D5FF&\fscx108\fscy108}needs{\r} a
+Dialogue: 0,0:00:34.58,0:00:34.78,Default,,0,0,0,,doubts, or needs {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:34.80,0:00:35.08,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}clearer{\r} explanation.
+Dialogue: 0,0:00:35.08,0:00:35.82,Default,,0,0,0,,clearer {\c&H0064D5FF&\fscx108\fscy108}explanation.{\r}
+Dialogue: 0,0:00:36.92,0:00:37.65,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} let's put Kavi
+Dialogue: 0,0:00:37.65,0:00:37.74,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}let's{\r} put Kavi
+Dialogue: 0,0:00:37.74,0:00:38.04,Default,,0,0,0,,Next, let's {\c&H0064D5FF&\fscx108\fscy108}put{\r} Kavi
+Dialogue: 0,0:00:38.04,0:00:38.28,Default,,0,0,0,,Next, let's put {\c&H0064D5FF&\fscx108\fscy108}Kavi{\r}
+Dialogue: 0,0:00:38.30,0:00:38.54,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} Mira together across
+Dialogue: 0,0:00:38.54,0:00:38.88,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}Mira{\r} together across
+Dialogue: 0,0:00:38.88,0:00:39.22,Default,,0,0,0,,and Mira {\c&H0064D5FF&\fscx108\fscy108}together{\r} across
+Dialogue: 0,0:00:39.22,0:00:39.66,Default,,0,0,0,,and Mira together {\c&H0064D5FF&\fscx108\fscy108}across{\r}
+Dialogue: 0,0:00:39.68,0:00:40.01,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}nine{\r} emotional scenarios!
+Dialogue: 0,0:00:40.01,0:00:40.47,Default,,0,0,0,,nine {\c&H0064D5FF&\fscx108\fscy108}emotional{\r} scenarios!
+Dialogue: 0,0:00:40.47,0:00:40.90,Default,,0,0,0,,nine emotional {\c&H0064D5FF&\fscx108\fscy108}scenarios!{\r}

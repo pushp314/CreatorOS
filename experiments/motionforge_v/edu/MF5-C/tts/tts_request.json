@@ -1,0 +1,33 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "Have you noticed animated mouths moving with sound, yet still missing closed lips on words like maybe and five?",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s2",
+      "narration": "A repeating mouth loop flapped 81.0 percent of the time during complete silence, and volume alone only shows four vague shapes.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s3",
+      "narration": "We fed our script through local espeak-ng to extract real IPA phonemes, aligned words via dynamic programming, gated silence to zero, and blended neighboring shapes early.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s4",
+      "narration": "Silence flapping fell to zero percent, all nine visemes triggered clearly, and closed M, B, P lips hit 100 percent accuracy.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s5",
+      "narration": "Limitation: word timing still relies on Whisper tiny, not neural phoneme forced alignment. Next, let's build a continuous emotion engine!",
+      "pause_after": 0.24
+    }
+  ]
+}

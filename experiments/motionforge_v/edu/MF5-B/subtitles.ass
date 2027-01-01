@@ -1,0 +1,120 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:00.44,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}If{\r} a character jumps
+Dialogue: 0,0:00:00.44,0:00:00.60,Default,,0,0,0,,If {\c&H0064D5FF&\fscx108\fscy108}a{\r} character jumps
+Dialogue: 0,0:00:00.60,0:00:00.88,Default,,0,0,0,,If a {\c&H0064D5FF&\fscx108\fscy108}character{\r} jumps
+Dialogue: 0,0:00:00.88,0:00:01.32,Default,,0,0,0,,If a character {\c&H0064D5FF&\fscx108\fscy108}jumps{\r}
+Dialogue: 0,0:00:01.34,0:00:01.64,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}straight{\r} from neutral to
+Dialogue: 0,0:00:01.64,0:00:01.88,Default,,0,0,0,,straight {\c&H0064D5FF&\fscx108\fscy108}from{\r} neutral to
+Dialogue: 0,0:00:01.88,0:00:02.16,Default,,0,0,0,,straight from {\c&H0064D5FF&\fscx108\fscy108}neutral{\r} to
+Dialogue: 0,0:00:02.16,0:00:02.48,Default,,0,0,0,,straight from neutral {\c&H0064D5FF&\fscx108\fscy108}to{\r}
+Dialogue: 0,0:00:02.50,0:00:02.80,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}shocked{\r} in one frame,
+Dialogue: 0,0:00:02.80,0:00:03.02,Default,,0,0,0,,shocked {\c&H0064D5FF&\fscx108\fscy108}in{\r} one frame,
+Dialogue: 0,0:00:03.02,0:00:03.26,Default,,0,0,0,,shocked in {\c&H0064D5FF&\fscx108\fscy108}one{\r} frame,
+Dialogue: 0,0:00:03.26,0:00:03.72,Default,,0,0,0,,shocked in one {\c&H0064D5FF&\fscx108\fscy108}frame,{\r}
+Dialogue: 0,0:00:03.94,0:00:04.00,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}your{\r} brain instantly feels
+Dialogue: 0,0:00:04.00,0:00:04.36,Default,,0,0,0,,your {\c&H0064D5FF&\fscx108\fscy108}brain{\r} instantly feels
+Dialogue: 0,0:00:04.36,0:00:04.92,Default,,0,0,0,,your brain {\c&H0064D5FF&\fscx108\fscy108}instantly{\r} feels
+Dialogue: 0,0:00:04.92,0:00:05.24,Default,,0,0,0,,your brain instantly {\c&H0064D5FF&\fscx108\fscy108}feels{\r}
+Dialogue: 0,0:00:05.26,0:00:05.50,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}the{\r} pop.
+Dialogue: 0,0:00:05.50,0:00:05.80,Default,,0,0,0,,the {\c&H0064D5FF&\fscx108\fscy108}pop.{\r}
+Dialogue: 0,0:00:06.77,0:00:07.34,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Real{\r} acting relies on
+Dialogue: 0,0:00:07.34,0:00:07.78,Default,,0,0,0,,Real {\c&H0064D5FF&\fscx108\fscy108}acting{\r} relies on
+Dialogue: 0,0:00:07.78,0:00:08.24,Default,,0,0,0,,Real acting {\c&H0064D5FF&\fscx108\fscy108}relies{\r} on
+Dialogue: 0,0:00:08.24,0:00:08.60,Default,,0,0,0,,Real acting relies {\c&H0064D5FF&\fscx108\fscy108}on{\r}
+Dialogue: 0,0:00:08.62,0:00:08.90,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}subtle{\r} intensity —
+Dialogue: 0,0:00:08.90,0:00:09.50,Default,,0,0,0,,subtle {\c&H0064D5FF&\fscx108\fscy108}intensity{\r} —
+Dialogue: 0,0:00:09.50,0:00:09.92,Default,,0,0,0,,subtle intensity {\c&H0064D5FF&\fscx108\fscy108}—{\r}
+Dialogue: 0,0:00:09.94,0:00:10.02,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}a{\r} gentle thirty percent
+Dialogue: 0,0:00:10.02,0:00:10.38,Default,,0,0,0,,a {\c&H0064D5FF&\fscx108\fscy108}gentle{\r} thirty percent
+Dialogue: 0,0:00:10.38,0:00:10.79,Default,,0,0,0,,a gentle {\c&H0064D5FF&\fscx108\fscy108}thirty{\r} percent
+Dialogue: 0,0:00:10.79,0:00:11.18,Default,,0,0,0,,a gentle thirty {\c&H0064D5FF&\fscx108\fscy108}percent{\r}
+Dialogue: 0,0:00:11.20,0:00:11.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}smile{\r} looks far more
+Dialogue: 0,0:00:11.46,0:00:11.86,Default,,0,0,0,,smile {\c&H0064D5FF&\fscx108\fscy108}looks{\r} far more
+Dialogue: 0,0:00:11.86,0:00:12.18,Default,,0,0,0,,smile looks {\c&H0064D5FF&\fscx108\fscy108}far{\r} more
+Dialogue: 0,0:00:12.18,0:00:12.36,Default,,0,0,0,,smile looks far {\c&H0064D5FF&\fscx108\fscy108}more{\r}
+Dialogue: 0,0:00:12.38,0:00:12.80,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}natural{\r} than constant
+Dialogue: 0,0:00:12.80,0:00:13.12,Default,,0,0,0,,natural {\c&H0064D5FF&\fscx108\fscy108}than{\r} constant
+Dialogue: 0,0:00:13.12,0:00:13.58,Default,,0,0,0,,natural than {\c&H0064D5FF&\fscx108\fscy108}constant{\r}
+Dialogue: 0,0:00:13.60,0:00:14.32,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}exaggeration.{\r}
+Dialogue: 0,0:00:15.54,0:00:15.96,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} built fifteen reusable
+Dialogue: 0,0:00:15.96,0:00:16.20,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}built{\r} fifteen reusable
+Dialogue: 0,0:00:16.20,0:00:16.76,Default,,0,0,0,,We built {\c&H0064D5FF&\fscx108\fscy108}fifteen{\r} reusable
+Dialogue: 0,0:00:16.76,0:00:17.30,Default,,0,0,0,,We built fifteen {\c&H0064D5FF&\fscx108\fscy108}reusable{\r}
+Dialogue: 0,0:00:17.32,0:00:17.73,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}presets{\r} from neutral to
+Dialogue: 0,0:00:17.73,0:00:18.14,Default,,0,0,0,,presets {\c&H0064D5FF&\fscx108\fscy108}from{\r} neutral to
+Dialogue: 0,0:00:18.14,0:00:18.46,Default,,0,0,0,,presets from {\c&H0064D5FF&\fscx108\fscy108}neutral{\r} to
+Dialogue: 0,0:00:18.46,0:00:18.82,Default,,0,0,0,,presets from neutral {\c&H0064D5FF&\fscx108\fscy108}to{\r}
+Dialogue: 0,0:00:18.84,0:00:19.28,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}amused,{\r} each adjustable
+Dialogue: 0,0:00:19.28,0:00:19.86,Default,,0,0,0,,amused, {\c&H0064D5FF&\fscx108\fscy108}each{\r} adjustable
+Dialogue: 0,0:00:19.86,0:00:20.28,Default,,0,0,0,,amused, each {\c&H0064D5FF&\fscx108\fscy108}adjustable{\r}
+Dialogue: 0,0:00:20.30,0:00:20.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}from{\r} zero to one
+Dialogue: 0,0:00:20.72,0:00:20.98,Default,,0,0,0,,from {\c&H0064D5FF&\fscx108\fscy108}zero{\r} to one
+Dialogue: 0,0:00:20.98,0:00:21.26,Default,,0,0,0,,from zero {\c&H0064D5FF&\fscx108\fscy108}to{\r} one
+Dialogue: 0,0:00:21.26,0:00:21.54,Default,,0,0,0,,from zero to {\c&H0064D5FF&\fscx108\fscy108}one{\r}
+Dialogue: 0,0:00:21.56,0:00:21.86,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}hundred{\r} percent with cubic
+Dialogue: 0,0:00:21.86,0:00:22.16,Default,,0,0,0,,hundred {\c&H0064D5FF&\fscx108\fscy108}percent{\r} with cubic
+Dialogue: 0,0:00:22.16,0:00:22.42,Default,,0,0,0,,hundred percent {\c&H0064D5FF&\fscx108\fscy108}with{\r} cubic
+Dialogue: 0,0:00:22.42,0:00:22.64,Default,,0,0,0,,hundred percent with {\c&H0064D5FF&\fscx108\fscy108}cubic{\r}
+Dialogue: 0,0:00:22.66,0:00:23.32,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}transitions{\r} that blend
+Dialogue: 0,0:00:23.32,0:00:23.72,Default,,0,0,0,,transitions {\c&H0064D5FF&\fscx108\fscy108}that{\r} blend
+Dialogue: 0,0:00:23.72,0:00:23.94,Default,,0,0,0,,transitions that {\c&H0064D5FF&\fscx108\fscy108}blend{\r}
+Dialogue: 0,0:00:23.96,0:00:24.62,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}smoothly{\r} even when
+Dialogue: 0,0:00:24.62,0:00:24.98,Default,,0,0,0,,smoothly {\c&H0064D5FF&\fscx108\fscy108}even{\r} when
+Dialogue: 0,0:00:24.98,0:00:25.20,Default,,0,0,0,,smoothly even {\c&H0064D5FF&\fscx108\fscy108}when{\r}
+Dialogue: 0,0:00:25.22,0:00:25.76,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}interrupted.{\r}
+Dialogue: 0,0:00:26.98,0:00:27.58,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Across{\r} transitions on both
+Dialogue: 0,0:00:27.58,0:00:28.18,Default,,0,0,0,,Across {\c&H0064D5FF&\fscx108\fscy108}transitions{\r} on both
+Dialogue: 0,0:00:28.18,0:00:28.54,Default,,0,0,0,,Across transitions {\c&H0064D5FF&\fscx108\fscy108}on{\r} both
+Dialogue: 0,0:00:28.54,0:00:28.82,Default,,0,0,0,,Across transitions on {\c&H0064D5FF&\fscx108\fscy108}both{\r}
+Dialogue: 0,0:00:28.84,0:00:29.20,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Kavi{\r} and Mira, the
+Dialogue: 0,0:00:29.20,0:00:29.50,Default,,0,0,0,,Kavi {\c&H0064D5FF&\fscx108\fscy108}and{\r} Mira, the
+Dialogue: 0,0:00:29.50,0:00:30.40,Default,,0,0,0,,Kavi and {\c&H0064D5FF&\fscx108\fscy108}Mira,{\r} the
+Dialogue: 0,0:00:30.40,0:00:30.48,Default,,0,0,0,,Kavi and Mira, {\c&H0064D5FF&\fscx108\fscy108}the{\r}
+Dialogue: 0,0:00:30.40,0:00:30.56,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}maximum{\r} per-frame jump
+Dialogue: 0,0:00:30.56,0:00:31.10,Default,,0,0,0,,maximum {\c&H0064D5FF&\fscx108\fscy108}per-frame{\r} jump
+Dialogue: 0,0:00:31.10,0:00:31.46,Default,,0,0,0,,maximum per-frame {\c&H0064D5FF&\fscx108\fscy108}jump{\r}
+Dialogue: 0,0:00:31.48,0:00:31.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}stayed{\r} at 0.226 —
+Dialogue: 0,0:00:31.72,0:00:32.24,Default,,0,0,0,,stayed {\c&H0064D5FF&\fscx108\fscy108}at{\r} 0.226 —
+Dialogue: 0,0:00:32.24,0:00:32.98,Default,,0,0,0,,stayed at {\c&H0064D5FF&\fscx108\fscy108}0.226{\r} —
+Dialogue: 0,0:00:32.98,0:00:33.70,Default,,0,0,0,,stayed at 0.226 {\c&H0064D5FF&\fscx108\fscy108}—{\r}
+Dialogue: 0,0:00:33.72,0:00:34.15,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}silky{\r} smooth with Mira's
+Dialogue: 0,0:00:34.15,0:00:34.51,Default,,0,0,0,,silky {\c&H0064D5FF&\fscx108\fscy108}smooth{\r} with Mira's
+Dialogue: 0,0:00:34.51,0:00:34.83,Default,,0,0,0,,silky smooth {\c&H0064D5FF&\fscx108\fscy108}with{\r} Mira's
+Dialogue: 0,0:00:34.83,0:00:35.48,Default,,0,0,0,,silky smooth with {\c&H0064D5FF&\fscx108\fscy108}Mira's{\r}
+Dialogue: 0,0:00:35.51,0:00:35.62,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}white{\r} sticker halo
+Dialogue: 0,0:00:35.62,0:00:35.92,Default,,0,0,0,,white {\c&H0064D5FF&\fscx108\fscy108}sticker{\r} halo
+Dialogue: 0,0:00:35.92,0:00:36.28,Default,,0,0,0,,white sticker {\c&H0064D5FF&\fscx108\fscy108}halo{\r}
+Dialogue: 0,0:00:36.30,0:00:36.84,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}completely{\r} removed!
+Dialogue: 0,0:00:36.84,0:00:37.44,Default,,0,0,0,,completely {\c&H0064D5FF&\fscx108\fscy108}removed!{\r}
+Dialogue: 0,0:00:38.62,0:00:39.34,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Caveat:{\r}
+Dialogue: 0,0:00:39.60,0:00:39.65,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}these{\r} are hand-tuned
+Dialogue: 0,0:00:39.62,0:00:39.86,Default,,0,0,0,,these {\c&H0064D5FF&\fscx108\fscy108}are{\r} hand-tuned
+Dialogue: 0,0:00:39.86,0:00:40.58,Default,,0,0,0,,these are {\c&H0064D5FF&\fscx108\fscy108}hand-tuned{\r}
+Dialogue: 0,0:00:40.60,0:00:41.14,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}animation{\r} presets, not
+Dialogue: 0,0:00:41.14,0:00:42.00,Default,,0,0,0,,animation {\c&H0064D5FF&\fscx108\fscy108}presets,{\r} not
+Dialogue: 0,0:00:42.00,0:00:42.08,Default,,0,0,0,,animation presets, {\c&H0064D5FF&\fscx108\fscy108}not{\r}
+Dialogue: 0,0:00:42.06,0:00:42.86,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}motion-captured{\r} human
+Dialogue: 0,0:00:42.86,0:00:43.20,Default,,0,0,0,,motion-captured {\c&H0064D5FF&\fscx108\fscy108}human{\r}
+Dialogue: 0,0:00:43.22,0:00:43.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}acting.{\r}
+Dialogue: 0,0:00:44.28,0:00:44.60,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} let's fix lip
+Dialogue: 0,0:00:44.60,0:00:44.96,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}let's{\r} fix lip
+Dialogue: 0,0:00:44.96,0:00:45.02,Default,,0,0,0,,Next, let's {\c&H0064D5FF&\fscx108\fscy108}fix{\r} lip
+Dialogue: 0,0:00:44.96,0:00:45.20,Default,,0,0,0,,Next, let's fix {\c&H0064D5FF&\fscx108\fscy108}lip{\r}
+Dialogue: 0,0:00:45.22,0:00:45.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}sync{\r} with real speech
+Dialogue: 0,0:00:45.48,0:00:45.74,Default,,0,0,0,,sync {\c&H0064D5FF&\fscx108\fscy108}with{\r} real speech
+Dialogue: 0,0:00:45.74,0:00:46.02,Default,,0,0,0,,sync with {\c&H0064D5FF&\fscx108\fscy108}real{\r} speech
+Dialogue: 0,0:00:46.02,0:00:46.30,Default,,0,0,0,,sync with real {\c&H0064D5FF&\fscx108\fscy108}speech{\r}
+Dialogue: 0,0:00:46.32,0:00:47.00,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}phonemes!{\r}

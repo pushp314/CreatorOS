@@ -1,0 +1,117 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:00.54,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Two{\r} distinct voices,
+Dialogue: 0,0:00:00.54,0:00:00.88,Default,,0,0,0,,Two {\c&H0064D5FF&\fscx108\fscy108}distinct{\r} voices,
+Dialogue: 0,0:00:00.88,0:00:01.48,Default,,0,0,0,,Two distinct {\c&H0064D5FF&\fscx108\fscy108}voices,{\r}
+Dialogue: 0,0:00:01.82,0:00:01.90,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}nine{\r} real speech visemes,
+Dialogue: 0,0:00:01.90,0:00:02.22,Default,,0,0,0,,nine {\c&H0064D5FF&\fscx108\fscy108}real{\r} speech visemes,
+Dialogue: 0,0:00:02.22,0:00:02.48,Default,,0,0,0,,nine real {\c&H0064D5FF&\fscx108\fscy108}speech{\r} visemes,
+Dialogue: 0,0:00:02.48,0:00:03.28,Default,,0,0,0,,nine real speech {\c&H0064D5FF&\fscx108\fscy108}visemes,{\r}
+Dialogue: 0,0:00:03.30,0:00:03.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}delayed{\r} listening
+Dialogue: 0,0:00:03.48,0:00:03.86,Default,,0,0,0,,delayed {\c&H0064D5FF&\fscx108\fscy108}listening{\r}
+Dialogue: 0,0:00:03.88,0:00:04.90,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}reactions,{\r} eye gaze,
+Dialogue: 0,0:00:04.90,0:00:04.96,Default,,0,0,0,,reactions, {\c&H0064D5FF&\fscx108\fscy108}eye{\r} gaze,
+Dialogue: 0,0:00:04.96,0:00:05.44,Default,,0,0,0,,reactions, eye {\c&H0064D5FF&\fscx108\fscy108}gaze,{\r}
+Dialogue: 0,0:00:05.50,0:00:06.06,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}blinking,{\r} and smooth
+Dialogue: 0,0:00:06.06,0:00:06.18,Default,,0,0,0,,blinking, {\c&H0064D5FF&\fscx108\fscy108}and{\r} smooth
+Dialogue: 0,0:00:06.18,0:00:06.36,Default,,0,0,0,,blinking, and {\c&H0064D5FF&\fscx108\fscy108}smooth{\r}
+Dialogue: 0,0:00:06.38,0:00:06.92,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}emotions{\r} —
+Dialogue: 0,0:00:06.92,0:00:07.22,Default,,0,0,0,,emotions {\c&H0064D5FF&\fscx108\fscy108}—{\r}
+Dialogue: 0,0:00:07.24,0:00:07.38,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}built{\r} locally for zero
+Dialogue: 0,0:00:07.38,0:00:07.70,Default,,0,0,0,,built {\c&H0064D5FF&\fscx108\fscy108}locally{\r} for zero
+Dialogue: 0,0:00:07.70,0:00:08.10,Default,,0,0,0,,built locally {\c&H0064D5FF&\fscx108\fscy108}for{\r} zero
+Dialogue: 0,0:00:08.10,0:00:08.97,Default,,0,0,0,,built locally for {\c&H0064D5FF&\fscx108\fscy108}zero{\r}
+Dialogue: 0,0:00:08.99,0:00:09.98,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}dollars!{\r}
+Dialogue: 0,0:00:09.99,0:00:10.64,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Mira{\r} looks confused when
+Dialogue: 0,0:00:10.64,0:00:10.92,Default,,0,0,0,,Mira {\c&H0064D5FF&\fscx108\fscy108}looks{\r} confused when
+Dialogue: 0,0:00:10.92,0:00:11.40,Default,,0,0,0,,Mira looks {\c&H0064D5FF&\fscx108\fscy108}confused{\r} when
+Dialogue: 0,0:00:11.40,0:00:11.78,Default,,0,0,0,,Mira looks confused {\c&H0064D5FF&\fscx108\fscy108}when{\r}
+Dialogue: 0,0:00:11.80,0:00:12.06,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Kavi{\r} mentions phonemes,
+Dialogue: 0,0:00:12.06,0:00:12.50,Default,,0,0,0,,Kavi {\c&H0064D5FF&\fscx108\fscy108}mentions{\r} phonemes,
+Dialogue: 0,0:00:12.50,0:00:13.42,Default,,0,0,0,,Kavi mentions {\c&H0064D5FF&\fscx108\fscy108}phonemes,{\r}
+Dialogue: 0,0:00:13.62,0:00:13.82,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Kavi{\r} reacts with
+Dialogue: 0,0:00:13.82,0:00:14.14,Default,,0,0,0,,Kavi {\c&H0064D5FF&\fscx108\fscy108}reacts{\r} with
+Dialogue: 0,0:00:14.14,0:00:14.44,Default,,0,0,0,,Kavi reacts {\c&H0064D5FF&\fscx108\fscy108}with{\r}
+Dialogue: 0,0:00:14.46,0:00:15.36,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}curiosity,{\r} and Mira's
+Dialogue: 0,0:00:15.36,0:00:15.52,Default,,0,0,0,,curiosity, {\c&H0064D5FF&\fscx108\fscy108}and{\r} Mira's
+Dialogue: 0,0:00:15.52,0:00:15.88,Default,,0,0,0,,curiosity, and {\c&H0064D5FF&\fscx108\fscy108}Mira's{\r}
+Dialogue: 0,0:00:15.90,0:00:16.26,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}mouth{\r} stays strictly
+Dialogue: 0,0:00:16.26,0:00:16.62,Default,,0,0,0,,mouth {\c&H0064D5FF&\fscx108\fscy108}stays{\r} strictly
+Dialogue: 0,0:00:16.62,0:00:17.05,Default,,0,0,0,,mouth stays {\c&H0064D5FF&\fscx108\fscy108}strictly{\r}
+Dialogue: 0,0:00:17.07,0:00:17.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}closed{\r} until her turn
+Dialogue: 0,0:00:17.48,0:00:17.74,Default,,0,0,0,,closed {\c&H0064D5FF&\fscx108\fscy108}until{\r} her turn
+Dialogue: 0,0:00:17.74,0:00:18.07,Default,,0,0,0,,closed until {\c&H0064D5FF&\fscx108\fscy108}her{\r} turn
+Dialogue: 0,0:00:18.07,0:00:18.23,Default,,0,0,0,,closed until her {\c&H0064D5FF&\fscx108\fscy108}turn{\r}
+Dialogue: 0,0:00:18.24,0:00:18.73,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}starts.{\r}
+Dialogue: 0,0:00:19.84,0:00:20.24,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} used Kokoro Puck
+Dialogue: 0,0:00:20.24,0:00:20.56,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}used{\r} Kokoro Puck
+Dialogue: 0,0:00:20.56,0:00:21.02,Default,,0,0,0,,We used {\c&H0064D5FF&\fscx108\fscy108}Kokoro{\r} Puck
+Dialogue: 0,0:00:21.02,0:00:21.30,Default,,0,0,0,,We used Kokoro {\c&H0064D5FF&\fscx108\fscy108}Puck{\r}
+Dialogue: 0,0:00:21.32,0:00:21.56,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} Kokoro Heart offline,
+Dialogue: 0,0:00:21.56,0:00:21.90,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}Kokoro{\r} Heart offline,
+Dialogue: 0,0:00:21.90,0:00:22.20,Default,,0,0,0,,and Kokoro {\c&H0064D5FF&\fscx108\fscy108}Heart{\r} offline,
+Dialogue: 0,0:00:22.20,0:00:22.66,Default,,0,0,0,,and Kokoro Heart {\c&H0064D5FF&\fscx108\fscy108}offline,{\r}
+Dialogue: 0,0:00:22.68,0:00:23.86,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}espeak-ng{\r} IPA phonemes,
+Dialogue: 0,0:00:23.86,0:00:24.40,Default,,0,0,0,,espeak-ng {\c&H0064D5FF&\fscx108\fscy108}IPA{\r} phonemes,
+Dialogue: 0,0:00:24.40,0:00:25.26,Default,,0,0,0,,espeak-ng IPA {\c&H0064D5FF&\fscx108\fscy108}phonemes,{\r}
+Dialogue: 0,0:00:25.60,0:00:25.66,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}DP{\r} script-forced subtitles
+Dialogue: 0,0:00:25.66,0:00:26.30,Default,,0,0,0,,DP {\c&H0064D5FF&\fscx108\fscy108}script-forced{\r} subtitles
+Dialogue: 0,0:00:26.30,0:00:26.78,Default,,0,0,0,,DP script-forced {\c&H0064D5FF&\fscx108\fscy108}subtitles{\r}
+Dialogue: 0,0:00:26.80,0:00:27.12,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}with{\r} zero typos, and
+Dialogue: 0,0:00:27.12,0:00:27.52,Default,,0,0,0,,with {\c&H0064D5FF&\fscx108\fscy108}zero{\r} typos, and
+Dialogue: 0,0:00:27.52,0:00:28.32,Default,,0,0,0,,with zero {\c&H0064D5FF&\fscx108\fscy108}typos,{\r} and
+Dialogue: 0,0:00:28.32,0:00:28.48,Default,,0,0,0,,with zero typos, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:28.50,0:00:28.66,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}the{\r} seven-layer priority
+Dialogue: 0,0:00:28.66,0:00:29.24,Default,,0,0,0,,the {\c&H0064D5FF&\fscx108\fscy108}seven-layer{\r} priority
+Dialogue: 0,0:00:29.24,0:00:29.74,Default,,0,0,0,,the seven-layer {\c&H0064D5FF&\fscx108\fscy108}priority{\r}
+Dialogue: 0,0:00:29.76,0:00:30.22,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}stack.{\r}
+Dialogue: 0,0:00:31.32,0:00:31.92,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Zero{\r} dual mouth-open
+Dialogue: 0,0:00:31.92,0:00:32.17,Default,,0,0,0,,Zero {\c&H0064D5FF&\fscx108\fscy108}dual{\r} mouth-open
+Dialogue: 0,0:00:32.17,0:00:32.74,Default,,0,0,0,,Zero dual {\c&H0064D5FF&\fscx108\fscy108}mouth-open{\r}
+Dialogue: 0,0:00:32.76,0:00:33.34,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}frames,{\r}
+Dialogue: 0,0:00:33.76,0:00:33.84,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}zero{\r} overlapping turns,
+Dialogue: 0,0:00:33.84,0:00:34.32,Default,,0,0,0,,zero {\c&H0064D5FF&\fscx108\fscy108}overlapping{\r} turns,
+Dialogue: 0,0:00:34.32,0:00:35.02,Default,,0,0,0,,zero overlapping {\c&H0064D5FF&\fscx108\fscy108}turns,{\r}
+Dialogue: 0,0:00:35.24,0:00:35.40,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}crisp{\r} halo-free Mira
+Dialogue: 0,0:00:35.40,0:00:35.84,Default,,0,0,0,,crisp {\c&H0064D5FF&\fscx108\fscy108}halo-free{\r} Mira
+Dialogue: 0,0:00:35.84,0:00:36.25,Default,,0,0,0,,crisp halo-free {\c&H0064D5FF&\fscx108\fscy108}Mira{\r}
+Dialogue: 0,0:00:36.28,0:00:36.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}cutout,{\r} and broadcast-safe
+Dialogue: 0,0:00:36.72,0:00:37.12,Default,,0,0,0,,cutout, {\c&H0064D5FF&\fscx108\fscy108}and{\r} broadcast-safe
+Dialogue: 0,0:00:37.12,0:00:37.74,Default,,0,0,0,,cutout, and {\c&H0064D5FF&\fscx108\fscy108}broadcast-safe{\r}
+Dialogue: 0,0:00:37.76,0:00:38.17,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}stereo{\r} audio.
+Dialogue: 0,0:00:38.17,0:00:38.60,Default,,0,0,0,,stereo {\c&H0064D5FF&\fscx108\fscy108}audio.{\r}
+Dialogue: 0,0:00:39.74,0:00:40.35,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Honest{\r} caveats:
+Dialogue: 0,0:00:40.35,0:00:40.93,Default,,0,0,0,,Honest {\c&H0064D5FF&\fscx108\fscy108}caveats:{\r}
+Dialogue: 0,0:00:41.33,0:00:41.38,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}neural{\r} lip-sync weights
+Dialogue: 0,0:00:41.38,0:00:41.85,Default,,0,0,0,,neural {\c&H0064D5FF&\fscx108\fscy108}lip-sync{\r} weights
+Dialogue: 0,0:00:41.85,0:00:42.15,Default,,0,0,0,,neural lip-sync {\c&H0064D5FF&\fscx108\fscy108}weights{\r}
+Dialogue: 0,0:00:42.17,0:00:42.63,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}remain{\r} absent and human
+Dialogue: 0,0:00:42.63,0:00:43.05,Default,,0,0,0,,remain {\c&H0064D5FF&\fscx108\fscy108}absent{\r} and human
+Dialogue: 0,0:00:43.05,0:00:43.47,Default,,0,0,0,,remain absent {\c&H0064D5FF&\fscx108\fscy108}and{\r} human
+Dialogue: 0,0:00:43.47,0:00:43.71,Default,,0,0,0,,remain absent and {\c&H0064D5FF&\fscx108\fscy108}human{\r}
+Dialogue: 0,0:00:43.73,0:00:44.15,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}listening{\r} review is
+Dialogue: 0,0:00:44.15,0:00:44.57,Default,,0,0,0,,listening {\c&H0064D5FF&\fscx108\fscy108}review{\r} is
+Dialogue: 0,0:00:44.57,0:00:44.83,Default,,0,0,0,,listening review {\c&H0064D5FF&\fscx108\fscy108}is{\r}
+Dialogue: 0,0:00:44.85,0:00:45.49,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}pending.{\r}
+Dialogue: 0,0:00:45.91,0:00:45.96,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next{\r} up in our
+Dialogue: 0,0:00:45.93,0:00:46.15,Default,,0,0,0,,Next {\c&H0064D5FF&\fscx108\fscy108}up{\r} in our
+Dialogue: 0,0:00:46.15,0:00:46.29,Default,,0,0,0,,Next up {\c&H0064D5FF&\fscx108\fscy108}in{\r} our
+Dialogue: 0,0:00:46.29,0:00:46.45,Default,,0,0,0,,Next up in {\c&H0064D5FF&\fscx108\fscy108}our{\r}
+Dialogue: 0,0:00:46.47,0:00:46.91,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}roadmap:{\r}
+Dialogue: 0,0:00:47.33,0:00:47.69,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}VoiceForge{\r} for richer
+Dialogue: 0,0:00:47.69,0:00:47.97,Default,,0,0,0,,VoiceForge {\c&H0064D5FF&\fscx108\fscy108}for{\r} richer
+Dialogue: 0,0:00:47.97,0:00:48.27,Default,,0,0,0,,VoiceForge for {\c&H0064D5FF&\fscx108\fscy108}richer{\r}
+Dialogue: 0,0:00:48.29,0:00:48.77,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}emotional{\r} speech!
+Dialogue: 0,0:00:48.77,0:00:49.21,Default,,0,0,0,,emotional {\c&H0064D5FF&\fscx108\fscy108}speech!{\r}

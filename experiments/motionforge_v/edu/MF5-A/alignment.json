@@ -1,0 +1,451 @@
+{
+  "words": [
+    {
+      "word": "Have",
+      "start": 0.03,
+      "end": 0.38
+    },
+    {
+      "word": "you",
+      "start": 0.38,
+      "end": 0.8
+    },
+    {
+      "word": "ever",
+      "start": 0.8,
+      "end": 0.85
+    },
+    {
+      "word": "wondered",
+      "start": 0.8,
+      "end": 1.06
+    },
+    {
+      "word": "how",
+      "start": 1.06,
+      "end": 1.54
+    },
+    {
+      "word": "anime",
+      "start": 1.54,
+      "end": 1.82
+    },
+    {
+      "word": "rigs",
+      "start": 1.82,
+      "end": 2.18
+    },
+    {
+      "word": "change",
+      "start": 2.18,
+      "end": 2.64
+    },
+    {
+      "word": "expressions",
+      "start": 2.64,
+      "end": 3.3
+    },
+    {
+      "word": "smoothly",
+      "start": 3.3,
+      "end": 3.9
+    },
+    {
+      "word": "without",
+      "start": 3.9,
+      "end": 4.4
+    },
+    {
+      "word": "redrawing",
+      "start": 4.4,
+      "end": 4.92
+    },
+    {
+      "word": "fifteen",
+      "start": 4.92,
+      "end": 5.44
+    },
+    {
+      "word": "separate",
+      "start": 5.44,
+      "end": 5.8
+    },
+    {
+      "word": "faces?",
+      "start": 5.8,
+      "end": 6.18
+    },
+    {
+      "word": "Switching",
+      "start": 7.395,
+      "end": 8.045
+    },
+    {
+      "word": "whole",
+      "start": 8.045,
+      "end": 8.325
+    },
+    {
+      "word": "expression",
+      "start": 8.325,
+      "end": 8.845
+    },
+    {
+      "word": "images",
+      "start": 8.845,
+      "end": 9.305
+    },
+    {
+      "word": "pops",
+      "start": 9.305,
+      "end": 9.645
+    },
+    {
+      "word": "abruptly",
+      "start": 9.645,
+      "end": 10.165
+    },
+    {
+      "word": "and",
+      "start": 10.165,
+      "end": 10.525
+    },
+    {
+      "word": "risks",
+      "start": 10.525,
+      "end": 10.745
+    },
+    {
+      "word": "changing",
+      "start": 10.745,
+      "end": 11.245
+    },
+    {
+      "word": "the",
+      "start": 11.245,
+      "end": 11.705
+    },
+    {
+      "word": "character's",
+      "start": 11.705,
+      "end": 12.025
+    },
+    {
+      "word": "identity",
+      "start": 12.025,
+      "end": 12.425
+    },
+    {
+      "word": "every",
+      "start": 12.425,
+      "end": 12.805
+    },
+    {
+      "word": "time.",
+      "start": 12.805,
+      "end": 13.405
+    },
+    {
+      "word": "We",
+      "start": 14.26,
+      "end": 14.67
+    },
+    {
+      "word": "built",
+      "start": 14.67,
+      "end": 14.95
+    },
+    {
+      "word": "a",
+      "start": 14.95,
+      "end": 15.19
+    },
+    {
+      "word": "reusable",
+      "start": 15.19,
+      "end": 15.59
+    },
+    {
+      "word": "JSON",
+      "start": 15.59,
+      "end": 16.63
+    },
+    {
+      "word": "facial",
+      "start": 16.63,
+      "end": 17.07
+    },
+    {
+      "word": "rig",
+      "start": 17.07,
+      "end": 17.39
+    },
+    {
+      "word": "combining",
+      "start": 17.39,
+      "end": 17.87
+    },
+    {
+      "word": "layered",
+      "start": 17.87,
+      "end": 18.33
+    },
+    {
+      "word": "brows,",
+      "start": 18.33,
+      "end": 18.93
+    },
+    {
+      "word": "eyelids,",
+      "start": 19.13,
+      "end": 19.51
+    },
+    {
+      "word": "pupils,",
+      "start": 19.69,
+      "end": 19.89
+    },
+    {
+      "word": "blush,",
+      "start": 20.21,
+      "end": 20.47
+    },
+    {
+      "word": "and",
+      "start": 20.61,
+      "end": 20.73
+    },
+    {
+      "word": "mouths",
+      "start": 20.73,
+      "end": 20.97
+    },
+    {
+      "word": "with",
+      "start": 20.97,
+      "end": 21.29
+    },
+    {
+      "word": "localized",
+      "start": 21.29,
+      "end": 21.75
+    },
+    {
+      "word": "jaw",
+      "start": 21.75,
+      "end": 22.25
+    },
+    {
+      "word": "warping",
+      "start": 22.25,
+      "end": 22.67
+    },
+    {
+      "word": "below",
+      "start": 22.67,
+      "end": 22.97
+    },
+    {
+      "word": "the",
+      "start": 22.97,
+      "end": 23.19
+    },
+    {
+      "word": "cheekbones.",
+      "start": 23.19,
+      "end": 23.67
+    },
+    {
+      "word": "One",
+      "start": 24.95,
+      "end": 25.52
+    },
+    {
+      "word": "head",
+      "start": 25.52,
+      "end": 25.76
+    },
+    {
+      "word": "runs",
+      "start": 25.76,
+      "end": 26.04
+    },
+    {
+      "word": "in",
+      "start": 26.04,
+      "end": 26.44
+    },
+    {
+      "word": "0.965",
+      "start": 26.44,
+      "end": 27.96
+    },
+    {
+      "word": "milliseconds",
+      "start": 27.96,
+      "end": 28.46
+    },
+    {
+      "word": "on",
+      "start": 28.46,
+      "end": 28.96
+    },
+    {
+      "word": "Apple",
+      "start": 28.96,
+      "end": 29.24
+    },
+    {
+      "word": "M4",
+      "start": 29.24,
+      "end": 29.98
+    },
+    {
+      "word": "CPU",
+      "start": 29.98,
+      "end": 30.4
+    },
+    {
+      "word": "while",
+      "start": 30.78,
+      "end": 30.9
+    },
+    {
+      "word": "keeping",
+      "start": 30.9,
+      "end": 31.26
+    },
+    {
+      "word": "Kavi",
+      "start": 31.26,
+      "end": 31.8
+    },
+    {
+      "word": "and",
+      "start": 31.8,
+      "end": 31.96
+    },
+    {
+      "word": "Mira's",
+      "start": 31.96,
+      "end": 32.78
+    },
+    {
+      "word": "original",
+      "start": 32.78,
+      "end": 32.83
+    },
+    {
+      "word": "line",
+      "start": 32.82,
+      "end": 33.18
+    },
+    {
+      "word": "art",
+      "start": 33.18,
+      "end": 33.52
+    },
+    {
+      "word": "completely",
+      "start": 33.52,
+      "end": 33.9
+    },
+    {
+      "word": "intact.",
+      "start": 33.9,
+      "end": 34.36
+    },
+    {
+      "word": "Limitation:",
+      "start": 35.615,
+      "end": 36.465
+    },
+    {
+      "word": "this",
+      "start": 36.805,
+      "end": 36.855
+    },
+    {
+      "word": "is",
+      "start": 36.845,
+      "end": 37.045
+    },
+    {
+      "word": "a",
+      "start": 37.045,
+      "end": 37.165
+    },
+    {
+      "word": "2D",
+      "start": 37.165,
+      "end": 37.685
+    },
+    {
+      "word": "layered",
+      "start": 37.685,
+      "end": 38.025
+    },
+    {
+      "word": "rig,",
+      "start": 38.025,
+      "end": 38.385
+    },
+    {
+      "word": "not",
+      "start": 38.665,
+      "end": 38.715
+    },
+    {
+      "word": "full",
+      "start": 38.685,
+      "end": 38.945
+    },
+    {
+      "word": "3D",
+      "start": 38.945,
+      "end": 39.465
+    },
+    {
+      "word": "mesh",
+      "start": 39.465,
+      "end": 39.645
+    },
+    {
+      "word": "topology.",
+      "start": 39.645,
+      "end": 40.245
+    },
+    {
+      "word": "Next,",
+      "start": 40.745,
+      "end": 40.925
+    },
+    {
+      "word": "let's",
+      "start": 41.045,
+      "end": 41.305
+    },
+    {
+      "word": "build",
+      "start": 41.305,
+      "end": 41.525
+    },
+    {
+      "word": "fifteen",
+      "start": 41.525,
+      "end": 42.045
+    },
+    {
+      "word": "blended",
+      "start": 42.045,
+      "end": 42.385
+    },
+    {
+      "word": "expressions!",
+      "start": 42.385,
+      "end": 42.985
+    }
+  ],
+  "phrase_count": 28,
+  "event_count": 89
+}

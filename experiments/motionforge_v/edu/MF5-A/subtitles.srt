@@ -1,0 +1,121 @@
+1
+00:00:00,030 --> 00:00:01,040
+Have you ever wondered
+
+2
+00:00:01,060 --> 00:00:02,620
+how anime rigs change
+
+3
+00:00:02,640 --> 00:00:03,880
+expressions smoothly
+
+4
+00:00:03,900 --> 00:00:05,420
+without redrawing
+fifteen
+
+5
+00:00:05,440 --> 00:00:06,180
+separate faces?
+
+6
+00:00:07,395 --> 00:00:08,825
+Switching whole
+expression
+
+7
+00:00:08,845 --> 00:00:10,505
+images pops abruptly
+and
+
+8
+00:00:10,525 --> 00:00:11,685
+risks changing the
+
+9
+00:00:11,705 --> 00:00:12,785
+character's identity
+every
+
+10
+00:00:12,805 --> 00:00:13,405
+time.
+
+11
+00:00:14,260 --> 00:00:15,570
+We built a reusable
+
+12
+00:00:15,590 --> 00:00:17,850
+JSON facial rig
+combining
+
+13
+00:00:17,870 --> 00:00:19,510
+layered brows,
+eyelids,
+
+14
+00:00:19,690 --> 00:00:20,950
+pupils, blush, and
+mouths
+
+15
+00:00:20,970 --> 00:00:22,650
+with localized jaw
+warping
+
+16
+00:00:22,670 --> 00:00:23,670
+below the cheekbones.
+
+17
+00:00:24,950 --> 00:00:26,420
+One head runs in
+
+18
+00:00:26,440 --> 00:00:28,940
+0.965 milliseconds on
+
+19
+00:00:28,960 --> 00:00:30,880
+Apple M4 CPU while
+
+20
+00:00:30,900 --> 00:00:32,760
+keeping Kavi and
+Mira's
+
+21
+00:00:32,780 --> 00:00:33,500
+original line art
+
+22
+00:00:33,520 --> 00:00:34,360
+completely intact.
+
+23
+00:00:35,615 --> 00:00:36,465
+Limitation:
+
+24
+00:00:36,805 --> 00:00:37,665
+this is a 2D
+
+25
+00:00:37,685 --> 00:00:38,925
+layered rig, not full
+
+26
+00:00:38,945 --> 00:00:40,245
+3D mesh topology.
+
+27
+00:00:40,745 --> 00:00:42,025
+Next, let's build
+fifteen
+
+28
+00:00:42,045 --> 00:00:42,985
+blended expressions!

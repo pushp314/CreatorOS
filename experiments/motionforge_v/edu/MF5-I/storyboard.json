@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF5-I_edu",
+  "title": "Multi-Character Emotional Turn-Taking",
+  "raw_source": "experiments/motionforge_v/videos/MF5-I.mp4",
+  "total_duration_s": 43.275,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 8.19,
+      "heading": "Two Voices, Two Moods, Zero Clashes",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 8.19,
+      "end_s": 16.53,
+      "heading": "Overlaps & Identical Faces",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 16.53,
+      "end_s": 27.795,
+      "heading": "ConversationDirector + Overlap Guard",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 27.795,
+      "end_s": 36.41,
+      "heading": "Nine Scenario Blueprints Ready",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 36.41,
+      "end_s": 42.675,
+      "heading": "Limits & Next Step",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

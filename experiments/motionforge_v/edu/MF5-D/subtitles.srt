@@ -1,0 +1,141 @@
+1
+00:00:00,030 --> 00:00:01,660
+Real scenes are rarely
+
+2
+00:00:01,680 --> 00:00:02,920
+just one label like
+
+3
+00:00:02,940 --> 00:00:04,060
+angry or sad.
+
+4
+00:00:04,500 --> 00:00:05,660
+Sometimes a character
+is
+
+5
+00:00:05,680 --> 00:00:06,700
+thrilled and slightly
+
+6
+00:00:06,720 --> 00:00:07,400
+nervous together.
+
+7
+00:00:08,645 --> 00:00:10,235
+Snapping between
+isolated
+
+8
+00:00:10,255 --> 00:00:11,495
+mood labels breaks
+
+9
+00:00:11,515 --> 00:00:13,095
+continuity across
+lines
+
+10
+00:00:13,115 --> 00:00:14,615
+and ignores how
+emotions
+
+11
+00:00:14,635 --> 00:00:16,035
+fade slowly back
+toward
+
+12
+00:00:16,055 --> 00:00:16,515
+calm.
+
+13
+00:00:17,560 --> 00:00:19,330
+We track valence,
+arousal,
+
+14
+00:00:20,090 --> 00:00:20,140
+confidence,
+
+15
+00:00:20,750 --> 00:00:21,670
+tension, attention,
+and
+
+16
+00:00:21,690 --> 00:00:22,910
+engagement as smooth
+
+17
+00:00:22,930 --> 00:00:24,210
+design sliders —
+
+18
+00:00:24,230 --> 00:00:24,930
+not psychological
+
+19
+00:00:24,950 --> 00:00:26,410
+diagnoses —
+
+20
+00:00:26,430 --> 00:00:27,500
+driving brows, blush,
+
+21
+00:00:27,610 --> 00:00:28,930
+smiles, and posture
+lean.
+
+22
+00:00:30,150 --> 00:00:31,640
+Transitions flow
+through
+
+23
+00:00:31,660 --> 00:00:33,160
+curiosity, surprise,
+
+24
+00:00:33,860 --> 00:00:34,360
+embarrassed happiness,
+
+25
+00:00:34,640 --> 00:00:36,280
+worry, and relief with
+
+26
+00:00:36,300 --> 00:00:36,740
+continuous posture
+
+27
+00:00:36,760 --> 00:00:37,200
+adjustment.
+
+28
+00:00:38,440 --> 00:00:39,010
+Note:
+
+29
+00:00:39,350 --> 00:00:40,430
+these sliders are
+artistic
+
+30
+00:00:40,450 --> 00:00:41,770
+controls, not human
+
+31
+00:00:41,790 --> 00:00:42,810
+emotion measurements.
+
+32
+00:00:43,210 --> 00:00:44,310
+Next, let's bring the
+
+33
+00:00:44,330 --> 00:00:45,090
+eyes to life!

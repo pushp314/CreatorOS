@@ -1,32 +1,22 @@
 # CreatorOS — Active Research Checkpoint (`docs/ACTIVE_RESEARCH_CHECKPOINT.md`)
 
-**Programme:** MotionForge IV — Operation Interactive Worlds, Character Coordination & Environmental Physics (**COMPLETE — Ready for Commit**)  
-**Branch:** `exp/motionforge-iv` (base: `exp/motionforge-iii` @ `c6c05ae`; `main` untouched @ `11226bd`)  
+**Programme:** MotionForge V — Operation Emotional Intelligence (**COMPLETE — Local `22/22` Verified; Drive `RS-0070..RS-0086` Resume Pending Quota Reset**)  
+**Branch:** `exp/motionforge-v` (base: `exp/motionforge-iv` @ `e959c8d`; `main` untouched @ `11226bd`)  
 **Updated:** 2027-01-01  
-**Resource Profile:** `eco_4gb` (AC attached, `183 GiB` SSD free)  
-**Highest Verified RS ID:** **`RS-0064`** (local & Drive synced; next available: **`RS-0065`**)
-
----
+**Highest Local RS ID:** **`RS-0086`** (`RS-0065..RS-0069` **`SYNCED`**, `RS-0070..RS-0086` **`VALIDATED` / Local Archived**; next: **`RS-0087`**)
 
 ## 1. Completed Milestones
+- [x] Phase 0 audit & branch `exp/motionforge-v` created
+- [x] Phase 1 docs written (`MOTIONFORGE_V_RESEARCH.md`, `FACIAL_ANIMATION_ARCHITECTURE.md`, `EMOTIONAL_PERFORMANCE_STANDARD.md`, `CHARACTER_VOICE_PROFILES.md`, `VISUAL_PERFORMANCE_QA.md`)
+- [x] All 8 MF5 modules + `kavi_face.json` + `mira_face.json` + zero-halo Mira cutouts (`4,057` / `20,313` px removed)
+- [x] `tests/test_motionforge_v.py` (`5/5` PASS in `.venv-core` & `.venv-mflux`) + M4 benchmarks (`0.965 ms/f` 1 head, `7.306 ms/f` 8 heads)
+- [x] Audio synthesis (`MF5-C`, `MF5-G` Kokoro `4.52s` vs Qwen3-TTS `12.44s`, `MF5-K` 6-turn `36.27s`)
+- [x] `11/11` raw demos (`MF5-A..MF5-K`) + `11/11` edu twins (`MF5-A_edu..MF5-K_edu`) rendered, QA PASS, visually inspected (`0` ASR typos)
+- [x] `22/22` archived locally (`RS-0065..RS-0086`); `RS-0065..RS-0069` **`SYNCED`** on Drive
+- [x] `experiments/motionforge_v/RESULTS.md`, `VOICEFORGE_HANDOFF.md`, `MOTIONFORGE_VI_HANDOFF.md`, memory docs updated
 
-- [x] Phase 0 ground truth audit & branch `exp/motionforge-iv` created
-- [x] Phase 1 `docs/ACTIVE_RESEARCH_CHECKPOINT.md` maintained
-- [x] Original second character `mira` generated & visually inspected (Apache-2.0, `kokoro/af_heart`, `60.81s`, `2.873 GB` MLX)
-- [x] All 10 MF4 core modules implemented (`collision.py`, `rigid_body.py`, `interaction.py`, `multi_char.py`, `navigation.py`, `env_physics.py`, `weather.py`, `event_audio.py`, `scene_graph.py`, `edu_composer_v4.py`)
-- [x] `tests/test_motionforge_iv.py` (`5/5` PASS) + `results/scalability.json` verified
-- [x] `9/9` raw benchmarks (`MF4-A..I`) rendered, QA PASS, visually inspected (`0.250–0.388 GB` RSS, `cool`, `<= -1.3 dBTP`)
-- [x] `9/9` educational twins (`MF4-A_edu..MF4-I_edu`) rendered with script-forced clean subtitles (`0` Whisper ASR typos), QA PASS, visually inspected (`44.3–53.1s`, `9.46–26.07 MB`, `-14.6..-14.8 LUFS`, `-2.3..-2.4 dBTP`)
-- [x] `18/18` archived & Drive-synced (`RS-0047..RS-0064`: `9` raw → `Non_Publishable/` `HOLD`, `9` edu → main `RS` `ALLOW_PUBLIC`, receipt `Render Sandbox/Reports/mf4_drive_sync_summary.json`)
-- [x] `experiments/motionforge_iv/RESULTS.md` + `docs/MOTIONFORGE_V_HANDOFF.md` + persistent memory docs updated
-
-## 2. Final Verification Gate (Next Step)
-
-- Run `memory_check`, `.venv-core` unit tests, `.venv-mflux` MF2/MF3/MF4 unit tests, and commit cleanly on `exp/motionforge-iv` (do NOT merge into `main`).
-
-## 3. Known External / Pending Items
-
-- Upload Manager Sheet (`1v_KhGdLlXN7umj6bAk9asM7-lqbw4XxtM1pmfhP3gOg`) returns `404` to local `gdrive` CLI.
-- `gdrive` CLI returns `md5: null`; byte-size verified on all 18 transfers.
-- Drive status is **`SYNCED`** (Apps Script `codev2.gs` owns YouTube `PUBLISHED` transition).
-- Live human playback & listening QA remains pending.
+## 2. Exact Resume Command for Remaining Drive Sync (`RS-0070..RS-0086`)
+```bash
+PYTHONPATH=. .venv-core/bin/python -m experiments.motionforge_v.archive_mf5 --skip-remote-check
+```
+*(Optional Drive cleanup: extra exact-size copy of `RS-0067` `1LcQCve53jGvKCTjCMwX9EpHbX7GpNv7r` left untouched for manual UI trash.)*

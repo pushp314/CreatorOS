@@ -1,0 +1,19 @@
+{
+  "text": "Wait a second... you actually built this entire animation rig on a laptop?!",
+  "kokoro": {
+    "voice": "kokoro/am_puck",
+    "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/results/audio/mf5g/kokoro/k_flat.wav",
+    "duration_s": 5.175,
+    "elapsed_s": 4.52,
+    "emotion_control": "punctuation_and_pacing_only"
+  },
+  "qwen_emo": {
+    "voice": "qwen3_tts/aiden",
+    "ok": true,
+    "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_v/results/audio/mf5g/qwen_emo/q_emo.wav",
+    "duration_s": 6.18,
+    "elapsed_s": 12.44,
+    "error": null,
+    "emotion_control": "instruct_text_conditioning"
+  }
+}

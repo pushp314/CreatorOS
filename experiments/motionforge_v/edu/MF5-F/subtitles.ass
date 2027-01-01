@@ -1,0 +1,104 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:00.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}A{\r} curious brow lift
+Dialogue: 0,0:00:00.48,0:00:00.86,Default,,0,0,0,,A {\c&H0064D5FF&\fscx108\fscy108}curious{\r} brow lift
+Dialogue: 0,0:00:00.86,0:00:01.16,Default,,0,0,0,,A curious {\c&H0064D5FF&\fscx108\fscy108}brow{\r} lift
+Dialogue: 0,0:00:01.16,0:00:01.46,Default,,0,0,0,,A curious brow {\c&H0064D5FF&\fscx108\fscy108}lift{\r}
+Dialogue: 0,0:00:01.48,0:00:01.78,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}hits{\r} twice as hard
+Dialogue: 0,0:00:01.78,0:00:02.12,Default,,0,0,0,,hits {\c&H0064D5FF&\fscx108\fscy108}twice{\r} as hard
+Dialogue: 0,0:00:02.12,0:00:02.38,Default,,0,0,0,,hits twice {\c&H0064D5FF&\fscx108\fscy108}as{\r} hard
+Dialogue: 0,0:00:02.38,0:00:02.60,Default,,0,0,0,,hits twice as {\c&H0064D5FF&\fscx108\fscy108}hard{\r}
+Dialogue: 0,0:00:02.62,0:00:02.78,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}when{\r} it pairs with
+Dialogue: 0,0:00:02.78,0:00:02.98,Default,,0,0,0,,when {\c&H0064D5FF&\fscx108\fscy108}it{\r} pairs with
+Dialogue: 0,0:00:02.98,0:00:03.20,Default,,0,0,0,,when it {\c&H0064D5FF&\fscx108\fscy108}pairs{\r} with
+Dialogue: 0,0:00:03.20,0:00:03.46,Default,,0,0,0,,when it pairs {\c&H0064D5FF&\fscx108\fscy108}with{\r}
+Dialogue: 0,0:00:03.48,0:00:03.60,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}a{\r} gentle head tilt
+Dialogue: 0,0:00:03.60,0:00:03.90,Default,,0,0,0,,a {\c&H0064D5FF&\fscx108\fscy108}gentle{\r} head tilt
+Dialogue: 0,0:00:03.90,0:00:04.20,Default,,0,0,0,,a gentle {\c&H0064D5FF&\fscx108\fscy108}head{\r} tilt
+Dialogue: 0,0:00:04.20,0:00:04.50,Default,,0,0,0,,a gentle head {\c&H0064D5FF&\fscx108\fscy108}tilt{\r}
+Dialogue: 0,0:00:04.52,0:00:04.88,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} a slight forward
+Dialogue: 0,0:00:04.88,0:00:04.98,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}a{\r} slight forward
+Dialogue: 0,0:00:04.98,0:00:05.26,Default,,0,0,0,,and a {\c&H0064D5FF&\fscx108\fscy108}slight{\r} forward
+Dialogue: 0,0:00:05.26,0:00:05.54,Default,,0,0,0,,and a slight {\c&H0064D5FF&\fscx108\fscy108}forward{\r}
+Dialogue: 0,0:00:05.56,0:00:06.06,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}lean.{\r}
+Dialogue: 0,0:00:07.02,0:00:07.45,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}When{\r} emotion, blinking,
+Dialogue: 0,0:00:07.45,0:00:07.87,Default,,0,0,0,,When {\c&H0064D5FF&\fscx108\fscy108}emotion,{\r} blinking,
+Dialogue: 0,0:00:07.87,0:00:08.51,Default,,0,0,0,,When emotion, {\c&H0064D5FF&\fscx108\fscy108}blinking,{\r}
+Dialogue: 0,0:00:08.53,0:00:09.09,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}gestures,{\r} and lip sync
+Dialogue: 0,0:00:09.09,0:00:09.37,Default,,0,0,0,,gestures, {\c&H0064D5FF&\fscx108\fscy108}and{\r} lip sync
+Dialogue: 0,0:00:09.37,0:00:09.57,Default,,0,0,0,,gestures, and {\c&H0064D5FF&\fscx108\fscy108}lip{\r} sync
+Dialogue: 0,0:00:09.57,0:00:09.81,Default,,0,0,0,,gestures, and lip {\c&H0064D5FF&\fscx108\fscy108}sync{\r}
+Dialogue: 0,0:00:09.83,0:00:10.19,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}all{\r} fight over the
+Dialogue: 0,0:00:10.19,0:00:10.39,Default,,0,0,0,,all {\c&H0064D5FF&\fscx108\fscy108}fight{\r} over the
+Dialogue: 0,0:00:10.39,0:00:10.65,Default,,0,0,0,,all fight {\c&H0064D5FF&\fscx108\fscy108}over{\r} the
+Dialogue: 0,0:00:10.65,0:00:10.87,Default,,0,0,0,,all fight over {\c&H0064D5FF&\fscx108\fscy108}the{\r}
+Dialogue: 0,0:00:10.89,0:00:11.07,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}same{\r} face channels, rigs
+Dialogue: 0,0:00:11.07,0:00:11.39,Default,,0,0,0,,same {\c&H0064D5FF&\fscx108\fscy108}face{\r} channels, rigs
+Dialogue: 0,0:00:11.39,0:00:12.23,Default,,0,0,0,,same face {\c&H0064D5FF&\fscx108\fscy108}channels,{\r} rigs
+Dialogue: 0,0:00:12.23,0:00:12.37,Default,,0,0,0,,same face channels, {\c&H0064D5FF&\fscx108\fscy108}rigs{\r}
+Dialogue: 0,0:00:12.39,0:00:12.69,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}flicker{\r} and snap.
+Dialogue: 0,0:00:12.69,0:00:12.97,Default,,0,0,0,,flicker {\c&H0064D5FF&\fscx108\fscy108}and{\r} snap.
+Dialogue: 0,0:00:12.97,0:00:13.33,Default,,0,0,0,,flicker and {\c&H0064D5FF&\fscx108\fscy108}snap.{\r}
+Dialogue: 0,0:00:14.34,0:00:14.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} built a seven-layer
+Dialogue: 0,0:00:14.72,0:00:14.96,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}built{\r} a seven-layer
+Dialogue: 0,0:00:14.96,0:00:15.26,Default,,0,0,0,,We built {\c&H0064D5FF&\fscx108\fscy108}a{\r} seven-layer
+Dialogue: 0,0:00:15.26,0:00:15.78,Default,,0,0,0,,We built a {\c&H0064D5FF&\fscx108\fscy108}seven-layer{\r}
+Dialogue: 0,0:00:15.80,0:00:16.36,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}priority{\r} stack combining
+Dialogue: 0,0:00:16.36,0:00:16.73,Default,,0,0,0,,priority {\c&H0064D5FF&\fscx108\fscy108}stack{\r} combining
+Dialogue: 0,0:00:16.73,0:00:17.10,Default,,0,0,0,,priority stack {\c&H0064D5FF&\fscx108\fscy108}combining{\r}
+Dialogue: 0,0:00:17.12,0:00:18.23,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}emotion,{\r} listening state,
+Dialogue: 0,0:00:18.23,0:00:18.28,Default,,0,0,0,,emotion, {\c&H0064D5FF&\fscx108\fscy108}listening{\r} state,
+Dialogue: 0,0:00:18.24,0:00:19.05,Default,,0,0,0,,emotion, listening {\c&H0064D5FF&\fscx108\fscy108}state,{\r}
+Dialogue: 0,0:00:19.30,0:00:19.36,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}acting{\r} patterns,
+Dialogue: 0,0:00:19.30,0:00:19.92,Default,,0,0,0,,acting {\c&H0064D5FF&\fscx108\fscy108}patterns,{\r}
+Dialogue: 0,0:00:20.28,0:00:20.40,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}scripted{\r} mood, micro-cues,
+Dialogue: 0,0:00:20.40,0:00:20.86,Default,,0,0,0,,scripted {\c&H0064D5FF&\fscx108\fscy108}mood,{\r} micro-cues,
+Dialogue: 0,0:00:20.86,0:00:21.52,Default,,0,0,0,,scripted mood, {\c&H0064D5FF&\fscx108\fscy108}micro-cues,{\r}
+Dialogue: 0,0:00:21.54,0:00:22.22,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}viseme{\r} mouth, and blink
+Dialogue: 0,0:00:22.22,0:00:22.58,Default,,0,0,0,,viseme {\c&H0064D5FF&\fscx108\fscy108}mouth,{\r} and blink
+Dialogue: 0,0:00:22.58,0:00:22.82,Default,,0,0,0,,viseme mouth, {\c&H0064D5FF&\fscx108\fscy108}and{\r} blink
+Dialogue: 0,0:00:22.82,0:00:23.10,Default,,0,0,0,,viseme mouth, and {\c&H0064D5FF&\fscx108\fscy108}blink{\r}
+Dialogue: 0,0:00:23.12,0:00:23.66,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}overrides{\r} cleanly.
+Dialogue: 0,0:00:23.66,0:00:24.26,Default,,0,0,0,,overrides {\c&H0064D5FF&\fscx108\fscy108}cleanly.{\r}
+Dialogue: 0,0:00:25.30,0:00:26.21,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Curious,{\r} confident,
+Dialogue: 0,0:00:26.21,0:00:26.75,Default,,0,0,0,,Curious, {\c&H0064D5FF&\fscx108\fscy108}confident,{\r}
+Dialogue: 0,0:00:27.31,0:00:27.77,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}nervous,{\r} happy,
+Dialogue: 0,0:00:27.77,0:00:27.94,Default,,0,0,0,,nervous, {\c&H0064D5FF&\fscx108\fscy108}happy,{\r}
+Dialogue: 0,0:00:28.47,0:00:28.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} disappointed patterns
+Dialogue: 0,0:00:28.47,0:00:28.52,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}disappointed{\r} patterns
+Dialogue: 0,0:00:28.47,0:00:28.91,Default,,0,0,0,,and disappointed {\c&H0064D5FF&\fscx108\fscy108}patterns{\r}
+Dialogue: 0,0:00:28.93,0:00:29.51,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}coordinate{\r} nods,
+Dialogue: 0,0:00:29.51,0:00:30.09,Default,,0,0,0,,coordinate {\c&H0064D5FF&\fscx108\fscy108}nods,{\r}
+Dialogue: 0,0:00:30.67,0:00:30.79,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}shakes,{\r} lean, and
+Dialogue: 0,0:00:30.79,0:00:31.21,Default,,0,0,0,,shakes, {\c&H0064D5FF&\fscx108\fscy108}lean,{\r} and
+Dialogue: 0,0:00:31.21,0:00:31.41,Default,,0,0,0,,shakes, lean, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:31.43,0:00:31.73,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}expression{\r} with zero
+Dialogue: 0,0:00:31.73,0:00:32.09,Default,,0,0,0,,expression {\c&H0064D5FF&\fscx108\fscy108}with{\r} zero
+Dialogue: 0,0:00:32.09,0:00:32.49,Default,,0,0,0,,expression with {\c&H0064D5FF&\fscx108\fscy108}zero{\r}
+Dialogue: 0,0:00:32.51,0:00:32.87,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}channel{\r} collisions.
+Dialogue: 0,0:00:32.87,0:00:33.31,Default,,0,0,0,,channel {\c&H0064D5FF&\fscx108\fscy108}collisions.{\r}
+Dialogue: 0,0:00:34.59,0:00:35.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} let's test
+Dialogue: 0,0:00:35.46,0:00:35.52,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}let's{\r} test
+Dialogue: 0,0:00:35.52,0:00:35.90,Default,,0,0,0,,Next, let's {\c&H0064D5FF&\fscx108\fscy108}test{\r}
+Dialogue: 0,0:00:35.92,0:00:36.42,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}expressive{\r} speech models
+Dialogue: 0,0:00:36.42,0:00:36.82,Default,,0,0,0,,expressive {\c&H0064D5FF&\fscx108\fscy108}speech{\r} models
+Dialogue: 0,0:00:36.82,0:00:37.16,Default,,0,0,0,,expressive speech {\c&H0064D5FF&\fscx108\fscy108}models{\r}
+Dialogue: 0,0:00:37.18,0:00:37.86,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}honestly{\r} —
+Dialogue: 0,0:00:37.86,0:00:38.15,Default,,0,0,0,,honestly {\c&H0064D5FF&\fscx108\fscy108}—{\r}
+Dialogue: 0,0:00:38.17,0:00:38.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Kokoro{\r} versus Qwen3-TTS
+Dialogue: 0,0:00:38.48,0:00:38.90,Default,,0,0,0,,Kokoro {\c&H0064D5FF&\fscx108\fscy108}versus{\r} Qwen3-TTS
+Dialogue: 0,0:00:38.90,0:00:40.20,Default,,0,0,0,,Kokoro versus {\c&H0064D5FF&\fscx108\fscy108}Qwen3-TTS{\r}
+Dialogue: 0,0:00:40.22,0:00:40.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}instruct{\r} prompts!
+Dialogue: 0,0:00:40.72,0:00:41.16,Default,,0,0,0,,instruct {\c&H0064D5FF&\fscx108\fscy108}prompts!{\r}

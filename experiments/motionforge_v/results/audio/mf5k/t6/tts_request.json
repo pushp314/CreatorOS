@@ -1,0 +1,13 @@
+{
+  "voice_id": "af_heart",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "t6",
+      "narration": "That feels so much more natural. Now let's explain it to everyone watching!",
+      "pause_after": 0.0
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[hook] We tested two cached Apache-2.0 voice models on the exact same surprised question without using any fake pitch shifting.
+
+[problem] Kokoro relies on punctuation and pacing alone, while Qwen3-TTS zero point six billion accepts a natural text instruction describing the emotion.
+
+[method] Kokoro Puck synthesized in 4.52 seconds on M4. Qwen3-TTS Aiden finished in 12.44 seconds using an explicit surprised-curiosity prompt.
+
+[results] We keep each character's voice identity locked and leave deeper prosody and multilingual synthesis for our upcoming VoiceForge programme.
+
+[conclusion] Honest caveat: automated timing passed, but subjective emotional quality still requires human listening review.

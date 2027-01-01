@@ -1,0 +1,33 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "A curious brow lift hits twice as hard when it pairs with a gentle head tilt and a slight forward lean.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s2",
+      "narration": "When emotion, blinking, gestures, and lip sync all fight over the same face channels, rigs flicker and snap.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s3",
+      "narration": "We built a seven-layer priority stack combining emotion, listening state, acting patterns, scripted mood, micro-cues, viseme mouth, and blink overrides cleanly.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s4",
+      "narration": "Curious, confident, nervous, happy, and disappointed patterns coordinate nods, shakes, lean, and expression with zero channel collisions.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s5",
+      "narration": "Next, let's test expressive speech models honestly \u2014 Kokoro versus Qwen3-TTS instruct prompts!",
+      "pause_after": 0.24
+    }
+  ]
+}

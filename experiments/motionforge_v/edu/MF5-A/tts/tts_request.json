@@ -1,0 +1,33 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "Have you ever wondered how anime rigs change expressions smoothly without redrawing fifteen separate faces?",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s2",
+      "narration": "Switching whole expression images pops abruptly and risks changing the character's identity every time.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s3",
+      "narration": "We built a reusable JSON facial rig combining layered brows, eyelids, pupils, blush, and mouths with localized jaw warping below the cheekbones.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s4",
+      "narration": "One head runs in 0.965 milliseconds on Apple M4 CPU while keeping Kavi and Mira's original line art completely intact.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s5",
+      "narration": "Limitation: this is a 2D layered rig, not full 3D mesh topology. Next, let's build fifteen blended expressions!",
+      "pause_after": 0.24
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "words": [
+    {
+      "word": "In",
+      "start": 0.03,
+      "end": 0.42
+    },
+    {
+      "word": "a",
+      "start": 0.42,
+      "end": 0.52
+    },
+    {
+      "word": "great",
+      "start": 0.52,
+      "end": 0.78
+    },
+    {
+      "word": "conversation,",
+      "start": 0.78,
+      "end": 1.32
+    },
+    {
+      "word": "the",
+      "start": 1.56,
+      "end": 1.64
+    },
+    {
+      "word": "listener",
+      "start": 1.64,
+      "end": 1.88
+    },
+    {
+      "word": "is",
+      "start": 1.88,
+      "end": 2.3
+    },
+    {
+      "word": "acting",
+      "start": 2.3,
+      "end": 2.54
+    },
+    {
+      "word": "just",
+      "start": 2.54,
+      "end": 2.9
+    },
+    {
+      "word": "as",
+      "start": 2.9,
+      "end": 3.08
+    },
+    {
+      "word": "much",
+      "start": 3.08,
+      "end": 3.3
+    },
+    {
+      "word": "as",
+      "start": 3.3,
+      "end": 3.5
+    },
+    {
+      "word": "the",
+      "start": 3.5,
+      "end": 3.68
+    },
+    {
+      "word": "speaker",
+      "start": 3.68,
+      "end": 4.08
+    },
+    {
+      "word": "\u2014",
+      "start": 4.08,
+      "end": 4.46
+    },
+    {
+      "word": "nodding,",
+      "start": 4.46,
+      "end": 4.68
+    },
+    {
+      "word": "pondering,",
+      "start": 5.12,
+      "end": 5.44
+    },
+    {
+      "word": "or",
+      "start": 5.62,
+      "end": 5.7
+    },
+    {
+      "word": "raising",
+      "start": 5.7,
+      "end": 5.94
+    },
+    {
+      "word": "a",
+      "start": 5.94,
+      "end": 6.16
+    },
+    {
+      "word": "brow.",
+      "start": 6.16,
+      "end": 6.32
+    },
+    {
+      "word": "Bad",
+      "start": 7.545,
+      "end": 8.075
+    },
+    {
+      "word": "rigs",
+      "start": 8.075,
+      "end": 8.315
+    },
+    {
+      "word": "either",
+      "start": 8.315,
+      "end": 8.695
+    },
+    {
+      "word": "leave",
+      "start": 8.695,
+      "end": 8.975
+    },
+    {
+      "word": "listeners",
+      "start": 8.975,
+      "end": 9.315
+    },
+    {
+      "word": "frozen",
+      "start": 9.315,
+      "end": 9.795
+    },
+    {
+      "word": "like",
+      "start": 9.795,
+      "end": 10.215
+    },
+    {
+      "word": "statues",
+      "start": 10.215,
+      "end": 10.595
+    },
+    {
+      "word": "or",
+      "start": 10.595,
+      "end": 11.075
+    },
+    {
+      "word": "flap",
+      "start": 11.075,
+      "end": 11.335
+    },
+    {
+      "word": "their",
+      "start": 11.335,
+      "end": 11.595
+    },
+    {
+      "word": "mouths",
+      "start": 11.595,
+      "end": 11.935
+    },
+    {
+      "word": "awkwardly",
+      "start": 11.935,
+      "end": 12.355
+    },
+    {
+      "word": "while",
+      "start": 12.355,
+      "end": 12.775
+    },
+    {
+      "word": "someone",
+      "start": 12.775,
+      "end": 12.995
+    },
+    {
+      "word": "else",
+      "start": 12.995,
+      "end": 13.255
+    },
+    {
+      "word": "is",
+      "start": 13.255,
+      "end": 13.435
+    },
+    {
+      "word": "talking.",
+      "start": 13.435,
+      "end": 13.775
+    },
+    {
+      "word": "We",
+      "start": 14.91,
+      "end": 15.3
+    },
+    {
+      "word": "built",
+      "start": 15.3,
+      "end": 15.54
+    },
+    {
+      "word": "ten",
+      "start": 15.54,
+      "end": 15.9
+    },
+    {
+      "word": "reusable",
+      "start": 15.9,
+      "end": 16.34
+    },
+    {
+      "word": "listening",
+      "start": 16.34,
+      "end": 16.68
+    },
+    {
+      "word": "states",
+      "start": 16.68,
+      "end": 17.14
+    },
+    {
+      "word": "on",
+      "start": 17.14,
+      "end": 17.42
+    },
+    {
+      "word": "Mira",
+      "start": 17.42,
+      "end": 17.96
+    },
+    {
+      "word": "\u2014",
+      "start": 17.96,
+      "end": 18.5
+    },
+    {
+      "word": "attentive,",
+      "start": 18.5,
+      "end": 18.55
+    },
+    {
+      "word": "curious,",
+      "start": 19.22,
+      "end": 19.27
+    },
+    {
+      "word": "confused,",
+      "start": 19.48,
+      "end": 19.96
+    },
+    {
+      "word": "agreeing,",
+      "start": 20.72,
+      "end": 20.77
+    },
+    {
+      "word": "disagreeing,",
+      "start": 21.02,
+      "end": 21.58
+    },
+    {
+      "word": "surprised,",
+      "start": 22.26,
+      "end": 22.31
+    },
+    {
+      "word": "concerned,",
+      "start": 23.0,
+      "end": 23.05
+    },
+    {
+      "word": "amused,",
+      "start": 23.6,
+      "end": 23.65
+    },
+    {
+      "word": "distracted,",
+      "start": 24.24,
+      "end": 24.29
+    },
+    {
+      "word": "and",
+      "start": 24.4,
+      "end": 24.5
+    },
+    {
+      "word": "thinking",
+      "start": 24.5,
+      "end": 24.86
+    },
+    {
+      "word": "\u2014",
+      "start": 24.86,
+      "end": 25.28
+    },
+    {
+      "word": "with",
+      "start": 25.28,
+      "end": 25.42
+    },
+    {
+      "word": "delayed",
+      "start": 25.42,
+      "end": 25.74
+    },
+    {
+      "word": "reaction",
+      "start": 25.74,
+      "end": 26.26
+    },
+    {
+      "word": "onset",
+      "start": 26.26,
+      "end": 26.68
+    },
+    {
+      "word": "and",
+      "start": 26.68,
+      "end": 27.02
+    },
+    {
+      "word": "closed",
+      "start": 27.02,
+      "end": 27.34
+    },
+    {
+      "word": "mouths.",
+      "start": 27.34,
+      "end": 27.7
+    },
+    {
+      "word": "Even",
+      "start": 28.95,
+      "end": 29.48
+    },
+    {
+      "word": "with",
+      "start": 29.48,
+      "end": 29.72
+    },
+    {
+      "word": "zero",
+      "start": 29.72,
+      "end": 30.18
+    },
+    {
+      "word": "audio",
+      "start": 30.18,
+      "end": 30.54
+    },
+    {
+      "word": "cues,",
+      "start": 30.54,
+      "end": 30.96
+    },
+    {
+      "word": "you",
+      "start": 31.24,
+      "end": 31.29
+    },
+    {
+      "word": "can",
+      "start": 31.28,
+      "end": 31.5
+    },
+    {
+      "word": "immediately",
+      "start": 31.5,
+      "end": 31.86
+    },
+    {
+      "word": "tell",
+      "start": 31.86,
+      "end": 32.34
+    },
+    {
+      "word": "whether",
+      "start": 32.34,
+      "end": 32.64
+    },
+    {
+      "word": "Mira",
+      "start": 32.64,
+      "end": 33.06
+    },
+    {
+      "word": "agrees,",
+      "start": 33.06,
+      "end": 33.56
+    },
+    {
+      "word": "doubts,",
+      "start": 33.76,
+      "end": 34.02
+    },
+    {
+      "word": "or",
+      "start": 34.26,
+      "end": 34.36
+    },
+    {
+      "word": "needs",
+      "start": 34.36,
+      "end": 34.58
+    },
+    {
+      "word": "a",
+      "start": 34.58,
+      "end": 34.8
+    },
+    {
+      "word": "clearer",
+      "start": 34.8,
+      "end": 35.08
+    },
+    {
+      "word": "explanation.",
+      "start": 35.08,
+      "end": 35.7
+    },
+    {
+      "word": "Next,",
+      "start": 36.915,
+      "end": 37.485
+    },
+    {
+      "word": "let's",
+      "start": 37.645,
+      "end": 37.745
+    },
+    {
+      "word": "put",
+      "start": 37.745,
+      "end": 38.045
+    },
+    {
+      "word": "Kavi",
+      "start": 38.045,
+      "end": 38.305
+    },
+    {
+      "word": "and",
+      "start": 38.305,
+      "end": 38.545
+    },
+    {
+      "word": "Mira",
+      "start": 38.545,
+      "end": 38.885
+    },
+    {
+      "word": "together",
+      "start": 38.885,
+      "end": 39.225
+    },
+    {
+      "word": "across",
+      "start": 39.225,
+      "end": 39.685
+    },
+    {
+      "word": "nine",
+      "start": 39.685,
+      "end": 40.005
+    },
+    {
+      "word": "emotional",
+      "start": 40.005,
+      "end": 40.465
+    },
+    {
+      "word": "scenarios!",
+      "start": 40.465,
+      "end": 40.905
+    }
+  ],
+  "phrase_count": 31,
+  "event_count": 96
+}

@@ -1,0 +1,71 @@
+{
+  "experiment_id": "MF5-C",
+  "video": "experiments/motionforge_v/videos/MF5-C.mp4",
+  "sheet": "experiments/motionforge_v/results/sheet_MF5-C.jpg",
+  "strip": "experiments/motionforge_v/results/strip_MF5-C.jpg",
+  "plot": "experiments/motionforge_v/results/plot_MF5-C.png",
+  "sha256": "72c5ce5d17d6e1b58b4f8616c36a05be6258d63e82e90e66dd6a972d091b8302",
+  "file_size_bytes": 2706357,
+  "duration_s": 9.475,
+  "sim_time_s": 0.829,
+  "render_time_s": 33.19,
+  "effective_fps": 8.56,
+  "qa": {
+    "passed": true,
+    "file_size_mb": 2.58,
+    "format_duration_s": 9.467,
+    "video_duration_s": 9.467,
+    "audio_duration_s": 9.433,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -14.9,
+    "true_peak_dbfs": -2.6,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  },
+  "comparison": {
+    "loop": {
+      "silence_flap_pct": 81.02,
+      "missed_speech_pct": 21.14,
+      "mbp_closure_hit_pct": 100.0,
+      "active_viseme_types": 5
+    },
+    "letter_naive": {
+      "silence_flap_pct": 0.0,
+      "missed_speech_pct": 11.38,
+      "mbp_closure_hit_pct": 100.0,
+      "active_viseme_types": 7
+    },
+    "rms_only": {
+      "silence_flap_pct": 0.0,
+      "missed_speech_pct": 0.0,
+      "mbp_closure_hit_pct": 100.0,
+      "active_viseme_types": 4
+    },
+    "hybrid_ipa": {
+      "silence_flap_pct": 0.0,
+      "missed_speech_pct": 13.82,
+      "mbp_closure_hit_pct": 100.0,
+      "active_viseme_types": 9
+    }
+  },
+  "silence_window": [
+    3.3,
+    4.5
+  ]
+}
