@@ -1,9 +1,9 @@
 # CreatorOS — Current State (`docs/CURRENT_STATE.md`)
 
-**Date:** 2027-01-01  
+**Date:** 2027-01-02  
 **Active Branch:** `exp/motionforge-v` (isolated from `main`; created from `exp/motionforge-iv` @ `e959c8d`)  
 **Stable Branch:** `main` / `origin/main` @ `11226bd6a633e67f19e317520a7b57655b9fb87e` (NOT merged)  
-**Highest Allocated RS ID:** **`RS-0086`** (`RS-0001..RS-0069` synced on Drive; `RS-0070..RS-0086` local archived pending shared Drive quota reset; next available: **`RS-0087`**)
+**Highest Allocated RS ID:** **`RS-0086`** (**`86/86` synced on Drive**; next available: **`RS-0087`**)
 
 ---
 
@@ -16,7 +16,7 @@
 | **Python envs** | `.venv-core` (`loguru`, `faster-whisper 1.2.1`, `soundfile`, `PIL`, `numpy`) · `.venv-kokoro` (`kokoro 0.9.4`) · `.venv-qwen-tts` (`qwen_tts 0.1.1`) · `.venv-mflux` (`mlx 0.32.5`, `cv2 5.1.0`, `PIL`, `numpy`, `torch 2.16.0`; NO `loguru`/`soundfile`) |
 | **Cached HF Models** | `flux2-klein-4b-mflux-q4` (Apache-2.0), `flux-1-schnell-mflux-q4` (Apache-2.0), `anima-turbo-mflux-q4` (NC), `Kokoro-82M` (Apache-2.0; `af_heart`, `am_michael`, `am_puck`, `bm_george`), `Qwen3-TTS-12Hz-0.6B-CustomVoice` (Apache-2.0), `Depth-Anything-V2-Small-hf` (Apache-2.0), `faster-whisper-small`/`tiny.en` (MIT), `BiRefNet_lite-ONNX`, `all-MiniLM-L6-v2` |
 | **Incomplete cache** | `mlx-community--MuseTalk-1.5-q4` contains only empty `refs/` (NOT usable offline) |
-| **Google Drive** | Main `RS` (`32` synced + `9` local-only pending quota): `Videos/` = `1JZMXiG014uKKsaiHKQ-LHW6g4tZnxbw-`, `Metadata/` = `1bkPF3rKnOkmptDXOHOZU5frK5gLYqRbl`. `Non_Publishable/` (`37` synced + `8` local-only pending quota; 1 extra exact-size `RS-0067` dup untouched): root `1EU4jNMlWmjVLDYp2yexYhwi5g7viXfF4`, `Videos/` = `11vqPUCIUjAbG-LSOxtlHLYn4iHdMuoAe`, `Metadata/` = `1HFfHaxElR__4rNNkN-rh0BSC7ZSymyle` |
+| **Google Drive** | **`86/86` synced** via `rclone:gdrive-personal` (personal free OAuth quota, ₹0). Main `RS`: `41` meta / `41` vid (`Videos/` = `1JZMXiG014uKKsaiHKQ-LHW6g4tZnxbw-`, `Metadata/` = `1bkPF3rKnOkmptDXOHOZU5frK5gLYqRbl`). `Non_Publishable/`: `45` meta / `46` vid (incl. 1 untouched exact `RS-0067` dup `1LcQCve53jGvKCTjCMwX9EpHbX7GpNv7r`). |
 | **Disk footprint** | `output/`: `903M` (untouched) · `trainingdata/`: `54M` (untouched) · `assets/`: `21M` · `Render Sandbox/`: `535M` · `experiments/motionforge_v/`: `275M` (videos gitignored) |
 
 ---
@@ -43,15 +43,15 @@
   - `emotion_engine.py` (`EXP-44`), `eye_behavior.py` (`EXP-45`), `acting_engine.py` (`EXP-46/50`), `dialogue_perf.py` (`EXP-47/48/49`): 6D smoothed emotion arcs, saccades/asymmetric blinks/eye-leads-head lag, 7-layer priority stack, 10 delayed listening states (`mouth=0.0`), 9 dialogue scenarios + overlap guard.
   - `prepare_mf5_audio.py` (`EXP-47`): Honest Apache-2.0 synthesis comparison (`kokoro/am_puck` `4.52s` pacing-only vs `qwen3_tts/aiden` `12.44s` `instruct` emotion conditioning).
   - Flagship `MF5-K` (*The Explanation*, `RS-0085`/`RS-0086`): `36.27s`, 6 alternating `am_puck`/`af_heart` turns, **`0` overlaps**, **`0` dual-mouth-open frames**, `-15.0 LUFS`, `-2.5 dBTP`, `0.269 GB` RSS, `cool`.
-  - Archive/QA: `22/22` rendered & automated QA passed (`RS-0065..RS-0086`); `RS-0065..RS-0069` `SYNCED`, `RS-0070..RS-0086` local archived pending shared Drive quota reset (`403 RATE_LIMIT_EXCEEDED`).
+  - Archive/QA: `22/22` rendered, automated QA passed, `11/11` edu publication audit passed (`0` `<`/`>` chars), **`22/22` `SYNCED` on Drive** (`RS-0065..RS-0086`; `memory_check`: `errors=0, warnings=12` legacy only).
 
 ---
 
 ## 3. Open Defects & Next Steps (See `docs/VOICEFORGE_HANDOFF.md` & `docs/MOTIONFORGE_VI_HANDOFF.md`)
 
-1. **Drive sync paused at `RS-0069` (shared OAuth quota `project_number:282635748054`, `403 RATE_LIMIT_EXCEEDED`):** Resume `RS-0070..RS-0086` with `PYTHONPATH=. .venv-core/bin/python -m experiments.motionforge_v.archive_mf5 --skip-remote-check`. Extra exact-size `RS-0067` copy (`1LcQCve53jGvKCTjCMwX9EpHbX7GpNv7r`, `4,614,496` B) left untouched for manual UI trash.
-2. **Human listening & full-playback QA pending** across `RS-0032..RS-0086`.
-3. **Upload Manager Sheet access (`404`):** Local `gdrive` CLI cannot read the Apps Script sheet; Drive files are `SYNCED`, not yet confirmed `PUBLISHED`.
+1. **Duplicate `RS-0067` on Drive (untouched):** `1LcQCve53jGvKCTjCMwX9EpHbX7GpNv7r` is byte-for-byte identical (SHA-256/MD5/size) to canonical `1vCgfwY3AzOMI05OOx4IlOth1iFUIkAcC` — pending founder manual UI trash.
+2. **Human listening & full-playback QA pending** across `RS-0032..RS-0086` (checklist prepared for `MF5-K`, `MF5-K_edu`, `MF5-C_edu`, `MF5-E_edu`, `MF5-I_edu`).
+3. **Upload Manager Sheet:** `RS-0001..0009, 0013` are `UPLOADED_PUBLIC`; `RS-0010..0012` hit `invalidDescription` (`->` arrow); `RS-0017` hit `uploadLimitExceeded` (10/day cap); all `RS-0019..0086` `ALLOW_PUBLIC` entries are clean and queued for `codev2.gs`. `SYNCED` ≠ `PUBLISHED`.
 4. **MF5 minor visual/metric caveats:** `MF5-B` reached `max_frame_jump=0.3666` on the fast 15-preset reel midpoint (vs `0.2255` single-transition bench cited in `MF5-B_edu`); `MF5-A_edu` / `MF5-D_edu` card headings clip slightly (`"Without Red"`, `"Nervous at O"`); `MF5-C` raw is `9.475s` (routed cleanly to `Non_Publishable/`).
 5. **Prior MF4 polish items:** Mira multi-view/articulated parts; `MF4-I` crate push lag, XPBD flag rounded tube, `MF4-C` torso lean visual rotation.
 6. **Legacy metadata warnings (`12`):** Historical `RS-0005`, `RS-0008..0012`, `RS-0017` kept untouched.

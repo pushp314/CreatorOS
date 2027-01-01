@@ -2,7 +2,7 @@
 
 **Repository:** `https://github.com/pushp314/creatoros`  
 **Copyright:** Pushp (MIT License for CreatorOS source code; models/assets retain upstream licenses)  
-**Last Updated:** 2027-01-01 (`exp/motionforge-iii`, branched from `exp/motionforge-ii` @ `96df763`)
+**Last Updated:** 2027-01-02 (`exp/motionforge-v` @ `8111650`, branched from `exp/motionforge-iv` @ `e959c8d`; `main` untouched @ `11226bd`)
 
 > **Fact-Status Legend:**  
 > - **[VERIFIED]** Confirmed directly from repository source, logs, tool outputs, or primary docs.  
@@ -82,10 +82,14 @@
 6. **MotionForge II v1 (RS-0018–RS-0023, commit `93c7da3`):** 14 cut RGBA parts, 17-bone FK/IK rig, Analytical 2-Bone IK (`0.64 µs` vs FABRIK `4.65 µs` vs CCD `14.43 µs`), fixed-dt `1/120s` physics, 8-state FSM, `0.431 px/f` grounded foot slide (`27.1×` vs FK), `0.24 GB` RSS.
 7. **MotionForge II Corrective (RS-0024–RS-0030, commit `695c16b`):** Exact `MotionForge.html` FK port + 9-state dark-grid suite (`sprint` added) + 1:1 skeleton-vs-Kavi side-by-side (`RS-0029`) + rooftop (`RS-0030`). Identified remaining defects (scarf collar bug at `t=10.90s`, `MF2-C` `6.078 px/f` foot slide, single-view 3/4 torso, `MF2-A` `-0.9 dBTP`, treadmill slide metric bug).
 8. **Drive Curation & Narrator (commit `96df763`):** Moved 17 short/duplicate/raw clips to `Non_Publishable/` on Drive; added `creatoros/sandbox_narrator.py` (Kokoro-82M experiment voiceover helper).
+9. **MotionForge III (RS-0031–RS-0046, commit `c6c05ae`):** Persistent memory + `memory_check.py`, `codev2.gs` `sandbox_publisher.py`, Kavi 4-view turnaround, LBS mesh, world-lock IK (`0.295 px/f`), 240 Hz PBD cloth, Kokoro `am_puck` + 6-expr/8-viseme face rig, anime principles.
+10. **MotionForge IV (RS-0047–RS-0064, commit `e959c8d`):** SAT collision + `SpatialHashGrid` (`22.0×`) + CCD, 240 Hz rigid bodies, prop handoff IK (`0.0 px`), **Mira** (`af_heart`), A\* pathfinding, XPBD vs spring (`0.786%` vs `446.881%`), 1,000-particle wind field, stereo material SFX, *"The Rooftop Delivery"*, script-forced captions (`0` ASR typos).
+11. **MotionForge V (RS-0065–RS-0086, commit `8111650`):** Character-agnostic 14-ch hybrid facial rig (`0.965 ms/f` 1 head / `7.306 ms/f` 8 heads CPU), zero-halo Mira (`int32` fix), 15 expressions × 3 intensities, local `espeak-ng 1.52.0` IPA 9-viseme lip sync (`0.0%` silence flap, `100.0%` `MBP`), DP script-to-Whisper alignment, 6D emotion engine, eye saccades/blinks, 7-layer acting stack, Kokoro vs Qwen3-TTS `instruct` comparison, 10 silent listening states, 9 multi-char scenarios, *"The Explanation"* (`MF5-K`, `0` overlaps).
+12. **Personal Drive Transport (₹0, 2027-01-01):** Configured `rclone:gdrive-personal` using founder's own free Google Cloud OAuth app (`~/.config/rclone/rclone.conf`, `chmod 600`, zero secrets in git) to bypass the `gdrive` plugin's shared `12,000 req/min` project quota. All **`86/86`** RS entries synced (`41` main, `45` NP + 1 untouched `RS-0067` dup).
 
 ---
 
 ## 5. Active Research Roadmap
 
-- **MotionForge III (current — `exp/motionforge-iii`):** Persistent memory + compliance checker, MF2 regression fixes, `EXP-26` multi-view Kavi, `EXP-27` deformable meshes (LBS), `EXP-28` world-space foot-lock locomotion (target `<= 1.216 px/f`), `EXP-29` improved secondary physics, `EXP-30` Kavi voice + facial/viseme lip-sync, `EXP-31` anime animation principles, 8 raw benchmark + 8 educational videos (`MF3-A`..`MF3-H`), independent review package.
-- **Future (`EXP-09`/`EXP-12`/Scene Graph):** Optional Pymunk rigid-body impacts, multi-character reusable rig JSON editor in Studio, DAG selective re-rendering, content-addressed cache, sustained thermal benchmark (`EXP-25`).
+- **Completed:** MotionForge I–V (`RS-0014..RS-0086`, all Drive-synced).
+- **Next (awaiting founder assignment — do NOT start automatically):** **VoiceForge** (`docs/VOICEFORGE_HANDOFF.md`) and **MotionForge VI** (`docs/MOTIONFORGE_VI_HANDOFF.md`), plus DAG selective re-rendering, content-addressed cache, and sustained thermal benchmark (`EXP-25`).
