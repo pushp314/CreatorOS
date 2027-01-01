@@ -1,0 +1,149 @@
+1
+00:00:00,000 --> 00:00:01,880
+Windblown scarves and
+hair
+
+2
+00:00:01,900 --> 00:00:03,120
+cell speed
+immediately,
+
+3
+00:00:03,500 --> 00:00:04,040
+and you do not
+
+4
+00:00:04,060 --> 00:00:05,060
+need a giant video
+
+5
+00:00:05,080 --> 00:00:06,540
+model to simulate
+them.
+
+6
+00:00:07,375 --> 00:00:09,195
+Naive Verlett rope
+stretch
+
+7
+00:00:09,215 --> 00:00:10,335
+wildly when a
+character
+
+8
+00:00:10,355 --> 00:00:11,615
+drops into a crouch
+
+9
+00:00:11,635 --> 00:00:12,695
+or collides with a
+
+10
+00:00:12,715 --> 00:00:14,075
+torso box placed right
+
+11
+00:00:14,095 --> 00:00:14,815
+over the neck anchor.
+
+12
+00:00:16,025 --> 00:00:18,125
+We run 240 Hertz
+
+13
+00:00:18,145 --> 00:00:18,805
+sub -steps with
+
+14
+00:00:18,825 --> 00:00:20,425
+interpolated anchors,
+push
+
+15
+00:00:20,445 --> 00:00:21,885
+lower cloth nodes
+outside
+
+16
+00:00:21,905 --> 00:00:22,825
+a chest capsule,
+
+17
+00:00:23,365 --> 00:00:24,505
+add traveling wave
+wind
+
+18
+00:00:24,525 --> 00:00:25,725
+flutter, and apply a
+
+19
+00:00:25,745 --> 00:00:26,685
+follow the leader
+length
+
+20
+00:00:26,705 --> 00:00:26,985
+lock.
+
+21
+00:00:28,175 --> 00:00:29,675
+Scarf back here and
+
+22
+00:00:29,695 --> 00:00:31,035
+both jacket hems
+respond
+
+23
+00:00:31,055 --> 00:00:31,735
+to bursts,
+
+24
+00:00:32,355 --> 00:00:33,475
+sudden stops, jumps,
+and
+
+25
+00:00:33,495 --> 00:00:34,455
+gusts while keeping
+
+26
+00:00:34,475 --> 00:00:35,655
+segment stretch right
+at
+
+27
+00:00:35,675 --> 00:00:36,555
+0%.
+
+28
+00:00:37,525 --> 00:00:39,445
+Limitation, these are
+2D
+
+29
+00:00:39,465 --> 00:00:40,585
+ribbons, so they
+cannot
+
+30
+00:00:40,605 --> 00:00:41,565
+wrap fully around
+
+31
+00:00:41,585 --> 00:00:43,045
+shoulders in 3D yet.
+
+32
+00:00:43,545 --> 00:00:44,205
+Next, we give Kavi
+
+33
+00:00:44,225 --> 00:00:45,185
+a voice and real
+
+34
+00:00:45,205 --> 00:00:46,185
+facial expressions.

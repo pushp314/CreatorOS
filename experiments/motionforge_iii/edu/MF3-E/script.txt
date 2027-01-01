@@ -1,0 +1,9 @@
+[hook] Wind-blown scarves and hair sell speed immediately — and you do not need a giant video model to simulate them.
+
+[problem] Naive Verlet ropes stretch wildly when a character drops into a crouch or collides with a torso box placed right over the neck anchor.
+
+[method] We run 240 hertz substeps with interpolated anchors, push lower cloth nodes outside a chest capsule, add traveling-wave wind flutter, and apply a follow-the-leader length lock.
+
+[results] Scarf, back hair, and both jacket hems respond to bursts, sudden stops, jumps, and gusts while keeping segment stretch right at zero percent.
+
+[conclusion] Limitation: these are 2D ribbons, so they cannot wrap fully around shoulders in 3D yet. Next, we give Kavi a voice and real facial expressions!

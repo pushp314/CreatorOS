@@ -1,0 +1,41 @@
+{
+  "edu_id": "MF3-B_edu",
+  "video": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/videos/MF3-B_edu.mp4",
+  "sheet": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/results/sheet_MF3-B_edu.jpg",
+  "duration_s": 50.9,
+  "word_count": 116,
+  "mean_mouth_open": 0.3302,
+  "talking_frames_pct": 73.9,
+  "qa": {
+    "passed": true,
+    "file_size_mb": 10.85,
+    "format_duration_s": 50.9,
+    "video_duration_s": 50.9,
+    "audio_duration_s": 50.859,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -14.6,
+    "true_peak_dbfs": -2.4,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  },
+  "sha256": "2db148b9353c8f260b2c0a1e387950b2eae6a2a148549cc85ffefdf310a77603",
+  "file_size_bytes": 11381378,
+  "tag2": "Character Consistency",
+  "title": "Generating Four Consistent Anime Views"
+}

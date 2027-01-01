@@ -1,0 +1,704 @@
+{
+  "edu_id": "MF3-D_edu",
+  "total_duration_s": 55.175,
+  "narration_wav": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-D/narration_full.wav",
+  "audio_master_m4a": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-D/audio_master.m4a",
+  "srt_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-D/subtitles.srt",
+  "ass_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-D/subtitles.ass",
+  "script_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-D/script.txt",
+  "audio_config_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-D/audio_config.json",
+  "segments": [
+    {
+      "id": "s1",
+      "beat": "hook",
+      "expression": "surprise",
+      "heading": "Why Does He Look Like He Is on Ice?",
+      "caption_note": "",
+      "text": "Why do animated characters often look like they are skating even when their legs swing? Let's fix foot sliding with math.",
+      "start_s": 0.0,
+      "end_s": 7.95,
+      "duration_s": 7.95,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-D/tts/s1.wav"
+    },
+    {
+      "id": "s2",
+      "beat": "problem",
+      "expression": "neutral",
+      "heading": "Forward Kinematics Cannot Lock Feet",
+      "caption_note": "",
+      "text": "Forward kinematics rotates hips and knees, so feet drift sideways with the body. Even our earlier IK test still slid over 6 pixels every frame.",
+      "start_s": 7.95,
+      "end_s": 18.65,
+      "duration_s": 10.7,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-D/tts/s2.wav"
+    },
+    {
+      "id": "s3",
+      "beat": "method",
+      "expression": "curiosity",
+      "heading": "Persistent World-Space Foot Locks",
+      "caption_note": "",
+      "text": "Now, the moment a heel touches the floor, we pin that exact world X coordinate until toe-off, then drop the pelvis slightly whenever a locked leg nears full reach.",
+      "start_s": 18.65,
+      "end_s": 29.425,
+      "duration_s": 10.775,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-D/tts/s3.wav"
+    },
+    {
+      "id": "s4",
+      "beat": "comparison",
+      "expression": "happy",
+      "heading": "Real Measured Foot-Slide Drop",
+      "caption_note": "",
+      "text": "Stance foot sliding fell from 11.839 pixels per frame in FK, and 6.08 in MotionForge two, down to 0.295 pixels per frame \u2014 a 95.1 percent reduction!",
+      "start_s": 29.425,
+      "end_s": 44.325,
+      "duration_s": 14.9,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-D/tts/s4.wav"
+    },
+    {
+      "id": "s5",
+      "beat": "conclusion",
+      "expression": "neutral",
+      "heading": "Limits & Next Test",
+      "caption_note": "",
+      "text": "Remaining limit: sharp start-stop transitions still show tiny release adjustments. Next, we put wind, inertia, and collisions into clothing physics!",
+      "start_s": 44.325,
+      "end_s": 54.575,
+      "duration_s": 10.25,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-D/tts/s5.wav"
+    }
+  ],
+  "words": [
+    {
+      "word": "Why",
+      "start": 0.0,
+      "end": 0.5
+    },
+    {
+      "word": "do",
+      "start": 0.5,
+      "end": 0.82
+    },
+    {
+      "word": "animated",
+      "start": 0.82,
+      "end": 1.18
+    },
+    {
+      "word": "characters",
+      "start": 1.18,
+      "end": 1.82
+    },
+    {
+      "word": "often",
+      "start": 1.82,
+      "end": 2.22
+    },
+    {
+      "word": "look",
+      "start": 2.22,
+      "end": 2.52
+    },
+    {
+      "word": "like",
+      "start": 2.52,
+      "end": 2.78
+    },
+    {
+      "word": "they",
+      "start": 2.78,
+      "end": 2.9
+    },
+    {
+      "word": "are",
+      "start": 2.9,
+      "end": 3.1
+    },
+    {
+      "word": "skating",
+      "start": 3.1,
+      "end": 3.4
+    },
+    {
+      "word": "even",
+      "start": 3.4,
+      "end": 3.76
+    },
+    {
+      "word": "when",
+      "start": 3.76,
+      "end": 3.92
+    },
+    {
+      "word": "their",
+      "start": 3.92,
+      "end": 4.12
+    },
+    {
+      "word": "legs",
+      "start": 4.12,
+      "end": 4.38
+    },
+    {
+      "word": "swing?",
+      "start": 4.38,
+      "end": 4.8
+    },
+    {
+      "word": "Let's",
+      "start": 5.0,
+      "end": 5.54
+    },
+    {
+      "word": "fix",
+      "start": 5.54,
+      "end": 5.59
+    },
+    {
+      "word": "footsliding",
+      "start": 5.58,
+      "end": 6.32
+    },
+    {
+      "word": "with",
+      "start": 6.32,
+      "end": 6.6
+    },
+    {
+      "word": "math.",
+      "start": 6.6,
+      "end": 6.86
+    },
+    {
+      "word": "Forward",
+      "start": 7.95,
+      "end": 8.63
+    },
+    {
+      "word": "kinematics",
+      "start": 8.63,
+      "end": 9.23
+    },
+    {
+      "word": "rotates",
+      "start": 9.23,
+      "end": 9.71
+    },
+    {
+      "word": "hips",
+      "start": 9.71,
+      "end": 10.05
+    },
+    {
+      "word": "and",
+      "start": 10.05,
+      "end": 10.33
+    },
+    {
+      "word": "knees,",
+      "start": 10.33,
+      "end": 10.65
+    },
+    {
+      "word": "so",
+      "start": 10.99,
+      "end": 11.04
+    },
+    {
+      "word": "feet",
+      "start": 11.03,
+      "end": 11.33
+    },
+    {
+      "word": "drift",
+      "start": 11.33,
+      "end": 11.71
+    },
+    {
+      "word": "sideways",
+      "start": 11.71,
+      "end": 12.15
+    },
+    {
+      "word": "with",
+      "start": 12.15,
+      "end": 12.49
+    },
+    {
+      "word": "the",
+      "start": 12.49,
+      "end": 12.69
+    },
+    {
+      "word": "body.",
+      "start": 12.69,
+      "end": 12.97
+    },
+    {
+      "word": "Even",
+      "start": 13.49,
+      "end": 13.57
+    },
+    {
+      "word": "our",
+      "start": 13.57,
+      "end": 13.77
+    },
+    {
+      "word": "earlier",
+      "start": 13.77,
+      "end": 14.15
+    },
+    {
+      "word": "IK",
+      "start": 14.15,
+      "end": 14.71
+    },
+    {
+      "word": "tests",
+      "start": 14.71,
+      "end": 15.05
+    },
+    {
+      "word": "still",
+      "start": 15.05,
+      "end": 15.49
+    },
+    {
+      "word": "slid",
+      "start": 15.49,
+      "end": 15.67
+    },
+    {
+      "word": "over",
+      "start": 15.67,
+      "end": 15.95
+    },
+    {
+      "word": "six",
+      "start": 15.95,
+      "end": 16.29
+    },
+    {
+      "word": "pixels",
+      "start": 16.29,
+      "end": 16.67
+    },
+    {
+      "word": "every",
+      "start": 16.67,
+      "end": 17.15
+    },
+    {
+      "word": "frame.",
+      "start": 17.15,
+      "end": 17.43
+    },
+    {
+      "word": "Now,",
+      "start": 18.65,
+      "end": 19.29
+    },
+    {
+      "word": "the",
+      "start": 19.41,
+      "end": 19.49
+    },
+    {
+      "word": "moment",
+      "start": 19.49,
+      "end": 19.75
+    },
+    {
+      "word": "a",
+      "start": 19.75,
+      "end": 19.97
+    },
+    {
+      "word": "heel",
+      "start": 19.97,
+      "end": 20.19
+    },
+    {
+      "word": "touches",
+      "start": 20.19,
+      "end": 20.51
+    },
+    {
+      "word": "the",
+      "start": 20.51,
+      "end": 20.87
+    },
+    {
+      "word": "floor,",
+      "start": 20.87,
+      "end": 21.13
+    },
+    {
+      "word": "we",
+      "start": 21.47,
+      "end": 21.55
+    },
+    {
+      "word": "pin",
+      "start": 21.55,
+      "end": 21.71
+    },
+    {
+      "word": "that",
+      "start": 21.71,
+      "end": 22.03
+    },
+    {
+      "word": "exact",
+      "start": 22.03,
+      "end": 22.47
+    },
+    {
+      "word": "World",
+      "start": 22.47,
+      "end": 22.79
+    },
+    {
+      "word": "X",
+      "start": 22.79,
+      "end": 23.11
+    },
+    {
+      "word": "coordinate",
+      "start": 23.11,
+      "end": 23.53
+    },
+    {
+      "word": "until",
+      "start": 23.53,
+      "end": 24.01
+    },
+    {
+      "word": "tow",
+      "start": 24.01,
+      "end": 24.27
+    },
+    {
+      "word": "off.",
+      "start": 24.27,
+      "end": 24.57
+    },
+    {
+      "word": "Then",
+      "start": 24.75,
+      "end": 24.95
+    },
+    {
+      "word": "drop",
+      "start": 24.95,
+      "end": 25.15
+    },
+    {
+      "word": "the",
+      "start": 25.15,
+      "end": 25.39
+    },
+    {
+      "word": "pelvis",
+      "start": 25.39,
+      "end": 25.75
+    },
+    {
+      "word": "slightly",
+      "start": 25.75,
+      "end": 26.19
+    },
+    {
+      "word": "whenever",
+      "start": 26.19,
+      "end": 26.65
+    },
+    {
+      "word": "a",
+      "start": 26.65,
+      "end": 27.07
+    },
+    {
+      "word": "locked",
+      "start": 27.07,
+      "end": 27.12
+    },
+    {
+      "word": "leg",
+      "start": 27.07,
+      "end": 27.37
+    },
+    {
+      "word": "nears",
+      "start": 27.37,
+      "end": 27.73
+    },
+    {
+      "word": "full",
+      "start": 27.73,
+      "end": 27.99
+    },
+    {
+      "word": "reach.",
+      "start": 27.99,
+      "end": 28.27
+    },
+    {
+      "word": "Stance",
+      "start": 29.425,
+      "end": 30.145
+    },
+    {
+      "word": "footsliding",
+      "start": 30.145,
+      "end": 30.825
+    },
+    {
+      "word": "fell",
+      "start": 30.825,
+      "end": 31.065
+    },
+    {
+      "word": "from",
+      "start": 31.065,
+      "end": 31.345
+    },
+    {
+      "word": "11",
+      "start": 31.345,
+      "end": 31.745
+    },
+    {
+      "word": ".839",
+      "start": 31.745,
+      "end": 32.785
+    },
+    {
+      "word": "pixels",
+      "start": 32.785,
+      "end": 33.165
+    },
+    {
+      "word": "per",
+      "start": 33.165,
+      "end": 33.545
+    },
+    {
+      "word": "frame",
+      "start": 33.545,
+      "end": 33.825
+    },
+    {
+      "word": "in",
+      "start": 33.825,
+      "end": 34.105
+    },
+    {
+      "word": "FK",
+      "start": 34.105,
+      "end": 34.685
+    },
+    {
+      "word": "and",
+      "start": 34.685,
+      "end": 34.965
+    },
+    {
+      "word": "6",
+      "start": 34.965,
+      "end": 35.245
+    },
+    {
+      "word": ".08",
+      "start": 35.245,
+      "end": 36.005
+    },
+    {
+      "word": "in",
+      "start": 36.005,
+      "end": 36.385
+    },
+    {
+      "word": "motion",
+      "start": 36.385,
+      "end": 36.685
+    },
+    {
+      "word": "forage",
+      "start": 36.685,
+      "end": 36.985
+    },
+    {
+      "word": "2",
+      "start": 36.985,
+      "end": 37.485
+    },
+    {
+      "word": "down",
+      "start": 37.485,
+      "end": 37.805
+    },
+    {
+      "word": "to",
+      "start": 37.805,
+      "end": 38.125
+    },
+    {
+      "word": "0",
+      "start": 38.125,
+      "end": 38.445
+    },
+    {
+      "word": ".295",
+      "start": 38.445,
+      "end": 39.285
+    },
+    {
+      "word": "pixels",
+      "start": 39.285,
+      "end": 39.925
+    },
+    {
+      "word": "per",
+      "start": 39.925,
+      "end": 40.205
+    },
+    {
+      "word": "frame,",
+      "start": 40.205,
+      "end": 40.565
+    },
+    {
+      "word": "a",
+      "start": 41.205,
+      "end": 41.255
+    },
+    {
+      "word": "95",
+      "start": 41.205,
+      "end": 41.565
+    },
+    {
+      "word": ".1",
+      "start": 41.565,
+      "end": 42.285
+    },
+    {
+      "word": "%",
+      "start": 42.285,
+      "end": 42.585
+    },
+    {
+      "word": "reduction.",
+      "start": 42.585,
+      "end": 42.925
+    },
+    {
+      "word": "Remaining",
+      "start": 44.325,
+      "end": 45.105
+    },
+    {
+      "word": "limit,",
+      "start": 45.105,
+      "end": 45.485
+    },
+    {
+      "word": "sharp",
+      "start": 45.885,
+      "end": 45.935
+    },
+    {
+      "word": "start",
+      "start": 45.885,
+      "end": 46.205
+    },
+    {
+      "word": "-stop",
+      "start": 46.205,
+      "end": 46.425
+    },
+    {
+      "word": "transitions",
+      "start": 46.425,
+      "end": 47.085
+    },
+    {
+      "word": "still",
+      "start": 47.085,
+      "end": 47.585
+    },
+    {
+      "word": "show",
+      "start": 47.585,
+      "end": 47.865
+    },
+    {
+      "word": "tiny",
+      "start": 47.865,
+      "end": 48.265
+    },
+    {
+      "word": "release",
+      "start": 48.265,
+      "end": 48.645
+    },
+    {
+      "word": "adjustments.",
+      "start": 48.645,
+      "end": 49.305
+    },
+    {
+      "word": "Next,",
+      "start": 50.025,
+      "end": 50.165
+    },
+    {
+      "word": "we",
+      "start": 50.265,
+      "end": 50.345
+    },
+    {
+      "word": "put",
+      "start": 50.345,
+      "end": 50.605
+    },
+    {
+      "word": "wind,",
+      "start": 50.605,
+      "end": 51.045
+    },
+    {
+      "word": "inertia,",
+      "start": 51.205,
+      "end": 51.505
+    },
+    {
+      "word": "and",
+      "start": 51.745,
+      "end": 51.945
+    },
+    {
+      "word": "collisions",
+      "start": 51.945,
+      "end": 52.305
+    },
+    {
+      "word": "into",
+      "start": 52.305,
+      "end": 52.645
+    },
+    {
+      "word": "clothing",
+      "start": 52.645,
+      "end": 52.965
+    },
+    {
+      "word": "physics.",
+      "start": 52.965,
+      "end": 53.345
+    }
+  ]
+}

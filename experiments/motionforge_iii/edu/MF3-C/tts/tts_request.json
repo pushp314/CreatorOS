@@ -1,0 +1,33 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "Ever notice how cut-out paper puppets show ugly gaps at sharp elbows and knees? Here is how we bend limbs smoothly instead.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s2",
+      "narration": "Rigid sprites rotate stiffly and expose seams. Overlapping caps hide gaps with rounded joints, but sleeves never truly crease or stretch.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s3",
+      "narration": "We stitched each limb into a triangulated 2D mesh, blended bone weights across the hinge, and tested a bulge-compensated variant that protects the outer knee curve.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s4",
+      "narration": "Both mesh modes hit zero inverted triangles at sharp bends \u2014 1 on standard linear blend skinning and 1 with outer bulge \u2014 running in pure NumPy and OpenCV.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s5",
+      "narration": "Limitation: piecewise-affine triangle warping takes more CPU time than overlapping sprites and is still rougher than hand-drawn frames. Next, we lock feet to the ground!",
+      "pause_after": 0.25
+    }
+  ]
+}

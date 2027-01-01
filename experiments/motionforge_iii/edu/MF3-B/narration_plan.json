@@ -1,0 +1,654 @@
+{
+  "edu_id": "MF3-B_edu",
+  "total_duration_s": 50.9,
+  "narration_wav": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-B/narration_full.wav",
+  "audio_master_m4a": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-B/audio_master.m4a",
+  "srt_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-B/subtitles.srt",
+  "ass_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-B/subtitles.ass",
+  "script_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-B/script.txt",
+  "audio_config_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-B/audio_config.json",
+  "segments": [
+    {
+      "id": "s1",
+      "beat": "hook",
+      "expression": "surprise",
+      "heading": "Can One AI Image Turn Around?",
+      "caption_note": "",
+      "text": "A three-quarter drawing looks flat when a character sprints sideways. Can one local model build all four views?",
+      "start_s": 0.0,
+      "end_s": 7.55,
+      "duration_s": 7.55,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-B/tts/s1.wav"
+    },
+    {
+      "id": "s2",
+      "beat": "problem",
+      "expression": "neutral",
+      "heading": "Why Single Views Break Motion",
+      "caption_note": "",
+      "text": "Previously we reused the same three-quarter torso for every camera angle, which broke side-profile running readability.",
+      "start_s": 7.55,
+      "end_s": 15.625,
+      "duration_s": 8.075,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-B/tts/s2.wav"
+    },
+    {
+      "id": "s3",
+      "beat": "method",
+      "expression": "curiosity",
+      "heading": "FLUX.2 Klein 4B Edit Turnaround",
+      "caption_note": "",
+      "text": "On our 16 gigabyte M4 Mac under Eco 4 GB, we ran Apache-licensed Flux two edit from Kavi's neutral pose to generate front, side, and rear views, then keyed clean alpha masks.",
+      "start_s": 15.625,
+      "end_s": 28.95,
+      "duration_s": 13.325,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-B/tts/s3.wav"
+    },
+    {
+      "id": "s4",
+      "beat": "results",
+      "expression": "happy",
+      "heading": "What Stayed Consistent",
+      "caption_note": "",
+      "text": "Jacket, scarf, cargo pants, shoes, and proportions matched across all four views in about 72 seconds per view at 4 gigabytes peak GPU memory.",
+      "start_s": 28.95,
+      "end_s": 39.475,
+      "duration_s": 10.525,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-B/tts/s4.wav"
+    },
+    {
+      "id": "s5",
+      "beat": "conclusion",
+      "expression": "neutral",
+      "heading": "Honest Drift Found",
+      "caption_note": "",
+      "text": "Limitation: Kavi's hair shifted slightly warmer brown and the bag strap vanished on side and rear. Next, we compare rigid sprites against deformable meshes!",
+      "start_s": 39.475,
+      "end_s": 50.3,
+      "duration_s": 10.825,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-B/tts/s5.wav"
+    }
+  ],
+  "words": [
+    {
+      "word": "A",
+      "start": 0.0,
+      "end": 0.42
+    },
+    {
+      "word": "3",
+      "start": 0.42,
+      "end": 0.68
+    },
+    {
+      "word": "-quarter",
+      "start": 0.68,
+      "end": 0.98
+    },
+    {
+      "word": "drawing",
+      "start": 0.98,
+      "end": 1.38
+    },
+    {
+      "word": "looks",
+      "start": 1.38,
+      "end": 1.7
+    },
+    {
+      "word": "flat",
+      "start": 1.7,
+      "end": 2.02
+    },
+    {
+      "word": "when",
+      "start": 2.02,
+      "end": 2.2
+    },
+    {
+      "word": "a",
+      "start": 2.2,
+      "end": 2.58
+    },
+    {
+      "word": "character",
+      "start": 2.58,
+      "end": 2.63
+    },
+    {
+      "word": "sprint",
+      "start": 2.62,
+      "end": 3.14
+    },
+    {
+      "word": "sideways",
+      "start": 3.14,
+      "end": 3.74
+    },
+    {
+      "word": "can",
+      "start": 3.74,
+      "end": 4.3
+    },
+    {
+      "word": "one",
+      "start": 4.3,
+      "end": 4.56
+    },
+    {
+      "word": "local",
+      "start": 4.56,
+      "end": 4.86
+    },
+    {
+      "word": "model",
+      "start": 4.86,
+      "end": 5.18
+    },
+    {
+      "word": "build",
+      "start": 5.18,
+      "end": 5.48
+    },
+    {
+      "word": "all",
+      "start": 5.48,
+      "end": 5.82
+    },
+    {
+      "word": "four",
+      "start": 5.82,
+      "end": 6.04
+    },
+    {
+      "word": "views.",
+      "start": 6.04,
+      "end": 6.46
+    },
+    {
+      "word": "Previously,",
+      "start": 7.55,
+      "end": 8.27
+    },
+    {
+      "word": "we",
+      "start": 8.55,
+      "end": 8.61
+    },
+    {
+      "word": "reused",
+      "start": 8.61,
+      "end": 9.01
+    },
+    {
+      "word": "the",
+      "start": 9.01,
+      "end": 9.39
+    },
+    {
+      "word": "same",
+      "start": 9.39,
+      "end": 9.53
+    },
+    {
+      "word": "3",
+      "start": 9.53,
+      "end": 9.85
+    },
+    {
+      "word": "-quarter",
+      "start": 9.85,
+      "end": 10.13
+    },
+    {
+      "word": "torso",
+      "start": 10.13,
+      "end": 10.53
+    },
+    {
+      "word": "for",
+      "start": 10.53,
+      "end": 10.93
+    },
+    {
+      "word": "every",
+      "start": 10.93,
+      "end": 11.25
+    },
+    {
+      "word": "camera",
+      "start": 11.25,
+      "end": 11.63
+    },
+    {
+      "word": "angle,",
+      "start": 11.63,
+      "end": 11.99
+    },
+    {
+      "word": "which",
+      "start": 12.37,
+      "end": 12.42
+    },
+    {
+      "word": "broke",
+      "start": 12.41,
+      "end": 12.65
+    },
+    {
+      "word": "side",
+      "start": 12.65,
+      "end": 13.05
+    },
+    {
+      "word": "profile",
+      "start": 13.05,
+      "end": 13.45
+    },
+    {
+      "word": "running",
+      "start": 13.45,
+      "end": 13.85
+    },
+    {
+      "word": "readability.",
+      "start": 13.85,
+      "end": 14.39
+    },
+    {
+      "word": "On",
+      "start": 15.625,
+      "end": 16.045
+    },
+    {
+      "word": "our",
+      "start": 16.045,
+      "end": 16.365
+    },
+    {
+      "word": "16GB",
+      "start": 16.365,
+      "end": 17.025
+    },
+    {
+      "word": "M4",
+      "start": 17.025,
+      "end": 17.825
+    },
+    {
+      "word": "Mac",
+      "start": 17.825,
+      "end": 18.125
+    },
+    {
+      "word": "under",
+      "start": 18.125,
+      "end": 18.405
+    },
+    {
+      "word": "Eco4GB,",
+      "start": 18.405,
+      "end": 19.505
+    },
+    {
+      "word": "we",
+      "start": 19.825,
+      "end": 19.925
+    },
+    {
+      "word": "ran",
+      "start": 19.925,
+      "end": 20.105
+    },
+    {
+      "word": "a",
+      "start": 20.105,
+      "end": 20.445
+    },
+    {
+      "word": "patchy",
+      "start": 20.445,
+      "end": 20.705
+    },
+    {
+      "word": "licensed",
+      "start": 20.705,
+      "end": 21.045
+    },
+    {
+      "word": "flux",
+      "start": 21.045,
+      "end": 21.425
+    },
+    {
+      "word": "-2",
+      "start": 21.425,
+      "end": 21.745
+    },
+    {
+      "word": "edit",
+      "start": 21.745,
+      "end": 21.965
+    },
+    {
+      "word": "from",
+      "start": 21.965,
+      "end": 22.245
+    },
+    {
+      "word": "Cavie's",
+      "start": 22.245,
+      "end": 22.785
+    },
+    {
+      "word": "neutral",
+      "start": 22.785,
+      "end": 23.025
+    },
+    {
+      "word": "pose",
+      "start": 23.025,
+      "end": 23.405
+    },
+    {
+      "word": "to",
+      "start": 23.405,
+      "end": 23.665
+    },
+    {
+      "word": "generate",
+      "start": 23.665,
+      "end": 24.025
+    },
+    {
+      "word": "front,",
+      "start": 24.025,
+      "end": 24.625
+    },
+    {
+      "word": "side",
+      "start": 24.745,
+      "end": 25.045
+    },
+    {
+      "word": "and",
+      "start": 25.045,
+      "end": 25.245
+    },
+    {
+      "word": "rear",
+      "start": 25.245,
+      "end": 25.485
+    },
+    {
+      "word": "views,",
+      "start": 25.485,
+      "end": 25.825
+    },
+    {
+      "word": "then",
+      "start": 26.245,
+      "end": 26.365
+    },
+    {
+      "word": "keyed",
+      "start": 26.365,
+      "end": 26.705
+    },
+    {
+      "word": "clean",
+      "start": 26.705,
+      "end": 27.005
+    },
+    {
+      "word": "alpha",
+      "start": 27.005,
+      "end": 27.305
+    },
+    {
+      "word": "masks.",
+      "start": 27.305,
+      "end": 27.705
+    },
+    {
+      "word": "Jacket,",
+      "start": 28.95,
+      "end": 29.67
+    },
+    {
+      "word": "scarf,",
+      "start": 29.95,
+      "end": 30.25
+    },
+    {
+      "word": "cargo",
+      "start": 30.65,
+      "end": 30.7
+    },
+    {
+      "word": "pants,",
+      "start": 30.65,
+      "end": 31.01
+    },
+    {
+      "word": "shoes,",
+      "start": 31.27,
+      "end": 31.57
+    },
+    {
+      "word": "and",
+      "start": 31.81,
+      "end": 31.87
+    },
+    {
+      "word": "proportions",
+      "start": 31.87,
+      "end": 32.35
+    },
+    {
+      "word": "matched",
+      "start": 32.35,
+      "end": 32.75
+    },
+    {
+      "word": "across",
+      "start": 32.75,
+      "end": 33.19
+    },
+    {
+      "word": "all",
+      "start": 33.19,
+      "end": 33.49
+    },
+    {
+      "word": "four",
+      "start": 33.49,
+      "end": 33.71
+    },
+    {
+      "word": "views",
+      "start": 33.71,
+      "end": 34.07
+    },
+    {
+      "word": "in",
+      "start": 34.07,
+      "end": 34.27
+    },
+    {
+      "word": "about",
+      "start": 34.27,
+      "end": 34.59
+    },
+    {
+      "word": "72",
+      "start": 34.59,
+      "end": 35.03
+    },
+    {
+      "word": "seconds",
+      "start": 35.03,
+      "end": 35.55
+    },
+    {
+      "word": "per",
+      "start": 35.55,
+      "end": 35.77
+    },
+    {
+      "word": "view",
+      "start": 35.77,
+      "end": 36.03
+    },
+    {
+      "word": "at",
+      "start": 36.03,
+      "end": 36.35
+    },
+    {
+      "word": "four",
+      "start": 36.35,
+      "end": 36.59
+    },
+    {
+      "word": "gigabytes",
+      "start": 36.59,
+      "end": 37.05
+    },
+    {
+      "word": "peak",
+      "start": 37.05,
+      "end": 37.47
+    },
+    {
+      "word": "GPU",
+      "start": 37.47,
+      "end": 37.85
+    },
+    {
+      "word": "memory.",
+      "start": 37.85,
+      "end": 38.23
+    },
+    {
+      "word": "Limitation,",
+      "start": 39.475,
+      "end": 40.455
+    },
+    {
+      "word": "Cavie's",
+      "start": 40.775,
+      "end": 41.055
+    },
+    {
+      "word": "hair",
+      "start": 41.055,
+      "end": 41.315
+    },
+    {
+      "word": "shifted",
+      "start": 41.315,
+      "end": 41.655
+    },
+    {
+      "word": "slightly",
+      "start": 41.655,
+      "end": 42.215
+    },
+    {
+      "word": "warmer",
+      "start": 42.215,
+      "end": 42.535
+    },
+    {
+      "word": "brown",
+      "start": 42.535,
+      "end": 42.975
+    },
+    {
+      "word": "and",
+      "start": 42.975,
+      "end": 43.215
+    },
+    {
+      "word": "the",
+      "start": 43.215,
+      "end": 43.355
+    },
+    {
+      "word": "bag",
+      "start": 43.355,
+      "end": 43.595
+    },
+    {
+      "word": "strap",
+      "start": 43.595,
+      "end": 43.975
+    },
+    {
+      "word": "vanished",
+      "start": 43.975,
+      "end": 44.355
+    },
+    {
+      "word": "on",
+      "start": 44.355,
+      "end": 44.675
+    },
+    {
+      "word": "side",
+      "start": 44.675,
+      "end": 45.055
+    },
+    {
+      "word": "and",
+      "start": 45.055,
+      "end": 45.275
+    },
+    {
+      "word": "rear.",
+      "start": 45.275,
+      "end": 45.655
+    },
+    {
+      "word": "Next,",
+      "start": 46.235,
+      "end": 46.375
+    },
+    {
+      "word": "we",
+      "start": 46.495,
+      "end": 46.715
+    },
+    {
+      "word": "compare",
+      "start": 46.715,
+      "end": 46.955
+    },
+    {
+      "word": "rigid",
+      "start": 46.955,
+      "end": 47.235
+    },
+    {
+      "word": "sprites",
+      "start": 47.235,
+      "end": 47.695
+    },
+    {
+      "word": "against",
+      "start": 47.695,
+      "end": 48.155
+    },
+    {
+      "word": "deformable",
+      "start": 48.155,
+      "end": 48.755
+    },
+    {
+      "word": "meshes.",
+      "start": 48.755,
+      "end": 49.055
+    }
+  ]
+}

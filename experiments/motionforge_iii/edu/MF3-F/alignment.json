@@ -1,0 +1,591 @@
+{
+  "words": [
+    {
+      "word": "Hi,",
+      "start": 0.0,
+      "end": 0.66
+    },
+    {
+      "word": "I",
+      "start": 0.72,
+      "end": 0.86
+    },
+    {
+      "word": "am",
+      "start": 0.86,
+      "end": 1.04
+    },
+    {
+      "word": "Kavi.",
+      "start": 1.04,
+      "end": 1.32
+    },
+    {
+      "word": "How",
+      "start": 1.6,
+      "end": 1.74
+    },
+    {
+      "word": "do",
+      "start": 1.74,
+      "end": 1.86
+    },
+    {
+      "word": "we",
+      "start": 1.86,
+      "end": 1.94
+    },
+    {
+      "word": "make",
+      "start": 1.94,
+      "end": 2.08
+    },
+    {
+      "word": "a",
+      "start": 2.08,
+      "end": 2.32
+    },
+    {
+      "word": "2D",
+      "start": 2.32,
+      "end": 2.64
+    },
+    {
+      "word": "anime",
+      "start": 2.64,
+      "end": 2.9
+    },
+    {
+      "word": "character",
+      "start": 2.9,
+      "end": 3.38
+    },
+    {
+      "word": "speak",
+      "start": 3.38,
+      "end": 3.86
+    },
+    {
+      "word": "clearly",
+      "start": 3.86,
+      "end": 4.2
+    },
+    {
+      "word": "on",
+      "start": 4.2,
+      "end": 4.4
+    },
+    {
+      "word": "a",
+      "start": 4.4,
+      "end": 4.82
+    },
+    {
+      "word": "laptop",
+      "start": 4.82,
+      "end": 4.87
+    },
+    {
+      "word": "without",
+      "start": 4.82,
+      "end": 5.3
+    },
+    {
+      "word": "faking",
+      "start": 5.3,
+      "end": 5.64
+    },
+    {
+      "word": "lip",
+      "start": 5.64,
+      "end": 5.88
+    },
+    {
+      "word": "sync?",
+      "start": 5.88,
+      "end": 6.12
+    },
+    {
+      "word": "Simple",
+      "start": 7.225,
+      "end": 7.905
+    },
+    {
+      "word": "open",
+      "start": 7.905,
+      "end": 8.285
+    },
+    {
+      "word": "and",
+      "start": 8.285,
+      "end": 8.525
+    },
+    {
+      "word": "close",
+      "start": 8.525,
+      "end": 8.845
+    },
+    {
+      "word": "mouth",
+      "start": 8.845,
+      "end": 9.205
+    },
+    {
+      "word": "flapping",
+      "start": 9.205,
+      "end": 9.585
+    },
+    {
+      "word": "looks",
+      "start": 9.585,
+      "end": 9.905
+    },
+    {
+      "word": "robotic,",
+      "start": 9.905,
+      "end": 10.345
+    },
+    {
+      "word": "and",
+      "start": 10.685,
+      "end": 10.785
+    },
+    {
+      "word": "our",
+      "start": 10.785,
+      "end": 10.945
+    },
+    {
+      "word": "local",
+      "start": 10.945,
+      "end": 11.225
+    },
+    {
+      "word": "MuseTalk",
+      "start": 11.225,
+      "end": 11.785
+    },
+    {
+      "word": "cash",
+      "start": 11.785,
+      "end": 12.165
+    },
+    {
+      "word": "folder",
+      "start": 12.165,
+      "end": 12.445
+    },
+    {
+      "word": "had",
+      "start": 12.445,
+      "end": 12.725
+    },
+    {
+      "word": "no",
+      "start": 12.725,
+      "end": 12.985
+    },
+    {
+      "word": "weights",
+      "start": 12.985,
+      "end": 13.325
+    },
+    {
+      "word": "downloaded",
+      "start": 13.325,
+      "end": 13.745
+    },
+    {
+      "word": "yet.",
+      "start": 13.745,
+      "end": 14.565
+    },
+    {
+      "word": "Instead",
+      "start": 15.25,
+      "end": 15.85
+    },
+    {
+      "word": "of",
+      "start": 15.85,
+      "end": 16.09
+    },
+    {
+      "word": "unauthorized",
+      "start": 16.09,
+      "end": 16.69
+    },
+    {
+      "word": "downloads,",
+      "start": 16.69,
+      "end": 17.21
+    },
+    {
+      "word": "we",
+      "start": 17.63,
+      "end": 17.69
+    },
+    {
+      "word": "benchmarked",
+      "start": 17.69,
+      "end": 18.33
+    },
+    {
+      "word": "Kakaro",
+      "start": 18.33,
+      "end": 18.73
+    },
+    {
+      "word": "82M",
+      "start": 18.73,
+      "end": 19.75
+    },
+    {
+      "word": "against",
+      "start": 19.75,
+      "end": 20.17
+    },
+    {
+      "word": "QN3TTS",
+      "start": 20.17,
+      "end": 21.51
+    },
+    {
+      "word": "0",
+      "start": 21.51,
+      "end": 21.93
+    },
+    {
+      "word": ".6B",
+      "start": 21.93,
+      "end": 22.73
+    },
+    {
+      "word": "locally,",
+      "start": 22.73,
+      "end": 23.19
+    },
+    {
+      "word": "aligned",
+      "start": 23.55,
+      "end": 23.83
+    },
+    {
+      "word": "words",
+      "start": 23.83,
+      "end": 24.19
+    },
+    {
+      "word": "with",
+      "start": 24.19,
+      "end": 24.53
+    },
+    {
+      "word": "faster",
+      "start": 24.53,
+      "end": 24.81
+    },
+    {
+      "word": "whisper,",
+      "start": 24.81,
+      "end": 25.25
+    },
+    {
+      "word": "and",
+      "start": 25.45,
+      "end": 25.57
+    },
+    {
+      "word": "mapped",
+      "start": 25.57,
+      "end": 25.85
+    },
+    {
+      "word": "speech",
+      "start": 25.85,
+      "end": 26.15
+    },
+    {
+      "word": "energy",
+      "start": 26.15,
+      "end": 26.45
+    },
+    {
+      "word": "to",
+      "start": 26.45,
+      "end": 26.79
+    },
+    {
+      "word": "8",
+      "start": 26.79,
+      "end": 26.99
+    },
+    {
+      "word": "mouth",
+      "start": 26.99,
+      "end": 27.27
+    },
+    {
+      "word": "vice",
+      "start": 27.27,
+      "end": 27.53
+    },
+    {
+      "word": "-seems",
+      "start": 27.53,
+      "end": 27.75
+    },
+    {
+      "word": "plus",
+      "start": 27.75,
+      "end": 28.11
+    },
+    {
+      "word": "blinks",
+      "start": 28.11,
+      "end": 28.45
+    },
+    {
+      "word": "and",
+      "start": 28.45,
+      "end": 28.71
+    },
+    {
+      "word": "6",
+      "start": 28.71,
+      "end": 28.97
+    },
+    {
+      "word": "expressions.",
+      "start": 28.97,
+      "end": 29.49
+    },
+    {
+      "word": "Audio",
+      "start": 30.85,
+      "end": 31.47
+    },
+    {
+      "word": "now",
+      "start": 31.47,
+      "end": 31.83
+    },
+    {
+      "word": "drives",
+      "start": 31.83,
+      "end": 32.17
+    },
+    {
+      "word": "exact",
+      "start": 32.17,
+      "end": 32.79
+    },
+    {
+      "word": "timing",
+      "start": 32.79,
+      "end": 33.13
+    },
+    {
+      "word": "before",
+      "start": 33.13,
+      "end": 33.55
+    },
+    {
+      "word": "we",
+      "start": 33.55,
+      "end": 33.75
+    },
+    {
+      "word": "render",
+      "start": 33.75,
+      "end": 34.01
+    },
+    {
+      "word": "a",
+      "start": 34.01,
+      "end": 34.33
+    },
+    {
+      "word": "single",
+      "start": 34.33,
+      "end": 34.63
+    },
+    {
+      "word": "frame,",
+      "start": 34.63,
+      "end": 35.07
+    },
+    {
+      "word": "keeping",
+      "start": 35.39,
+      "end": 35.55
+    },
+    {
+      "word": "speech",
+      "start": 35.55,
+      "end": 36.01
+    },
+    {
+      "word": "intelligible",
+      "start": 36.01,
+      "end": 36.67
+    },
+    {
+      "word": "and",
+      "start": 36.67,
+      "end": 36.93
+    },
+    {
+      "word": "mouth",
+      "start": 36.93,
+      "end": 37.19
+    },
+    {
+      "word": "movement",
+      "start": 37.19,
+      "end": 37.61
+    },
+    {
+      "word": "silent",
+      "start": 37.61,
+      "end": 37.97
+    },
+    {
+      "word": "whenever",
+      "start": 37.97,
+      "end": 38.47
+    },
+    {
+      "word": "Cavi",
+      "start": 38.47,
+      "end": 38.77
+    },
+    {
+      "word": "pauses.",
+      "start": 38.77,
+      "end": 39.17
+    },
+    {
+      "word": "We",
+      "start": 40.45,
+      "end": 40.89
+    },
+    {
+      "word": "keep",
+      "start": 40.89,
+      "end": 41.19
+    },
+    {
+      "word": "close",
+      "start": 41.19,
+      "end": 41.45
+    },
+    {
+      "word": "-up",
+      "start": 41.45,
+      "end": 41.73
+    },
+    {
+      "word": "lip",
+      "start": 41.73,
+      "end": 41.83
+    },
+    {
+      "word": "sync",
+      "start": 41.83,
+      "end": 42.11
+    },
+    {
+      "word": "modest",
+      "start": 42.11,
+      "end": 42.47
+    },
+    {
+      "word": "because",
+      "start": 42.47,
+      "end": 42.95
+    },
+    {
+      "word": "drawn",
+      "start": 42.95,
+      "end": 43.31
+    },
+    {
+      "word": "2D",
+      "start": 43.31,
+      "end": 43.91
+    },
+    {
+      "word": "vice",
+      "start": 43.91,
+      "end": 44.17
+    },
+    {
+      "word": "-seems",
+      "start": 44.17,
+      "end": 44.39
+    },
+    {
+      "word": "are",
+      "start": 44.39,
+      "end": 44.73
+    },
+    {
+      "word": "simpler",
+      "start": 44.73,
+      "end": 45.13
+    },
+    {
+      "word": "than",
+      "start": 45.13,
+      "end": 45.45
+    },
+    {
+      "word": "neural",
+      "start": 45.45,
+      "end": 45.75
+    },
+    {
+      "word": "video",
+      "start": 45.75,
+      "end": 46.11
+    },
+    {
+      "word": "dubbing.",
+      "start": 46.11,
+      "end": 46.55
+    },
+    {
+      "word": "Next,",
+      "start": 47.09,
+      "end": 47.19
+    },
+    {
+      "word": "let's",
+      "start": 47.37,
+      "end": 47.59
+    },
+    {
+      "word": "test",
+      "start": 47.59,
+      "end": 47.95
+    },
+    {
+      "word": "classic",
+      "start": 47.95,
+      "end": 48.37
+    },
+    {
+      "word": "anime",
+      "start": 48.37,
+      "end": 48.75
+    },
+    {
+      "word": "principles.",
+      "start": 48.75,
+      "end": 49.15
+    }
+  ],
+  "phrase_count": 33,
+  "event_count": 117
+}

@@ -1,0 +1,119 @@
+{
+  "character_id": "kavi",
+  "display_name": "Kavi",
+  "role": "Render Sandbox R&D test rig and educational presenter",
+  "license": "Apache-2.0 (generated locally via flux2-klein-4b-mflux-q4)",
+  "source_model": "mflux-community/flux2-klein-4b-mflux-q4",
+  "default_scale": 0.90,
+  "ground_y_px": 1460,
+  "parts_dir": "experiments/motionforge_ii/parts",
+  "multiview_sprites": {
+    "front": "experiments/motionforge_iii/assets/multiview/kavi_front.png",
+    "three_quarter": "experiments/motionforge/sprites/pose_neutral.png",
+    "side": "experiments/motionforge_iii/assets/multiview/kavi_side.png",
+    "rear": "experiments/motionforge_iii/assets/multiview/kavi_rear.png"
+  },
+  "bone_lengths_unscaled": {
+    "torso": 248.0,
+    "neck": 28.0,
+    "head": 112.0,
+    "upper_arm": 114.0,
+    "lower_arm": 94.0,
+    "hand": 66.0,
+    "thigh": 158.0,
+    "shin": 166.0,
+    "foot": 86.0,
+    "ankle_to_sole": 82.0
+  },
+  "joint_limits_deg": {
+    "torso": [-35.0, 48.0],
+    "neck": [-25.0, 25.0],
+    "head": [-32.0, 32.0],
+    "upper_arm": [55.0, 305.0],
+    "lower_arm": [-145.0, -2.0],
+    "thigh": [-88.0, 72.0],
+    "knee": [2.0, 148.0],
+    "ankle": [-135.0, -40.0]
+  },
+  "palette_rgb": {
+    "jacket": [29, 115, 125],
+    "pants": [79, 81, 87],
+    "skin": [254, 231, 210],
+    "shoe": [31, 42, 59],
+    "scarf": [244, 152, 128],
+    "hair": [34, 34, 42]
+  },
+  "face_anchors": {
+    "three_quarter": {
+      "eye_l": [0.55, 0.515],
+      "eye_r": [0.735, 0.515],
+      "brow_l": [0.545, 0.438],
+      "brow_r": [0.725, 0.445],
+      "mouth": [0.655, 0.715],
+      "eye_radius_norm": 0.064,
+      "mouth_width_norm": 0.145,
+      "skin_rgb": [254, 231, 210],
+      "hair_rgb": [28, 30, 38],
+      "visible": true
+    },
+    "front": {
+      "eye_l": [0.36, 0.55],
+      "eye_r": [0.64, 0.55],
+      "brow_l": [0.36, 0.44],
+      "brow_r": [0.64, 0.44],
+      "mouth": [0.50, 0.77],
+      "eye_radius_norm": 0.085,
+      "mouth_width_norm": 0.24,
+      "skin_rgb": [254, 231, 210],
+      "hair_rgb": [34, 34, 42],
+      "visible": true
+    },
+    "side": {
+      "eye_l": [0.68, 0.55],
+      "eye_r": [0.68, 0.55],
+      "brow_l": [0.68, 0.44],
+      "brow_r": [0.68, 0.44],
+      "mouth": [0.73, 0.76],
+      "eye_radius_norm": 0.075,
+      "mouth_width_norm": 0.16,
+      "skin_rgb": [254, 231, 210],
+      "hair_rgb": [34, 34, 42],
+      "visible": true
+    },
+    "rear": {
+      "eye_l": [0.5, 0.5],
+      "eye_r": [0.5, 0.5],
+      "brow_l": [0.5, 0.5],
+      "brow_r": [0.5, 0.5],
+      "mouth": [0.5, 0.5],
+      "visible": false
+    }
+  },
+  "voice_profile": {
+    "status": "PROPOSED_BENCHMARKED_IN_EXP30",
+    "provider": "kokoro",
+    "voice_id": "am_puck",
+    "lang_code": "a",
+    "speed": 1.0,
+    "alternates": [
+      {"provider": "kokoro", "voice_id": "am_michael", "lang_code": "a"},
+      {"provider": "qwen3_tts", "voice_id": "aiden", "instruct": "Clear, curious, warm educational presenter explaining engineering simply."}
+    ],
+    "pronunciation_map": {
+      "IK": "eye kay",
+      "FK": "eff kay",
+      "LBS": "linear blend skinning",
+      "px/f": "pixels per frame",
+      "LUFS": "luffs",
+      "dBTP": "decibels true peak",
+      "FLUX.2": "Flux two",
+      "RSS": "RAM"
+    }
+  },
+  "gait_profiles": {
+    "idle": {"freq_rad_s": 2.4, "speed_px_s": 0.0, "hip_amp_deg": 0.0, "arm_amp_deg": 4.0, "bob_px": 4.0, "stride_px": 0.0, "lift_px": 0.0, "lean_deg": 0.0},
+    "walk": {"freq_rad_s": 5.5, "speed_px_s": 195.0, "hip_amp_deg": 28.0, "arm_amp_deg": 32.0, "bob_px": 11.0, "stride_px": 168.0, "lift_px": 56.0, "lean_deg": 5.0},
+    "run": {"freq_rad_s": 10.0, "speed_px_s": 395.0, "hip_amp_deg": 49.0, "arm_amp_deg": 56.0, "bob_px": 24.0, "stride_px": 248.0, "lift_px": 98.0, "lean_deg": 14.0},
+    "sprint": {"freq_rad_s": 13.5, "speed_px_s": 540.0, "hip_amp_deg": 58.0, "arm_amp_deg": 68.0, "bob_px": 30.0, "stride_px": 292.0, "lift_px": 118.0, "lean_deg": 22.0}
+  }
+}

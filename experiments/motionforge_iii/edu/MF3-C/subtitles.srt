@@ -1,0 +1,160 @@
+1
+00:00:00,000 --> 00:00:01,620
+Ever notice how cutout
+
+2
+00:00:01,640 --> 00:00:03,000
+paper puppets show
+ugly
+
+3
+00:00:03,020 --> 00:00:04,360
+gaps at sharp elbows
+
+4
+00:00:04,380 --> 00:00:05,020
+and knees?
+
+5
+00:00:05,220 --> 00:00:06,020
+Here is how we
+
+6
+00:00:06,040 --> 00:00:07,100
+bend limbs smoothly
+
+7
+00:00:07,120 --> 00:00:07,600
+instead.
+
+8
+00:00:08,775 --> 00:00:10,075
+Rigid sprites rotate
+
+9
+00:00:10,095 --> 00:00:12,055
+stiffly and expose
+seams.
+
+10
+00:00:12,475 --> 00:00:13,855
+Overlapping caps hide
+gaps
+
+11
+00:00:13,875 --> 00:00:15,255
+with rounded joints,
+but
+
+12
+00:00:15,275 --> 00:00:16,635
+sleeves never truly
+crease
+
+13
+00:00:16,655 --> 00:00:17,335
+or stretch.
+
+14
+00:00:18,500 --> 00:00:19,880
+We stitched each limb
+
+15
+00:00:19,900 --> 00:00:21,800
+into a triangulated 2D
+
+16
+00:00:21,820 --> 00:00:23,300
+mesh, blended bone
+weights
+
+17
+00:00:23,320 --> 00:00:24,220
+across the hinge,
+
+18
+00:00:24,840 --> 00:00:25,540
+and tested a bulge
+
+19
+00:00:25,560 --> 00:00:27,340
+-compensated variant
+that
+
+20
+00:00:27,360 --> 00:00:28,200
+protects the outer
+knee
+
+21
+00:00:28,220 --> 00:00:28,540
+curve.
+
+22
+00:00:29,725 --> 00:00:31,185
+Both mesh modes hit
+
+23
+00:00:31,205 --> 00:00:33,065
+zero inverted
+triangles at
+
+24
+00:00:33,085 --> 00:00:34,485
+sharp bends, one on
+
+25
+00:00:34,505 --> 00:00:35,625
+standard linear blend
+
+26
+00:00:35,645 --> 00:00:36,805
+skinning and one
+without
+
+27
+00:00:36,825 --> 00:00:38,265
+her bulge, running in
+
+28
+00:00:38,285 --> 00:00:39,585
+pure numpy and open
+
+29
+00:00:39,605 --> 00:00:39,905
+CV.
+
+30
+00:00:41,200 --> 00:00:42,940
+Limitation, piecewise,
+a
+
+31
+00:00:42,960 --> 00:00:44,200
+fine triangle warping
+
+32
+00:00:44,220 --> 00:00:45,740
+takes more CPU time
+
+33
+00:00:45,760 --> 00:00:47,060
+than overlapping
+sprites
+
+34
+00:00:47,080 --> 00:00:47,940
+and is still rougher
+
+35
+00:00:47,960 --> 00:00:49,400
+than hand -drawn
+frames.
+
+36
+00:00:49,880 --> 00:00:50,980
+Next, we lock feet
+
+37
+00:00:51,000 --> 00:00:51,600
+to the ground.

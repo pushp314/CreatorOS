@@ -1,0 +1,33 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "Wind-blown scarves and hair sell speed immediately \u2014 and you do not need a giant video model to simulate them.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s2",
+      "narration": "Naive Verlet ropes stretch wildly when a character drops into a crouch or collides with a torso box placed right over the neck anchor.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s3",
+      "narration": "We run 240 hertz substeps with interpolated anchors, push lower cloth nodes outside a chest capsule, add traveling-wave wind flutter, and apply a follow-the-leader length lock.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s4",
+      "narration": "Scarf, back hair, and both jacket hems respond to bursts, sudden stops, jumps, and gusts while keeping segment stretch right at zero percent.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s5",
+      "narration": "Limitation: these are 2D ribbons, so they cannot wrap fully around shoulders in 3D yet. Next, we give Kavi a voice and real facial expressions!",
+      "pause_after": 0.25
+    }
+  ]
+}

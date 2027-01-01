@@ -1,0 +1,18 @@
+{
+  "provider": "kokoro",
+  "model": "hexgrad/Kokoro-82M",
+  "license": "Apache-2.0",
+  "voice_id": "am_puck",
+  "device": "mps",
+  "speed": 1.0,
+  "segments": [
+    {
+      "id": "kavi_test",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/results/voice_benchmark/kokoro_am_puck/kavi_test.wav",
+      "sample_rate": 24000,
+      "duration": 11.55,
+      "peak_amp": 0.71
+    }
+  ],
+  "elapsed_seconds": 6.064
+}

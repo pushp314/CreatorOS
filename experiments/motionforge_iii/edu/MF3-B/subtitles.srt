@@ -1,0 +1,141 @@
+1
+00:00:00,000 --> 00:00:01,360
+A 3 -quarter drawing
+
+2
+00:00:01,380 --> 00:00:02,560
+looks flat when a
+
+3
+00:00:02,580 --> 00:00:03,720
+character sprint
+sideways
+
+4
+00:00:03,740 --> 00:00:05,160
+can one local model
+
+5
+00:00:05,180 --> 00:00:06,460
+build all four views.
+
+6
+00:00:07,550 --> 00:00:09,370
+Previously, we reused
+the
+
+7
+00:00:09,390 --> 00:00:10,510
+same 3 -quarter torso
+
+8
+00:00:10,530 --> 00:00:11,990
+for every camera
+angle,
+
+9
+00:00:12,370 --> 00:00:13,430
+which broke side
+profile
+
+10
+00:00:13,450 --> 00:00:14,390
+running readability.
+
+11
+00:00:15,625 --> 00:00:17,805
+On our 16GB M4
+
+12
+00:00:17,825 --> 00:00:19,905
+Mac under Eco4GB, we
+
+13
+00:00:19,925 --> 00:00:21,025
+ran a patchy licensed
+
+14
+00:00:21,045 --> 00:00:22,225
+flux -2 edit from
+
+15
+00:00:22,245 --> 00:00:23,645
+Cavie's neutral pose
+to
+
+16
+00:00:23,665 --> 00:00:25,225
+generate front, side
+and
+
+17
+00:00:25,245 --> 00:00:26,685
+rear views, then keyed
+
+18
+00:00:26,705 --> 00:00:27,705
+clean alpha masks.
+
+19
+00:00:28,950 --> 00:00:30,630
+Jacket, scarf, cargo
+
+20
+00:00:30,650 --> 00:00:31,850
+pants, shoes, and
+
+21
+00:00:31,870 --> 00:00:33,170
+proportions matched
+across
+
+22
+00:00:33,190 --> 00:00:34,250
+all four views in
+
+23
+00:00:34,270 --> 00:00:35,750
+about 72 seconds per
+
+24
+00:00:35,770 --> 00:00:37,030
+view at four gigabytes
+
+25
+00:00:37,050 --> 00:00:38,230
+peak GPU memory.
+
+26
+00:00:39,475 --> 00:00:41,295
+Limitation, Cavie's
+hair
+
+27
+00:00:41,315 --> 00:00:42,515
+shifted slightly
+warmer
+
+28
+00:00:42,535 --> 00:00:43,575
+brown and the bag
+
+29
+00:00:43,595 --> 00:00:45,035
+strap vanished on side
+
+30
+00:00:45,055 --> 00:00:45,655
+and rear.
+
+31
+00:00:46,235 --> 00:00:47,215
+Next, we compare rigid
+
+32
+00:00:47,235 --> 00:00:48,735
+sprites against
+deformable
+
+33
+00:00:48,755 --> 00:00:49,055
+meshes.

@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF3-F_edu",
+  "title": "Voice, Expressions & Honest Lip-Sync",
+  "raw_source": "experiments/motionforge_iii/videos/MF3-F.mp4",
+  "total_duration_s": 51.05,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 7.225,
+      "heading": "How Do We Make Kavi Speak?",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 7.225,
+      "end_s": 15.25,
+      "heading": "Checking What We Actually Have",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 15.25,
+      "end_s": 30.85,
+      "heading": "Whisper Timing + 8 Viseme Shapes",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 30.85,
+      "end_s": 40.45,
+      "heading": "Neutral, Happy, Surprise, Curiosity",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 40.45,
+      "end_s": 50.45,
+      "heading": "Honest Lip-Sync Limit",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

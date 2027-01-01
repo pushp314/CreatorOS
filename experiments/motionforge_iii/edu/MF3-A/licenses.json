@@ -1,0 +1,8 @@
+{
+  "character_artwork": "Apache-2.0 (generated locally via flux2-klein-4b-mflux-q4)",
+  "tts_model": "Apache-2.0 (Kokoro-82M / Qwen3-TTS-0.6B local)",
+  "alignment": "MIT (faster-whisper tiny.en)",
+  "fonts": "SIL OFL 1.1 (DM Sans)",
+  "audio_bed": "Original CreatorOS procedural synthesis (CC0/MIT)",
+  "rendering": "Original CreatorOS pure Python/NumPy/OpenCV/Pillow (MIT)"
+}

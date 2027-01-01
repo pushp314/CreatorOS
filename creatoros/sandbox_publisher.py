@@ -49,6 +49,9 @@ from creatoros.render_sandbox import (
 DEFAULT_DRIVE_PARENT_ID = "1pCM0cB8GeD6gcdmR_F96fUX0Q9zrczcF"
 DEFAULT_DRIVE_VIDEOS_FOLDER_ID = "1JZMXiG014uKKsaiHKQ-LHW6g4tZnxbw-"
 DEFAULT_DRIVE_METADATA_FOLDER_ID = "1bkPF3rKnOkmptDXOHOZU5frK5gLYqRbl"
+DEFAULT_NON_PUBLISHABLE_ROOT_ID = "1EU4jNMlWmjVLDYp2yexYhwi5g7viXfF4"
+DEFAULT_NON_PUBLISHABLE_VIDEOS_FOLDER_ID = "11vqPUCIUjAbG-LSOxtlHLYn4iHdMuoAe"
+DEFAULT_NON_PUBLISHABLE_METADATA_FOLDER_ID = "1HFfHaxElR__4rNNkN-rh0BSC7ZSymyle"
 EXPECTED_YOUTUBE_CHANNEL_ID = "UCH8nXynqz5PSXkJ3hi_JsUg"
 EXPECTED_REPO_URL = "https://github.com/pushp314/creatoros"
 EXPECTED_TAGLINE = "Render Sandbox — Build. Render. Break. Repeat."
@@ -123,7 +126,7 @@ VIDEO_ONLY_QA_CHECKS = (
     "no_extended_black_frames",
 )
 
-ALLOWED_UPLOAD_POLICIES = frozenset({"READY", "HOLD"})
+ALLOWED_UPLOAD_POLICIES = frozenset({"ALLOW_PUBLIC", "READY", "HOLD"})
 
 # Patterns that must NEVER appear in public descriptions or metadata payloads
 SECRET_PATTERNS = (
@@ -187,6 +190,8 @@ class DriveConfig:
     parent_id: str = DEFAULT_DRIVE_PARENT_ID
     videos_folder_id: str = DEFAULT_DRIVE_VIDEOS_FOLDER_ID
     metadata_folder_id: str = DEFAULT_DRIVE_METADATA_FOLDER_ID
+    non_publishable_videos_folder_id: str = DEFAULT_NON_PUBLISHABLE_VIDEOS_FOLDER_ID
+    non_publishable_metadata_folder_id: str = DEFAULT_NON_PUBLISHABLE_METADATA_FOLDER_ID
 
 
 class GDriveClient:
@@ -320,7 +325,18 @@ def inspect_highest_experiment_num(
         try:
             remote_videos = drive_client.list_folder(drive_client.config.videos_folder_id)
             remote_metadata = drive_client.list_folder(drive_client.config.metadata_folder_id)
-            for item in remote_videos + remote_metadata:
+            # Also scan Non_Publishable/ so moved RS-NNNN IDs are never reused
+            np_items: list[dict[str, Any]] = []
+            for fid in (
+                drive_client.config.non_publishable_videos_folder_id,
+                drive_client.config.non_publishable_metadata_folder_id,
+            ):
+                if fid:
+                    try:
+                        np_items.extend(drive_client.list_folder(fid))
+                    except Exception:
+                        pass
+            for item in remote_videos + remote_metadata + np_items:
                 n = _parse_rs_num(item.get("name", ""))
                 if n is not None:
                     remote_nums.add(n)
@@ -534,10 +550,10 @@ def sync_experiment_to_drive(
     # Always re-evaluate eligibility live before exposing anything to Drive discovery
     eligible, computed_policy, reasons = evaluate_publication_eligibility(meta, video_path)
     meta_policy = str(meta.get("upload_policy") or "HOLD")
-    effective_policy = "READY" if (eligible and meta_policy == "READY") else "HOLD"
+    effective_policy = meta_policy if (eligible and meta_policy in ("ALLOW_PUBLIC", "READY")) else "HOLD"
     if not eligible:
         reasons = list(dict.fromkeys(reasons))
-    elif meta_policy != "READY":
+    elif meta_policy not in ("ALLOW_PUBLIC", "READY"):
         reasons.append(f"metadata_upload_policy_is_{meta_policy}")
 
     status_stage = "VALIDATED" if eligible else "HELD"

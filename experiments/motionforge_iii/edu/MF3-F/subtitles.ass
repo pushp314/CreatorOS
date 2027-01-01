@@ -1,0 +1,131 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Hi,{\r} I am Kavi.
+Dialogue: 0,0:00:00.72,0:00:00.86,Default,,0,0,0,,Hi, {\c&H0064D5FF&\fscx108\fscy108}I{\r} am Kavi.
+Dialogue: 0,0:00:00.86,0:00:01.04,Default,,0,0,0,,Hi, I {\c&H0064D5FF&\fscx108\fscy108}am{\r} Kavi.
+Dialogue: 0,0:00:01.04,0:00:01.44,Default,,0,0,0,,Hi, I am {\c&H0064D5FF&\fscx108\fscy108}Kavi.{\r}
+Dialogue: 0,0:00:01.60,0:00:01.74,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}How{\r} do we make
+Dialogue: 0,0:00:01.74,0:00:01.86,Default,,0,0,0,,How {\c&H0064D5FF&\fscx108\fscy108}do{\r} we make
+Dialogue: 0,0:00:01.86,0:00:01.94,Default,,0,0,0,,How do {\c&H0064D5FF&\fscx108\fscy108}we{\r} make
+Dialogue: 0,0:00:01.94,0:00:02.06,Default,,0,0,0,,How do we {\c&H0064D5FF&\fscx108\fscy108}make{\r}
+Dialogue: 0,0:00:02.08,0:00:02.32,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}a{\r} 2D anime character
+Dialogue: 0,0:00:02.32,0:00:02.64,Default,,0,0,0,,a {\c&H0064D5FF&\fscx108\fscy108}2D{\r} anime character
+Dialogue: 0,0:00:02.64,0:00:02.90,Default,,0,0,0,,a 2D {\c&H0064D5FF&\fscx108\fscy108}anime{\r} character
+Dialogue: 0,0:00:02.90,0:00:03.36,Default,,0,0,0,,a 2D anime {\c&H0064D5FF&\fscx108\fscy108}character{\r}
+Dialogue: 0,0:00:03.38,0:00:03.86,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}speak{\r} clearly on a
+Dialogue: 0,0:00:03.86,0:00:04.20,Default,,0,0,0,,speak {\c&H0064D5FF&\fscx108\fscy108}clearly{\r} on a
+Dialogue: 0,0:00:04.20,0:00:04.40,Default,,0,0,0,,speak clearly {\c&H0064D5FF&\fscx108\fscy108}on{\r} a
+Dialogue: 0,0:00:04.40,0:00:04.80,Default,,0,0,0,,speak clearly on {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:04.82,0:00:04.87,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}laptop{\r} without faking lip
+Dialogue: 0,0:00:04.82,0:00:05.30,Default,,0,0,0,,laptop {\c&H0064D5FF&\fscx108\fscy108}without{\r} faking lip
+Dialogue: 0,0:00:05.30,0:00:05.64,Default,,0,0,0,,laptop without {\c&H0064D5FF&\fscx108\fscy108}faking{\r} lip
+Dialogue: 0,0:00:05.64,0:00:05.86,Default,,0,0,0,,laptop without faking {\c&H0064D5FF&\fscx108\fscy108}lip{\r}
+Dialogue: 0,0:00:05.88,0:00:06.24,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}sync?{\r}
+Dialogue: 0,0:00:07.22,0:00:07.90,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Simple{\r} open and close
+Dialogue: 0,0:00:07.90,0:00:08.28,Default,,0,0,0,,Simple {\c&H0064D5FF&\fscx108\fscy108}open{\r} and close
+Dialogue: 0,0:00:08.28,0:00:08.52,Default,,0,0,0,,Simple open {\c&H0064D5FF&\fscx108\fscy108}and{\r} close
+Dialogue: 0,0:00:08.52,0:00:08.83,Default,,0,0,0,,Simple open and {\c&H0064D5FF&\fscx108\fscy108}close{\r}
+Dialogue: 0,0:00:08.85,0:00:09.20,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}mouth{\r} flapping looks
+Dialogue: 0,0:00:09.20,0:00:09.59,Default,,0,0,0,,mouth {\c&H0064D5FF&\fscx108\fscy108}flapping{\r} looks
+Dialogue: 0,0:00:09.59,0:00:09.88,Default,,0,0,0,,mouth flapping {\c&H0064D5FF&\fscx108\fscy108}looks{\r}
+Dialogue: 0,0:00:09.90,0:00:10.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}robotic,{\r} and our local
+Dialogue: 0,0:00:10.68,0:00:10.78,Default,,0,0,0,,robotic, {\c&H0064D5FF&\fscx108\fscy108}and{\r} our local
+Dialogue: 0,0:00:10.78,0:00:10.94,Default,,0,0,0,,robotic, and {\c&H0064D5FF&\fscx108\fscy108}our{\r} local
+Dialogue: 0,0:00:10.94,0:00:11.20,Default,,0,0,0,,robotic, and our {\c&H0064D5FF&\fscx108\fscy108}local{\r}
+Dialogue: 0,0:00:11.22,0:00:11.78,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}MuseTalk{\r} cash folder had
+Dialogue: 0,0:00:11.78,0:00:12.16,Default,,0,0,0,,MuseTalk {\c&H0064D5FF&\fscx108\fscy108}cash{\r} folder had
+Dialogue: 0,0:00:12.16,0:00:12.44,Default,,0,0,0,,MuseTalk cash {\c&H0064D5FF&\fscx108\fscy108}folder{\r} had
+Dialogue: 0,0:00:12.44,0:00:12.70,Default,,0,0,0,,MuseTalk cash folder {\c&H0064D5FF&\fscx108\fscy108}had{\r}
+Dialogue: 0,0:00:12.72,0:00:12.98,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}no{\r} weights downloaded yet.
+Dialogue: 0,0:00:12.98,0:00:13.32,Default,,0,0,0,,no {\c&H0064D5FF&\fscx108\fscy108}weights{\r} downloaded yet.
+Dialogue: 0,0:00:13.32,0:00:13.74,Default,,0,0,0,,no weights {\c&H0064D5FF&\fscx108\fscy108}downloaded{\r} yet.
+Dialogue: 0,0:00:13.74,0:00:14.68,Default,,0,0,0,,no weights downloaded {\c&H0064D5FF&\fscx108\fscy108}yet.{\r}
+Dialogue: 0,0:00:15.25,0:00:15.85,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Instead{\r} of unauthorized
+Dialogue: 0,0:00:15.85,0:00:16.09,Default,,0,0,0,,Instead {\c&H0064D5FF&\fscx108\fscy108}of{\r} unauthorized
+Dialogue: 0,0:00:16.09,0:00:16.67,Default,,0,0,0,,Instead of {\c&H0064D5FF&\fscx108\fscy108}unauthorized{\r}
+Dialogue: 0,0:00:16.69,0:00:17.63,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}downloads,{\r} we benchmarked
+Dialogue: 0,0:00:17.63,0:00:17.69,Default,,0,0,0,,downloads, {\c&H0064D5FF&\fscx108\fscy108}we{\r} benchmarked
+Dialogue: 0,0:00:17.69,0:00:18.31,Default,,0,0,0,,downloads, we {\c&H0064D5FF&\fscx108\fscy108}benchmarked{\r}
+Dialogue: 0,0:00:18.33,0:00:18.73,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Kakaro{\r} 82M against QN3TTS
+Dialogue: 0,0:00:18.73,0:00:19.75,Default,,0,0,0,,Kakaro {\c&H0064D5FF&\fscx108\fscy108}82M{\r} against QN3TTS
+Dialogue: 0,0:00:19.75,0:00:20.17,Default,,0,0,0,,Kakaro 82M {\c&H0064D5FF&\fscx108\fscy108}against{\r} QN3TTS
+Dialogue: 0,0:00:20.17,0:00:21.49,Default,,0,0,0,,Kakaro 82M against {\c&H0064D5FF&\fscx108\fscy108}QN3TTS{\r}
+Dialogue: 0,0:00:21.51,0:00:21.93,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}0{\r} .6B locally, aligned
+Dialogue: 0,0:00:21.93,0:00:22.73,Default,,0,0,0,,0 {\c&H0064D5FF&\fscx108\fscy108}.6B{\r} locally, aligned
+Dialogue: 0,0:00:22.73,0:00:23.55,Default,,0,0,0,,0 .6B {\c&H0064D5FF&\fscx108\fscy108}locally,{\r} aligned
+Dialogue: 0,0:00:23.55,0:00:23.81,Default,,0,0,0,,0 .6B locally, {\c&H0064D5FF&\fscx108\fscy108}aligned{\r}
+Dialogue: 0,0:00:23.83,0:00:24.19,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}words{\r} with faster whisper,
+Dialogue: 0,0:00:24.19,0:00:24.53,Default,,0,0,0,,words {\c&H0064D5FF&\fscx108\fscy108}with{\r} faster whisper,
+Dialogue: 0,0:00:24.53,0:00:24.81,Default,,0,0,0,,words with {\c&H0064D5FF&\fscx108\fscy108}faster{\r} whisper,
+Dialogue: 0,0:00:24.81,0:00:25.37,Default,,0,0,0,,words with faster {\c&H0064D5FF&\fscx108\fscy108}whisper,{\r}
+Dialogue: 0,0:00:25.45,0:00:25.57,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} mapped speech energy
+Dialogue: 0,0:00:25.57,0:00:25.85,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}mapped{\r} speech energy
+Dialogue: 0,0:00:25.85,0:00:26.15,Default,,0,0,0,,and mapped {\c&H0064D5FF&\fscx108\fscy108}speech{\r} energy
+Dialogue: 0,0:00:26.15,0:00:26.43,Default,,0,0,0,,and mapped speech {\c&H0064D5FF&\fscx108\fscy108}energy{\r}
+Dialogue: 0,0:00:26.45,0:00:26.79,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}to{\r} 8 mouth vice
+Dialogue: 0,0:00:26.79,0:00:26.99,Default,,0,0,0,,to {\c&H0064D5FF&\fscx108\fscy108}8{\r} mouth vice
+Dialogue: 0,0:00:26.99,0:00:27.27,Default,,0,0,0,,to 8 {\c&H0064D5FF&\fscx108\fscy108}mouth{\r} vice
+Dialogue: 0,0:00:27.27,0:00:27.51,Default,,0,0,0,,to 8 mouth {\c&H0064D5FF&\fscx108\fscy108}vice{\r}
+Dialogue: 0,0:00:27.53,0:00:27.75,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}-seems{\r} plus blinks and
+Dialogue: 0,0:00:27.75,0:00:28.11,Default,,0,0,0,,-seems {\c&H0064D5FF&\fscx108\fscy108}plus{\r} blinks and
+Dialogue: 0,0:00:28.11,0:00:28.45,Default,,0,0,0,,-seems plus {\c&H0064D5FF&\fscx108\fscy108}blinks{\r} and
+Dialogue: 0,0:00:28.45,0:00:28.69,Default,,0,0,0,,-seems plus blinks {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:28.71,0:00:28.97,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}6{\r} expressions.
+Dialogue: 0,0:00:28.97,0:00:29.61,Default,,0,0,0,,6 {\c&H0064D5FF&\fscx108\fscy108}expressions.{\r}
+Dialogue: 0,0:00:30.85,0:00:31.47,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Audio{\r} now drives exact
+Dialogue: 0,0:00:31.47,0:00:31.83,Default,,0,0,0,,Audio {\c&H0064D5FF&\fscx108\fscy108}now{\r} drives exact
+Dialogue: 0,0:00:31.83,0:00:32.17,Default,,0,0,0,,Audio now {\c&H0064D5FF&\fscx108\fscy108}drives{\r} exact
+Dialogue: 0,0:00:32.17,0:00:32.77,Default,,0,0,0,,Audio now drives {\c&H0064D5FF&\fscx108\fscy108}exact{\r}
+Dialogue: 0,0:00:32.79,0:00:33.13,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}timing{\r} before we render
+Dialogue: 0,0:00:33.13,0:00:33.55,Default,,0,0,0,,timing {\c&H0064D5FF&\fscx108\fscy108}before{\r} we render
+Dialogue: 0,0:00:33.55,0:00:33.75,Default,,0,0,0,,timing before {\c&H0064D5FF&\fscx108\fscy108}we{\r} render
+Dialogue: 0,0:00:33.75,0:00:33.99,Default,,0,0,0,,timing before we {\c&H0064D5FF&\fscx108\fscy108}render{\r}
+Dialogue: 0,0:00:34.01,0:00:34.33,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}a{\r} single frame, keeping
+Dialogue: 0,0:00:34.33,0:00:34.63,Default,,0,0,0,,a {\c&H0064D5FF&\fscx108\fscy108}single{\r} frame, keeping
+Dialogue: 0,0:00:34.63,0:00:35.39,Default,,0,0,0,,a single {\c&H0064D5FF&\fscx108\fscy108}frame,{\r} keeping
+Dialogue: 0,0:00:35.39,0:00:35.53,Default,,0,0,0,,a single frame, {\c&H0064D5FF&\fscx108\fscy108}keeping{\r}
+Dialogue: 0,0:00:35.55,0:00:36.01,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}speech{\r} intelligible and
+Dialogue: 0,0:00:36.01,0:00:36.67,Default,,0,0,0,,speech {\c&H0064D5FF&\fscx108\fscy108}intelligible{\r} and
+Dialogue: 0,0:00:36.67,0:00:36.91,Default,,0,0,0,,speech intelligible {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:36.93,0:00:37.19,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}mouth{\r} movement silent
+Dialogue: 0,0:00:37.19,0:00:37.61,Default,,0,0,0,,mouth {\c&H0064D5FF&\fscx108\fscy108}movement{\r} silent
+Dialogue: 0,0:00:37.61,0:00:37.95,Default,,0,0,0,,mouth movement {\c&H0064D5FF&\fscx108\fscy108}silent{\r}
+Dialogue: 0,0:00:37.97,0:00:38.47,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}whenever{\r} Cavi pauses.
+Dialogue: 0,0:00:38.47,0:00:38.77,Default,,0,0,0,,whenever {\c&H0064D5FF&\fscx108\fscy108}Cavi{\r} pauses.
+Dialogue: 0,0:00:38.77,0:00:39.29,Default,,0,0,0,,whenever Cavi {\c&H0064D5FF&\fscx108\fscy108}pauses.{\r}
+Dialogue: 0,0:00:40.45,0:00:40.89,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} keep close -up
+Dialogue: 0,0:00:40.89,0:00:41.19,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}keep{\r} close -up
+Dialogue: 0,0:00:41.19,0:00:41.45,Default,,0,0,0,,We keep {\c&H0064D5FF&\fscx108\fscy108}close{\r} -up
+Dialogue: 0,0:00:41.45,0:00:41.71,Default,,0,0,0,,We keep close {\c&H0064D5FF&\fscx108\fscy108}-up{\r}
+Dialogue: 0,0:00:41.73,0:00:41.83,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}lip{\r} sync modest because
+Dialogue: 0,0:00:41.83,0:00:42.11,Default,,0,0,0,,lip {\c&H0064D5FF&\fscx108\fscy108}sync{\r} modest because
+Dialogue: 0,0:00:42.11,0:00:42.47,Default,,0,0,0,,lip sync {\c&H0064D5FF&\fscx108\fscy108}modest{\r} because
+Dialogue: 0,0:00:42.47,0:00:42.93,Default,,0,0,0,,lip sync modest {\c&H0064D5FF&\fscx108\fscy108}because{\r}
+Dialogue: 0,0:00:42.95,0:00:43.31,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}drawn{\r} 2D vice -seems
+Dialogue: 0,0:00:43.31,0:00:43.91,Default,,0,0,0,,drawn {\c&H0064D5FF&\fscx108\fscy108}2D{\r} vice -seems
+Dialogue: 0,0:00:43.91,0:00:44.17,Default,,0,0,0,,drawn 2D {\c&H0064D5FF&\fscx108\fscy108}vice{\r} -seems
+Dialogue: 0,0:00:44.17,0:00:44.37,Default,,0,0,0,,drawn 2D vice {\c&H0064D5FF&\fscx108\fscy108}-seems{\r}
+Dialogue: 0,0:00:44.39,0:00:44.73,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}are{\r} simpler than neural
+Dialogue: 0,0:00:44.73,0:00:45.13,Default,,0,0,0,,are {\c&H0064D5FF&\fscx108\fscy108}simpler{\r} than neural
+Dialogue: 0,0:00:45.13,0:00:45.45,Default,,0,0,0,,are simpler {\c&H0064D5FF&\fscx108\fscy108}than{\r} neural
+Dialogue: 0,0:00:45.45,0:00:45.73,Default,,0,0,0,,are simpler than {\c&H0064D5FF&\fscx108\fscy108}neural{\r}
+Dialogue: 0,0:00:45.75,0:00:46.11,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}video{\r} dubbing.
+Dialogue: 0,0:00:46.11,0:00:46.67,Default,,0,0,0,,video {\c&H0064D5FF&\fscx108\fscy108}dubbing.{\r}
+Dialogue: 0,0:00:47.09,0:00:47.37,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} let's test classic
+Dialogue: 0,0:00:47.37,0:00:47.59,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}let's{\r} test classic
+Dialogue: 0,0:00:47.59,0:00:47.95,Default,,0,0,0,,Next, let's {\c&H0064D5FF&\fscx108\fscy108}test{\r} classic
+Dialogue: 0,0:00:47.95,0:00:48.35,Default,,0,0,0,,Next, let's test {\c&H0064D5FF&\fscx108\fscy108}classic{\r}
+Dialogue: 0,0:00:48.37,0:00:48.75,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}anime{\r} principles.
+Dialogue: 0,0:00:48.75,0:00:49.15,Default,,0,0,0,,anime {\c&H0064D5FF&\fscx108\fscy108}principles.{\r}

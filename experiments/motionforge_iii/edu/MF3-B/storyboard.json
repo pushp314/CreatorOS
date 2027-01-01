@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF3-B_edu",
+  "title": "Generating Four Consistent Anime Views",
+  "raw_source": "experiments/motionforge_iii/videos/MF3-B.mp4",
+  "total_duration_s": 50.9,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 7.55,
+      "heading": "Can One AI Image Turn Around?",
+      "expression": "surprise",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 7.55,
+      "end_s": 15.625,
+      "heading": "Why Single Views Break Motion",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 15.625,
+      "end_s": 28.95,
+      "heading": "FLUX.2 Klein 4B Edit Turnaround",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 28.95,
+      "end_s": 39.475,
+      "heading": "What Stayed Consistent",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 39.475,
+      "end_s": 50.3,
+      "heading": "Honest Drift Found",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

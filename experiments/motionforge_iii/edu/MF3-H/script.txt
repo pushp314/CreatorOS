@@ -1,0 +1,9 @@
+[hook] Standing in the wind, speaking, reacting, sprinting, jumping an obstacle, and landing with weight — built locally with zero video diffusion models!
+
+[problem] Big video models burn huge GPU memory and lose control of feet, identity, and exact timing. On a 16 gigabyte MacBook Air, we needed another path.
+
+[method] This rooftop combines our Apache-licensed Kavi rig, LBS deformable limbs, world-locked inverse kinematics, 240 hertz cloth physics, viseme lip-sync, and layered anime timing.
+
+[results] Under Eco 4 GB, the full scene rendered in roughly 300 megabytes of RAM, zero swap thrashing, cool thermals, and zero dollars spent.
+
+[conclusion] Limitation: background parallax and hair turnarounds still need polish. Next, we explore Pymunk rigid bodies and a live CreatorOS timeline editor!

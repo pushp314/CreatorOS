@@ -1,0 +1,556 @@
+{
+  "words": [
+    {
+      "word": "On",
+      "start": 0.0,
+      "end": 0.4
+    },
+    {
+      "word": "our",
+      "start": 0.4,
+      "end": 0.62
+    },
+    {
+      "word": "deep",
+      "start": 0.62,
+      "end": 0.8
+    },
+    {
+      "word": "landing",
+      "start": 0.8,
+      "end": 1.14
+    },
+    {
+      "word": "crouch,",
+      "start": 1.14,
+      "end": 1.6
+    },
+    {
+      "word": "Kavi's",
+      "start": 1.6,
+      "end": 2.1
+    },
+    {
+      "word": "scarf",
+      "start": 2.1,
+      "end": 2.38
+    },
+    {
+      "word": "suddenly",
+      "start": 2.38,
+      "end": 2.92
+    },
+    {
+      "word": "spiked",
+      "start": 2.92,
+      "end": 3.16
+    },
+    {
+      "word": "above",
+      "start": 3.16,
+      "end": 3.44
+    },
+    {
+      "word": "his",
+      "start": 3.44,
+      "end": 3.64
+    },
+    {
+      "word": "head.",
+      "start": 3.64,
+      "end": 4.0
+    },
+    {
+      "word": "Why",
+      "start": 4.2,
+      "end": 4.38
+    },
+    {
+      "word": "did",
+      "start": 4.38,
+      "end": 4.54
+    },
+    {
+      "word": "that",
+      "start": 4.54,
+      "end": 4.76
+    },
+    {
+      "word": "happen?",
+      "start": 4.76,
+      "end": 4.96
+    },
+    {
+      "word": "We",
+      "start": 6.05,
+      "end": 6.43
+    },
+    {
+      "word": "were",
+      "start": 6.43,
+      "end": 6.57
+    },
+    {
+      "word": "guessing",
+      "start": 6.57,
+      "end": 6.85
+    },
+    {
+      "word": "the",
+      "start": 6.85,
+      "end": 7.33
+    },
+    {
+      "word": "collar",
+      "start": 7.33,
+      "end": 7.38
+    },
+    {
+      "word": "height",
+      "start": 7.33,
+      "end": 7.61
+    },
+    {
+      "word": "from",
+      "start": 7.61,
+      "end": 7.85
+    },
+    {
+      "word": "a",
+      "start": 7.85,
+      "end": 7.99
+    },
+    {
+      "word": "standing",
+      "start": 7.99,
+      "end": 8.31
+    },
+    {
+      "word": "pose",
+      "start": 8.31,
+      "end": 8.75
+    },
+    {
+      "word": "instead",
+      "start": 8.75,
+      "end": 9.11
+    },
+    {
+      "word": "of",
+      "start": 9.11,
+      "end": 9.39
+    },
+    {
+      "word": "reading",
+      "start": 9.39,
+      "end": 9.65
+    },
+    {
+      "word": "the",
+      "start": 9.65,
+      "end": 9.89
+    },
+    {
+      "word": "real",
+      "start": 9.89,
+      "end": 10.17
+    },
+    {
+      "word": "animated",
+      "start": 10.17,
+      "end": 10.75
+    },
+    {
+      "word": "torso",
+      "start": 10.75,
+      "end": 11.15
+    },
+    {
+      "word": "bone",
+      "start": 11.15,
+      "end": 11.59
+    },
+    {
+      "word": "and",
+      "start": 11.59,
+      "end": 11.97
+    },
+    {
+      "word": "our",
+      "start": 11.97,
+      "end": 12.23
+    },
+    {
+      "word": "audio",
+      "start": 12.23,
+      "end": 12.55
+    },
+    {
+      "word": "peak",
+      "start": 12.55,
+      "end": 12.87
+    },
+    {
+      "word": "hit",
+      "start": 12.87,
+      "end": 13.19
+    },
+    {
+      "word": "minus",
+      "start": 13.19,
+      "end": 13.51
+    },
+    {
+      "word": "0",
+      "start": 13.51,
+      "end": 14.01
+    },
+    {
+      "word": ".9",
+      "start": 14.01,
+      "end": 14.55
+    },
+    {
+      "word": "decibels.",
+      "start": 14.55,
+      "end": 15.09
+    },
+    {
+      "word": "Now",
+      "start": 16.2,
+      "end": 16.82
+    },
+    {
+      "word": "we",
+      "start": 16.82,
+      "end": 17.06
+    },
+    {
+      "word": "anchor",
+      "start": 17.06,
+      "end": 17.32
+    },
+    {
+      "word": "cloth",
+      "start": 17.32,
+      "end": 17.66
+    },
+    {
+      "word": "straight",
+      "start": 17.66,
+      "end": 17.92
+    },
+    {
+      "word": "to",
+      "start": 17.92,
+      "end": 18.18
+    },
+    {
+      "word": "the",
+      "start": 18.18,
+      "end": 18.88
+    },
+    {
+      "word": "evaluated",
+      "start": 18.88,
+      "end": 18.93
+    },
+    {
+      "word": "torso",
+      "start": 18.88,
+      "end": 19.26
+    },
+    {
+      "word": "tip,",
+      "start": 19.26,
+      "end": 19.8
+    },
+    {
+      "word": "interpolate",
+      "start": 20.18,
+      "end": 20.58
+    },
+    {
+      "word": "anchors",
+      "start": 20.58,
+      "end": 20.96
+    },
+    {
+      "word": "across",
+      "start": 20.96,
+      "end": 21.44
+    },
+    {
+      "word": "substeps,",
+      "start": 21.44,
+      "end": 22.04
+    },
+    {
+      "word": "separate",
+      "start": 22.58,
+      "end": 22.66
+    },
+    {
+      "word": "treadmill",
+      "start": 22.66,
+      "end": 23.02
+    },
+    {
+      "word": "metrics,",
+      "start": 23.02,
+      "end": 23.46
+    },
+    {
+      "word": "and",
+      "start": 23.68,
+      "end": 23.8
+    },
+    {
+      "word": "cap",
+      "start": 23.8,
+      "end": 24.06
+    },
+    {
+      "word": "audio",
+      "start": 24.06,
+      "end": 24.46
+    },
+    {
+      "word": "below",
+      "start": 24.46,
+      "end": 24.8
+    },
+    {
+      "word": "minus",
+      "start": 24.8,
+      "end": 25.18
+    },
+    {
+      "word": "one",
+      "start": 25.18,
+      "end": 25.62
+    },
+    {
+      "word": "decibel",
+      "start": 25.62,
+      "end": 25.98
+    },
+    {
+      "word": "true",
+      "start": 25.98,
+      "end": 26.26
+    },
+    {
+      "word": "peak.",
+      "start": 26.26,
+      "end": 26.48
+    },
+    {
+      "word": "The",
+      "start": 27.675,
+      "end": 28.155
+    },
+    {
+      "word": "scarf",
+      "start": 28.155,
+      "end": 28.375
+    },
+    {
+      "word": "spike",
+      "start": 28.375,
+      "end": 28.795
+    },
+    {
+      "word": "vanished",
+      "start": 28.795,
+      "end": 29.195
+    },
+    {
+      "word": "max",
+      "start": 29.195,
+      "end": 29.675
+    },
+    {
+      "word": "stretch",
+      "start": 29.675,
+      "end": 29.975
+    },
+    {
+      "word": "dropped",
+      "start": 29.975,
+      "end": 30.295
+    },
+    {
+      "word": "to",
+      "start": 30.295,
+      "end": 30.555
+    },
+    {
+      "word": "0",
+      "start": 30.555,
+      "end": 30.815
+    },
+    {
+      "word": "%",
+      "start": 30.815,
+      "end": 31.395
+    },
+    {
+      "word": "bone",
+      "start": 31.395,
+      "end": 31.715
+    },
+    {
+      "word": "error",
+      "start": 31.715,
+      "end": 32.055
+    },
+    {
+      "word": "stayed",
+      "start": 32.055,
+      "end": 32.315
+    },
+    {
+      "word": "at",
+      "start": 32.315,
+      "end": 32.535
+    },
+    {
+      "word": "zero",
+      "start": 32.535,
+      "end": 32.875
+    },
+    {
+      "word": "pixels",
+      "start": 32.875,
+      "end": 33.255
+    },
+    {
+      "word": "and",
+      "start": 33.255,
+      "end": 33.795
+    },
+    {
+      "word": "audio",
+      "start": 33.795,
+      "end": 34.095
+    },
+    {
+      "word": "cleared",
+      "start": 34.095,
+      "end": 34.355
+    },
+    {
+      "word": "our",
+      "start": 34.355,
+      "end": 34.595
+    },
+    {
+      "word": "peak",
+      "start": 34.595,
+      "end": 34.795
+    },
+    {
+      "word": "limit",
+      "start": 34.795,
+      "end": 35.015
+    },
+    {
+      "word": "cleanly.",
+      "start": 35.015,
+      "end": 35.635
+    },
+    {
+      "word": "One",
+      "start": 36.675,
+      "end": 37.295
+    },
+    {
+      "word": "caveat",
+      "start": 37.295,
+      "end": 37.575
+    },
+    {
+      "word": "this",
+      "start": 37.575,
+      "end": 37.955
+    },
+    {
+      "word": "still",
+      "start": 37.955,
+      "end": 38.175
+    },
+    {
+      "word": "uses",
+      "start": 38.175,
+      "end": 38.455
+    },
+    {
+      "word": "a",
+      "start": 38.455,
+      "end": 38.875
+    },
+    {
+      "word": "single",
+      "start": 38.875,
+      "end": 39.075
+    },
+    {
+      "word": "3",
+      "start": 39.075,
+      "end": 39.435
+    },
+    {
+      "word": "-quarter",
+      "start": 39.435,
+      "end": 39.695
+    },
+    {
+      "word": "sprite.",
+      "start": 39.695,
+      "end": 40.175
+    },
+    {
+      "word": "Next,",
+      "start": 40.715,
+      "end": 40.765
+    },
+    {
+      "word": "we",
+      "start": 40.875,
+      "end": 40.995
+    },
+    {
+      "word": "test",
+      "start": 40.995,
+      "end": 41.335
+    },
+    {
+      "word": "full",
+      "start": 41.335,
+      "end": 41.675
+    },
+    {
+      "word": "multi",
+      "start": 41.675,
+      "end": 41.955
+    },
+    {
+      "word": "-view",
+      "start": 41.955,
+      "end": 42.275
+    },
+    {
+      "word": "character",
+      "start": 42.275,
+      "end": 42.635
+    },
+    {
+      "word": "turnaround.",
+      "start": 42.635,
+      "end": 43.155
+    }
+  ],
+  "phrase_count": 32,
+  "event_count": 110
+}

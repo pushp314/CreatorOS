@@ -1,0 +1,140 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.50,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Why{\r} do animated characters
+Dialogue: 0,0:00:00.50,0:00:00.82,Default,,0,0,0,,Why {\c&H0064D5FF&\fscx108\fscy108}do{\r} animated characters
+Dialogue: 0,0:00:00.82,0:00:01.18,Default,,0,0,0,,Why do {\c&H0064D5FF&\fscx108\fscy108}animated{\r} characters
+Dialogue: 0,0:00:01.18,0:00:01.80,Default,,0,0,0,,Why do animated {\c&H0064D5FF&\fscx108\fscy108}characters{\r}
+Dialogue: 0,0:00:01.82,0:00:02.22,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}often{\r} look like they
+Dialogue: 0,0:00:02.22,0:00:02.52,Default,,0,0,0,,often {\c&H0064D5FF&\fscx108\fscy108}look{\r} like they
+Dialogue: 0,0:00:02.52,0:00:02.78,Default,,0,0,0,,often look {\c&H0064D5FF&\fscx108\fscy108}like{\r} they
+Dialogue: 0,0:00:02.78,0:00:02.88,Default,,0,0,0,,often look like {\c&H0064D5FF&\fscx108\fscy108}they{\r}
+Dialogue: 0,0:00:02.90,0:00:03.10,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}are{\r} skating even when
+Dialogue: 0,0:00:03.10,0:00:03.40,Default,,0,0,0,,are {\c&H0064D5FF&\fscx108\fscy108}skating{\r} even when
+Dialogue: 0,0:00:03.40,0:00:03.76,Default,,0,0,0,,are skating {\c&H0064D5FF&\fscx108\fscy108}even{\r} when
+Dialogue: 0,0:00:03.76,0:00:03.90,Default,,0,0,0,,are skating even {\c&H0064D5FF&\fscx108\fscy108}when{\r}
+Dialogue: 0,0:00:03.92,0:00:04.12,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}their{\r} legs swing?
+Dialogue: 0,0:00:04.12,0:00:04.38,Default,,0,0,0,,their {\c&H0064D5FF&\fscx108\fscy108}legs{\r} swing?
+Dialogue: 0,0:00:04.38,0:00:04.92,Default,,0,0,0,,their legs {\c&H0064D5FF&\fscx108\fscy108}swing?{\r}
+Dialogue: 0,0:00:05.00,0:00:05.54,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Let's{\r} fix footsliding with
+Dialogue: 0,0:00:05.54,0:00:05.59,Default,,0,0,0,,Let's {\c&H0064D5FF&\fscx108\fscy108}fix{\r} footsliding with
+Dialogue: 0,0:00:05.58,0:00:06.32,Default,,0,0,0,,Let's fix {\c&H0064D5FF&\fscx108\fscy108}footsliding{\r} with
+Dialogue: 0,0:00:06.32,0:00:06.58,Default,,0,0,0,,Let's fix footsliding {\c&H0064D5FF&\fscx108\fscy108}with{\r}
+Dialogue: 0,0:00:06.60,0:00:06.98,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}math.{\r}
+Dialogue: 0,0:00:07.95,0:00:08.63,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Forward{\r} kinematics rotates
+Dialogue: 0,0:00:08.63,0:00:09.23,Default,,0,0,0,,Forward {\c&H0064D5FF&\fscx108\fscy108}kinematics{\r} rotates
+Dialogue: 0,0:00:09.23,0:00:09.69,Default,,0,0,0,,Forward kinematics {\c&H0064D5FF&\fscx108\fscy108}rotates{\r}
+Dialogue: 0,0:00:09.71,0:00:10.05,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}hips{\r} and knees, so
+Dialogue: 0,0:00:10.05,0:00:10.33,Default,,0,0,0,,hips {\c&H0064D5FF&\fscx108\fscy108}and{\r} knees, so
+Dialogue: 0,0:00:10.33,0:00:10.99,Default,,0,0,0,,hips and {\c&H0064D5FF&\fscx108\fscy108}knees,{\r} so
+Dialogue: 0,0:00:10.99,0:00:11.07,Default,,0,0,0,,hips and knees, {\c&H0064D5FF&\fscx108\fscy108}so{\r}
+Dialogue: 0,0:00:11.03,0:00:11.33,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}feet{\r} drift sideways with
+Dialogue: 0,0:00:11.33,0:00:11.71,Default,,0,0,0,,feet {\c&H0064D5FF&\fscx108\fscy108}drift{\r} sideways with
+Dialogue: 0,0:00:11.71,0:00:12.15,Default,,0,0,0,,feet drift {\c&H0064D5FF&\fscx108\fscy108}sideways{\r} with
+Dialogue: 0,0:00:12.15,0:00:12.47,Default,,0,0,0,,feet drift sideways {\c&H0064D5FF&\fscx108\fscy108}with{\r}
+Dialogue: 0,0:00:12.49,0:00:12.69,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}the{\r} body.
+Dialogue: 0,0:00:12.69,0:00:13.09,Default,,0,0,0,,the {\c&H0064D5FF&\fscx108\fscy108}body.{\r}
+Dialogue: 0,0:00:13.49,0:00:13.57,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Even{\r} our earlier IK
+Dialogue: 0,0:00:13.57,0:00:13.77,Default,,0,0,0,,Even {\c&H0064D5FF&\fscx108\fscy108}our{\r} earlier IK
+Dialogue: 0,0:00:13.77,0:00:14.15,Default,,0,0,0,,Even our {\c&H0064D5FF&\fscx108\fscy108}earlier{\r} IK
+Dialogue: 0,0:00:14.15,0:00:14.69,Default,,0,0,0,,Even our earlier {\c&H0064D5FF&\fscx108\fscy108}IK{\r}
+Dialogue: 0,0:00:14.71,0:00:15.05,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}tests{\r} still slid over
+Dialogue: 0,0:00:15.05,0:00:15.49,Default,,0,0,0,,tests {\c&H0064D5FF&\fscx108\fscy108}still{\r} slid over
+Dialogue: 0,0:00:15.49,0:00:15.67,Default,,0,0,0,,tests still {\c&H0064D5FF&\fscx108\fscy108}slid{\r} over
+Dialogue: 0,0:00:15.67,0:00:15.93,Default,,0,0,0,,tests still slid {\c&H0064D5FF&\fscx108\fscy108}over{\r}
+Dialogue: 0,0:00:15.95,0:00:16.29,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}six{\r} pixels every frame.
+Dialogue: 0,0:00:16.29,0:00:16.67,Default,,0,0,0,,six {\c&H0064D5FF&\fscx108\fscy108}pixels{\r} every frame.
+Dialogue: 0,0:00:16.67,0:00:17.15,Default,,0,0,0,,six pixels {\c&H0064D5FF&\fscx108\fscy108}every{\r} frame.
+Dialogue: 0,0:00:17.15,0:00:17.55,Default,,0,0,0,,six pixels every {\c&H0064D5FF&\fscx108\fscy108}frame.{\r}
+Dialogue: 0,0:00:18.65,0:00:19.41,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Now,{\r} the moment a
+Dialogue: 0,0:00:19.41,0:00:19.49,Default,,0,0,0,,Now, {\c&H0064D5FF&\fscx108\fscy108}the{\r} moment a
+Dialogue: 0,0:00:19.49,0:00:19.75,Default,,0,0,0,,Now, the {\c&H0064D5FF&\fscx108\fscy108}moment{\r} a
+Dialogue: 0,0:00:19.75,0:00:19.95,Default,,0,0,0,,Now, the moment {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:19.97,0:00:20.19,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}heel{\r} touches the floor,
+Dialogue: 0,0:00:20.19,0:00:20.51,Default,,0,0,0,,heel {\c&H0064D5FF&\fscx108\fscy108}touches{\r} the floor,
+Dialogue: 0,0:00:20.51,0:00:20.87,Default,,0,0,0,,heel touches {\c&H0064D5FF&\fscx108\fscy108}the{\r} floor,
+Dialogue: 0,0:00:20.87,0:00:21.25,Default,,0,0,0,,heel touches the {\c&H0064D5FF&\fscx108\fscy108}floor,{\r}
+Dialogue: 0,0:00:21.47,0:00:21.55,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}we{\r} pin that exact
+Dialogue: 0,0:00:21.55,0:00:21.71,Default,,0,0,0,,we {\c&H0064D5FF&\fscx108\fscy108}pin{\r} that exact
+Dialogue: 0,0:00:21.71,0:00:22.03,Default,,0,0,0,,we pin {\c&H0064D5FF&\fscx108\fscy108}that{\r} exact
+Dialogue: 0,0:00:22.03,0:00:22.45,Default,,0,0,0,,we pin that {\c&H0064D5FF&\fscx108\fscy108}exact{\r}
+Dialogue: 0,0:00:22.47,0:00:22.79,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}World{\r} X coordinate until
+Dialogue: 0,0:00:22.79,0:00:23.11,Default,,0,0,0,,World {\c&H0064D5FF&\fscx108\fscy108}X{\r} coordinate until
+Dialogue: 0,0:00:23.11,0:00:23.53,Default,,0,0,0,,World X {\c&H0064D5FF&\fscx108\fscy108}coordinate{\r} until
+Dialogue: 0,0:00:23.53,0:00:23.99,Default,,0,0,0,,World X coordinate {\c&H0064D5FF&\fscx108\fscy108}until{\r}
+Dialogue: 0,0:00:24.01,0:00:24.27,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}tow{\r} off.
+Dialogue: 0,0:00:24.27,0:00:24.69,Default,,0,0,0,,tow {\c&H0064D5FF&\fscx108\fscy108}off.{\r}
+Dialogue: 0,0:00:24.75,0:00:24.95,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Then{\r} drop the pelvis
+Dialogue: 0,0:00:24.95,0:00:25.15,Default,,0,0,0,,Then {\c&H0064D5FF&\fscx108\fscy108}drop{\r} the pelvis
+Dialogue: 0,0:00:25.15,0:00:25.39,Default,,0,0,0,,Then drop {\c&H0064D5FF&\fscx108\fscy108}the{\r} pelvis
+Dialogue: 0,0:00:25.39,0:00:25.73,Default,,0,0,0,,Then drop the {\c&H0064D5FF&\fscx108\fscy108}pelvis{\r}
+Dialogue: 0,0:00:25.75,0:00:26.19,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}slightly{\r} whenever a locked
+Dialogue: 0,0:00:26.19,0:00:26.65,Default,,0,0,0,,slightly {\c&H0064D5FF&\fscx108\fscy108}whenever{\r} a locked
+Dialogue: 0,0:00:26.65,0:00:27.07,Default,,0,0,0,,slightly whenever {\c&H0064D5FF&\fscx108\fscy108}a{\r} locked
+Dialogue: 0,0:00:27.07,0:00:27.15,Default,,0,0,0,,slightly whenever a {\c&H0064D5FF&\fscx108\fscy108}locked{\r}
+Dialogue: 0,0:00:27.07,0:00:27.37,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}leg{\r} nears full reach.
+Dialogue: 0,0:00:27.37,0:00:27.73,Default,,0,0,0,,leg {\c&H0064D5FF&\fscx108\fscy108}nears{\r} full reach.
+Dialogue: 0,0:00:27.73,0:00:27.99,Default,,0,0,0,,leg nears {\c&H0064D5FF&\fscx108\fscy108}full{\r} reach.
+Dialogue: 0,0:00:27.99,0:00:28.39,Default,,0,0,0,,leg nears full {\c&H0064D5FF&\fscx108\fscy108}reach.{\r}
+Dialogue: 0,0:00:29.42,0:00:30.14,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Stance{\r} footsliding fell
+Dialogue: 0,0:00:30.14,0:00:30.82,Default,,0,0,0,,Stance {\c&H0064D5FF&\fscx108\fscy108}footsliding{\r} fell
+Dialogue: 0,0:00:30.82,0:00:31.04,Default,,0,0,0,,Stance footsliding {\c&H0064D5FF&\fscx108\fscy108}fell{\r}
+Dialogue: 0,0:00:31.06,0:00:31.34,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}from{\r} 11 .839 pixels
+Dialogue: 0,0:00:31.34,0:00:31.74,Default,,0,0,0,,from {\c&H0064D5FF&\fscx108\fscy108}11{\r} .839 pixels
+Dialogue: 0,0:00:31.74,0:00:32.78,Default,,0,0,0,,from 11 {\c&H0064D5FF&\fscx108\fscy108}.839{\r} pixels
+Dialogue: 0,0:00:32.78,0:00:33.14,Default,,0,0,0,,from 11 .839 {\c&H0064D5FF&\fscx108\fscy108}pixels{\r}
+Dialogue: 0,0:00:33.16,0:00:33.54,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}per{\r} frame in FK
+Dialogue: 0,0:00:33.54,0:00:33.83,Default,,0,0,0,,per {\c&H0064D5FF&\fscx108\fscy108}frame{\r} in FK
+Dialogue: 0,0:00:33.83,0:00:34.10,Default,,0,0,0,,per frame {\c&H0064D5FF&\fscx108\fscy108}in{\r} FK
+Dialogue: 0,0:00:34.10,0:00:34.66,Default,,0,0,0,,per frame in {\c&H0064D5FF&\fscx108\fscy108}FK{\r}
+Dialogue: 0,0:00:34.68,0:00:34.97,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} 6 .08 in
+Dialogue: 0,0:00:34.97,0:00:35.24,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}6{\r} .08 in
+Dialogue: 0,0:00:35.24,0:00:36.01,Default,,0,0,0,,and 6 {\c&H0064D5FF&\fscx108\fscy108}.08{\r} in
+Dialogue: 0,0:00:36.01,0:00:36.36,Default,,0,0,0,,and 6 .08 {\c&H0064D5FF&\fscx108\fscy108}in{\r}
+Dialogue: 0,0:00:36.38,0:00:36.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}motion{\r} forage 2 down
+Dialogue: 0,0:00:36.68,0:00:36.98,Default,,0,0,0,,motion {\c&H0064D5FF&\fscx108\fscy108}forage{\r} 2 down
+Dialogue: 0,0:00:36.98,0:00:37.48,Default,,0,0,0,,motion forage {\c&H0064D5FF&\fscx108\fscy108}2{\r} down
+Dialogue: 0,0:00:37.48,0:00:37.78,Default,,0,0,0,,motion forage 2 {\c&H0064D5FF&\fscx108\fscy108}down{\r}
+Dialogue: 0,0:00:37.80,0:00:38.12,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}to{\r} 0 .295 pixels
+Dialogue: 0,0:00:38.12,0:00:38.44,Default,,0,0,0,,to {\c&H0064D5FF&\fscx108\fscy108}0{\r} .295 pixels
+Dialogue: 0,0:00:38.44,0:00:39.28,Default,,0,0,0,,to 0 {\c&H0064D5FF&\fscx108\fscy108}.295{\r} pixels
+Dialogue: 0,0:00:39.28,0:00:39.90,Default,,0,0,0,,to 0 .295 {\c&H0064D5FF&\fscx108\fscy108}pixels{\r}
+Dialogue: 0,0:00:39.92,0:00:40.20,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}per{\r} frame,
+Dialogue: 0,0:00:40.20,0:00:40.68,Default,,0,0,0,,per {\c&H0064D5FF&\fscx108\fscy108}frame,{\r}
+Dialogue: 0,0:00:41.20,0:00:41.26,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}a{\r} 95 .1 %
+Dialogue: 0,0:00:41.20,0:00:41.56,Default,,0,0,0,,a {\c&H0064D5FF&\fscx108\fscy108}95{\r} .1 %
+Dialogue: 0,0:00:41.56,0:00:42.28,Default,,0,0,0,,a 95 {\c&H0064D5FF&\fscx108\fscy108}.1{\r} %
+Dialogue: 0,0:00:42.28,0:00:42.56,Default,,0,0,0,,a 95 .1 {\c&H0064D5FF&\fscx108\fscy108}%{\r}
+Dialogue: 0,0:00:42.58,0:00:43.04,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}reduction.{\r}
+Dialogue: 0,0:00:44.32,0:00:45.10,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Remaining{\r} limit, sharp
+Dialogue: 0,0:00:45.10,0:00:45.88,Default,,0,0,0,,Remaining {\c&H0064D5FF&\fscx108\fscy108}limit,{\r} sharp
+Dialogue: 0,0:00:45.88,0:00:45.96,Default,,0,0,0,,Remaining limit, {\c&H0064D5FF&\fscx108\fscy108}sharp{\r}
+Dialogue: 0,0:00:45.88,0:00:46.20,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}start{\r} -stop transitions
+Dialogue: 0,0:00:46.20,0:00:46.42,Default,,0,0,0,,start {\c&H0064D5FF&\fscx108\fscy108}-stop{\r} transitions
+Dialogue: 0,0:00:46.42,0:00:47.06,Default,,0,0,0,,start -stop {\c&H0064D5FF&\fscx108\fscy108}transitions{\r}
+Dialogue: 0,0:00:47.08,0:00:47.58,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}still{\r} show tiny release
+Dialogue: 0,0:00:47.58,0:00:47.86,Default,,0,0,0,,still {\c&H0064D5FF&\fscx108\fscy108}show{\r} tiny release
+Dialogue: 0,0:00:47.86,0:00:48.26,Default,,0,0,0,,still show {\c&H0064D5FF&\fscx108\fscy108}tiny{\r} release
+Dialogue: 0,0:00:48.26,0:00:48.62,Default,,0,0,0,,still show tiny {\c&H0064D5FF&\fscx108\fscy108}release{\r}
+Dialogue: 0,0:00:48.64,0:00:49.42,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}adjustments.{\r}
+Dialogue: 0,0:00:50.02,0:00:50.26,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} we put wind,
+Dialogue: 0,0:00:50.26,0:00:50.34,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}we{\r} put wind,
+Dialogue: 0,0:00:50.34,0:00:50.60,Default,,0,0,0,,Next, we {\c&H0064D5FF&\fscx108\fscy108}put{\r} wind,
+Dialogue: 0,0:00:50.60,0:00:51.16,Default,,0,0,0,,Next, we put {\c&H0064D5FF&\fscx108\fscy108}wind,{\r}
+Dialogue: 0,0:00:51.20,0:00:51.74,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}inertia,{\r} and collisions
+Dialogue: 0,0:00:51.74,0:00:51.94,Default,,0,0,0,,inertia, {\c&H0064D5FF&\fscx108\fscy108}and{\r} collisions
+Dialogue: 0,0:00:51.94,0:00:52.28,Default,,0,0,0,,inertia, and {\c&H0064D5FF&\fscx108\fscy108}collisions{\r}
+Dialogue: 0,0:00:52.30,0:00:52.64,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}into{\r} clothing physics.
+Dialogue: 0,0:00:52.64,0:00:52.96,Default,,0,0,0,,into {\c&H0064D5FF&\fscx108\fscy108}clothing{\r} physics.
+Dialogue: 0,0:00:52.96,0:00:53.34,Default,,0,0,0,,into clothing {\c&H0064D5FF&\fscx108\fscy108}physics.{\r}

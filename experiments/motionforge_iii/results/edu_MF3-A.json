@@ -1,0 +1,41 @@
+{
+  "edu_id": "MF3-A_edu",
+  "video": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/videos/MF3-A_edu.mp4",
+  "sheet": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/results/sheet_MF3-A_edu.jpg",
+  "duration_s": 45.025,
+  "word_count": 110,
+  "mean_mouth_open": 0.3282,
+  "talking_frames_pct": 72.2,
+  "qa": {
+    "passed": true,
+    "file_size_mb": 12.36,
+    "format_duration_s": 45.033,
+    "video_duration_s": 45.033,
+    "audio_duration_s": 44.982,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -14.7,
+    "true_peak_dbfs": -2.4,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  },
+  "sha256": "dc80dfc17cb9d8479faf0880559dffc3b53e661bd7cfcb692146c1916ef3e666",
+  "file_size_bytes": 12957289,
+  "tag2": "Regression Testing",
+  "title": "Fixing Physics Spikes & Audio Peaks"
+}

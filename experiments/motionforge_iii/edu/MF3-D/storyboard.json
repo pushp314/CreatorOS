@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF3-D_edu",
+  "title": "Stopping Characters From Skating on Ice",
+  "raw_source": "experiments/motionforge_iii/videos/MF3-D.mp4",
+  "total_duration_s": 55.175,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 7.95,
+      "heading": "Why Does He Look Like He Is on Ice?",
+      "expression": "surprise",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 7.95,
+      "end_s": 18.65,
+      "heading": "Forward Kinematics Cannot Lock Feet",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 18.65,
+      "end_s": 29.425,
+      "heading": "Persistent World-Space Foot Locks",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "comparison",
+      "start_s": 29.425,
+      "end_s": 44.325,
+      "heading": "Real Measured Foot-Slide Drop",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 44.325,
+      "end_s": 54.575,
+      "heading": "Limits & Next Test",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[hook] A jump can obey gravity perfectly and still look robotic. Why do classic anime animators bend the rules?
+
+[problem] On the left, Kavi runs strictly with mathematical interpolation: exact timing, zero exaggeration, zero squash, zero smear frames.
+
+[method] On the right, we layer anticipation dip, volume-preserving squash and stretch, 24 percent arc exaggeration, 2-frame impact hold, speed smears, and a crisp landing flash.
+
+[results] Crucially, the artistic layer stays independently toggleable so it never corrupts our underlying ground-contact or bone-length measurements.
+
+[conclusion] Limitation: procedural smears still cannot match hand-drawn key animators. Next, we combine every system in one rooftop sequence!

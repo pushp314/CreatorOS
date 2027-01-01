@@ -1,0 +1,9 @@
+[hook] Hi! I am Kavi. How do we make a 2D anime character speak clearly on a laptop without faking lip-sync?
+
+[problem] Simple open-and-close mouth flapping looks robotic, and our local MuseTalk cache folder had no weights downloaded yet.
+
+[method] Instead of unauthorized downloads, we benchmarked Kokoro 82M against Qwen3-TTS 0.6B locally, aligned words with faster-whisper, and mapped speech energy to eight mouth visemes plus blinks and six expressions.
+
+[results] Audio now drives exact timing before we render a single frame, keeping speech intelligible and mouth movement silent whenever Kavi pauses.
+
+[conclusion] We keep close-up lip-sync modest because drawn 2D visemes are simpler than neural video dubbing. Next, let's test classic anime principles!

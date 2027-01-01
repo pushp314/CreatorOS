@@ -12,7 +12,7 @@ from pathlib import Path
 
 from loguru import logger
 
-from creatoros.config import VENV_KOKORO_PYTHON, VoiceProfile
+from creatoros.config import VENV_KOKORO_PYTHON, VENV_QWEN_PYTHON, VoiceProfile
 
 
 class TTSError(RuntimeError):
@@ -62,9 +62,24 @@ def synthesize_project_segments(
             "--device",
             device,
         ]
+    elif profile.provider == "qwen3_tts":
+        worker_python = VENV_QWEN_PYTHON
+        worker_script = Path(__file__).resolve().parent / "tts_worker_qwen.py"
+        if not worker_python.is_file():
+            raise TTSError("Qwen3-TTS venv missing at .venv-qwen-tts", category="unavailable")
+        cmd = [
+            str(worker_python),
+            str(worker_script),
+            "--manifest",
+            str(manifest_path),
+            "--out-dir",
+            str(out_dir),
+            "--device",
+            device,
+        ]
     else:
         raise TTSError(
-            f"Unsupported local provider in Step 2: {profile.provider}",
+            f"Unsupported local provider: {profile.provider}",
             category="model_unavailable",
         )
 

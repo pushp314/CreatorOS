@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF3-C_edu",
+  "title": "Rigid Sprites vs Deformable LBS Meshes",
+  "raw_source": "experiments/motionforge_iii/videos/MF3-C.mp4",
+  "total_duration_s": 53.35,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 8.775,
+      "heading": "Why Do Cutout Elbows Crack?",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 8.775,
+      "end_s": 18.5,
+      "heading": "Four Methods Tested Side by Side",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 18.5,
+      "end_s": 29.725,
+      "heading": "Linear Blend Skinning on 2D Triangles",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 29.725,
+      "end_s": 41.2,
+      "heading": "Measured Mesh Stability",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 41.2,
+      "end_s": 52.75,
+      "heading": "Tradeoff & Next Step",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

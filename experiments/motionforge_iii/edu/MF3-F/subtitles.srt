@@ -1,0 +1,145 @@
+1
+00:00:00,000 --> 00:00:01,320
+Hi, I am Kavi.
+
+2
+00:00:01,600 --> 00:00:02,060
+How do we make
+
+3
+00:00:02,080 --> 00:00:03,360
+a 2D anime character
+
+4
+00:00:03,380 --> 00:00:04,800
+speak clearly on a
+
+5
+00:00:04,820 --> 00:00:05,860
+laptop without faking
+lip
+
+6
+00:00:05,880 --> 00:00:06,120
+sync?
+
+7
+00:00:07,225 --> 00:00:08,825
+Simple open and close
+
+8
+00:00:08,845 --> 00:00:09,885
+mouth flapping looks
+
+9
+00:00:09,905 --> 00:00:11,205
+robotic, and our local
+
+10
+00:00:11,225 --> 00:00:12,705
+MuseTalk cash folder
+had
+
+11
+00:00:12,725 --> 00:00:14,565
+no weights downloaded
+yet.
+
+12
+00:00:15,250 --> 00:00:16,670
+Instead of
+unauthorized
+
+13
+00:00:16,690 --> 00:00:18,310
+downloads, we
+benchmarked
+
+14
+00:00:18,330 --> 00:00:21,490
+Kakaro 82M against
+QN3TTS
+
+15
+00:00:21,510 --> 00:00:23,810
+0 .6B locally, aligned
+
+16
+00:00:23,830 --> 00:00:25,250
+words with faster
+whisper,
+
+17
+00:00:25,450 --> 00:00:26,430
+and mapped speech
+energy
+
+18
+00:00:26,450 --> 00:00:27,510
+to 8 mouth vice
+
+19
+00:00:27,530 --> 00:00:28,690
+-seems plus blinks and
+
+20
+00:00:28,710 --> 00:00:29,490
+6 expressions.
+
+21
+00:00:30,850 --> 00:00:32,770
+Audio now drives exact
+
+22
+00:00:32,790 --> 00:00:33,990
+timing before we
+render
+
+23
+00:00:34,010 --> 00:00:35,530
+a single frame,
+keeping
+
+24
+00:00:35,550 --> 00:00:36,910
+speech intelligible
+and
+
+25
+00:00:36,930 --> 00:00:37,950
+mouth movement silent
+
+26
+00:00:37,970 --> 00:00:39,170
+whenever Cavi pauses.
+
+27
+00:00:40,450 --> 00:00:41,710
+We keep close -up
+
+28
+00:00:41,730 --> 00:00:42,930
+lip sync modest
+because
+
+29
+00:00:42,950 --> 00:00:44,370
+drawn 2D vice -seems
+
+30
+00:00:44,390 --> 00:00:45,730
+are simpler than
+neural
+
+31
+00:00:45,750 --> 00:00:46,550
+video dubbing.
+
+32
+00:00:47,090 --> 00:00:48,350
+Next, let's test
+classic
+
+33
+00:00:48,370 --> 00:00:49,150
+anime principles.

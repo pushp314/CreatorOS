@@ -1,0 +1,41 @@
+{
+  "experiment_id": "MF3-F",
+  "video": "experiments/motionforge_iii/videos/MF3-F.mp4",
+  "sheet": "experiments/motionforge_iii/results/sheet_MF3-F.jpg",
+  "strip": "experiments/motionforge_iii/results/strip_MF3-F.jpg",
+  "plot": "experiments/motionforge_iii/results/plot_MF3-F.png",
+  "sha256": "a1d1d4a46ff12eb8e6bdfacd2d45864f454f4ffa64e10f9256c5b926903b62fc",
+  "file_size_bytes": 2527342,
+  "duration_s": 15.0,
+  "sim_time_s": 0.001,
+  "render_time_s": 33.435,
+  "effective_fps": 13.46,
+  "qa": {
+    "passed": true,
+    "file_size_mb": 2.41,
+    "format_duration_s": 15.0,
+    "video_duration_s": 15.0,
+    "audio_duration_s": 14.955,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -15.3,
+    "true_peak_dbfs": -2.6,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  }
+}

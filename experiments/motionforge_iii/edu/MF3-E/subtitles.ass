@@ -1,0 +1,134 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.92,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Windblown{\r} scarves and hair
+Dialogue: 0,0:00:00.92,0:00:01.46,Default,,0,0,0,,Windblown {\c&H0064D5FF&\fscx108\fscy108}scarves{\r} and hair
+Dialogue: 0,0:00:01.46,0:00:01.68,Default,,0,0,0,,Windblown scarves {\c&H0064D5FF&\fscx108\fscy108}and{\r} hair
+Dialogue: 0,0:00:01.68,0:00:01.88,Default,,0,0,0,,Windblown scarves and {\c&H0064D5FF&\fscx108\fscy108}hair{\r}
+Dialogue: 0,0:00:01.90,0:00:02.22,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}cell{\r} speed immediately,
+Dialogue: 0,0:00:02.22,0:00:02.56,Default,,0,0,0,,cell {\c&H0064D5FF&\fscx108\fscy108}speed{\r} immediately,
+Dialogue: 0,0:00:02.56,0:00:03.24,Default,,0,0,0,,cell speed {\c&H0064D5FF&\fscx108\fscy108}immediately,{\r}
+Dialogue: 0,0:00:03.50,0:00:03.64,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} you do not
+Dialogue: 0,0:00:03.64,0:00:03.78,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}you{\r} do not
+Dialogue: 0,0:00:03.78,0:00:03.90,Default,,0,0,0,,and you {\c&H0064D5FF&\fscx108\fscy108}do{\r} not
+Dialogue: 0,0:00:03.90,0:00:04.04,Default,,0,0,0,,and you do {\c&H0064D5FF&\fscx108\fscy108}not{\r}
+Dialogue: 0,0:00:04.06,0:00:04.26,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}need{\r} a giant video
+Dialogue: 0,0:00:04.26,0:00:04.40,Default,,0,0,0,,need {\c&H0064D5FF&\fscx108\fscy108}a{\r} giant video
+Dialogue: 0,0:00:04.40,0:00:04.72,Default,,0,0,0,,need a {\c&H0064D5FF&\fscx108\fscy108}giant{\r} video
+Dialogue: 0,0:00:04.72,0:00:05.06,Default,,0,0,0,,need a giant {\c&H0064D5FF&\fscx108\fscy108}video{\r}
+Dialogue: 0,0:00:05.08,0:00:05.34,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}model{\r} to simulate them.
+Dialogue: 0,0:00:05.34,0:00:05.72,Default,,0,0,0,,model {\c&H0064D5FF&\fscx108\fscy108}to{\r} simulate them.
+Dialogue: 0,0:00:05.72,0:00:05.92,Default,,0,0,0,,model to {\c&H0064D5FF&\fscx108\fscy108}simulate{\r} them.
+Dialogue: 0,0:00:05.92,0:00:06.66,Default,,0,0,0,,model to simulate {\c&H0064D5FF&\fscx108\fscy108}them.{\r}
+Dialogue: 0,0:00:07.38,0:00:08.24,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Naive{\r} Verlett rope stretch
+Dialogue: 0,0:00:08.24,0:00:08.60,Default,,0,0,0,,Naive {\c&H0064D5FF&\fscx108\fscy108}Verlett{\r} rope stretch
+Dialogue: 0,0:00:08.60,0:00:08.88,Default,,0,0,0,,Naive Verlett {\c&H0064D5FF&\fscx108\fscy108}rope{\r} stretch
+Dialogue: 0,0:00:08.88,0:00:09.20,Default,,0,0,0,,Naive Verlett rope {\c&H0064D5FF&\fscx108\fscy108}stretch{\r}
+Dialogue: 0,0:00:09.22,0:00:09.62,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}wildly{\r} when a character
+Dialogue: 0,0:00:09.62,0:00:09.91,Default,,0,0,0,,wildly {\c&H0064D5FF&\fscx108\fscy108}when{\r} a character
+Dialogue: 0,0:00:09.91,0:00:10.07,Default,,0,0,0,,wildly when {\c&H0064D5FF&\fscx108\fscy108}a{\r} character
+Dialogue: 0,0:00:10.07,0:00:10.34,Default,,0,0,0,,wildly when a {\c&H0064D5FF&\fscx108\fscy108}character{\r}
+Dialogue: 0,0:00:10.36,0:00:10.76,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}drops{\r} into a crouch
+Dialogue: 0,0:00:10.76,0:00:11.10,Default,,0,0,0,,drops {\c&H0064D5FF&\fscx108\fscy108}into{\r} a crouch
+Dialogue: 0,0:00:11.10,0:00:11.28,Default,,0,0,0,,drops into {\c&H0064D5FF&\fscx108\fscy108}a{\r} crouch
+Dialogue: 0,0:00:11.28,0:00:11.62,Default,,0,0,0,,drops into a {\c&H0064D5FF&\fscx108\fscy108}crouch{\r}
+Dialogue: 0,0:00:11.64,0:00:11.86,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}or{\r} collides with a
+Dialogue: 0,0:00:11.86,0:00:12.30,Default,,0,0,0,,or {\c&H0064D5FF&\fscx108\fscy108}collides{\r} with a
+Dialogue: 0,0:00:12.30,0:00:12.56,Default,,0,0,0,,or collides {\c&H0064D5FF&\fscx108\fscy108}with{\r} a
+Dialogue: 0,0:00:12.56,0:00:12.70,Default,,0,0,0,,or collides with {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:12.72,0:00:12.98,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}torso{\r} box placed right
+Dialogue: 0,0:00:12.98,0:00:13.42,Default,,0,0,0,,torso {\c&H0064D5FF&\fscx108\fscy108}box{\r} placed right
+Dialogue: 0,0:00:13.42,0:00:13.80,Default,,0,0,0,,torso box {\c&H0064D5FF&\fscx108\fscy108}placed{\r} right
+Dialogue: 0,0:00:13.80,0:00:14.08,Default,,0,0,0,,torso box placed {\c&H0064D5FF&\fscx108\fscy108}right{\r}
+Dialogue: 0,0:00:14.10,0:00:14.28,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}over{\r} the neck anchor.
+Dialogue: 0,0:00:14.28,0:00:14.46,Default,,0,0,0,,over {\c&H0064D5FF&\fscx108\fscy108}the{\r} neck anchor.
+Dialogue: 0,0:00:14.46,0:00:14.58,Default,,0,0,0,,over the {\c&H0064D5FF&\fscx108\fscy108}neck{\r} anchor.
+Dialogue: 0,0:00:14.58,0:00:14.93,Default,,0,0,0,,over the neck {\c&H0064D5FF&\fscx108\fscy108}anchor.{\r}
+Dialogue: 0,0:00:16.02,0:00:16.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} run 240 Hertz
+Dialogue: 0,0:00:16.46,0:00:16.73,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}run{\r} 240 Hertz
+Dialogue: 0,0:00:16.73,0:00:17.46,Default,,0,0,0,,We run {\c&H0064D5FF&\fscx108\fscy108}240{\r} Hertz
+Dialogue: 0,0:00:17.46,0:00:18.12,Default,,0,0,0,,We run 240 {\c&H0064D5FF&\fscx108\fscy108}Hertz{\r}
+Dialogue: 0,0:00:18.14,0:00:18.23,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}sub{\r} -steps with
+Dialogue: 0,0:00:18.23,0:00:18.44,Default,,0,0,0,,sub {\c&H0064D5FF&\fscx108\fscy108}-steps{\r} with
+Dialogue: 0,0:00:18.44,0:00:18.80,Default,,0,0,0,,sub -steps {\c&H0064D5FF&\fscx108\fscy108}with{\r}
+Dialogue: 0,0:00:18.82,0:00:19.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}interpolated{\r} anchors, push
+Dialogue: 0,0:00:19.46,0:00:20.16,Default,,0,0,0,,interpolated {\c&H0064D5FF&\fscx108\fscy108}anchors,{\r} push
+Dialogue: 0,0:00:20.16,0:00:20.42,Default,,0,0,0,,interpolated anchors, {\c&H0064D5FF&\fscx108\fscy108}push{\r}
+Dialogue: 0,0:00:20.44,0:00:20.86,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}lower{\r} cloth nodes outside
+Dialogue: 0,0:00:20.86,0:00:21.14,Default,,0,0,0,,lower {\c&H0064D5FF&\fscx108\fscy108}cloth{\r} nodes outside
+Dialogue: 0,0:00:21.14,0:00:21.48,Default,,0,0,0,,lower cloth {\c&H0064D5FF&\fscx108\fscy108}nodes{\r} outside
+Dialogue: 0,0:00:21.48,0:00:21.88,Default,,0,0,0,,lower cloth nodes {\c&H0064D5FF&\fscx108\fscy108}outside{\r}
+Dialogue: 0,0:00:21.90,0:00:22.12,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}a{\r} chest capsule,
+Dialogue: 0,0:00:22.12,0:00:22.40,Default,,0,0,0,,a {\c&H0064D5FF&\fscx108\fscy108}chest{\r} capsule,
+Dialogue: 0,0:00:22.40,0:00:22.94,Default,,0,0,0,,a chest {\c&H0064D5FF&\fscx108\fscy108}capsule,{\r}
+Dialogue: 0,0:00:23.36,0:00:23.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}add{\r} traveling wave wind
+Dialogue: 0,0:00:23.48,0:00:23.84,Default,,0,0,0,,add {\c&H0064D5FF&\fscx108\fscy108}traveling{\r} wave wind
+Dialogue: 0,0:00:23.84,0:00:24.20,Default,,0,0,0,,add traveling {\c&H0064D5FF&\fscx108\fscy108}wave{\r} wind
+Dialogue: 0,0:00:24.20,0:00:24.50,Default,,0,0,0,,add traveling wave {\c&H0064D5FF&\fscx108\fscy108}wind{\r}
+Dialogue: 0,0:00:24.52,0:00:25.08,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}flutter,{\r} and apply a
+Dialogue: 0,0:00:25.08,0:00:25.20,Default,,0,0,0,,flutter, {\c&H0064D5FF&\fscx108\fscy108}and{\r} apply a
+Dialogue: 0,0:00:25.20,0:00:25.44,Default,,0,0,0,,flutter, and {\c&H0064D5FF&\fscx108\fscy108}apply{\r} a
+Dialogue: 0,0:00:25.44,0:00:25.72,Default,,0,0,0,,flutter, and apply {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:25.74,0:00:25.92,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}follow{\r} the leader length
+Dialogue: 0,0:00:25.92,0:00:26.38,Default,,0,0,0,,follow {\c&H0064D5FF&\fscx108\fscy108}the{\r} leader length
+Dialogue: 0,0:00:26.38,0:00:26.44,Default,,0,0,0,,follow the {\c&H0064D5FF&\fscx108\fscy108}leader{\r} length
+Dialogue: 0,0:00:26.40,0:00:26.68,Default,,0,0,0,,follow the leader {\c&H0064D5FF&\fscx108\fscy108}length{\r}
+Dialogue: 0,0:00:26.70,0:00:27.10,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}lock.{\r}
+Dialogue: 0,0:00:28.18,0:00:28.92,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Scarf{\r} back here and
+Dialogue: 0,0:00:28.92,0:00:29.24,Default,,0,0,0,,Scarf {\c&H0064D5FF&\fscx108\fscy108}back{\r} here and
+Dialogue: 0,0:00:29.24,0:00:29.48,Default,,0,0,0,,Scarf back {\c&H0064D5FF&\fscx108\fscy108}here{\r} and
+Dialogue: 0,0:00:29.48,0:00:29.68,Default,,0,0,0,,Scarf back here {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:29.70,0:00:29.98,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}both{\r} jacket hems respond
+Dialogue: 0,0:00:29.98,0:00:30.28,Default,,0,0,0,,both {\c&H0064D5FF&\fscx108\fscy108}jacket{\r} hems respond
+Dialogue: 0,0:00:30.28,0:00:30.62,Default,,0,0,0,,both jacket {\c&H0064D5FF&\fscx108\fscy108}hems{\r} respond
+Dialogue: 0,0:00:30.62,0:00:31.04,Default,,0,0,0,,both jacket hems {\c&H0064D5FF&\fscx108\fscy108}respond{\r}
+Dialogue: 0,0:00:31.06,0:00:31.36,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}to{\r} bursts,
+Dialogue: 0,0:00:31.36,0:00:31.86,Default,,0,0,0,,to {\c&H0064D5FF&\fscx108\fscy108}bursts,{\r}
+Dialogue: 0,0:00:32.35,0:00:32.40,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}sudden{\r} stops, jumps, and
+Dialogue: 0,0:00:32.35,0:00:32.98,Default,,0,0,0,,sudden {\c&H0064D5FF&\fscx108\fscy108}stops,{\r} jumps, and
+Dialogue: 0,0:00:32.98,0:00:33.38,Default,,0,0,0,,sudden stops, {\c&H0064D5FF&\fscx108\fscy108}jumps,{\r} and
+Dialogue: 0,0:00:33.38,0:00:33.47,Default,,0,0,0,,sudden stops, jumps, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:33.49,0:00:33.92,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}gusts{\r} while keeping
+Dialogue: 0,0:00:33.92,0:00:34.10,Default,,0,0,0,,gusts {\c&H0064D5FF&\fscx108\fscy108}while{\r} keeping
+Dialogue: 0,0:00:34.10,0:00:34.46,Default,,0,0,0,,gusts while {\c&H0064D5FF&\fscx108\fscy108}keeping{\r}
+Dialogue: 0,0:00:34.48,0:00:34.76,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}segment{\r} stretch right at
+Dialogue: 0,0:00:34.76,0:00:35.22,Default,,0,0,0,,segment {\c&H0064D5FF&\fscx108\fscy108}stretch{\r} right at
+Dialogue: 0,0:00:35.22,0:00:35.48,Default,,0,0,0,,segment stretch {\c&H0064D5FF&\fscx108\fscy108}right{\r} at
+Dialogue: 0,0:00:35.48,0:00:35.65,Default,,0,0,0,,segment stretch right {\c&H0064D5FF&\fscx108\fscy108}at{\r}
+Dialogue: 0,0:00:35.67,0:00:36.67,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}0%.{\r}
+Dialogue: 0,0:00:37.52,0:00:38.76,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Limitation,{\r} these are 2D
+Dialogue: 0,0:00:38.76,0:00:38.82,Default,,0,0,0,,Limitation, {\c&H0064D5FF&\fscx108\fscy108}these{\r} are 2D
+Dialogue: 0,0:00:38.80,0:00:39.01,Default,,0,0,0,,Limitation, these {\c&H0064D5FF&\fscx108\fscy108}are{\r} 2D
+Dialogue: 0,0:00:39.01,0:00:39.44,Default,,0,0,0,,Limitation, these are {\c&H0064D5FF&\fscx108\fscy108}2D{\r}
+Dialogue: 0,0:00:39.47,0:00:40.04,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}ribbons,{\r} so they cannot
+Dialogue: 0,0:00:40.04,0:00:40.10,Default,,0,0,0,,ribbons, {\c&H0064D5FF&\fscx108\fscy108}so{\r} they cannot
+Dialogue: 0,0:00:40.08,0:00:40.26,Default,,0,0,0,,ribbons, so {\c&H0064D5FF&\fscx108\fscy108}they{\r} cannot
+Dialogue: 0,0:00:40.26,0:00:40.58,Default,,0,0,0,,ribbons, so they {\c&H0064D5FF&\fscx108\fscy108}cannot{\r}
+Dialogue: 0,0:00:40.60,0:00:40.90,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}wrap{\r} fully around
+Dialogue: 0,0:00:40.90,0:00:41.18,Default,,0,0,0,,wrap {\c&H0064D5FF&\fscx108\fscy108}fully{\r} around
+Dialogue: 0,0:00:41.18,0:00:41.56,Default,,0,0,0,,wrap fully {\c&H0064D5FF&\fscx108\fscy108}around{\r}
+Dialogue: 0,0:00:41.58,0:00:41.92,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}shoulders{\r} in 3D yet.
+Dialogue: 0,0:00:41.92,0:00:42.24,Default,,0,0,0,,shoulders {\c&H0064D5FF&\fscx108\fscy108}in{\r} 3D yet.
+Dialogue: 0,0:00:42.24,0:00:42.72,Default,,0,0,0,,shoulders in {\c&H0064D5FF&\fscx108\fscy108}3D{\r} yet.
+Dialogue: 0,0:00:42.72,0:00:43.16,Default,,0,0,0,,shoulders in 3D {\c&H0064D5FF&\fscx108\fscy108}yet.{\r}
+Dialogue: 0,0:00:43.54,0:00:43.70,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} we give Kavi
+Dialogue: 0,0:00:43.70,0:00:43.78,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}we{\r} give Kavi
+Dialogue: 0,0:00:43.78,0:00:44.04,Default,,0,0,0,,Next, we {\c&H0064D5FF&\fscx108\fscy108}give{\r} Kavi
+Dialogue: 0,0:00:44.04,0:00:44.20,Default,,0,0,0,,Next, we give {\c&H0064D5FF&\fscx108\fscy108}Kavi{\r}
+Dialogue: 0,0:00:44.22,0:00:44.44,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}a{\r} voice and real
+Dialogue: 0,0:00:44.44,0:00:44.74,Default,,0,0,0,,a {\c&H0064D5FF&\fscx108\fscy108}voice{\r} and real
+Dialogue: 0,0:00:44.74,0:00:44.96,Default,,0,0,0,,a voice {\c&H0064D5FF&\fscx108\fscy108}and{\r} real
+Dialogue: 0,0:00:44.96,0:00:45.18,Default,,0,0,0,,a voice and {\c&H0064D5FF&\fscx108\fscy108}real{\r}
+Dialogue: 0,0:00:45.20,0:00:45.58,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}facial{\r} expressions.
+Dialogue: 0,0:00:45.58,0:00:46.18,Default,,0,0,0,,facial {\c&H0064D5FF&\fscx108\fscy108}expressions.{\r}

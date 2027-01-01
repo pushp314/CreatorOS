@@ -1,0 +1,188 @@
+{
+  "experiment": "EXP-26",
+  "model": "mflux-community/flux2-klein-4b-mflux-q4",
+  "license": "Apache-2.0",
+  "reference_sprite": "experiments/motionforge/assets/pose_neutral.png",
+  "turnaround_sheet": "experiments/motionforge_iii/results/multiview_turnaround_EXP26.jpg",
+  "generation": {
+    "front": {
+      "raw_path": "experiments/motionforge_iii/assets/multiview/raw/kavi_front_raw.png",
+      "raw_sha256": "cdb19ebffde12d337c9e3239def7e7542c49f763b8873bca263b9efa7492e32f",
+      "reused": false,
+      "seed": 3101,
+      "prompt": "STRICT FRONT VIEW facing straight toward the camera, symmetric shoulders and feet, arms relaxed slightly away from sides. exact same 2D cel-shaded anime boy character as reference image, teal-blue zip jacket #1D737D, coral-peach scarf #F49880 around neck, dark charcoal pants #4F5157, dark navy sneakers #1F2A3B, spiky dark brown-black hair, crisp black ink outlines, full body head to toe completely visible with margins, centered standing neutral pose, flat solid light-grey studio background #F4F6F9, no shadow on ground, no text, no watermark",
+      "model": "mflux-community/flux2-klein-4b-mflux-q4",
+      "mode": "edit",
+      "width": 512,
+      "height": 896,
+      "steps": 4,
+      "elapsed_s": 72.37,
+      "peak_mlx_gb": 4.046,
+      "peak_rss_gb": 1.085,
+      "swap_delta_mb": 1024.94,
+      "thermal_after": "cool",
+      "mem_pressure_after": 1
+    },
+    "side": {
+      "raw_path": "experiments/motionforge_iii/assets/multiview/raw/kavi_side_raw.png",
+      "raw_sha256": "6fedf3ad671021ee23d73ce50f8e3ea3dbfb8091ce11e2d62d2e4fe8d2470402",
+      "reused": false,
+      "seed": 3102,
+      "prompt": "STRICT PURE SIDE PROFILE VIEW facing right, right shoulder and right leg nearest camera, clear nose and chin profile, arms relaxed slightly at sides. exact same 2D cel-shaded anime boy character as reference image, teal-blue zip jacket #1D737D, coral-peach scarf #F49880 around neck, dark charcoal pants #4F5157, dark navy sneakers #1F2A3B, spiky dark brown-black hair, crisp black ink outlines, full body head to toe completely visible with margins, centered standing neutral pose, flat solid light-grey studio background #F4F6F9, no shadow on ground, no text, no watermark",
+      "model": "mflux-community/flux2-klein-4b-mflux-q4",
+      "mode": "edit",
+      "width": 512,
+      "height": 896,
+      "steps": 4,
+      "elapsed_s": 71.89,
+      "peak_mlx_gb": 4.046,
+      "peak_rss_gb": 1.257,
+      "swap_delta_mb": 56.56,
+      "thermal_after": "cool",
+      "mem_pressure_after": 1
+    },
+    "rear": {
+      "raw_path": "experiments/motionforge_iii/assets/multiview/raw/kavi_rear_raw.png",
+      "raw_sha256": "e7a65e908046a3ab3d75b9c82c39fed2876c4d45d2805da81c7bb4f2a64b8419",
+      "reused": false,
+      "seed": 3103,
+      "prompt": "STRICT BACK REAR VIEW facing directly away from the camera, back of head and hair, back of teal jacket and coral scarf tails hanging down center back. exact same 2D cel-shaded anime boy character as reference image, teal-blue zip jacket #1D737D, coral-peach scarf #F49880 around neck, dark charcoal pants #4F5157, dark navy sneakers #1F2A3B, spiky dark brown-black hair, crisp black ink outlines, full body head to toe completely visible with margins, centered standing neutral pose, flat solid light-grey studio background #F4F6F9, no shadow on ground, no text, no watermark",
+      "model": "mflux-community/flux2-klein-4b-mflux-q4",
+      "mode": "edit",
+      "width": 512,
+      "height": 896,
+      "steps": 4,
+      "elapsed_s": 73.35,
+      "peak_mlx_gb": 4.046,
+      "peak_rss_gb": 1.206,
+      "swap_delta_mb": 859.81,
+      "thermal_after": "cool",
+      "mem_pressure_after": 1
+    }
+  },
+  "segmentation": {
+    "front": {
+      "sprite_path": "experiments/motionforge_iii/assets/multiview/kavi_front.png",
+      "mask_path": "experiments/motionforge_iii/assets/multiview/mask_kavi_front.png",
+      "sha256": "28819300dc48dd092721e539a04dc937fe179153fb660b9dd7d89c8215799cb4",
+      "size": [
+        329,
+        863
+      ],
+      "aspect_ratio": 0.381,
+      "hsv_corr_vs_3q": 0.1998,
+      "mean_fg_rgb": [
+        80.3,
+        86.7,
+        87.0
+      ],
+      "seg_stats": {
+        "orig_size": [
+          512,
+          896
+        ],
+        "crop_bbox": [
+          73,
+          15,
+          402,
+          878
+        ],
+        "sprite_size": [
+          329,
+          863
+        ],
+        "foot_y_in_crop": 853,
+        "fg_coverage_pct": 29.69,
+        "bg_lab_median": [
+          225.0,
+          128.0,
+          128.0
+        ]
+      }
+    },
+    "side": {
+      "sprite_path": "experiments/motionforge_iii/assets/multiview/kavi_side.png",
+      "mask_path": "experiments/motionforge_iii/assets/multiview/mask_kavi_side.png",
+      "sha256": "2c7960e3b552a0e0e900f11cae6c3f265e69292c41a36ae0fb4bc796c2fbceb7",
+      "size": [
+        268,
+        858
+      ],
+      "aspect_ratio": 0.312,
+      "hsv_corr_vs_3q": 0.5157,
+      "mean_fg_rgb": [
+        87.8,
+        93.6,
+        93.3
+      ],
+      "seg_stats": {
+        "orig_size": [
+          512,
+          896
+        ],
+        "crop_bbox": [
+          108,
+          15,
+          376,
+          873
+        ],
+        "sprite_size": [
+          268,
+          858
+        ],
+        "foot_y_in_crop": 848,
+        "fg_coverage_pct": 20.04,
+        "bg_lab_median": [
+          232.0,
+          128.0,
+          127.0
+        ]
+      }
+    },
+    "rear": {
+      "sprite_path": "experiments/motionforge_iii/assets/multiview/kavi_rear.png",
+      "mask_path": "experiments/motionforge_iii/assets/multiview/mask_kavi_rear.png",
+      "sha256": "a1c57f7910149262600b914235c0061fe93c0a3fc79d8d7e45ef8c19b26e62cc",
+      "size": [
+        319,
+        857
+      ],
+      "aspect_ratio": 0.372,
+      "hsv_corr_vs_3q": 0.3194,
+      "mean_fg_rgb": [
+        72.3,
+        91.3,
+        94.3
+      ],
+      "seg_stats": {
+        "orig_size": [
+          512,
+          896
+        ],
+        "crop_bbox": [
+          71,
+          17,
+          390,
+          874
+        ],
+        "sprite_size": [
+          319,
+          857
+        ],
+        "foot_y_in_crop": 847,
+        "fg_coverage_pct": 28.83,
+        "bg_lab_median": [
+          223.0,
+          128.0,
+          128.0
+        ]
+      }
+    }
+  },
+  "ref_mean_fg_rgb": [
+    82.0,
+    90.7,
+    90.8
+  ],
+  "ref_aspect_ratio": 0.398
+}

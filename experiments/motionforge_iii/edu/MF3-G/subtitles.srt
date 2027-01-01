@@ -1,0 +1,135 @@
+1
+00:00:00,000 --> 00:00:01,080
+A jump can obey
+
+2
+00:00:01,100 --> 00:00:02,540
+gravity perfectly and
+
+3
+00:00:02,560 --> 00:00:03,440
+still look robotic.
+
+4
+00:00:03,860 --> 00:00:05,060
+Why do classic anime
+
+5
+00:00:05,080 --> 00:00:06,440
+animators bend the
+rules?
+
+6
+00:00:07,600 --> 00:00:08,740
+On the left, Kavi
+
+7
+00:00:08,760 --> 00:00:09,900
+runs strictly with
+
+8
+00:00:09,920 --> 00:00:11,580
+mathematical
+interpolation,
+
+9
+00:00:11,880 --> 00:00:13,240
+exact timing, zero
+
+10
+00:00:13,260 --> 00:00:15,120
+exaggeration, zero
+squash,
+
+11
+00:00:15,240 --> 00:00:16,400
+zero smear frames.
+
+12
+00:00:17,600 --> 00:00:18,680
+On the right, we
+
+13
+00:00:18,700 --> 00:00:20,260
+layer anticipation
+dip,
+
+14
+00:00:20,500 --> 00:00:21,680
+volume -preserving
+squash
+
+15
+00:00:21,700 --> 00:00:23,380
+and stretch, 24 %
+
+16
+00:00:23,400 --> 00:00:24,240
+arc exaggeration,
+
+17
+00:00:24,820 --> 00:00:26,180
+two frame impact
+-hold,
+
+18
+00:00:26,300 --> 00:00:27,400
+speed smears, and a
+
+19
+00:00:27,420 --> 00:00:28,520
+crisp landing flash.
+
+20
+00:00:29,675 --> 00:00:31,115
+Crucially, the
+artistic
+
+21
+00:00:31,135 --> 00:00:32,635
+layer stays
+independently
+
+22
+00:00:32,655 --> 00:00:33,995
+toggleable, so it
+never
+
+23
+00:00:34,015 --> 00:00:35,175
+corrupts our
+underlying
+
+24
+00:00:35,195 --> 00:00:36,755
+ground contact or bone
+
+25
+00:00:36,775 --> 00:00:37,455
+length measurements.
+
+26
+00:00:38,725 --> 00:00:40,325
+Limitation procedural
+
+27
+00:00:40,345 --> 00:00:41,825
+smears still cannot
+match
+
+28
+00:00:41,845 --> 00:00:43,545
+hand -drawn key
+animators.
+
+29
+00:00:43,805 --> 00:00:45,125
+Next, we combine every
+
+30
+00:00:45,145 --> 00:00:46,305
+system in one rooftop
+
+31
+00:00:46,325 --> 00:00:46,885
+sequence.

@@ -1,0 +1,606 @@
+{
+  "words": [
+    {
+      "word": "Windblown",
+      "start": 0.0,
+      "end": 0.92
+    },
+    {
+      "word": "scarves",
+      "start": 0.92,
+      "end": 1.46
+    },
+    {
+      "word": "and",
+      "start": 1.46,
+      "end": 1.68
+    },
+    {
+      "word": "hair",
+      "start": 1.68,
+      "end": 1.9
+    },
+    {
+      "word": "cell",
+      "start": 1.9,
+      "end": 2.22
+    },
+    {
+      "word": "speed",
+      "start": 2.22,
+      "end": 2.56
+    },
+    {
+      "word": "immediately,",
+      "start": 2.56,
+      "end": 3.12
+    },
+    {
+      "word": "and",
+      "start": 3.5,
+      "end": 3.64
+    },
+    {
+      "word": "you",
+      "start": 3.64,
+      "end": 3.78
+    },
+    {
+      "word": "do",
+      "start": 3.78,
+      "end": 3.9
+    },
+    {
+      "word": "not",
+      "start": 3.9,
+      "end": 4.06
+    },
+    {
+      "word": "need",
+      "start": 4.06,
+      "end": 4.26
+    },
+    {
+      "word": "a",
+      "start": 4.26,
+      "end": 4.4
+    },
+    {
+      "word": "giant",
+      "start": 4.4,
+      "end": 4.72
+    },
+    {
+      "word": "video",
+      "start": 4.72,
+      "end": 5.08
+    },
+    {
+      "word": "model",
+      "start": 5.08,
+      "end": 5.34
+    },
+    {
+      "word": "to",
+      "start": 5.34,
+      "end": 5.72
+    },
+    {
+      "word": "simulate",
+      "start": 5.72,
+      "end": 5.92
+    },
+    {
+      "word": "them.",
+      "start": 5.92,
+      "end": 6.54
+    },
+    {
+      "word": "Naive",
+      "start": 7.375,
+      "end": 8.235
+    },
+    {
+      "word": "Verlett",
+      "start": 8.235,
+      "end": 8.595
+    },
+    {
+      "word": "rope",
+      "start": 8.595,
+      "end": 8.875
+    },
+    {
+      "word": "stretch",
+      "start": 8.875,
+      "end": 9.215
+    },
+    {
+      "word": "wildly",
+      "start": 9.215,
+      "end": 9.615
+    },
+    {
+      "word": "when",
+      "start": 9.615,
+      "end": 9.915
+    },
+    {
+      "word": "a",
+      "start": 9.915,
+      "end": 10.075
+    },
+    {
+      "word": "character",
+      "start": 10.075,
+      "end": 10.355
+    },
+    {
+      "word": "drops",
+      "start": 10.355,
+      "end": 10.755
+    },
+    {
+      "word": "into",
+      "start": 10.755,
+      "end": 11.095
+    },
+    {
+      "word": "a",
+      "start": 11.095,
+      "end": 11.275
+    },
+    {
+      "word": "crouch",
+      "start": 11.275,
+      "end": 11.635
+    },
+    {
+      "word": "or",
+      "start": 11.635,
+      "end": 11.855
+    },
+    {
+      "word": "collides",
+      "start": 11.855,
+      "end": 12.295
+    },
+    {
+      "word": "with",
+      "start": 12.295,
+      "end": 12.555
+    },
+    {
+      "word": "a",
+      "start": 12.555,
+      "end": 12.715
+    },
+    {
+      "word": "torso",
+      "start": 12.715,
+      "end": 12.975
+    },
+    {
+      "word": "box",
+      "start": 12.975,
+      "end": 13.415
+    },
+    {
+      "word": "placed",
+      "start": 13.415,
+      "end": 13.795
+    },
+    {
+      "word": "right",
+      "start": 13.795,
+      "end": 14.095
+    },
+    {
+      "word": "over",
+      "start": 14.095,
+      "end": 14.275
+    },
+    {
+      "word": "the",
+      "start": 14.275,
+      "end": 14.455
+    },
+    {
+      "word": "neck",
+      "start": 14.455,
+      "end": 14.575
+    },
+    {
+      "word": "anchor.",
+      "start": 14.575,
+      "end": 14.815
+    },
+    {
+      "word": "We",
+      "start": 16.025,
+      "end": 16.465
+    },
+    {
+      "word": "run",
+      "start": 16.465,
+      "end": 16.725
+    },
+    {
+      "word": "240",
+      "start": 16.725,
+      "end": 17.465
+    },
+    {
+      "word": "Hertz",
+      "start": 17.465,
+      "end": 18.145
+    },
+    {
+      "word": "sub",
+      "start": 18.145,
+      "end": 18.225
+    },
+    {
+      "word": "-steps",
+      "start": 18.225,
+      "end": 18.445
+    },
+    {
+      "word": "with",
+      "start": 18.445,
+      "end": 18.825
+    },
+    {
+      "word": "interpolated",
+      "start": 18.825,
+      "end": 19.465
+    },
+    {
+      "word": "anchors,",
+      "start": 19.465,
+      "end": 19.925
+    },
+    {
+      "word": "push",
+      "start": 20.165,
+      "end": 20.445
+    },
+    {
+      "word": "lower",
+      "start": 20.445,
+      "end": 20.865
+    },
+    {
+      "word": "cloth",
+      "start": 20.865,
+      "end": 21.145
+    },
+    {
+      "word": "nodes",
+      "start": 21.145,
+      "end": 21.485
+    },
+    {
+      "word": "outside",
+      "start": 21.485,
+      "end": 21.905
+    },
+    {
+      "word": "a",
+      "start": 21.905,
+      "end": 22.125
+    },
+    {
+      "word": "chest",
+      "start": 22.125,
+      "end": 22.405
+    },
+    {
+      "word": "capsule,",
+      "start": 22.405,
+      "end": 22.825
+    },
+    {
+      "word": "add",
+      "start": 23.365,
+      "end": 23.485
+    },
+    {
+      "word": "traveling",
+      "start": 23.485,
+      "end": 23.845
+    },
+    {
+      "word": "wave",
+      "start": 23.845,
+      "end": 24.205
+    },
+    {
+      "word": "wind",
+      "start": 24.205,
+      "end": 24.525
+    },
+    {
+      "word": "flutter,",
+      "start": 24.525,
+      "end": 24.965
+    },
+    {
+      "word": "and",
+      "start": 25.085,
+      "end": 25.205
+    },
+    {
+      "word": "apply",
+      "start": 25.205,
+      "end": 25.445
+    },
+    {
+      "word": "a",
+      "start": 25.445,
+      "end": 25.745
+    },
+    {
+      "word": "follow",
+      "start": 25.745,
+      "end": 25.925
+    },
+    {
+      "word": "the",
+      "start": 25.925,
+      "end": 26.385
+    },
+    {
+      "word": "leader",
+      "start": 26.385,
+      "end": 26.435
+    },
+    {
+      "word": "length",
+      "start": 26.405,
+      "end": 26.705
+    },
+    {
+      "word": "lock.",
+      "start": 26.705,
+      "end": 26.985
+    },
+    {
+      "word": "Scarf",
+      "start": 28.175,
+      "end": 28.915
+    },
+    {
+      "word": "back",
+      "start": 28.915,
+      "end": 29.235
+    },
+    {
+      "word": "here",
+      "start": 29.235,
+      "end": 29.475
+    },
+    {
+      "word": "and",
+      "start": 29.475,
+      "end": 29.695
+    },
+    {
+      "word": "both",
+      "start": 29.695,
+      "end": 29.975
+    },
+    {
+      "word": "jacket",
+      "start": 29.975,
+      "end": 30.275
+    },
+    {
+      "word": "hems",
+      "start": 30.275,
+      "end": 30.615
+    },
+    {
+      "word": "respond",
+      "start": 30.615,
+      "end": 31.055
+    },
+    {
+      "word": "to",
+      "start": 31.055,
+      "end": 31.355
+    },
+    {
+      "word": "bursts,",
+      "start": 31.355,
+      "end": 31.735
+    },
+    {
+      "word": "sudden",
+      "start": 32.355,
+      "end": 32.405
+    },
+    {
+      "word": "stops,",
+      "start": 32.355,
+      "end": 32.755
+    },
+    {
+      "word": "jumps,",
+      "start": 32.975,
+      "end": 33.215
+    },
+    {
+      "word": "and",
+      "start": 33.375,
+      "end": 33.495
+    },
+    {
+      "word": "gusts",
+      "start": 33.495,
+      "end": 33.915
+    },
+    {
+      "word": "while",
+      "start": 33.915,
+      "end": 34.095
+    },
+    {
+      "word": "keeping",
+      "start": 34.095,
+      "end": 34.475
+    },
+    {
+      "word": "segment",
+      "start": 34.475,
+      "end": 34.755
+    },
+    {
+      "word": "stretch",
+      "start": 34.755,
+      "end": 35.215
+    },
+    {
+      "word": "right",
+      "start": 35.215,
+      "end": 35.475
+    },
+    {
+      "word": "at",
+      "start": 35.475,
+      "end": 35.675
+    },
+    {
+      "word": "0%.",
+      "start": 35.675,
+      "end": 36.555
+    },
+    {
+      "word": "Limitation,",
+      "start": 37.525,
+      "end": 38.445
+    },
+    {
+      "word": "these",
+      "start": 38.765,
+      "end": 38.815
+    },
+    {
+      "word": "are",
+      "start": 38.805,
+      "end": 39.005
+    },
+    {
+      "word": "2D",
+      "start": 39.005,
+      "end": 39.465
+    },
+    {
+      "word": "ribbons,",
+      "start": 39.465,
+      "end": 39.845
+    },
+    {
+      "word": "so",
+      "start": 40.045,
+      "end": 40.095
+    },
+    {
+      "word": "they",
+      "start": 40.085,
+      "end": 40.265
+    },
+    {
+      "word": "cannot",
+      "start": 40.265,
+      "end": 40.605
+    },
+    {
+      "word": "wrap",
+      "start": 40.605,
+      "end": 40.905
+    },
+    {
+      "word": "fully",
+      "start": 40.905,
+      "end": 41.185
+    },
+    {
+      "word": "around",
+      "start": 41.185,
+      "end": 41.585
+    },
+    {
+      "word": "shoulders",
+      "start": 41.585,
+      "end": 41.925
+    },
+    {
+      "word": "in",
+      "start": 41.925,
+      "end": 42.245
+    },
+    {
+      "word": "3D",
+      "start": 42.245,
+      "end": 42.725
+    },
+    {
+      "word": "yet.",
+      "start": 42.725,
+      "end": 43.045
+    },
+    {
+      "word": "Next,",
+      "start": 43.545,
+      "end": 43.605
+    },
+    {
+      "word": "we",
+      "start": 43.705,
+      "end": 43.785
+    },
+    {
+      "word": "give",
+      "start": 43.785,
+      "end": 44.045
+    },
+    {
+      "word": "Kavi",
+      "start": 44.045,
+      "end": 44.225
+    },
+    {
+      "word": "a",
+      "start": 44.225,
+      "end": 44.445
+    },
+    {
+      "word": "voice",
+      "start": 44.445,
+      "end": 44.745
+    },
+    {
+      "word": "and",
+      "start": 44.745,
+      "end": 44.965
+    },
+    {
+      "word": "real",
+      "start": 44.965,
+      "end": 45.205
+    },
+    {
+      "word": "facial",
+      "start": 45.205,
+      "end": 45.585
+    },
+    {
+      "word": "expressions.",
+      "start": 45.585,
+      "end": 46.185
+    }
+  ],
+  "phrase_count": 34,
+  "event_count": 120
+}

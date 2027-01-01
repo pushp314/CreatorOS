@@ -1,0 +1,41 @@
+{
+  "edu_id": "MF3-C_edu",
+  "video": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/videos/MF3-C_edu.mp4",
+  "sheet": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/results/sheet_MF3-C_edu.jpg",
+  "duration_s": 53.35,
+  "word_count": 126,
+  "mean_mouth_open": 0.3156,
+  "talking_frames_pct": 73.7,
+  "qa": {
+    "passed": true,
+    "file_size_mb": 19.59,
+    "format_duration_s": 53.333,
+    "video_duration_s": 53.333,
+    "audio_duration_s": 53.298,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -14.7,
+    "true_peak_dbfs": -2.4,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  },
+  "sha256": "77743e9c59e7f4b25371f422a1e6fb85fad0bb612964eeb57b7dfdb18714a57f",
+  "file_size_bytes": 20539778,
+  "tag2": "Mesh Skinning",
+  "title": "Rigid Sprites vs Deformable LBS Meshes"
+}

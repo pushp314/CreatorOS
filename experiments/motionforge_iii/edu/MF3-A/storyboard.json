@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF3-A_edu",
+  "title": "Fixing Physics Spikes & Audio Peaks",
+  "raw_source": "experiments/motionforge_iii/videos/MF3-A.mp4",
+  "total_duration_s": 45.025,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 6.05,
+      "heading": "Why Did the Scarf Explode?",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 6.05,
+      "end_s": 16.2,
+      "heading": "Approximating Joint Positions",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 16.2,
+      "end_s": 27.675,
+      "heading": "Bind Directly to World Bones",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 27.675,
+      "end_s": 36.675,
+      "heading": "Measured Regression Fixes",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 36.675,
+      "end_s": 44.425,
+      "heading": "What Comes Next?",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

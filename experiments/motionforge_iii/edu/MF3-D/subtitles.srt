@@ -1,0 +1,159 @@
+1
+00:00:00,000 --> 00:00:01,800
+Why do animated
+characters
+
+2
+00:00:01,820 --> 00:00:02,880
+often look like they
+
+3
+00:00:02,900 --> 00:00:03,900
+are skating even when
+
+4
+00:00:03,920 --> 00:00:04,800
+their legs swing?
+
+5
+00:00:05,000 --> 00:00:06,580
+Let's fix footsliding
+with
+
+6
+00:00:06,600 --> 00:00:06,860
+math.
+
+7
+00:00:07,950 --> 00:00:09,690
+Forward kinematics
+rotates
+
+8
+00:00:09,710 --> 00:00:11,010
+hips and knees, so
+
+9
+00:00:11,030 --> 00:00:12,470
+feet drift sideways
+with
+
+10
+00:00:12,490 --> 00:00:12,970
+the body.
+
+11
+00:00:13,490 --> 00:00:14,690
+Even our earlier IK
+
+12
+00:00:14,710 --> 00:00:15,930
+tests still slid over
+
+13
+00:00:15,950 --> 00:00:17,430
+six pixels every
+frame.
+
+14
+00:00:18,650 --> 00:00:19,950
+Now, the moment a
+
+15
+00:00:19,970 --> 00:00:21,130
+heel touches the
+floor,
+
+16
+00:00:21,470 --> 00:00:22,450
+we pin that exact
+
+17
+00:00:22,470 --> 00:00:23,990
+World X coordinate
+until
+
+18
+00:00:24,010 --> 00:00:24,570
+tow off.
+
+19
+00:00:24,750 --> 00:00:25,730
+Then drop the pelvis
+
+20
+00:00:25,750 --> 00:00:27,050
+slightly whenever a
+locked
+
+21
+00:00:27,070 --> 00:00:28,270
+leg nears full reach.
+
+22
+00:00:29,425 --> 00:00:31,045
+Stance footsliding
+fell
+
+23
+00:00:31,065 --> 00:00:33,145
+from 11 .839 pixels
+
+24
+00:00:33,165 --> 00:00:34,665
+per frame in FK
+
+25
+00:00:34,685 --> 00:00:36,365
+and 6 .08 in
+
+26
+00:00:36,385 --> 00:00:37,785
+motion forage 2 down
+
+27
+00:00:37,805 --> 00:00:39,905
+to 0 .295 pixels
+
+28
+00:00:39,925 --> 00:00:40,565
+per frame,
+
+29
+00:00:41,205 --> 00:00:42,565
+a 95 .1 %
+
+30
+00:00:42,585 --> 00:00:42,925
+reduction.
+
+31
+00:00:44,325 --> 00:00:45,865
+Remaining limit, sharp
+
+32
+00:00:45,885 --> 00:00:47,065
+start -stop
+transitions
+
+33
+00:00:47,085 --> 00:00:48,625
+still show tiny
+release
+
+34
+00:00:48,645 --> 00:00:49,305
+adjustments.
+
+35
+00:00:50,025 --> 00:00:51,045
+Next, we put wind,
+
+36
+00:00:51,205 --> 00:00:52,285
+inertia, and
+collisions
+
+37
+00:00:52,305 --> 00:00:53,345
+into clothing physics.

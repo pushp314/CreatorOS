@@ -1,0 +1,704 @@
+{
+  "edu_id": "MF3-C_edu",
+  "total_duration_s": 53.35,
+  "narration_wav": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-C/narration_full.wav",
+  "audio_master_m4a": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-C/audio_master.m4a",
+  "srt_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-C/subtitles.srt",
+  "ass_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-C/subtitles.ass",
+  "script_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-C/script.txt",
+  "audio_config_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-C/audio_config.json",
+  "segments": [
+    {
+      "id": "s1",
+      "beat": "hook",
+      "expression": "curiosity",
+      "heading": "Why Do Cutout Elbows Crack?",
+      "caption_note": "",
+      "text": "Ever notice how cut-out paper puppets show ugly gaps at sharp elbows and knees? Here is how we bend limbs smoothly instead.",
+      "start_s": 0.0,
+      "end_s": 8.775,
+      "duration_s": 8.775,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-C/tts/s1.wav"
+    },
+    {
+      "id": "s2",
+      "beat": "problem",
+      "expression": "neutral",
+      "heading": "Four Methods Tested Side by Side",
+      "caption_note": "",
+      "text": "Rigid sprites rotate stiffly and expose seams. Overlapping caps hide gaps with rounded joints, but sleeves never truly crease or stretch.",
+      "start_s": 8.775,
+      "end_s": 18.5,
+      "duration_s": 9.725,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-C/tts/s2.wav"
+    },
+    {
+      "id": "s3",
+      "beat": "method",
+      "expression": "happy",
+      "heading": "Linear Blend Skinning on 2D Triangles",
+      "caption_note": "",
+      "text": "We stitched each limb into a triangulated 2D mesh, blended bone weights across the hinge, and tested a bulge-compensated variant that protects the outer knee curve.",
+      "start_s": 18.5,
+      "end_s": 29.725,
+      "duration_s": 11.225,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-C/tts/s3.wav"
+    },
+    {
+      "id": "s4",
+      "beat": "results",
+      "expression": "happy",
+      "heading": "Measured Mesh Stability",
+      "caption_note": "",
+      "text": "Both mesh modes hit zero inverted triangles at sharp bends \u2014 1 on standard LBS and 1 with outer bulge \u2014 running in pure NumPy and OpenCV.",
+      "start_s": 29.725,
+      "end_s": 41.2,
+      "duration_s": 11.475,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-C/tts/s4.wav"
+    },
+    {
+      "id": "s5",
+      "beat": "conclusion",
+      "expression": "neutral",
+      "heading": "Tradeoff & Next Step",
+      "caption_note": "",
+      "text": "Limitation: piecewise-affine triangle warping takes more CPU time than overlapping sprites and is still rougher than hand-drawn frames. Next, we lock feet to the ground!",
+      "start_s": 41.2,
+      "end_s": 52.75,
+      "duration_s": 11.55,
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/edu/MF3-C/tts/s5.wav"
+    }
+  ],
+  "words": [
+    {
+      "word": "Ever",
+      "start": 0.0,
+      "end": 0.54
+    },
+    {
+      "word": "notice",
+      "start": 0.54,
+      "end": 0.86
+    },
+    {
+      "word": "how",
+      "start": 0.86,
+      "end": 1.18
+    },
+    {
+      "word": "cutout",
+      "start": 1.18,
+      "end": 1.64
+    },
+    {
+      "word": "paper",
+      "start": 1.64,
+      "end": 1.94
+    },
+    {
+      "word": "puppets",
+      "start": 1.94,
+      "end": 2.4
+    },
+    {
+      "word": "show",
+      "start": 2.4,
+      "end": 2.68
+    },
+    {
+      "word": "ugly",
+      "start": 2.68,
+      "end": 3.02
+    },
+    {
+      "word": "gaps",
+      "start": 3.02,
+      "end": 3.36
+    },
+    {
+      "word": "at",
+      "start": 3.36,
+      "end": 3.62
+    },
+    {
+      "word": "sharp",
+      "start": 3.62,
+      "end": 3.96
+    },
+    {
+      "word": "elbows",
+      "start": 3.96,
+      "end": 4.38
+    },
+    {
+      "word": "and",
+      "start": 4.38,
+      "end": 4.64
+    },
+    {
+      "word": "knees?",
+      "start": 4.64,
+      "end": 5.02
+    },
+    {
+      "word": "Here",
+      "start": 5.22,
+      "end": 5.44
+    },
+    {
+      "word": "is",
+      "start": 5.44,
+      "end": 5.62
+    },
+    {
+      "word": "how",
+      "start": 5.62,
+      "end": 5.84
+    },
+    {
+      "word": "we",
+      "start": 5.84,
+      "end": 6.04
+    },
+    {
+      "word": "bend",
+      "start": 6.04,
+      "end": 6.3
+    },
+    {
+      "word": "limbs",
+      "start": 6.3,
+      "end": 6.64
+    },
+    {
+      "word": "smoothly",
+      "start": 6.64,
+      "end": 7.12
+    },
+    {
+      "word": "instead.",
+      "start": 7.12,
+      "end": 7.6
+    },
+    {
+      "word": "Rigid",
+      "start": 8.775,
+      "end": 9.455
+    },
+    {
+      "word": "sprites",
+      "start": 9.455,
+      "end": 9.715
+    },
+    {
+      "word": "rotate",
+      "start": 9.715,
+      "end": 10.095
+    },
+    {
+      "word": "stiffly",
+      "start": 10.095,
+      "end": 10.755
+    },
+    {
+      "word": "and",
+      "start": 10.755,
+      "end": 11.015
+    },
+    {
+      "word": "expose",
+      "start": 11.015,
+      "end": 11.415
+    },
+    {
+      "word": "seams.",
+      "start": 11.415,
+      "end": 12.055
+    },
+    {
+      "word": "Overlapping",
+      "start": 12.475,
+      "end": 12.875
+    },
+    {
+      "word": "caps",
+      "start": 12.875,
+      "end": 13.215
+    },
+    {
+      "word": "hide",
+      "start": 13.215,
+      "end": 13.555
+    },
+    {
+      "word": "gaps",
+      "start": 13.555,
+      "end": 13.875
+    },
+    {
+      "word": "with",
+      "start": 13.875,
+      "end": 14.155
+    },
+    {
+      "word": "rounded",
+      "start": 14.155,
+      "end": 14.455
+    },
+    {
+      "word": "joints,",
+      "start": 14.455,
+      "end": 14.875
+    },
+    {
+      "word": "but",
+      "start": 15.155,
+      "end": 15.275
+    },
+    {
+      "word": "sleeves",
+      "start": 15.275,
+      "end": 15.515
+    },
+    {
+      "word": "never",
+      "start": 15.515,
+      "end": 15.915
+    },
+    {
+      "word": "truly",
+      "start": 15.915,
+      "end": 16.315
+    },
+    {
+      "word": "crease",
+      "start": 16.315,
+      "end": 16.655
+    },
+    {
+      "word": "or",
+      "start": 16.655,
+      "end": 16.995
+    },
+    {
+      "word": "stretch.",
+      "start": 16.995,
+      "end": 17.335
+    },
+    {
+      "word": "We",
+      "start": 18.5,
+      "end": 18.98
+    },
+    {
+      "word": "stitched",
+      "start": 18.98,
+      "end": 19.24
+    },
+    {
+      "word": "each",
+      "start": 19.24,
+      "end": 19.6
+    },
+    {
+      "word": "limb",
+      "start": 19.6,
+      "end": 19.9
+    },
+    {
+      "word": "into",
+      "start": 19.9,
+      "end": 20.24
+    },
+    {
+      "word": "a",
+      "start": 20.24,
+      "end": 20.44
+    },
+    {
+      "word": "triangulated",
+      "start": 20.44,
+      "end": 21.12
+    },
+    {
+      "word": "2D",
+      "start": 21.12,
+      "end": 21.82
+    },
+    {
+      "word": "mesh,",
+      "start": 21.82,
+      "end": 22.14
+    },
+    {
+      "word": "blended",
+      "start": 22.56,
+      "end": 22.68
+    },
+    {
+      "word": "bone",
+      "start": 22.68,
+      "end": 23.06
+    },
+    {
+      "word": "weights",
+      "start": 23.06,
+      "end": 23.32
+    },
+    {
+      "word": "across",
+      "start": 23.32,
+      "end": 23.72
+    },
+    {
+      "word": "the",
+      "start": 23.72,
+      "end": 23.94
+    },
+    {
+      "word": "hinge,",
+      "start": 23.94,
+      "end": 24.22
+    },
+    {
+      "word": "and",
+      "start": 24.84,
+      "end": 24.89
+    },
+    {
+      "word": "tested",
+      "start": 24.84,
+      "end": 24.94
+    },
+    {
+      "word": "a",
+      "start": 24.94,
+      "end": 25.26
+    },
+    {
+      "word": "bulge",
+      "start": 25.26,
+      "end": 25.56
+    },
+    {
+      "word": "-compensated",
+      "start": 25.56,
+      "end": 26.26
+    },
+    {
+      "word": "variant",
+      "start": 26.26,
+      "end": 26.7
+    },
+    {
+      "word": "that",
+      "start": 26.7,
+      "end": 27.36
+    },
+    {
+      "word": "protects",
+      "start": 27.36,
+      "end": 27.41
+    },
+    {
+      "word": "the",
+      "start": 27.36,
+      "end": 27.76
+    },
+    {
+      "word": "outer",
+      "start": 27.76,
+      "end": 27.94
+    },
+    {
+      "word": "knee",
+      "start": 27.94,
+      "end": 28.22
+    },
+    {
+      "word": "curve.",
+      "start": 28.22,
+      "end": 28.54
+    },
+    {
+      "word": "Both",
+      "start": 29.725,
+      "end": 30.305
+    },
+    {
+      "word": "mesh",
+      "start": 30.305,
+      "end": 30.545
+    },
+    {
+      "word": "modes",
+      "start": 30.545,
+      "end": 30.865
+    },
+    {
+      "word": "hit",
+      "start": 30.865,
+      "end": 31.205
+    },
+    {
+      "word": "zero",
+      "start": 31.205,
+      "end": 31.625
+    },
+    {
+      "word": "inverted",
+      "start": 31.625,
+      "end": 32.125
+    },
+    {
+      "word": "triangles",
+      "start": 32.125,
+      "end": 32.685
+    },
+    {
+      "word": "at",
+      "start": 32.685,
+      "end": 33.085
+    },
+    {
+      "word": "sharp",
+      "start": 33.085,
+      "end": 33.405
+    },
+    {
+      "word": "bends,",
+      "start": 33.405,
+      "end": 33.805
+    },
+    {
+      "word": "one",
+      "start": 34.145,
+      "end": 34.225
+    },
+    {
+      "word": "on",
+      "start": 34.225,
+      "end": 34.505
+    },
+    {
+      "word": "standard",
+      "start": 34.505,
+      "end": 34.885
+    },
+    {
+      "word": "linear",
+      "start": 34.885,
+      "end": 35.265
+    },
+    {
+      "word": "blend",
+      "start": 35.265,
+      "end": 35.645
+    },
+    {
+      "word": "skinning",
+      "start": 35.645,
+      "end": 36.105
+    },
+    {
+      "word": "and",
+      "start": 36.105,
+      "end": 36.325
+    },
+    {
+      "word": "one",
+      "start": 36.325,
+      "end": 36.545
+    },
+    {
+      "word": "without",
+      "start": 36.545,
+      "end": 36.825
+    },
+    {
+      "word": "her",
+      "start": 36.825,
+      "end": 37.045
+    },
+    {
+      "word": "bulge,",
+      "start": 37.045,
+      "end": 37.505
+    },
+    {
+      "word": "running",
+      "start": 37.785,
+      "end": 37.965
+    },
+    {
+      "word": "in",
+      "start": 37.965,
+      "end": 38.285
+    },
+    {
+      "word": "pure",
+      "start": 38.285,
+      "end": 38.525
+    },
+    {
+      "word": "numpy",
+      "start": 38.525,
+      "end": 39.005
+    },
+    {
+      "word": "and",
+      "start": 39.005,
+      "end": 39.325
+    },
+    {
+      "word": "open",
+      "start": 39.325,
+      "end": 39.605
+    },
+    {
+      "word": "CV.",
+      "start": 39.605,
+      "end": 39.905
+    },
+    {
+      "word": "Limitation,",
+      "start": 41.2,
+      "end": 42.16
+    },
+    {
+      "word": "piecewise,",
+      "start": 42.46,
+      "end": 42.78
+    },
+    {
+      "word": "a",
+      "start": 42.96,
+      "end": 43.01
+    },
+    {
+      "word": "fine",
+      "start": 42.96,
+      "end": 43.22
+    },
+    {
+      "word": "triangle",
+      "start": 43.22,
+      "end": 43.74
+    },
+    {
+      "word": "warping",
+      "start": 43.74,
+      "end": 44.22
+    },
+    {
+      "word": "takes",
+      "start": 44.22,
+      "end": 44.48
+    },
+    {
+      "word": "more",
+      "start": 44.48,
+      "end": 44.88
+    },
+    {
+      "word": "CPU",
+      "start": 44.88,
+      "end": 45.24
+    },
+    {
+      "word": "time",
+      "start": 45.24,
+      "end": 45.76
+    },
+    {
+      "word": "than",
+      "start": 45.76,
+      "end": 46.1
+    },
+    {
+      "word": "overlapping",
+      "start": 46.1,
+      "end": 46.52
+    },
+    {
+      "word": "sprites",
+      "start": 46.52,
+      "end": 47.08
+    },
+    {
+      "word": "and",
+      "start": 47.08,
+      "end": 47.32
+    },
+    {
+      "word": "is",
+      "start": 47.32,
+      "end": 47.46
+    },
+    {
+      "word": "still",
+      "start": 47.46,
+      "end": 47.74
+    },
+    {
+      "word": "rougher",
+      "start": 47.74,
+      "end": 47.96
+    },
+    {
+      "word": "than",
+      "start": 47.96,
+      "end": 48.28
+    },
+    {
+      "word": "hand",
+      "start": 48.28,
+      "end": 48.56
+    },
+    {
+      "word": "-drawn",
+      "start": 48.56,
+      "end": 48.84
+    },
+    {
+      "word": "frames.",
+      "start": 48.84,
+      "end": 49.4
+    },
+    {
+      "word": "Next,",
+      "start": 49.88,
+      "end": 50.26
+    },
+    {
+      "word": "we",
+      "start": 50.44,
+      "end": 50.56
+    },
+    {
+      "word": "lock",
+      "start": 50.56,
+      "end": 50.78
+    },
+    {
+      "word": "feet",
+      "start": 50.78,
+      "end": 51.0
+    },
+    {
+      "word": "to",
+      "start": 51.0,
+      "end": 51.14
+    },
+    {
+      "word": "the",
+      "start": 51.14,
+      "end": 51.3
+    },
+    {
+      "word": "ground.",
+      "start": 51.3,
+      "end": 51.6
+    }
+  ]
+}

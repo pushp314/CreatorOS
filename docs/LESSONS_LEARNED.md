@@ -1,0 +1,40 @@
+# CreatorOS — Lessons Learned (`docs/LESSONS_LEARNED.md`)
+
+Verified engineering failures, root causes, and permanent takeaways so future agents never repeat them.
+
+---
+
+## Animation, Kinematics & Physics
+
+1. **Static pose sliding ≠ walking (`RS-0014`–`RS-0017`):** Translating a frozen AI illustration across scrolling scenery fails viewer expectations instantly. True locomotion requires recalculating joint transforms every frame (`DEC-006`).
+2. **Farnebäck optical flow causes severe ghosting (`RS-0016`):** Dense optical-flow blending between distinct pose silhouettes generates double-exposure artifacts and uses `0.893 GB` RSS (`58.48s`). Replaced by 2-frame smears (`RS-0017`) and then true skeletal kinematics (`RS-0018+`).
+3. **Inverted 2-bone IK knee sign (`exp/motionforge-ii`):** Using `bend_sign=-1` bent knees backward, tripping the `4°` angle clamp and causing ramrod-straight `11.17 px/f` slide. Switching to `bend_sign=+1` restored forward knees and dropped grounded foot sliding to `0.431 px/f`.
+4. **Uniform `local_offset` + `eff_len` scaling (`rig_core.py`):** Scaling bone lengths for squash/stretch without scaling child `local_offset` created a `50.93 px` disconnect; scaling both identically yields `0.0 px` disconnect.
+5. **Never approximate secondary-physics anchors (`MF2-F` `t=10.90s`):** Estimating scarf `collar_xy` from `stand_hip_h` instead of the evaluated crouched `wb["torso"].end` caused the Verlet scarf to shoot above Kavi's head during landing crouch. **Always bind cloth/hair anchors directly to evaluated world-bone endpoints.**
+6. **Separate treadmill vs world-space foot sliding:** Measuring raw `|foot_x(t) - foot_x(t-1)|` on a stationary-root treadmill (`vx=0`) reports `~22 px/f` (conflating belt speed with foot slip). Report world-space foot lock on translating scenes separately from relative belt-tracking error on treadmills.
+7. **State-machine tuple unpacking (`state_machine.py`):** Unpacking a 5-tuple without `[0]` raised `AttributeError: 'tuple' object has no attribute 'angles_deg'` — always cover every state transition in unit tests.
+8. **Single-image part cutting pitfalls (`cut_parts.py`):** Hand/foot polygons leak background slivers; `foot_l` must face forward and carry slight depth darkening (`~9%`); foot `src_rot_offset = 0.0` keeps soles flat; face-covering hair Verlet ribbons and detached specks ruin readability.
+
+## Rendering, Fonts & Audio
+
+9. **`DM Sans` lacks `Δ` (U+0394):** Renders blank on slate cards (`RS-0017`). Always use ASCII `Delta`, `%`, or `->` in `DM Sans` overlays.
+10. **Strict `-1.0 dBTP` requires headroom below `0.82`:** `alimiter=limit=0.82` allowed `-0.9 dBFS` on `MF2-A`. Tightening to `alimiter=limit=0.76:level=disabled` after `loudnorm=I=-14.5:TP=-2.0` consistently keeps peaks `<= -1.2 dBTP`.
+11. **Single clean narration track:** In WitLap Batch 1, overlapping Pip + explainer voices collided in intros. Never overlap competing spoken tracks.
+12. **Parallax horizon seam (`0.44*H` → `0.30*H`):** Slicing painted rooftops through water towers shears buildings; slice strictly above architectural silhouettes or use true multi-plane assets.
+13. **Check actual HF cache contents, not just folder names:** `models--mlx-community--MuseTalk-1.5-q4` exists on disk with an empty `refs/` folder and zero weights.
+
+## Infrastructure, Drive & Publishing
+
+14. **`codev1.gs` vs `codev2.gs` mismatch:** Prompts/old docs cited `...xhw-` (404) and `upload_policy: "READY"`. Live Drive `Videos/` is `1JZMXiG014uKKsaiHKQ-LHW6g4tZnxbw-` (`b`, not `h`), and live `codev2.gs` demands **`upload_policy: "ALLOW_PUBLIC"`** + **`/^COMMERCIAL_SAFE(?:\s|$)/`** + `flags: []`.
+15. **Shared Drive rate limits:** Burst `gdrive` operations can hit `defaultPerMinutePerProject: 12000`; batch calmly and retry transient rate errors after backoff.
+16. **Large `git push` timeouts:** A 6.89 MiB pack hit `HTTP 408` (~191 KiB/s) on local push earlier — keep heavy generated `.mp4`/`.wav`/`.png` blobs out of Git where possible (store large renders on Drive, keep lightweight sheets/code/metadata in Git).
+17. **`test_sandbox_narrator.py` vs `.venv-mflux`:** `loguru` exists only in `.venv-core`, not `.venv-mflux`. Run archive/narrator/memory tests under `.venv-core` and OpenCV/animation tests under `.venv-mflux`.
+18. **Zero-copy `SYNCED` ≠ `PUBLISHED`:** Local Drive sync only delivers files to Apps Script; never report a video as uploaded to YouTube until Apps Script writes back an 11-char `youtube_video_id`.
+19. **Primary-source license checks pay off:** Verifying verbatim `ltx-video-2b-v0.9.5.license.txt` revealed Open RAIL-M (allows commercial + non-commercial with mandatory Attachment A(e) machine-generated disclosure) instead of assuming an unclear custom ban.
+20. **Eco-Cap `metrics.py` key path:** Read `eco["thermal"]["thermal_status"]` (nested), not top-level `thermal_status`.
+21. **Capsule collision vs anchor node 0 (`secondary_physics.py`):** Placing a torso collider over nodes `0..2` blew scarf stretch up to `292%`. Exclude neck-wrap nodes (`collide_start_idx=3`), interpolate anchors across 240 Hz substeps, and end with a PBD follow-the-leader distance projection for `0.0%` stretch.
+22. **Exact rig/render scale parity (`MF3-D`):** Passing `scale=0.72` to `draw_character_rig()` against a `0.90`-scale rig detached Kavi's head above his neck. Render split panels at exact rig scale on a wider canvas, then downsample.
+23. **OpenCV 5.1 slice contiguity & skin-masked facial overlays (`MF3-F`):** `cv2.ellipse(out[:, :, :3], ...)` fails on non-contiguous RGBA slice views; copy into contiguous `rgb` and mask brow/blink writes to bright skin pixels so dark hair bangs are never painted over.
+24. **Offline Qwen3-TTS loading (`tts_worker_qwen.py`):** `HF_HUB_OFFLINE=1` broke `qwen_tts`'s `model_info()` API call; pass the resolved local snapshot directory path directly for zero-network offline inference.
+25. **Script-forced captions > raw Whisper ASR display text (`MF3-B/C/D/F/H`):** `faster-whisper tiny.en` produces clean timestamps but occasional proper-noun typos (`"Cavie"`, `"QN3TTS"`, `"vice"`, `"without her bulge"`, `"3 -quarter"`). Next iteration should align original script words strictly to Whisper timestamps.
+26. **Receipt-based Drive resume + 65s backoff (`archive_and_sync.py`):** Bulk Drive uploads hit `RATE_LIMIT_EXCEEDED`; caching completed receipts & backing off 65s per transient 403 keeps multi-video sync clean and idempotent.

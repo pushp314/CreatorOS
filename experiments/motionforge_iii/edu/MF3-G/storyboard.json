@@ -1,0 +1,48 @@
+{
+  "edu_id": "MF3-G_edu",
+  "title": "Math Motion vs Classic Anime Principles",
+  "raw_source": "experiments/motionforge_iii/videos/MF3-G.mp4",
+  "total_duration_s": 48.65,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 7.6,
+      "heading": "Why Does Correct Math Look Stiff?",
+      "expression": "curiosity",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "problem",
+      "start_s": 7.6,
+      "end_s": 17.6,
+      "heading": "Pure Physics Baseline",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "method",
+      "start_s": 17.6,
+      "end_s": 29.675,
+      "heading": "Toggleable Artistic Layer",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 29.675,
+      "end_s": 38.725,
+      "heading": "Physics Stays Honest Underneath",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "conclusion",
+      "start_s": 38.725,
+      "end_s": 48.05,
+      "heading": "Final Test: Full Rooftop Scene!",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

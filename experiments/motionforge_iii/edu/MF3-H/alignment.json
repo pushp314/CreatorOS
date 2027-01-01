@@ -1,0 +1,601 @@
+{
+  "words": [
+    {
+      "word": "Standing",
+      "start": 0.0,
+      "end": 0.64
+    },
+    {
+      "word": "in",
+      "start": 0.64,
+      "end": 0.84
+    },
+    {
+      "word": "the",
+      "start": 0.84,
+      "end": 0.96
+    },
+    {
+      "word": "wind,",
+      "start": 0.96,
+      "end": 1.28
+    },
+    {
+      "word": "speaking,",
+      "start": 1.92,
+      "end": 1.97
+    },
+    {
+      "word": "reacting,",
+      "start": 2.62,
+      "end": 2.67
+    },
+    {
+      "word": "sprinting,",
+      "start": 2.86,
+      "end": 3.36
+    },
+    {
+      "word": "jumping",
+      "start": 3.66,
+      "end": 3.71
+    },
+    {
+      "word": "and",
+      "start": 3.66,
+      "end": 3.94
+    },
+    {
+      "word": "obstacle,",
+      "start": 3.94,
+      "end": 4.3
+    },
+    {
+      "word": "and",
+      "start": 4.62,
+      "end": 4.67
+    },
+    {
+      "word": "landing",
+      "start": 4.62,
+      "end": 4.84
+    },
+    {
+      "word": "with",
+      "start": 4.84,
+      "end": 5.2
+    },
+    {
+      "word": "weight,",
+      "start": 5.2,
+      "end": 5.48
+    },
+    {
+      "word": "built",
+      "start": 5.88,
+      "end": 5.94
+    },
+    {
+      "word": "locally",
+      "start": 5.94,
+      "end": 6.26
+    },
+    {
+      "word": "with",
+      "start": 6.26,
+      "end": 6.6
+    },
+    {
+      "word": "zero",
+      "start": 6.6,
+      "end": 6.94
+    },
+    {
+      "word": "video",
+      "start": 6.94,
+      "end": 7.3
+    },
+    {
+      "word": "diffusion",
+      "start": 7.3,
+      "end": 7.74
+    },
+    {
+      "word": "models.",
+      "start": 7.74,
+      "end": 8.12
+    },
+    {
+      "word": "Big",
+      "start": 9.35,
+      "end": 9.89
+    },
+    {
+      "word": "video",
+      "start": 9.89,
+      "end": 10.19
+    },
+    {
+      "word": "models",
+      "start": 10.19,
+      "end": 10.55
+    },
+    {
+      "word": "burn",
+      "start": 10.55,
+      "end": 11.03
+    },
+    {
+      "word": "huge",
+      "start": 11.03,
+      "end": 11.39
+    },
+    {
+      "word": "GPU",
+      "start": 11.39,
+      "end": 11.85
+    },
+    {
+      "word": "memory",
+      "start": 11.85,
+      "end": 12.41
+    },
+    {
+      "word": "and",
+      "start": 12.41,
+      "end": 12.63
+    },
+    {
+      "word": "lose",
+      "start": 12.63,
+      "end": 12.85
+    },
+    {
+      "word": "control",
+      "start": 12.85,
+      "end": 13.29
+    },
+    {
+      "word": "of",
+      "start": 13.29,
+      "end": 13.55
+    },
+    {
+      "word": "feet,",
+      "start": 13.55,
+      "end": 13.89
+    },
+    {
+      "word": "identity,",
+      "start": 14.27,
+      "end": 14.41
+    },
+    {
+      "word": "and",
+      "start": 14.73,
+      "end": 14.83
+    },
+    {
+      "word": "exact",
+      "start": 14.83,
+      "end": 15.19
+    },
+    {
+      "word": "timing.",
+      "start": 15.19,
+      "end": 15.57
+    },
+    {
+      "word": "On",
+      "start": 16.07,
+      "end": 16.17
+    },
+    {
+      "word": "a",
+      "start": 16.17,
+      "end": 16.47
+    },
+    {
+      "word": "16",
+      "start": 16.47,
+      "end": 16.83
+    },
+    {
+      "word": "gigabyte",
+      "start": 16.83,
+      "end": 17.31
+    },
+    {
+      "word": "MacBook",
+      "start": 17.31,
+      "end": 17.65
+    },
+    {
+      "word": "Air,",
+      "start": 17.65,
+      "end": 18.09
+    },
+    {
+      "word": "we",
+      "start": 18.31,
+      "end": 18.36
+    },
+    {
+      "word": "needed",
+      "start": 18.33,
+      "end": 18.55
+    },
+    {
+      "word": "another",
+      "start": 18.55,
+      "end": 18.99
+    },
+    {
+      "word": "path.",
+      "start": 18.99,
+      "end": 19.35
+    },
+    {
+      "word": "This",
+      "start": 20.475,
+      "end": 20.995
+    },
+    {
+      "word": "rooftop",
+      "start": 20.995,
+      "end": 21.435
+    },
+    {
+      "word": "combines",
+      "start": 21.435,
+      "end": 21.875
+    },
+    {
+      "word": "our",
+      "start": 21.875,
+      "end": 22.175
+    },
+    {
+      "word": "Apache",
+      "start": 22.175,
+      "end": 22.595
+    },
+    {
+      "word": "licensed",
+      "start": 22.595,
+      "end": 23.055
+    },
+    {
+      "word": "Cavie",
+      "start": 23.055,
+      "end": 23.575
+    },
+    {
+      "word": "rig,",
+      "start": 23.575,
+      "end": 23.955
+    },
+    {
+      "word": "linear",
+      "start": 24.415,
+      "end": 24.465
+    },
+    {
+      "word": "blend,",
+      "start": 24.415,
+      "end": 24.915
+    },
+    {
+      "word": "skinning",
+      "start": 25.095,
+      "end": 25.415
+    },
+    {
+      "word": "deformable",
+      "start": 25.415,
+      "end": 26.015
+    },
+    {
+      "word": "limbs,",
+      "start": 26.015,
+      "end": 26.375
+    },
+    {
+      "word": "world",
+      "start": 26.855,
+      "end": 26.905
+    },
+    {
+      "word": "-locked",
+      "start": 26.895,
+      "end": 27.215
+    },
+    {
+      "word": "inverse",
+      "start": 27.215,
+      "end": 27.595
+    },
+    {
+      "word": "kinematics,",
+      "start": 27.595,
+      "end": 28.255
+    },
+    {
+      "word": "240",
+      "start": 28.895,
+      "end": 29.075
+    },
+    {
+      "word": "Hertz",
+      "start": 29.075,
+      "end": 29.615
+    },
+    {
+      "word": "cloth",
+      "start": 29.615,
+      "end": 29.895
+    },
+    {
+      "word": "physics,",
+      "start": 29.895,
+      "end": 30.235
+    },
+    {
+      "word": "Vising",
+      "start": 30.235,
+      "end": 30.915
+    },
+    {
+      "word": "lip",
+      "start": 30.915,
+      "end": 31.175
+    },
+    {
+      "word": "sync",
+      "start": 31.175,
+      "end": 31.435
+    },
+    {
+      "word": "and",
+      "start": 31.435,
+      "end": 31.755
+    },
+    {
+      "word": "layered",
+      "start": 31.755,
+      "end": 32.095
+    },
+    {
+      "word": "anime",
+      "start": 32.095,
+      "end": 32.415
+    },
+    {
+      "word": "timing.",
+      "start": 32.415,
+      "end": 32.775
+    },
+    {
+      "word": "Under",
+      "start": 34.075,
+      "end": 34.655
+    },
+    {
+      "word": "Eco4GB,",
+      "start": 34.655,
+      "end": 35.635
+    },
+    {
+      "word": "the",
+      "start": 36.015,
+      "end": 36.075
+    },
+    {
+      "word": "full",
+      "start": 36.075,
+      "end": 36.355
+    },
+    {
+      "word": "scene",
+      "start": 36.355,
+      "end": 36.675
+    },
+    {
+      "word": "rendered",
+      "start": 36.675,
+      "end": 36.995
+    },
+    {
+      "word": "in",
+      "start": 36.995,
+      "end": 37.375
+    },
+    {
+      "word": "roughly",
+      "start": 37.375,
+      "end": 37.635
+    },
+    {
+      "word": "300MB",
+      "start": 37.635,
+      "end": 38.555
+    },
+    {
+      "word": "of",
+      "start": 38.555,
+      "end": 38.975
+    },
+    {
+      "word": "RAM,",
+      "start": 38.975,
+      "end": 39.335
+    },
+    {
+      "word": "zero",
+      "start": 39.955,
+      "end": 40.035
+    },
+    {
+      "word": "swap",
+      "start": 40.035,
+      "end": 40.355
+    },
+    {
+      "word": "thrashing,",
+      "start": 40.355,
+      "end": 40.995
+    },
+    {
+      "word": "cool",
+      "start": 41.135,
+      "end": 41.415
+    },
+    {
+      "word": "thermals,",
+      "start": 41.415,
+      "end": 41.915
+    },
+    {
+      "word": "and",
+      "start": 42.055,
+      "end": 42.255
+    },
+    {
+      "word": "zero",
+      "start": 42.255,
+      "end": 42.535
+    },
+    {
+      "word": "dollar",
+      "start": 42.535,
+      "end": 42.935
+    },
+    {
+      "word": "spent.",
+      "start": 42.935,
+      "end": 43.215
+    },
+    {
+      "word": "Limitation",
+      "start": 44.4,
+      "end": 45.32
+    },
+    {
+      "word": "background",
+      "start": 45.32,
+      "end": 46.04
+    },
+    {
+      "word": "parallax",
+      "start": 46.04,
+      "end": 46.62
+    },
+    {
+      "word": "and",
+      "start": 46.62,
+      "end": 46.84
+    },
+    {
+      "word": "hair",
+      "start": 46.84,
+      "end": 47.08
+    },
+    {
+      "word": "turn",
+      "start": 47.08,
+      "end": 47.34
+    },
+    {
+      "word": "around",
+      "start": 47.34,
+      "end": 47.74
+    },
+    {
+      "word": "still",
+      "start": 47.74,
+      "end": 48.02
+    },
+    {
+      "word": "need",
+      "start": 48.02,
+      "end": 48.32
+    },
+    {
+      "word": "polish.",
+      "start": 48.32,
+      "end": 48.78
+    },
+    {
+      "word": "Next,",
+      "start": 49.32,
+      "end": 49.5
+    },
+    {
+      "word": "we",
+      "start": 49.76,
+      "end": 49.81
+    },
+    {
+      "word": "explore",
+      "start": 49.78,
+      "end": 50.14
+    },
+    {
+      "word": "pie",
+      "start": 50.14,
+      "end": 50.4
+    },
+    {
+      "word": "-month",
+      "start": 50.4,
+      "end": 50.6
+    },
+    {
+      "word": "rigid",
+      "start": 50.6,
+      "end": 50.9
+    },
+    {
+      "word": "bodies",
+      "start": 50.9,
+      "end": 51.24
+    },
+    {
+      "word": "and",
+      "start": 51.24,
+      "end": 51.56
+    },
+    {
+      "word": "a",
+      "start": 51.56,
+      "end": 51.68
+    },
+    {
+      "word": "live",
+      "start": 51.68,
+      "end": 51.94
+    },
+    {
+      "word": "creator",
+      "start": 51.94,
+      "end": 52.32
+    },
+    {
+      "word": "-ass",
+      "start": 52.32,
+      "end": 52.56
+    },
+    {
+      "word": "timeline",
+      "start": 52.56,
+      "end": 52.96
+    },
+    {
+      "word": "editor.",
+      "start": 52.96,
+      "end": 53.38
+    }
+  ],
+  "phrase_count": 37,
+  "event_count": 119
+}

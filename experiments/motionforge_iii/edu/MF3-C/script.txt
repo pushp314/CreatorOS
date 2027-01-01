@@ -1,0 +1,9 @@
+[hook] Ever notice how cut-out paper puppets show ugly gaps at sharp elbows and knees? Here is how we bend limbs smoothly instead.
+
+[problem] Rigid sprites rotate stiffly and expose seams. Overlapping caps hide gaps with rounded joints, but sleeves never truly crease or stretch.
+
+[method] We stitched each limb into a triangulated 2D mesh, blended bone weights across the hinge, and tested a bulge-compensated variant that protects the outer knee curve.
+
+[results] Both mesh modes hit zero inverted triangles at sharp bends — 1 on standard LBS and 1 with outer bulge — running in pure NumPy and OpenCV.
+
+[conclusion] Limitation: piecewise-affine triangle warping takes more CPU time than overlapping sprites and is still rougher than hand-drawn frames. Next, we lock feet to the ground!

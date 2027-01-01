@@ -1,0 +1,115 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}A{\r} jump can obey
+Dialogue: 0,0:00:00.46,0:00:00.68,Default,,0,0,0,,A {\c&H0064D5FF&\fscx108\fscy108}jump{\r} can obey
+Dialogue: 0,0:00:00.68,0:00:00.84,Default,,0,0,0,,A jump {\c&H0064D5FF&\fscx108\fscy108}can{\r} obey
+Dialogue: 0,0:00:00.84,0:00:01.08,Default,,0,0,0,,A jump can {\c&H0064D5FF&\fscx108\fscy108}obey{\r}
+Dialogue: 0,0:00:01.10,0:00:01.54,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}gravity{\r} perfectly and
+Dialogue: 0,0:00:01.54,0:00:02.12,Default,,0,0,0,,gravity {\c&H0064D5FF&\fscx108\fscy108}perfectly{\r} and
+Dialogue: 0,0:00:02.12,0:00:02.54,Default,,0,0,0,,gravity perfectly {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:02.56,0:00:02.78,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}still{\r} look robotic.
+Dialogue: 0,0:00:02.78,0:00:03.02,Default,,0,0,0,,still {\c&H0064D5FF&\fscx108\fscy108}look{\r} robotic.
+Dialogue: 0,0:00:03.02,0:00:03.56,Default,,0,0,0,,still look {\c&H0064D5FF&\fscx108\fscy108}robotic.{\r}
+Dialogue: 0,0:00:03.86,0:00:04.00,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Why{\r} do classic anime
+Dialogue: 0,0:00:04.00,0:00:04.26,Default,,0,0,0,,Why {\c&H0064D5FF&\fscx108\fscy108}do{\r} classic anime
+Dialogue: 0,0:00:04.26,0:00:04.66,Default,,0,0,0,,Why do {\c&H0064D5FF&\fscx108\fscy108}classic{\r} anime
+Dialogue: 0,0:00:04.66,0:00:05.06,Default,,0,0,0,,Why do classic {\c&H0064D5FF&\fscx108\fscy108}anime{\r}
+Dialogue: 0,0:00:05.08,0:00:05.70,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}animators{\r} bend the rules?
+Dialogue: 0,0:00:05.70,0:00:05.92,Default,,0,0,0,,animators {\c&H0064D5FF&\fscx108\fscy108}bend{\r} the rules?
+Dialogue: 0,0:00:05.92,0:00:06.16,Default,,0,0,0,,animators bend {\c&H0064D5FF&\fscx108\fscy108}the{\r} rules?
+Dialogue: 0,0:00:06.16,0:00:06.56,Default,,0,0,0,,animators bend the {\c&H0064D5FF&\fscx108\fscy108}rules?{\r}
+Dialogue: 0,0:00:07.60,0:00:08.04,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}On{\r} the left, Kavi
+Dialogue: 0,0:00:08.04,0:00:08.18,Default,,0,0,0,,On {\c&H0064D5FF&\fscx108\fscy108}the{\r} left, Kavi
+Dialogue: 0,0:00:08.18,0:00:08.60,Default,,0,0,0,,On the {\c&H0064D5FF&\fscx108\fscy108}left,{\r} Kavi
+Dialogue: 0,0:00:08.60,0:00:08.74,Default,,0,0,0,,On the left, {\c&H0064D5FF&\fscx108\fscy108}Kavi{\r}
+Dialogue: 0,0:00:08.76,0:00:09.20,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}runs{\r} strictly with
+Dialogue: 0,0:00:09.20,0:00:09.50,Default,,0,0,0,,runs {\c&H0064D5FF&\fscx108\fscy108}strictly{\r} with
+Dialogue: 0,0:00:09.50,0:00:09.90,Default,,0,0,0,,runs strictly {\c&H0064D5FF&\fscx108\fscy108}with{\r}
+Dialogue: 0,0:00:09.92,0:00:10.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}mathematical{\r} interpolation,
+Dialogue: 0,0:00:10.46,0:00:11.70,Default,,0,0,0,,mathematical {\c&H0064D5FF&\fscx108\fscy108}interpolation,{\r}
+Dialogue: 0,0:00:11.88,0:00:12.18,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}exact{\r} timing, zero
+Dialogue: 0,0:00:12.18,0:00:12.92,Default,,0,0,0,,exact {\c&H0064D5FF&\fscx108\fscy108}timing,{\r} zero
+Dialogue: 0,0:00:12.92,0:00:13.24,Default,,0,0,0,,exact timing, {\c&H0064D5FF&\fscx108\fscy108}zero{\r}
+Dialogue: 0,0:00:13.26,0:00:14.20,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}exaggeration,{\r} zero squash,
+Dialogue: 0,0:00:14.20,0:00:14.54,Default,,0,0,0,,exaggeration, {\c&H0064D5FF&\fscx108\fscy108}zero{\r} squash,
+Dialogue: 0,0:00:14.54,0:00:15.22,Default,,0,0,0,,exaggeration, zero {\c&H0064D5FF&\fscx108\fscy108}squash,{\r}
+Dialogue: 0,0:00:15.24,0:00:15.60,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}zero{\r} smear frames.
+Dialogue: 0,0:00:15.60,0:00:15.94,Default,,0,0,0,,zero {\c&H0064D5FF&\fscx108\fscy108}smear{\r} frames.
+Dialogue: 0,0:00:15.94,0:00:16.52,Default,,0,0,0,,zero smear {\c&H0064D5FF&\fscx108\fscy108}frames.{\r}
+Dialogue: 0,0:00:17.60,0:00:18.04,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}On{\r} the right, we
+Dialogue: 0,0:00:18.04,0:00:18.18,Default,,0,0,0,,On {\c&H0064D5FF&\fscx108\fscy108}the{\r} right, we
+Dialogue: 0,0:00:18.18,0:00:18.62,Default,,0,0,0,,On the {\c&H0064D5FF&\fscx108\fscy108}right,{\r} we
+Dialogue: 0,0:00:18.62,0:00:18.70,Default,,0,0,0,,On the right, {\c&H0064D5FF&\fscx108\fscy108}we{\r}
+Dialogue: 0,0:00:18.70,0:00:19.00,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}layer{\r} anticipation dip,
+Dialogue: 0,0:00:19.00,0:00:19.66,Default,,0,0,0,,layer {\c&H0064D5FF&\fscx108\fscy108}anticipation{\r} dip,
+Dialogue: 0,0:00:19.66,0:00:20.38,Default,,0,0,0,,layer anticipation {\c&H0064D5FF&\fscx108\fscy108}dip,{\r}
+Dialogue: 0,0:00:20.50,0:00:20.66,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}volume{\r} -preserving squash
+Dialogue: 0,0:00:20.66,0:00:21.20,Default,,0,0,0,,volume {\c&H0064D5FF&\fscx108\fscy108}-preserving{\r} squash
+Dialogue: 0,0:00:21.20,0:00:21.68,Default,,0,0,0,,volume -preserving {\c&H0064D5FF&\fscx108\fscy108}squash{\r}
+Dialogue: 0,0:00:21.70,0:00:22.00,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} stretch, 24 %
+Dialogue: 0,0:00:22.00,0:00:22.72,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}stretch,{\r} 24 %
+Dialogue: 0,0:00:22.72,0:00:23.00,Default,,0,0,0,,and stretch, {\c&H0064D5FF&\fscx108\fscy108}24{\r} %
+Dialogue: 0,0:00:23.00,0:00:23.38,Default,,0,0,0,,and stretch, 24 {\c&H0064D5FF&\fscx108\fscy108}%{\r}
+Dialogue: 0,0:00:23.40,0:00:23.66,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}arc{\r} exaggeration,
+Dialogue: 0,0:00:23.66,0:00:24.36,Default,,0,0,0,,arc {\c&H0064D5FF&\fscx108\fscy108}exaggeration,{\r}
+Dialogue: 0,0:00:24.82,0:00:24.92,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}two{\r} frame impact -hold,
+Dialogue: 0,0:00:24.92,0:00:25.24,Default,,0,0,0,,two {\c&H0064D5FF&\fscx108\fscy108}frame{\r} impact -hold,
+Dialogue: 0,0:00:25.24,0:00:25.66,Default,,0,0,0,,two frame {\c&H0064D5FF&\fscx108\fscy108}impact{\r} -hold,
+Dialogue: 0,0:00:25.66,0:00:26.28,Default,,0,0,0,,two frame impact {\c&H0064D5FF&\fscx108\fscy108}-hold,{\r}
+Dialogue: 0,0:00:26.30,0:00:26.58,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}speed{\r} smears, and a
+Dialogue: 0,0:00:26.58,0:00:27.20,Default,,0,0,0,,speed {\c&H0064D5FF&\fscx108\fscy108}smears,{\r} and a
+Dialogue: 0,0:00:27.20,0:00:27.34,Default,,0,0,0,,speed smears, {\c&H0064D5FF&\fscx108\fscy108}and{\r} a
+Dialogue: 0,0:00:27.34,0:00:27.42,Default,,0,0,0,,speed smears, and {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:27.42,0:00:27.70,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}crisp{\r} landing flash.
+Dialogue: 0,0:00:27.70,0:00:28.06,Default,,0,0,0,,crisp {\c&H0064D5FF&\fscx108\fscy108}landing{\r} flash.
+Dialogue: 0,0:00:28.06,0:00:28.64,Default,,0,0,0,,crisp landing {\c&H0064D5FF&\fscx108\fscy108}flash.{\r}
+Dialogue: 0,0:00:29.68,0:00:30.56,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Crucially,{\r} the artistic
+Dialogue: 0,0:00:30.56,0:00:30.72,Default,,0,0,0,,Crucially, {\c&H0064D5FF&\fscx108\fscy108}the{\r} artistic
+Dialogue: 0,0:00:30.72,0:00:31.12,Default,,0,0,0,,Crucially, the {\c&H0064D5FF&\fscx108\fscy108}artistic{\r}
+Dialogue: 0,0:00:31.14,0:00:31.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}layer{\r} stays independently
+Dialogue: 0,0:00:31.52,0:00:31.94,Default,,0,0,0,,layer {\c&H0064D5FF&\fscx108\fscy108}stays{\r} independently
+Dialogue: 0,0:00:31.94,0:00:32.64,Default,,0,0,0,,layer stays {\c&H0064D5FF&\fscx108\fscy108}independently{\r}
+Dialogue: 0,0:00:32.66,0:00:33.42,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}toggleable,{\r} so it never
+Dialogue: 0,0:00:33.42,0:00:33.58,Default,,0,0,0,,toggleable, {\c&H0064D5FF&\fscx108\fscy108}so{\r} it never
+Dialogue: 0,0:00:33.58,0:00:33.76,Default,,0,0,0,,toggleable, so {\c&H0064D5FF&\fscx108\fscy108}it{\r} never
+Dialogue: 0,0:00:33.76,0:00:33.99,Default,,0,0,0,,toggleable, so it {\c&H0064D5FF&\fscx108\fscy108}never{\r}
+Dialogue: 0,0:00:34.02,0:00:34.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}corrupts{\r} our underlying
+Dialogue: 0,0:00:34.52,0:00:34.74,Default,,0,0,0,,corrupts {\c&H0064D5FF&\fscx108\fscy108}our{\r} underlying
+Dialogue: 0,0:00:34.74,0:00:35.17,Default,,0,0,0,,corrupts our {\c&H0064D5FF&\fscx108\fscy108}underlying{\r}
+Dialogue: 0,0:00:35.20,0:00:35.67,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}ground{\r} contact or bone
+Dialogue: 0,0:00:35.67,0:00:36.17,Default,,0,0,0,,ground {\c&H0064D5FF&\fscx108\fscy108}contact{\r} or bone
+Dialogue: 0,0:00:36.17,0:00:36.56,Default,,0,0,0,,ground contact {\c&H0064D5FF&\fscx108\fscy108}or{\r} bone
+Dialogue: 0,0:00:36.56,0:00:36.75,Default,,0,0,0,,ground contact or {\c&H0064D5FF&\fscx108\fscy108}bone{\r}
+Dialogue: 0,0:00:36.78,0:00:37.08,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}length{\r} measurements.
+Dialogue: 0,0:00:37.08,0:00:37.57,Default,,0,0,0,,length {\c&H0064D5FF&\fscx108\fscy108}measurements.{\r}
+Dialogue: 0,0:00:38.72,0:00:39.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Limitation{\r} procedural
+Dialogue: 0,0:00:39.72,0:00:40.32,Default,,0,0,0,,Limitation {\c&H0064D5FF&\fscx108\fscy108}procedural{\r}
+Dialogue: 0,0:00:40.34,0:00:40.80,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}smears{\r} still cannot match
+Dialogue: 0,0:00:40.80,0:00:41.12,Default,,0,0,0,,smears {\c&H0064D5FF&\fscx108\fscy108}still{\r} cannot match
+Dialogue: 0,0:00:41.12,0:00:41.44,Default,,0,0,0,,smears still {\c&H0064D5FF&\fscx108\fscy108}cannot{\r} match
+Dialogue: 0,0:00:41.44,0:00:41.82,Default,,0,0,0,,smears still cannot {\c&H0064D5FF&\fscx108\fscy108}match{\r}
+Dialogue: 0,0:00:41.84,0:00:42.18,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}hand{\r} -drawn key animators.
+Dialogue: 0,0:00:42.18,0:00:42.44,Default,,0,0,0,,hand {\c&H0064D5FF&\fscx108\fscy108}-drawn{\r} key animators.
+Dialogue: 0,0:00:42.44,0:00:42.88,Default,,0,0,0,,hand -drawn {\c&H0064D5FF&\fscx108\fscy108}key{\r} animators.
+Dialogue: 0,0:00:42.88,0:00:43.66,Default,,0,0,0,,hand -drawn key {\c&H0064D5FF&\fscx108\fscy108}animators.{\r}
+Dialogue: 0,0:00:43.80,0:00:44.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} we combine every
+Dialogue: 0,0:00:44.46,0:00:44.52,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}we{\r} combine every
+Dialogue: 0,0:00:44.46,0:00:44.66,Default,,0,0,0,,Next, we {\c&H0064D5FF&\fscx108\fscy108}combine{\r} every
+Dialogue: 0,0:00:44.66,0:00:45.12,Default,,0,0,0,,Next, we combine {\c&H0064D5FF&\fscx108\fscy108}every{\r}
+Dialogue: 0,0:00:45.14,0:00:45.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}system{\r} in one rooftop
+Dialogue: 0,0:00:45.48,0:00:45.74,Default,,0,0,0,,system {\c&H0064D5FF&\fscx108\fscy108}in{\r} one rooftop
+Dialogue: 0,0:00:45.74,0:00:45.98,Default,,0,0,0,,system in {\c&H0064D5FF&\fscx108\fscy108}one{\r} rooftop
+Dialogue: 0,0:00:45.98,0:00:46.30,Default,,0,0,0,,system in one {\c&H0064D5FF&\fscx108\fscy108}rooftop{\r}
+Dialogue: 0,0:00:46.32,0:00:46.88,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}sequence.{\r}

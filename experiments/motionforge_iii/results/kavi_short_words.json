@@ -1,0 +1,82 @@
+[
+  {
+    "word": "Hi,",
+    "start": 0.0,
+    "end": 0.58
+  },
+  {
+    "word": "I",
+    "start": 0.74,
+    "end": 0.79
+  },
+  {
+    "word": "am",
+    "start": 0.74,
+    "end": 0.98
+  },
+  {
+    "word": "Kavi.",
+    "start": 0.98,
+    "end": 1.2
+  },
+  {
+    "word": "Welcome",
+    "start": 1.52,
+    "end": 1.66
+  },
+  {
+    "word": "to",
+    "start": 1.66,
+    "end": 2.24
+  },
+  {
+    "word": "Render",
+    "start": 2.24,
+    "end": 2.29
+  },
+  {
+    "word": "Sandbox.",
+    "start": 2.28,
+    "end": 2.88
+  },
+  {
+    "word": "Watch",
+    "start": 3.3,
+    "end": 3.38
+  },
+  {
+    "word": "how",
+    "start": 3.38,
+    "end": 3.68
+  },
+  {
+    "word": "math",
+    "start": 3.68,
+    "end": 3.94
+  },
+  {
+    "word": "meshes",
+    "start": 3.94,
+    "end": 4.3
+  },
+  {
+    "word": "and",
+    "start": 4.3,
+    "end": 4.62
+  },
+  {
+    "word": "physics",
+    "start": 4.62,
+    "end": 4.8
+  },
+  {
+    "word": "move",
+    "start": 4.8,
+    "end": 5.12
+  },
+  {
+    "word": "me.",
+    "start": 5.12,
+    "end": 5.54
+  }
+]

@@ -1,0 +1,124 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.40,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}On{\r} our deep landing
+Dialogue: 0,0:00:00.40,0:00:00.62,Default,,0,0,0,,On {\c&H0064D5FF&\fscx108\fscy108}our{\r} deep landing
+Dialogue: 0,0:00:00.62,0:00:00.80,Default,,0,0,0,,On our {\c&H0064D5FF&\fscx108\fscy108}deep{\r} landing
+Dialogue: 0,0:00:00.80,0:00:01.12,Default,,0,0,0,,On our deep {\c&H0064D5FF&\fscx108\fscy108}landing{\r}
+Dialogue: 0,0:00:01.14,0:00:01.60,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}crouch,{\r} Kavi's scarf
+Dialogue: 0,0:00:01.60,0:00:02.10,Default,,0,0,0,,crouch, {\c&H0064D5FF&\fscx108\fscy108}Kavi's{\r} scarf
+Dialogue: 0,0:00:02.10,0:00:02.36,Default,,0,0,0,,crouch, Kavi's {\c&H0064D5FF&\fscx108\fscy108}scarf{\r}
+Dialogue: 0,0:00:02.38,0:00:02.92,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}suddenly{\r} spiked above his
+Dialogue: 0,0:00:02.92,0:00:03.16,Default,,0,0,0,,suddenly {\c&H0064D5FF&\fscx108\fscy108}spiked{\r} above his
+Dialogue: 0,0:00:03.16,0:00:03.44,Default,,0,0,0,,suddenly spiked {\c&H0064D5FF&\fscx108\fscy108}above{\r} his
+Dialogue: 0,0:00:03.44,0:00:03.62,Default,,0,0,0,,suddenly spiked above {\c&H0064D5FF&\fscx108\fscy108}his{\r}
+Dialogue: 0,0:00:03.64,0:00:04.12,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}head.{\r}
+Dialogue: 0,0:00:04.20,0:00:04.38,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Why{\r} did that happen?
+Dialogue: 0,0:00:04.38,0:00:04.54,Default,,0,0,0,,Why {\c&H0064D5FF&\fscx108\fscy108}did{\r} that happen?
+Dialogue: 0,0:00:04.54,0:00:04.76,Default,,0,0,0,,Why did {\c&H0064D5FF&\fscx108\fscy108}that{\r} happen?
+Dialogue: 0,0:00:04.76,0:00:05.08,Default,,0,0,0,,Why did that {\c&H0064D5FF&\fscx108\fscy108}happen?{\r}
+Dialogue: 0,0:00:06.05,0:00:06.43,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} were guessing the
+Dialogue: 0,0:00:06.43,0:00:06.57,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}were{\r} guessing the
+Dialogue: 0,0:00:06.57,0:00:06.85,Default,,0,0,0,,We were {\c&H0064D5FF&\fscx108\fscy108}guessing{\r} the
+Dialogue: 0,0:00:06.85,0:00:07.31,Default,,0,0,0,,We were guessing {\c&H0064D5FF&\fscx108\fscy108}the{\r}
+Dialogue: 0,0:00:07.33,0:00:07.38,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}collar{\r} height from a
+Dialogue: 0,0:00:07.33,0:00:07.61,Default,,0,0,0,,collar {\c&H0064D5FF&\fscx108\fscy108}height{\r} from a
+Dialogue: 0,0:00:07.61,0:00:07.85,Default,,0,0,0,,collar height {\c&H0064D5FF&\fscx108\fscy108}from{\r} a
+Dialogue: 0,0:00:07.85,0:00:07.97,Default,,0,0,0,,collar height from {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:07.99,0:00:08.31,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}standing{\r} pose instead of
+Dialogue: 0,0:00:08.31,0:00:08.75,Default,,0,0,0,,standing {\c&H0064D5FF&\fscx108\fscy108}pose{\r} instead of
+Dialogue: 0,0:00:08.75,0:00:09.11,Default,,0,0,0,,standing pose {\c&H0064D5FF&\fscx108\fscy108}instead{\r} of
+Dialogue: 0,0:00:09.11,0:00:09.37,Default,,0,0,0,,standing pose instead {\c&H0064D5FF&\fscx108\fscy108}of{\r}
+Dialogue: 0,0:00:09.39,0:00:09.65,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}reading{\r} the real animated
+Dialogue: 0,0:00:09.65,0:00:09.89,Default,,0,0,0,,reading {\c&H0064D5FF&\fscx108\fscy108}the{\r} real animated
+Dialogue: 0,0:00:09.89,0:00:10.17,Default,,0,0,0,,reading the {\c&H0064D5FF&\fscx108\fscy108}real{\r} animated
+Dialogue: 0,0:00:10.17,0:00:10.73,Default,,0,0,0,,reading the real {\c&H0064D5FF&\fscx108\fscy108}animated{\r}
+Dialogue: 0,0:00:10.75,0:00:11.15,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}torso{\r} bone and our
+Dialogue: 0,0:00:11.15,0:00:11.59,Default,,0,0,0,,torso {\c&H0064D5FF&\fscx108\fscy108}bone{\r} and our
+Dialogue: 0,0:00:11.59,0:00:11.97,Default,,0,0,0,,torso bone {\c&H0064D5FF&\fscx108\fscy108}and{\r} our
+Dialogue: 0,0:00:11.97,0:00:12.21,Default,,0,0,0,,torso bone and {\c&H0064D5FF&\fscx108\fscy108}our{\r}
+Dialogue: 0,0:00:12.23,0:00:12.55,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}audio{\r} peak hit minus
+Dialogue: 0,0:00:12.55,0:00:12.87,Default,,0,0,0,,audio {\c&H0064D5FF&\fscx108\fscy108}peak{\r} hit minus
+Dialogue: 0,0:00:12.87,0:00:13.19,Default,,0,0,0,,audio peak {\c&H0064D5FF&\fscx108\fscy108}hit{\r} minus
+Dialogue: 0,0:00:13.19,0:00:13.49,Default,,0,0,0,,audio peak hit {\c&H0064D5FF&\fscx108\fscy108}minus{\r}
+Dialogue: 0,0:00:13.51,0:00:14.01,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}0{\r} .9 decibels.
+Dialogue: 0,0:00:14.01,0:00:14.55,Default,,0,0,0,,0 {\c&H0064D5FF&\fscx108\fscy108}.9{\r} decibels.
+Dialogue: 0,0:00:14.55,0:00:15.21,Default,,0,0,0,,0 .9 {\c&H0064D5FF&\fscx108\fscy108}decibels.{\r}
+Dialogue: 0,0:00:16.20,0:00:16.82,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Now{\r} we anchor cloth
+Dialogue: 0,0:00:16.82,0:00:17.06,Default,,0,0,0,,Now {\c&H0064D5FF&\fscx108\fscy108}we{\r} anchor cloth
+Dialogue: 0,0:00:17.06,0:00:17.32,Default,,0,0,0,,Now we {\c&H0064D5FF&\fscx108\fscy108}anchor{\r} cloth
+Dialogue: 0,0:00:17.32,0:00:17.64,Default,,0,0,0,,Now we anchor {\c&H0064D5FF&\fscx108\fscy108}cloth{\r}
+Dialogue: 0,0:00:17.66,0:00:17.92,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}straight{\r} to the evaluated
+Dialogue: 0,0:00:17.92,0:00:18.18,Default,,0,0,0,,straight {\c&H0064D5FF&\fscx108\fscy108}to{\r} the evaluated
+Dialogue: 0,0:00:18.18,0:00:18.88,Default,,0,0,0,,straight to {\c&H0064D5FF&\fscx108\fscy108}the{\r} evaluated
+Dialogue: 0,0:00:18.88,0:00:18.96,Default,,0,0,0,,straight to the {\c&H0064D5FF&\fscx108\fscy108}evaluated{\r}
+Dialogue: 0,0:00:18.88,0:00:19.26,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}torso{\r} tip, interpolate
+Dialogue: 0,0:00:19.26,0:00:20.18,Default,,0,0,0,,torso {\c&H0064D5FF&\fscx108\fscy108}tip,{\r} interpolate
+Dialogue: 0,0:00:20.18,0:00:20.56,Default,,0,0,0,,torso tip, {\c&H0064D5FF&\fscx108\fscy108}interpolate{\r}
+Dialogue: 0,0:00:20.58,0:00:20.96,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}anchors{\r} across substeps,
+Dialogue: 0,0:00:20.96,0:00:21.44,Default,,0,0,0,,anchors {\c&H0064D5FF&\fscx108\fscy108}across{\r} substeps,
+Dialogue: 0,0:00:21.44,0:00:22.16,Default,,0,0,0,,anchors across {\c&H0064D5FF&\fscx108\fscy108}substeps,{\r}
+Dialogue: 0,0:00:22.58,0:00:22.66,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}separate{\r} treadmill
+Dialogue: 0,0:00:22.66,0:00:23.00,Default,,0,0,0,,separate {\c&H0064D5FF&\fscx108\fscy108}treadmill{\r}
+Dialogue: 0,0:00:23.02,0:00:23.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}metrics,{\r} and cap audio
+Dialogue: 0,0:00:23.68,0:00:23.80,Default,,0,0,0,,metrics, {\c&H0064D5FF&\fscx108\fscy108}and{\r} cap audio
+Dialogue: 0,0:00:23.80,0:00:24.06,Default,,0,0,0,,metrics, and {\c&H0064D5FF&\fscx108\fscy108}cap{\r} audio
+Dialogue: 0,0:00:24.06,0:00:24.44,Default,,0,0,0,,metrics, and cap {\c&H0064D5FF&\fscx108\fscy108}audio{\r}
+Dialogue: 0,0:00:24.46,0:00:24.80,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}below{\r} minus one decibel
+Dialogue: 0,0:00:24.80,0:00:25.18,Default,,0,0,0,,below {\c&H0064D5FF&\fscx108\fscy108}minus{\r} one decibel
+Dialogue: 0,0:00:25.18,0:00:25.62,Default,,0,0,0,,below minus {\c&H0064D5FF&\fscx108\fscy108}one{\r} decibel
+Dialogue: 0,0:00:25.62,0:00:25.96,Default,,0,0,0,,below minus one {\c&H0064D5FF&\fscx108\fscy108}decibel{\r}
+Dialogue: 0,0:00:25.98,0:00:26.26,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}true{\r} peak.
+Dialogue: 0,0:00:26.26,0:00:26.60,Default,,0,0,0,,true {\c&H0064D5FF&\fscx108\fscy108}peak.{\r}
+Dialogue: 0,0:00:27.68,0:00:28.16,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}The{\r} scarf spike vanished
+Dialogue: 0,0:00:28.16,0:00:28.38,Default,,0,0,0,,The {\c&H0064D5FF&\fscx108\fscy108}scarf{\r} spike vanished
+Dialogue: 0,0:00:28.38,0:00:28.80,Default,,0,0,0,,The scarf {\c&H0064D5FF&\fscx108\fscy108}spike{\r} vanished
+Dialogue: 0,0:00:28.80,0:00:29.18,Default,,0,0,0,,The scarf spike {\c&H0064D5FF&\fscx108\fscy108}vanished{\r}
+Dialogue: 0,0:00:29.20,0:00:29.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}max{\r} stretch dropped to
+Dialogue: 0,0:00:29.68,0:00:29.98,Default,,0,0,0,,max {\c&H0064D5FF&\fscx108\fscy108}stretch{\r} dropped to
+Dialogue: 0,0:00:29.98,0:00:30.30,Default,,0,0,0,,max stretch {\c&H0064D5FF&\fscx108\fscy108}dropped{\r} to
+Dialogue: 0,0:00:30.30,0:00:30.54,Default,,0,0,0,,max stretch dropped {\c&H0064D5FF&\fscx108\fscy108}to{\r}
+Dialogue: 0,0:00:30.56,0:00:30.82,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}0{\r} % bone error
+Dialogue: 0,0:00:30.82,0:00:31.40,Default,,0,0,0,,0 {\c&H0064D5FF&\fscx108\fscy108}%{\r} bone error
+Dialogue: 0,0:00:31.40,0:00:31.72,Default,,0,0,0,,0 % {\c&H0064D5FF&\fscx108\fscy108}bone{\r} error
+Dialogue: 0,0:00:31.72,0:00:32.03,Default,,0,0,0,,0 % bone {\c&H0064D5FF&\fscx108\fscy108}error{\r}
+Dialogue: 0,0:00:32.06,0:00:32.32,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}stayed{\r} at zero pixels
+Dialogue: 0,0:00:32.32,0:00:32.53,Default,,0,0,0,,stayed {\c&H0064D5FF&\fscx108\fscy108}at{\r} zero pixels
+Dialogue: 0,0:00:32.53,0:00:32.88,Default,,0,0,0,,stayed at {\c&H0064D5FF&\fscx108\fscy108}zero{\r} pixels
+Dialogue: 0,0:00:32.88,0:00:33.24,Default,,0,0,0,,stayed at zero {\c&H0064D5FF&\fscx108\fscy108}pixels{\r}
+Dialogue: 0,0:00:33.26,0:00:33.80,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} audio cleared our
+Dialogue: 0,0:00:33.80,0:00:34.10,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}audio{\r} cleared our
+Dialogue: 0,0:00:34.10,0:00:34.35,Default,,0,0,0,,and audio {\c&H0064D5FF&\fscx108\fscy108}cleared{\r} our
+Dialogue: 0,0:00:34.35,0:00:34.57,Default,,0,0,0,,and audio cleared {\c&H0064D5FF&\fscx108\fscy108}our{\r}
+Dialogue: 0,0:00:34.60,0:00:34.80,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}peak{\r} limit cleanly.
+Dialogue: 0,0:00:34.80,0:00:35.02,Default,,0,0,0,,peak {\c&H0064D5FF&\fscx108\fscy108}limit{\r} cleanly.
+Dialogue: 0,0:00:35.02,0:00:35.75,Default,,0,0,0,,peak limit {\c&H0064D5FF&\fscx108\fscy108}cleanly.{\r}
+Dialogue: 0,0:00:36.67,0:00:37.30,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}One{\r} caveat this still
+Dialogue: 0,0:00:37.30,0:00:37.58,Default,,0,0,0,,One {\c&H0064D5FF&\fscx108\fscy108}caveat{\r} this still
+Dialogue: 0,0:00:37.58,0:00:37.96,Default,,0,0,0,,One caveat {\c&H0064D5FF&\fscx108\fscy108}this{\r} still
+Dialogue: 0,0:00:37.96,0:00:38.15,Default,,0,0,0,,One caveat this {\c&H0064D5FF&\fscx108\fscy108}still{\r}
+Dialogue: 0,0:00:38.17,0:00:38.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}uses{\r} a single 3
+Dialogue: 0,0:00:38.46,0:00:38.88,Default,,0,0,0,,uses {\c&H0064D5FF&\fscx108\fscy108}a{\r} single 3
+Dialogue: 0,0:00:38.88,0:00:39.08,Default,,0,0,0,,uses a {\c&H0064D5FF&\fscx108\fscy108}single{\r} 3
+Dialogue: 0,0:00:39.08,0:00:39.42,Default,,0,0,0,,uses a single {\c&H0064D5FF&\fscx108\fscy108}3{\r}
+Dialogue: 0,0:00:39.44,0:00:39.70,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}-quarter{\r} sprite.
+Dialogue: 0,0:00:39.70,0:00:40.29,Default,,0,0,0,,-quarter {\c&H0064D5FF&\fscx108\fscy108}sprite.{\r}
+Dialogue: 0,0:00:40.72,0:00:40.88,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} we test full
+Dialogue: 0,0:00:40.88,0:00:41.00,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}we{\r} test full
+Dialogue: 0,0:00:41.00,0:00:41.34,Default,,0,0,0,,Next, we {\c&H0064D5FF&\fscx108\fscy108}test{\r} full
+Dialogue: 0,0:00:41.34,0:00:41.65,Default,,0,0,0,,Next, we test {\c&H0064D5FF&\fscx108\fscy108}full{\r}
+Dialogue: 0,0:00:41.68,0:00:41.96,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}multi{\r} -view character
+Dialogue: 0,0:00:41.96,0:00:42.28,Default,,0,0,0,,multi {\c&H0064D5FF&\fscx108\fscy108}-view{\r} character
+Dialogue: 0,0:00:42.28,0:00:42.61,Default,,0,0,0,,multi -view {\c&H0064D5FF&\fscx108\fscy108}character{\r}
+Dialogue: 0,0:00:42.64,0:00:43.16,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}turnaround.{\r}

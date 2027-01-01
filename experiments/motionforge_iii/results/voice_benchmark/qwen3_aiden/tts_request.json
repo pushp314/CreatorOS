@@ -1,0 +1,13 @@
+{
+  "voice_id": "aiden",
+  "lang_code": "a",
+  "speed": 1.0,
+  "instruct": "Clear, friendly, curious young male engineer explaining an animation experiment in simple natural English.",
+  "segments": [
+    {
+      "id": "kavi_test",
+      "narration": "Hey, I am Kavi. In this Render Sandbox test, we replaced static sliding poses with inverse kinematics, cutting foot sliding by over 80 percent in pixels per frame.",
+      "pause_after": 0.15
+    }
+  ]
+}

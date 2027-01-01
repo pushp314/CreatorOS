@@ -1,0 +1,66 @@
+# CreatorOS — Architectural & Engineering Decisions (`docs/DECISIONS.md`)
+
+Log of significant decisions, rationale, and explicitly superseded choices. Never silently delete prior decisions — mark superseded ones clearly.
+
+---
+
+## DEC-001 — Open-Source-First Modular Orchestration (2026-12-27)
+- **Status:** Active (`Memo.md` + Architecture Revision)
+- **Decision:** Reuse selected patterns from MoneyPrinterTurbo (MIT: SHA-256 stage caching, lazy `faster-whisper`, BT.709 color tags) inside CreatorOS's own orchestration layer rather than forking MoneyPrinterTurbo wholesale.
+- **Rationale:** Keeps dependencies isolated, avoids bloat/unverified assets/paid sponsor integrations, and gives full control over local Apple Silicon execution.
+
+## DEC-002 — Isolated Python 3.11 Environments (2026-12-28)
+- **Status:** Active
+- **Decision:** Separate `.venv-core`, `.venv-kokoro`, `.venv-qwen-tts`, and `.venv-mflux` rather than one monolith venv.
+- **Rationale:** Prevents `transformers`/`huggingface-hub` conflicts (`qwen-tts` pins `transformers==4.57.3`, `kokoro` uses `5.27.1`, `mflux` uses `5.24.1`) and guarantees 100% RAM reclamation on worker subprocess exit.
+
+## DEC-003 — Eco-Cap Resource Governor (2026-12-28)
+- **Status:** Active
+- **Decision:** Wrap heavy compute/encode/ML subprocesses in `creatoros/resource_guard.py` (`eco_4gb` default for R&D, `balanced_6gb`, `fast_8gb`).
+- **Rationale:** Fanless 16 GB MacBook Air M4 cannot hard-cap Metal shader %, so fixed MLX memory caps + `taskpolicy -b nice -n 20` + thread caps + duty-cycle cooling keep the machine cool and swap-free.
+
+## DEC-004 — Render Sandbox Naming, Two-Tag Limit & Brand Exclusion (2026-12-31)
+- **Status:** Active
+- **Decision:** Archive experiments under `RS-NNNN - Experiment Name - Result.mp4` with exactly two tags (`["CreatorOS", "<tag2>"]`), excluding `WitLap`, `Pip Check`, `Ash & Thunder`, and `Still Frame Alibi`.
+- **Rationale:** Clean separation of R&D portfolio from entertainment IP; avoids keyword spam and preserves failed experiments.
+
+## DEC-005 — `h264_videotoolbox` Hardware Encoding (2026-12-31)
+- **Status:** Active (verified by `RS-0017`)
+- **Decision:** Prefer `h264_videotoolbox` (`-allow_sw 0`, BT.709 tags, `yuv420p`) with `libx264` fallback.
+- **Rationale:** `1.18×` faster (`44.42s` vs `52.32s`) at `SSIM 0.9893` / `PSNR 36.27 dB` with lower CPU heat on M4.
+
+## DEC-006 — Replace Optical-Flow Morphing With Skeletal Kinematics (2026-12-31 → 2027-01-01)
+- **Status:** Active (`RS-0016` → `RS-0018`..`RS-0030`)
+- **Decision:** Abandon Farnebäck optical-flow interpolation between static poses; use hierarchical FK/IK skeletal rigs + analytical 2-bone IK + fixed-dt `1/120s` physics.
+- **Rationale:** Optical flow produced severe double-exposure ghosting (`58.48s`, `0.893 GB` RSS). Analytical 2-bone IK solves in `0.64 µs` (`7.27×` faster than FABRIK, `22.5×` faster than CCD) and runs at `~0.24 GB` RSS.
+- **Supersedes:** MotionForge I Approach C (`RS-0016`).
+
+## DEC-007 — `codev2.gs` Exact Publication Contract & `Non_Publishable/` Split (2027-01-01)
+- **Status:** Active (replaces `codev1.gs` contract where different)
+- **Decision:** All new publishable Render Sandbox JSONs use `upload_policy: "ALLOW_PUBLIC"` and `license_status: "COMMERCIAL_SAFE (...)"` with `flags: []`. Short (`< 10s`), redundant, or failed clips live in Google Drive `Non_Publishable/` (`1EU4jNMlWmjVLDYp2yexYhwi5g7viXfF4`) — never deleted.
+- **Supersedes:** `codev1.gs` `"READY"` policy value for newly created experiments (historical `RS-0001..RS-0017` kept untouched unless explicitly requested).
+
+## DEC-008 — Mandatory Narration & Educational Twin Videos for Render Sandbox (2027-01-01)
+- **Status:** Active (MotionForge III)
+- **Decision:** Maintain two separate variants per major experiment where appropriate: (A) raw technical benchmark (`10–20s`) and (B) narrated educational research video (`30–60s`) presented by Kavi answering the 7 core research questions with synced `.srt`/burned subtitles. Never overwrite raw benchmarks with educational edits.
+- **Rationale:** Makes Render Sandbox understandable to non-specialists while preserving raw reproducible research evidence.
+
+## DEC-009 — Pure NumPy/OpenCV Deformable Mesh Skinning vs Heavy Engines (2027-01-01)
+- **Status:** Active (MotionForge III `EXP-27`)
+- **Decision:** Implement lightweight 2D triangulated Linear Blend Skinning (LBS) using NumPy + OpenCV affine triangle rasterization (`cv2.warpAffine`) and zero new paid/proprietary runtimes (reject Spine commercial license; defer Pymunk rigid-body collisions until needed).
+- **Rationale:** Zero new downloads, deterministic, MIT-clean, works in existing `.venv-mflux` on M4 CPU in milliseconds per frame.
+
+## DEC-010 — Reject Incomplete `MuseTalk-1.5-q4` Cache & Document Honest Lip-Sync (2027-01-01)
+- **Status:** Active (MotionForge III `EXP-30`)
+- **Decision:** Phase 0 verified `~/.cache/huggingface/hub/models--mlx-community--MuseTalk-1.5-q4` contains only an empty `refs/` folder (no weights). Do not download large weights without approval. Build a local phoneme/acoustic-band viseme lip-sync rig (`closed`, `A/I`, `E`, `O`, `U`, `F/V`, `M/B/P`, `L/T`) driven by `faster-whisper` word alignment + RMS/spectral energy, evaluate honestly, and use clean narrator-over-demonstration framing where close-up mouth fidelity is imperfect.
+- **Rationale:** Zero unauthorized downloads, verifiable timing alignment, honest reporting.
+
+## DEC-011 — Persistent Project Memory & `memory_check.py` (2027-01-01)
+- **Status:** Active (MotionForge III Phase 1)
+- **Decision:** Establish `AGENTS.md`, `PROJECT_MEMORY.md`, 8 `docs/*.md` files, and `creatoros/memory_check.py` (automated compliance check backed by `tests/test_project_memory.py`).
+- **Rationale:** Prevents cross-session context drift, undocumented contract mismatches, and forgotten founder constraints.
+
+## DEC-012 — Select `kokoro / am_puck` (Provisional) for Kavi & Route Raw Twins to `Non_Publishable/` (2027-01-01)
+- **Status:** Active (pending founder listening sign-off for permanent voice lock)
+- **Decision:** Pick `kokoro/am_puck` (Apache-2.0, `6.07s` / `RTF 0.525`, `WER 0.0714`) over `kokoro/am_michael` (`WER 0.1429`) and `qwen3_tts/aiden` (`19.09s`, `WER 0.1071`, mispronounced `"Kavi"` as `"Covey"`). Route all 8 raw MotionForge III technical benchmarks to Drive `Non_Publishable/` (`HOLD`) and all 8 narrated educational twins to main `RS` (`ALLOW_PUBLIC`), linked via `parent_experiment_id`.
+- **Rationale:** Maximizes intelligibility and speed on M4 while keeping the public Render Sandbox feed cleanly narrated without deleting raw research evidence.

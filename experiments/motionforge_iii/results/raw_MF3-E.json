@@ -1,0 +1,65 @@
+{
+  "experiment_id": "MF3-E",
+  "video": "experiments/motionforge_iii/videos/MF3-E.mp4",
+  "sheet": "experiments/motionforge_iii/results/sheet_MF3-E.jpg",
+  "strip": "experiments/motionforge_iii/results/strip_MF3-E.jpg",
+  "plot": "experiments/motionforge_iii/results/plot_MF3-E.png",
+  "sha256": "d6406df40c6f2dbfa4a94ad8c28663e18c4cfa2fc17531cc0d9cc18dd874207d",
+  "file_size_bytes": 5094258,
+  "duration_s": 15.0,
+  "sim_time_s": 7.708,
+  "render_time_s": 81.416,
+  "effective_fps": 5.53,
+  "qa": {
+    "passed": true,
+    "file_size_mb": 4.86,
+    "format_duration_s": 15.0,
+    "video_duration_s": 15.0,
+    "audio_duration_s": 14.955,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -15.3,
+    "true_peak_dbfs": -2.5,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  },
+  "metrics": {
+    "translating_mode": true,
+    "world_stance_slide_mean_px_f": 1.313,
+    "world_stance_slide_p95_px_f": 0.0,
+    "world_stance_slide_samples": 83,
+    "treadmill_belt_err_px_f": null,
+    "max_bone_len_err_px": 0.0,
+    "max_ground_penetration_px": 0.0,
+    "per_state_lr_thigh_corr": {
+      "sprint": -0.5342
+    },
+    "per_state_lr_foot_x_corr": {
+      "sprint": -0.8869
+    },
+    "max_angle_jump_deg": 61.4
+  },
+  "physics": {
+    "scarf_max_stretch_pct": 0.0,
+    "scarf_max_speed_px_s": 13099.4,
+    "scarf_max_above_collar_px": 58.0,
+    "hair_max_stretch_pct": 0.0,
+    "hem_l_max_stretch_pct": 0.0,
+    "hem_r_max_stretch_pct": 0.0
+  }
+}

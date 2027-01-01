@@ -1,0 +1,21 @@
+{
+  "provider": "qwen3_tts",
+  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+  "license": "Apache-2.0",
+  "voice_id": "aiden",
+  "device": "mps",
+  "speed": 1.0,
+  "load_seconds": 2.815,
+  "gen_seconds": 13.049,
+  "segments": [
+    {
+      "id": "kavi_test",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/results/voice_benchmark/qwen3_aiden/kavi_test.wav",
+      "sample_rate": 24000,
+      "duration": 12.23,
+      "peak_amp": 0.71,
+      "text": "Hey, I am Kavi. In this Render Sandbox test, we replaced static sliding poses with inverse kinematics, cutting foot sliding by over 80 percent in pixels per frame."
+    }
+  ],
+  "elapsed_seconds": 19.089
+}

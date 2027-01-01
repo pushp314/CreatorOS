@@ -1,0 +1,33 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "Standing in the wind, speaking, reacting, sprinting, jumping an obstacle, and landing with weight \u2014 built locally with zero video diffusion models!",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s2",
+      "narration": "Big video models burn huge GPU memory and lose control of feet, identity, and exact timing. On a 16 gigabyte MacBook Air, we needed another path.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s3",
+      "narration": "This rooftop combines our Apache-licensed Kavi rig, linear blend skinning deformable limbs, world-locked inverse kinematics, 240 hertz cloth physics, viseme lip-sync, and layered anime timing.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s4",
+      "narration": "Under Eco 4 GB, the full scene rendered in roughly 300 megabytes of RAM, zero swap thrashing, cool thermals, and zero dollars spent.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s5",
+      "narration": "Limitation: background parallax and hair turnarounds still need polish. Next, we explore Pymunk rigid bodies and a live CreatorOS timeline editor!",
+      "pause_after": 0.25
+    }
+  ]
+}

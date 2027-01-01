@@ -1,0 +1,140 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.54,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Ever{\r} notice how cutout
+Dialogue: 0,0:00:00.54,0:00:00.86,Default,,0,0,0,,Ever {\c&H0064D5FF&\fscx108\fscy108}notice{\r} how cutout
+Dialogue: 0,0:00:00.86,0:00:01.18,Default,,0,0,0,,Ever notice {\c&H0064D5FF&\fscx108\fscy108}how{\r} cutout
+Dialogue: 0,0:00:01.18,0:00:01.62,Default,,0,0,0,,Ever notice how {\c&H0064D5FF&\fscx108\fscy108}cutout{\r}
+Dialogue: 0,0:00:01.64,0:00:01.94,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}paper{\r} puppets show ugly
+Dialogue: 0,0:00:01.94,0:00:02.40,Default,,0,0,0,,paper {\c&H0064D5FF&\fscx108\fscy108}puppets{\r} show ugly
+Dialogue: 0,0:00:02.40,0:00:02.68,Default,,0,0,0,,paper puppets {\c&H0064D5FF&\fscx108\fscy108}show{\r} ugly
+Dialogue: 0,0:00:02.68,0:00:03.00,Default,,0,0,0,,paper puppets show {\c&H0064D5FF&\fscx108\fscy108}ugly{\r}
+Dialogue: 0,0:00:03.02,0:00:03.36,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}gaps{\r} at sharp elbows
+Dialogue: 0,0:00:03.36,0:00:03.62,Default,,0,0,0,,gaps {\c&H0064D5FF&\fscx108\fscy108}at{\r} sharp elbows
+Dialogue: 0,0:00:03.62,0:00:03.96,Default,,0,0,0,,gaps at {\c&H0064D5FF&\fscx108\fscy108}sharp{\r} elbows
+Dialogue: 0,0:00:03.96,0:00:04.36,Default,,0,0,0,,gaps at sharp {\c&H0064D5FF&\fscx108\fscy108}elbows{\r}
+Dialogue: 0,0:00:04.38,0:00:04.64,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} knees?
+Dialogue: 0,0:00:04.64,0:00:05.14,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}knees?{\r}
+Dialogue: 0,0:00:05.22,0:00:05.44,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Here{\r} is how we
+Dialogue: 0,0:00:05.44,0:00:05.62,Default,,0,0,0,,Here {\c&H0064D5FF&\fscx108\fscy108}is{\r} how we
+Dialogue: 0,0:00:05.62,0:00:05.84,Default,,0,0,0,,Here is {\c&H0064D5FF&\fscx108\fscy108}how{\r} we
+Dialogue: 0,0:00:05.84,0:00:06.02,Default,,0,0,0,,Here is how {\c&H0064D5FF&\fscx108\fscy108}we{\r}
+Dialogue: 0,0:00:06.04,0:00:06.30,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}bend{\r} limbs smoothly
+Dialogue: 0,0:00:06.30,0:00:06.64,Default,,0,0,0,,bend {\c&H0064D5FF&\fscx108\fscy108}limbs{\r} smoothly
+Dialogue: 0,0:00:06.64,0:00:07.10,Default,,0,0,0,,bend limbs {\c&H0064D5FF&\fscx108\fscy108}smoothly{\r}
+Dialogue: 0,0:00:07.12,0:00:07.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}instead.{\r}
+Dialogue: 0,0:00:08.78,0:00:09.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Rigid{\r} sprites rotate
+Dialogue: 0,0:00:09.46,0:00:09.72,Default,,0,0,0,,Rigid {\c&H0064D5FF&\fscx108\fscy108}sprites{\r} rotate
+Dialogue: 0,0:00:09.72,0:00:10.08,Default,,0,0,0,,Rigid sprites {\c&H0064D5FF&\fscx108\fscy108}rotate{\r}
+Dialogue: 0,0:00:10.10,0:00:10.76,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}stiffly{\r} and expose seams.
+Dialogue: 0,0:00:10.76,0:00:11.02,Default,,0,0,0,,stiffly {\c&H0064D5FF&\fscx108\fscy108}and{\r} expose seams.
+Dialogue: 0,0:00:11.02,0:00:11.42,Default,,0,0,0,,stiffly and {\c&H0064D5FF&\fscx108\fscy108}expose{\r} seams.
+Dialogue: 0,0:00:11.42,0:00:12.18,Default,,0,0,0,,stiffly and expose {\c&H0064D5FF&\fscx108\fscy108}seams.{\r}
+Dialogue: 0,0:00:12.48,0:00:12.88,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Overlapping{\r} caps hide gaps
+Dialogue: 0,0:00:12.88,0:00:13.22,Default,,0,0,0,,Overlapping {\c&H0064D5FF&\fscx108\fscy108}caps{\r} hide gaps
+Dialogue: 0,0:00:13.22,0:00:13.56,Default,,0,0,0,,Overlapping caps {\c&H0064D5FF&\fscx108\fscy108}hide{\r} gaps
+Dialogue: 0,0:00:13.56,0:00:13.86,Default,,0,0,0,,Overlapping caps hide {\c&H0064D5FF&\fscx108\fscy108}gaps{\r}
+Dialogue: 0,0:00:13.88,0:00:14.16,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}with{\r} rounded joints, but
+Dialogue: 0,0:00:14.16,0:00:14.46,Default,,0,0,0,,with {\c&H0064D5FF&\fscx108\fscy108}rounded{\r} joints, but
+Dialogue: 0,0:00:14.46,0:00:15.16,Default,,0,0,0,,with rounded {\c&H0064D5FF&\fscx108\fscy108}joints,{\r} but
+Dialogue: 0,0:00:15.16,0:00:15.26,Default,,0,0,0,,with rounded joints, {\c&H0064D5FF&\fscx108\fscy108}but{\r}
+Dialogue: 0,0:00:15.28,0:00:15.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}sleeves{\r} never truly crease
+Dialogue: 0,0:00:15.52,0:00:15.92,Default,,0,0,0,,sleeves {\c&H0064D5FF&\fscx108\fscy108}never{\r} truly crease
+Dialogue: 0,0:00:15.92,0:00:16.32,Default,,0,0,0,,sleeves never {\c&H0064D5FF&\fscx108\fscy108}truly{\r} crease
+Dialogue: 0,0:00:16.32,0:00:16.64,Default,,0,0,0,,sleeves never truly {\c&H0064D5FF&\fscx108\fscy108}crease{\r}
+Dialogue: 0,0:00:16.66,0:00:17.00,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}or{\r} stretch.
+Dialogue: 0,0:00:17.00,0:00:17.46,Default,,0,0,0,,or {\c&H0064D5FF&\fscx108\fscy108}stretch.{\r}
+Dialogue: 0,0:00:18.50,0:00:18.98,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} stitched each limb
+Dialogue: 0,0:00:18.98,0:00:19.24,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}stitched{\r} each limb
+Dialogue: 0,0:00:19.24,0:00:19.60,Default,,0,0,0,,We stitched {\c&H0064D5FF&\fscx108\fscy108}each{\r} limb
+Dialogue: 0,0:00:19.60,0:00:19.88,Default,,0,0,0,,We stitched each {\c&H0064D5FF&\fscx108\fscy108}limb{\r}
+Dialogue: 0,0:00:19.90,0:00:20.24,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}into{\r} a triangulated 2D
+Dialogue: 0,0:00:20.24,0:00:20.44,Default,,0,0,0,,into {\c&H0064D5FF&\fscx108\fscy108}a{\r} triangulated 2D
+Dialogue: 0,0:00:20.44,0:00:21.12,Default,,0,0,0,,into a {\c&H0064D5FF&\fscx108\fscy108}triangulated{\r} 2D
+Dialogue: 0,0:00:21.12,0:00:21.80,Default,,0,0,0,,into a triangulated {\c&H0064D5FF&\fscx108\fscy108}2D{\r}
+Dialogue: 0,0:00:21.82,0:00:22.56,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}mesh,{\r} blended bone weights
+Dialogue: 0,0:00:22.56,0:00:22.68,Default,,0,0,0,,mesh, {\c&H0064D5FF&\fscx108\fscy108}blended{\r} bone weights
+Dialogue: 0,0:00:22.68,0:00:23.06,Default,,0,0,0,,mesh, blended {\c&H0064D5FF&\fscx108\fscy108}bone{\r} weights
+Dialogue: 0,0:00:23.06,0:00:23.30,Default,,0,0,0,,mesh, blended bone {\c&H0064D5FF&\fscx108\fscy108}weights{\r}
+Dialogue: 0,0:00:23.32,0:00:23.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}across{\r} the hinge,
+Dialogue: 0,0:00:23.72,0:00:23.94,Default,,0,0,0,,across {\c&H0064D5FF&\fscx108\fscy108}the{\r} hinge,
+Dialogue: 0,0:00:23.94,0:00:24.34,Default,,0,0,0,,across the {\c&H0064D5FF&\fscx108\fscy108}hinge,{\r}
+Dialogue: 0,0:00:24.84,0:00:24.89,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} tested a bulge
+Dialogue: 0,0:00:24.84,0:00:24.94,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}tested{\r} a bulge
+Dialogue: 0,0:00:24.94,0:00:25.26,Default,,0,0,0,,and tested {\c&H0064D5FF&\fscx108\fscy108}a{\r} bulge
+Dialogue: 0,0:00:25.26,0:00:25.54,Default,,0,0,0,,and tested a {\c&H0064D5FF&\fscx108\fscy108}bulge{\r}
+Dialogue: 0,0:00:25.56,0:00:26.26,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}-compensated{\r} variant that
+Dialogue: 0,0:00:26.26,0:00:26.70,Default,,0,0,0,,-compensated {\c&H0064D5FF&\fscx108\fscy108}variant{\r} that
+Dialogue: 0,0:00:26.70,0:00:27.34,Default,,0,0,0,,-compensated variant {\c&H0064D5FF&\fscx108\fscy108}that{\r}
+Dialogue: 0,0:00:27.36,0:00:27.41,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}protects{\r} the outer knee
+Dialogue: 0,0:00:27.36,0:00:27.76,Default,,0,0,0,,protects {\c&H0064D5FF&\fscx108\fscy108}the{\r} outer knee
+Dialogue: 0,0:00:27.76,0:00:27.94,Default,,0,0,0,,protects the {\c&H0064D5FF&\fscx108\fscy108}outer{\r} knee
+Dialogue: 0,0:00:27.94,0:00:28.20,Default,,0,0,0,,protects the outer {\c&H0064D5FF&\fscx108\fscy108}knee{\r}
+Dialogue: 0,0:00:28.22,0:00:28.66,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}curve.{\r}
+Dialogue: 0,0:00:29.72,0:00:30.30,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Both{\r} mesh modes hit
+Dialogue: 0,0:00:30.30,0:00:30.54,Default,,0,0,0,,Both {\c&H0064D5FF&\fscx108\fscy108}mesh{\r} modes hit
+Dialogue: 0,0:00:30.54,0:00:30.86,Default,,0,0,0,,Both mesh {\c&H0064D5FF&\fscx108\fscy108}modes{\r} hit
+Dialogue: 0,0:00:30.86,0:00:31.18,Default,,0,0,0,,Both mesh modes {\c&H0064D5FF&\fscx108\fscy108}hit{\r}
+Dialogue: 0,0:00:31.20,0:00:31.62,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}zero{\r} inverted triangles at
+Dialogue: 0,0:00:31.62,0:00:32.12,Default,,0,0,0,,zero {\c&H0064D5FF&\fscx108\fscy108}inverted{\r} triangles at
+Dialogue: 0,0:00:32.12,0:00:32.68,Default,,0,0,0,,zero inverted {\c&H0064D5FF&\fscx108\fscy108}triangles{\r} at
+Dialogue: 0,0:00:32.68,0:00:33.06,Default,,0,0,0,,zero inverted triangles {\c&H0064D5FF&\fscx108\fscy108}at{\r}
+Dialogue: 0,0:00:33.08,0:00:33.40,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}sharp{\r} bends, one on
+Dialogue: 0,0:00:33.40,0:00:34.15,Default,,0,0,0,,sharp {\c&H0064D5FF&\fscx108\fscy108}bends,{\r} one on
+Dialogue: 0,0:00:34.15,0:00:34.22,Default,,0,0,0,,sharp bends, {\c&H0064D5FF&\fscx108\fscy108}one{\r} on
+Dialogue: 0,0:00:34.22,0:00:34.48,Default,,0,0,0,,sharp bends, one {\c&H0064D5FF&\fscx108\fscy108}on{\r}
+Dialogue: 0,0:00:34.51,0:00:34.88,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}standard{\r} linear blend
+Dialogue: 0,0:00:34.88,0:00:35.26,Default,,0,0,0,,standard {\c&H0064D5FF&\fscx108\fscy108}linear{\r} blend
+Dialogue: 0,0:00:35.26,0:00:35.62,Default,,0,0,0,,standard linear {\c&H0064D5FF&\fscx108\fscy108}blend{\r}
+Dialogue: 0,0:00:35.65,0:00:36.10,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}skinning{\r} and one without
+Dialogue: 0,0:00:36.10,0:00:36.33,Default,,0,0,0,,skinning {\c&H0064D5FF&\fscx108\fscy108}and{\r} one without
+Dialogue: 0,0:00:36.33,0:00:36.54,Default,,0,0,0,,skinning and {\c&H0064D5FF&\fscx108\fscy108}one{\r} without
+Dialogue: 0,0:00:36.54,0:00:36.80,Default,,0,0,0,,skinning and one {\c&H0064D5FF&\fscx108\fscy108}without{\r}
+Dialogue: 0,0:00:36.83,0:00:37.04,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}her{\r} bulge, running in
+Dialogue: 0,0:00:37.04,0:00:37.78,Default,,0,0,0,,her {\c&H0064D5FF&\fscx108\fscy108}bulge,{\r} running in
+Dialogue: 0,0:00:37.78,0:00:37.97,Default,,0,0,0,,her bulge, {\c&H0064D5FF&\fscx108\fscy108}running{\r} in
+Dialogue: 0,0:00:37.97,0:00:38.26,Default,,0,0,0,,her bulge, running {\c&H0064D5FF&\fscx108\fscy108}in{\r}
+Dialogue: 0,0:00:38.28,0:00:38.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}pure{\r} numpy and open
+Dialogue: 0,0:00:38.52,0:00:39.01,Default,,0,0,0,,pure {\c&H0064D5FF&\fscx108\fscy108}numpy{\r} and open
+Dialogue: 0,0:00:39.01,0:00:39.33,Default,,0,0,0,,pure numpy {\c&H0064D5FF&\fscx108\fscy108}and{\r} open
+Dialogue: 0,0:00:39.33,0:00:39.58,Default,,0,0,0,,pure numpy and {\c&H0064D5FF&\fscx108\fscy108}open{\r}
+Dialogue: 0,0:00:39.60,0:00:40.02,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}CV.{\r}
+Dialogue: 0,0:00:41.20,0:00:42.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Limitation,{\r} piecewise, a
+Dialogue: 0,0:00:42.46,0:00:42.96,Default,,0,0,0,,Limitation, {\c&H0064D5FF&\fscx108\fscy108}piecewise,{\r} a
+Dialogue: 0,0:00:42.96,0:00:43.04,Default,,0,0,0,,Limitation, piecewise, {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:42.96,0:00:43.22,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}fine{\r} triangle warping
+Dialogue: 0,0:00:43.22,0:00:43.74,Default,,0,0,0,,fine {\c&H0064D5FF&\fscx108\fscy108}triangle{\r} warping
+Dialogue: 0,0:00:43.74,0:00:44.20,Default,,0,0,0,,fine triangle {\c&H0064D5FF&\fscx108\fscy108}warping{\r}
+Dialogue: 0,0:00:44.22,0:00:44.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}takes{\r} more CPU time
+Dialogue: 0,0:00:44.48,0:00:44.88,Default,,0,0,0,,takes {\c&H0064D5FF&\fscx108\fscy108}more{\r} CPU time
+Dialogue: 0,0:00:44.88,0:00:45.24,Default,,0,0,0,,takes more {\c&H0064D5FF&\fscx108\fscy108}CPU{\r} time
+Dialogue: 0,0:00:45.24,0:00:45.74,Default,,0,0,0,,takes more CPU {\c&H0064D5FF&\fscx108\fscy108}time{\r}
+Dialogue: 0,0:00:45.76,0:00:46.10,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}than{\r} overlapping sprites
+Dialogue: 0,0:00:46.10,0:00:46.52,Default,,0,0,0,,than {\c&H0064D5FF&\fscx108\fscy108}overlapping{\r} sprites
+Dialogue: 0,0:00:46.52,0:00:47.06,Default,,0,0,0,,than overlapping {\c&H0064D5FF&\fscx108\fscy108}sprites{\r}
+Dialogue: 0,0:00:47.08,0:00:47.32,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} is still rougher
+Dialogue: 0,0:00:47.32,0:00:47.46,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}is{\r} still rougher
+Dialogue: 0,0:00:47.46,0:00:47.74,Default,,0,0,0,,and is {\c&H0064D5FF&\fscx108\fscy108}still{\r} rougher
+Dialogue: 0,0:00:47.74,0:00:47.94,Default,,0,0,0,,and is still {\c&H0064D5FF&\fscx108\fscy108}rougher{\r}
+Dialogue: 0,0:00:47.96,0:00:48.28,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}than{\r} hand -drawn frames.
+Dialogue: 0,0:00:48.28,0:00:48.56,Default,,0,0,0,,than {\c&H0064D5FF&\fscx108\fscy108}hand{\r} -drawn frames.
+Dialogue: 0,0:00:48.56,0:00:48.84,Default,,0,0,0,,than hand {\c&H0064D5FF&\fscx108\fscy108}-drawn{\r} frames.
+Dialogue: 0,0:00:48.84,0:00:49.52,Default,,0,0,0,,than hand -drawn {\c&H0064D5FF&\fscx108\fscy108}frames.{\r}
+Dialogue: 0,0:00:49.88,0:00:50.44,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} we lock feet
+Dialogue: 0,0:00:50.44,0:00:50.56,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}we{\r} lock feet
+Dialogue: 0,0:00:50.56,0:00:50.78,Default,,0,0,0,,Next, we {\c&H0064D5FF&\fscx108\fscy108}lock{\r} feet
+Dialogue: 0,0:00:50.78,0:00:50.98,Default,,0,0,0,,Next, we lock {\c&H0064D5FF&\fscx108\fscy108}feet{\r}
+Dialogue: 0,0:00:51.00,0:00:51.14,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}to{\r} the ground.
+Dialogue: 0,0:00:51.14,0:00:51.30,Default,,0,0,0,,to {\c&H0064D5FF&\fscx108\fscy108}the{\r} ground.
+Dialogue: 0,0:00:51.30,0:00:51.60,Default,,0,0,0,,to the {\c&H0064D5FF&\fscx108\fscy108}ground.{\r}

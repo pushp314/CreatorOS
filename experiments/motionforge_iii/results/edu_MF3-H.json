@@ -1,0 +1,41 @@
+{
+  "edu_id": "MF3-H_edu",
+  "video": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/videos/MF3-H_edu.mp4",
+  "sheet": "/Users/pushp/Desktop/CreatorOS/experiments/motionforge_iii/results/sheet_MF3-H_edu.jpg",
+  "duration_s": 55.275,
+  "word_count": 119,
+  "mean_mouth_open": 0.3359,
+  "talking_frames_pct": 73.8,
+  "qa": {
+    "passed": true,
+    "file_size_mb": 20.72,
+    "format_duration_s": 55.267,
+    "video_duration_s": 55.267,
+    "audio_duration_s": 55.214,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -14.6,
+    "true_peak_dbfs": -2.4,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  },
+  "sha256": "159951a417e181a05a4602eaa2f50675d59e24585610e03f179fff6b92dfd6c2",
+  "file_size_bytes": 21729646,
+  "tag2": "Procedural Animation",
+  "title": "Full Procedural Anime Rooftop Sequence"
+}

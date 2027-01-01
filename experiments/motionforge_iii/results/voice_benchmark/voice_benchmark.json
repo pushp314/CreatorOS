@@ -1,0 +1,42 @@
+{
+  "raw_script": "Hey, I am Kavi. In this Render Sandbox test, we replaced static sliding poses with inverse kinematics, cutting foot sliding by over 80 percent in pixels per frame.",
+  "spoken_script": "Hey, I am Kavi. In this Render Sandbox test, we replaced static sliding poses with inverse kinematics, cutting foot sliding by over 80 percent in pixels per frame.",
+  "results": {
+    "kokoro_am_puck": {
+      "provider": "kokoro",
+      "voice_id": "am_puck",
+      "license": "Apache-2.0",
+      "wav_path": "experiments/motionforge_iii/results/voice_benchmark/kokoro_am_puck/kavi_test.wav",
+      "duration_s": 11.55,
+      "wall_time_s": 6.065,
+      "rtf_wall": 0.525,
+      "peak_amp": 0.71,
+      "transcript": "Hey, I am Kavi. In this render sandbox test, we replace static sliding poses with inverse kinematics, cutting foot sliding by over 80% in pixels per frame.",
+      "wer_vs_spoken": 0.0714
+    },
+    "kokoro_am_michael": {
+      "provider": "kokoro",
+      "voice_id": "am_michael",
+      "license": "Apache-2.0",
+      "wav_path": "experiments/motionforge_iii/results/voice_benchmark/kokoro_am_michael/kavi_test.wav",
+      "duration_s": 12.8,
+      "wall_time_s": 4.988,
+      "rtf_wall": 0.39,
+      "peak_amp": 0.71,
+      "transcript": "Hey, I am Kavi. In this render sandbox test, we replace static sliding poses with inverse kinematics, cutting and footsliding by over 80% in pixels per frame.",
+      "wer_vs_spoken": 0.1429
+    },
+    "qwen3_aiden": {
+      "provider": "qwen3_tts",
+      "voice_id": "aiden",
+      "license": "Apache-2.0",
+      "wav_path": "experiments/motionforge_iii/results/voice_benchmark/qwen3_aiden/kavi_test.wav",
+      "duration_s": 12.23,
+      "wall_time_s": 19.091,
+      "rtf_wall": 1.561,
+      "peak_amp": 0.71,
+      "transcript": "Hey, I'm Covey. In this Render Sandbox test, we replaced static sliding poses with inverse kinematics cutting foot sliding by over 80% in pixels per frame.",
+      "wer_vs_spoken": 0.1071
+    }
+  }
+}

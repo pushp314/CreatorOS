@@ -1,0 +1,158 @@
+1
+00:00:00,000 --> 00:00:01,280
+Standing in the wind,
+
+2
+00:00:01,920 --> 00:00:01,970
+speaking,
+
+3
+00:00:02,620 --> 00:00:03,360
+reacting, sprinting,
+
+4
+00:00:03,660 --> 00:00:04,600
+jumping and obstacle,
+and
+
+5
+00:00:04,620 --> 00:00:05,920
+landing with weight,
+built
+
+6
+00:00:05,940 --> 00:00:07,280
+locally with zero
+video
+
+7
+00:00:07,300 --> 00:00:08,120
+diffusion models.
+
+8
+00:00:09,350 --> 00:00:11,010
+Big video models burn
+
+9
+00:00:11,030 --> 00:00:12,610
+huge GPU memory and
+
+10
+00:00:12,630 --> 00:00:13,890
+lose control of feet,
+
+11
+00:00:14,270 --> 00:00:15,170
+identity, and exact
+
+12
+00:00:15,190 --> 00:00:15,570
+timing.
+
+13
+00:00:16,070 --> 00:00:17,290
+On a 16 gigabyte
+
+14
+00:00:17,310 --> 00:00:18,530
+MacBook Air, we needed
+
+15
+00:00:18,550 --> 00:00:19,350
+another path.
+
+16
+00:00:20,475 --> 00:00:22,155
+This rooftop combines
+our
+
+17
+00:00:22,175 --> 00:00:23,955
+Apache licensed Cavie
+rig,
+
+18
+00:00:24,415 --> 00:00:25,395
+linear blend, skinning
+
+19
+00:00:25,415 --> 00:00:26,375
+deformable limbs,
+
+20
+00:00:26,855 --> 00:00:27,575
+world -locked inverse
+
+21
+00:00:27,595 --> 00:00:28,255
+kinematics,
+
+22
+00:00:28,895 --> 00:00:30,215
+240 Hertz cloth
+physics,
+
+23
+00:00:30,235 --> 00:00:31,735
+Vising lip sync and
+
+24
+00:00:31,755 --> 00:00:32,775
+layered anime timing.
+
+25
+00:00:34,075 --> 00:00:36,335
+Under Eco4GB, the full
+
+26
+00:00:36,355 --> 00:00:37,615
+scene rendered in
+roughly
+
+27
+00:00:37,635 --> 00:00:39,335
+300MB of RAM,
+
+28
+00:00:39,955 --> 00:00:41,395
+zero swap thrashing,
+cool
+
+29
+00:00:41,415 --> 00:00:42,915
+thermals, and zero
+dollar
+
+30
+00:00:42,935 --> 00:00:43,215
+spent.
+
+31
+00:00:44,400 --> 00:00:46,020
+Limitation background
+
+32
+00:00:46,040 --> 00:00:47,320
+parallax and hair turn
+
+33
+00:00:47,340 --> 00:00:48,780
+around still need
+polish.
+
+34
+00:00:49,320 --> 00:00:50,380
+Next, we explore pie
+
+35
+00:00:50,400 --> 00:00:51,540
+-month rigid bodies
+and
+
+36
+00:00:51,560 --> 00:00:52,540
+a live creator -ass
+
+37
+00:00:52,560 --> 00:00:53,380
+timeline editor.

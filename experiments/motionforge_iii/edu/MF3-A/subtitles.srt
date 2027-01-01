@@ -1,0 +1,134 @@
+1
+00:00:00,000 --> 00:00:01,120
+On our deep landing
+
+2
+00:00:01,140 --> 00:00:02,360
+crouch, Kavi's scarf
+
+3
+00:00:02,380 --> 00:00:03,620
+suddenly spiked above
+his
+
+4
+00:00:03,640 --> 00:00:04,000
+head.
+
+5
+00:00:04,200 --> 00:00:04,960
+Why did that happen?
+
+6
+00:00:06,050 --> 00:00:07,310
+We were guessing the
+
+7
+00:00:07,330 --> 00:00:07,970
+collar height from a
+
+8
+00:00:07,990 --> 00:00:09,370
+standing pose instead
+of
+
+9
+00:00:09,390 --> 00:00:10,730
+reading the real
+animated
+
+10
+00:00:10,750 --> 00:00:12,210
+torso bone and our
+
+11
+00:00:12,230 --> 00:00:13,490
+audio peak hit minus
+
+12
+00:00:13,510 --> 00:00:15,090
+0 .9 decibels.
+
+13
+00:00:16,200 --> 00:00:17,640
+Now we anchor cloth
+
+14
+00:00:17,660 --> 00:00:18,860
+straight to the
+evaluated
+
+15
+00:00:18,880 --> 00:00:20,560
+torso tip, interpolate
+
+16
+00:00:20,580 --> 00:00:22,040
+anchors across
+substeps,
+
+17
+00:00:22,580 --> 00:00:23,000
+separate treadmill
+
+18
+00:00:23,020 --> 00:00:24,440
+metrics, and cap audio
+
+19
+00:00:24,460 --> 00:00:25,960
+below minus one
+decibel
+
+20
+00:00:25,980 --> 00:00:26,480
+true peak.
+
+21
+00:00:27,675 --> 00:00:29,175
+The scarf spike
+vanished
+
+22
+00:00:29,195 --> 00:00:30,535
+max stretch dropped to
+
+23
+00:00:30,555 --> 00:00:32,035
+0 % bone error
+
+24
+00:00:32,055 --> 00:00:33,235
+stayed at zero pixels
+
+25
+00:00:33,255 --> 00:00:34,575
+and audio cleared our
+
+26
+00:00:34,595 --> 00:00:35,635
+peak limit cleanly.
+
+27
+00:00:36,675 --> 00:00:38,155
+One caveat this still
+
+28
+00:00:38,175 --> 00:00:39,415
+uses a single 3
+
+29
+00:00:39,435 --> 00:00:40,175
+-quarter sprite.
+
+30
+00:00:40,715 --> 00:00:41,655
+Next, we test full
+
+31
+00:00:41,675 --> 00:00:42,615
+multi -view character
+
+32
+00:00:42,635 --> 00:00:43,155
+turnaround.

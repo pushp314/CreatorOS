@@ -1,0 +1,33 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "A jump can obey gravity perfectly and still look robotic. Why do classic anime animators bend the rules?",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s2",
+      "narration": "On the left, Kavi runs strictly with mathematical interpolation: exact timing, zero exaggeration, zero squash, zero smear frames.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s3",
+      "narration": "On the right, we layer anticipation dip, volume-preserving squash and stretch, 24 percent arc exaggeration, 2-frame impact hold, speed smears, and a crisp landing flash.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s4",
+      "narration": "Crucially, the artistic layer stays independently toggleable so it never corrupts our underlying ground-contact or bone-length measurements.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s5",
+      "narration": "Limitation: procedural smears still cannot match hand-drawn key animators. Next, we combine every system in one rooftop sequence!",
+      "pause_after": 0.25
+    }
+  ]
+}

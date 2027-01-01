@@ -1,0 +1,33 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "Why do animated characters often look like they are skating even when their legs swing? Let's fix foot sliding with math.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s2",
+      "narration": "Forward kinematics rotates hips and knees, so feet drift sideways with the body. Even our earlier eye kay test still slid over 6 pixels every frame.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s3",
+      "narration": "Now, the moment a heel touches the floor, we pin that exact world X coordinate until toe-off, then drop the pelvis slightly whenever a locked leg nears full reach.",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s4",
+      "narration": "Stance foot sliding fell from 11.839 pixels per frame in eff kay, and 6.08 in MotionForge two, down to 0.295 pixels per frame \u2014 a 95.1 percent reduction!",
+      "pause_after": 0.25
+    },
+    {
+      "id": "s5",
+      "narration": "Remaining limit: sharp start-stop transitions still show tiny release adjustments. Next, we put wind, inertia, and collisions into clothing physics!",
+      "pause_after": 0.25
+    }
+  ]
+}

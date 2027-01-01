@@ -1,0 +1,9 @@
+[hook] A three-quarter drawing looks flat when a character sprints sideways. Can one local model build all four views?
+
+[problem] Previously we reused the same three-quarter torso for every camera angle, which broke side-profile running readability.
+
+[method] On our 16 gigabyte M4 Mac under Eco 4 GB, we ran Apache-licensed Flux two edit from Kavi's neutral pose to generate front, side, and rear views, then keyed clean alpha masks.
+
+[results] Jacket, scarf, cargo pants, shoes, and proportions matched across all four views in about 72 seconds per view at 4 gigabytes peak GPU memory.
+
+[conclusion] Limitation: Kavi's hair shifted slightly warmer brown and the bag strap vanished on side and rear. Next, we compare rigid sprites against deformable meshes!

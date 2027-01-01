@@ -1,0 +1,9 @@
+[hook] On our deep landing crouch, Kavi's scarf suddenly spiked above his head. Why did that happen?
+
+[problem] We were guessing the collar height from a standing pose instead of reading the real animated torso bone, and our audio peak hit minus 0.9 decibels.
+
+[method] Now we anchor cloth straight to the evaluated torso tip, interpolate anchors across substeps, separate treadmill metrics, and cap audio below minus 1 decibel true peak.
+
+[results] The scarf spike vanished, max stretch dropped to 0.0 percent, bone error stayed at zero pixels, and audio cleared our peak limit cleanly.
+
+[conclusion] One caveat: this still uses a single three-quarter sprite. Next, we test full multi-view character turnaround!
