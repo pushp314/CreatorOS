@@ -1,0 +1,96 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.0,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "t1",
+      "voice_id": "am_puck",
+      "speaker": "am_puck",
+      "narration": "Welcome inside the [CreatorOS](/k\u0279i\u02c8AT\u025a \u02ccO\u02cc\u025bs/) Laboratory! Today [Mira](/m\u02c8i\u0279\u0259/) and I are testing [VoiceForge](/v\u02ccYsf\u02c8\u0254\u0279\u02a4/), our new local speech system.",
+      "language": "English",
+      "instruct": null,
+      "speed": 1.0,
+      "pause_after": 0.0,
+      "lead_in": 0.0
+    },
+    {
+      "id": "t2",
+      "voice_id": "af_heart",
+      "speaker": "af_heart",
+      "narration": "Wait, why rebuild speech when text to speech already worked before?",
+      "language": "English",
+      "instruct": null,
+      "speed": 1.02,
+      "pause_after": 0.0,
+      "lead_in": 0.0
+    },
+    {
+      "id": "t3",
+      "voice_id": "am_puck",
+      "speaker": "am_puck",
+      "narration": "Speed wasn't enough! Default Kokoro mispronounced both our names and botched acronyms. Plus we needed one shared timeline tying voices, [visemes](/v\u02c8Izimz/), and captions together.",
+      "language": "English",
+      "instruct": null,
+      "speed": 1.0,
+      "pause_after": 0.0,
+      "lead_in": 0.0
+    },
+    {
+      "id": "t4",
+      "voice_id": "af_heart",
+      "speaker": "af_heart",
+      "narration": "Hold on, I'm lost. How do you fix pronunciation without downloading a giant model?",
+      "language": "English",
+      "instruct": null,
+      "speed": 1.02,
+      "pause_after": 0.0,
+      "lead_in": 0.0
+    },
+    {
+      "id": "t5",
+      "voice_id": "am_puck",
+      "speaker": "am_puck",
+      "narration": "Simple! We feed exact phoneme symbols right into Kokoro for names like [Mira](/m\u02c8i\u0279\u0259/) and [Kavi](/k\u02c8\u0251vi/), while keeping clean captions on screen. Zero extra weights.",
+      "language": "English",
+      "instruct": null,
+      "speed": 1.0,
+      "pause_after": 0.0,
+      "lead_in": 0.0
+    },
+    {
+      "id": "t6",
+      "voice_id": "af_heart",
+      "speaker": "af_heart",
+      "narration": "Oh, now I get it! And while you talk, my mouth stays locked until my turn?",
+      "language": "English",
+      "instruct": null,
+      "speed": 1.02,
+      "pause_after": 0.0,
+      "lead_in": 0.0
+    },
+    {
+      "id": "t7",
+      "voice_id": "am_puck",
+      "speaker": "am_puck",
+      "narration": "Exactly! Zero overlap, natural pauses, loudness near minus fourteen point eight [LUFS](/l\u02c8\u028cfs/), all flowing through [CreatorOS](/k\u0279i\u02c8AT\u025a \u02ccO\u02cc\u025bs/) Core.",
+      "language": "English",
+      "instruct": null,
+      "speed": 1.0,
+      "pause_after": 0.0,
+      "lead_in": 0.0
+    },
+    {
+      "id": "t8",
+      "voice_id": "af_heart",
+      "speaker": "af_heart",
+      "narration": "Now we sound like a real lab team. Nice work, [Kavi](/k\u02c8\u0251vi/)!",
+      "language": "English",
+      "instruct": null,
+      "speed": 1.02,
+      "pause_after": 0.0,
+      "lead_in": 0.0
+    }
+  ]
+}

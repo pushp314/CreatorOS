@@ -1,0 +1,1124 @@
+{
+  "schema_version": "1.0",
+  "scene_id": "vf_lab_scene",
+  "fps": 30,
+  "duration_s": 58.46,
+  "tracks": {
+    "dialogue": [
+      {
+        "clip_id": "dlg:t1",
+        "track": "dialogue",
+        "start_s": 0.35,
+        "end_s": 7.95,
+        "character_id": "kavi",
+        "label": "Welcome inside the CreatorOS Laboratory! Today Mira and I are testing VoiceForge, our new local speech system.",
+        "payload": {
+          "emotion": "happy",
+          "allow_overlap": false,
+          "voice_profile_id": "kavi_kokoro_v1"
+        }
+      },
+      {
+        "clip_id": "dlg:t2",
+        "track": "dialogue",
+        "start_s": 8.17,
+        "end_s": 12.495,
+        "character_id": "mira",
+        "label": "Wait, why rebuild speech when text to speech already worked before?",
+        "payload": {
+          "emotion": "curious",
+          "allow_overlap": false,
+          "voice_profile_id": "mira_kokoro_v1"
+        }
+      },
+      {
+        "clip_id": "dlg:t3",
+        "track": "dialogue",
+        "start_s": 12.715,
+        "end_s": 24.165,
+        "character_id": "kavi",
+        "label": "Speed wasn't enough! Default Kokoro mispronounced both our names and botched acronyms. Plus we needed one shared timeline tying voices, visemes, and captions together.",
+        "payload": {
+          "emotion": "confident",
+          "allow_overlap": false,
+          "voice_profile_id": "kavi_kokoro_v1"
+        }
+      },
+      {
+        "clip_id": "dlg:t4",
+        "track": "dialogue",
+        "start_s": 24.405,
+        "end_s": 29.955,
+        "character_id": "mira",
+        "label": "Hold on, I'm lost. How do you fix pronunciation without downloading a giant model?",
+        "payload": {
+          "emotion": "worried",
+          "allow_overlap": false,
+          "voice_profile_id": "mira_kokoro_v1"
+        }
+      },
+      {
+        "clip_id": "dlg:t5",
+        "track": "dialogue",
+        "start_s": 30.175,
+        "end_s": 40.525,
+        "character_id": "kavi",
+        "label": "Simple! We feed exact phoneme symbols right into Kokoro for names like Mira and Kavi, while keeping clean captions on screen. Zero extra weights.",
+        "payload": {
+          "emotion": "calm",
+          "allow_overlap": false,
+          "voice_profile_id": "kavi_kokoro_v1"
+        }
+      },
+      {
+        "clip_id": "dlg:t6",
+        "track": "dialogue",
+        "start_s": 40.745,
+        "end_s": 45.47,
+        "character_id": "mira",
+        "label": "Oh, now I get it! And while you talk, my mouth stays locked until my turn?",
+        "payload": {
+          "emotion": "excited",
+          "allow_overlap": false,
+          "voice_profile_id": "mira_kokoro_v1"
+        }
+      },
+      {
+        "clip_id": "dlg:t7",
+        "track": "dialogue",
+        "start_s": 45.69,
+        "end_s": 54.015,
+        "character_id": "kavi",
+        "label": "Exactly! Zero overlap, natural pauses, loudness near minus fourteen point eight LUFS, all flowing through CreatorOS Core.",
+        "payload": {
+          "emotion": "happy",
+          "allow_overlap": false,
+          "voice_profile_id": "kavi_kokoro_v1"
+        }
+      },
+      {
+        "clip_id": "dlg:t8",
+        "track": "dialogue",
+        "start_s": 54.235,
+        "end_s": 58.01,
+        "character_id": "mira",
+        "label": "Now we sound like a real lab team. Nice work, Kavi!",
+        "payload": {
+          "emotion": "happy",
+          "allow_overlap": false,
+          "voice_profile_id": "mira_kokoro_v1"
+        }
+      }
+    ],
+    "audio": [
+      {
+        "clip_id": "aud:t1",
+        "track": "audio",
+        "start_s": 0.35,
+        "end_s": 7.95,
+        "character_id": "kavi",
+        "label": "t1.wav",
+        "payload": {
+          "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t1.wav"
+        }
+      },
+      {
+        "clip_id": "aud:t2",
+        "track": "audio",
+        "start_s": 8.17,
+        "end_s": 12.495,
+        "character_id": "mira",
+        "label": "t2.wav",
+        "payload": {
+          "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t2.wav"
+        }
+      },
+      {
+        "clip_id": "aud:t3",
+        "track": "audio",
+        "start_s": 12.715,
+        "end_s": 24.165,
+        "character_id": "kavi",
+        "label": "t3.wav",
+        "payload": {
+          "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t3.wav"
+        }
+      },
+      {
+        "clip_id": "aud:t4",
+        "track": "audio",
+        "start_s": 24.405,
+        "end_s": 29.955,
+        "character_id": "mira",
+        "label": "t4.wav",
+        "payload": {
+          "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t4.wav"
+        }
+      },
+      {
+        "clip_id": "aud:t5",
+        "track": "audio",
+        "start_s": 30.175,
+        "end_s": 40.525,
+        "character_id": "kavi",
+        "label": "t5.wav",
+        "payload": {
+          "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t5.wav"
+        }
+      },
+      {
+        "clip_id": "aud:t6",
+        "track": "audio",
+        "start_s": 40.745,
+        "end_s": 45.47,
+        "character_id": "mira",
+        "label": "t6.wav",
+        "payload": {
+          "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t6.wav"
+        }
+      },
+      {
+        "clip_id": "aud:t7",
+        "track": "audio",
+        "start_s": 45.69,
+        "end_s": 54.015,
+        "character_id": "kavi",
+        "label": "t7.wav",
+        "payload": {
+          "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t7.wav"
+        }
+      },
+      {
+        "clip_id": "aud:t8",
+        "track": "audio",
+        "start_s": 54.235,
+        "end_s": 58.01,
+        "character_id": "mira",
+        "label": "t8.wav",
+        "payload": {
+          "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t8.wav"
+        }
+      }
+    ],
+    "visemes": [
+      {
+        "clip_id": "vis:kavi",
+        "track": "visemes",
+        "start_s": 0.0,
+        "end_s": 58.46,
+        "character_id": "kavi",
+        "label": "9-viseme espeak-ng IPA",
+        "payload": {
+          "silence_flap_pct": 0.0,
+          "missed_speech_pct": 6.82,
+          "mbp_closure_hit_pct": 100.0,
+          "fv_active_pct": 100.0,
+          "aa_open_pct": 84.96,
+          "oo_round_pct": 100.0,
+          "active_viseme_types": 9,
+          "mean_onset_lag_ms": 6.55,
+          "viseme_counts": {
+            "X": 860,
+            "LT": 345,
+            "AA": 133,
+            "MBP": 61,
+            "EE": 144,
+            "TH": 15,
+            "OH": 77,
+            "OO": 80,
+            "FV": 39
+          }
+        }
+      },
+      {
+        "clip_id": "vis:mira",
+        "track": "visemes",
+        "start_s": 0.0,
+        "end_s": 58.46,
+        "character_id": "mira",
+        "label": "9-viseme espeak-ng IPA",
+        "payload": {
+          "silence_flap_pct": 0.0,
+          "missed_speech_pct": 6.43,
+          "mbp_closure_hit_pct": 100.0,
+          "fv_active_pct": 100.0,
+          "aa_open_pct": 89.47,
+          "oo_round_pct": 100.0,
+          "active_viseme_types": 9,
+          "mean_onset_lag_ms": 10.26,
+          "viseme_counts": {
+            "X": 1365,
+            "LT": 151,
+            "OO": 56,
+            "AA": 38,
+            "MBP": 25,
+            "EE": 76,
+            "OH": 36,
+            "FV": 4,
+            "TH": 3
+          }
+        }
+      }
+    ],
+    "expressions": [
+      {
+        "clip_id": "exp:t1",
+        "track": "expressions",
+        "start_s": 0.35,
+        "end_s": 7.95,
+        "character_id": "kavi",
+        "label": "happy",
+        "payload": {
+          "intensity": 0.68
+        }
+      },
+      {
+        "clip_id": "exp:t2",
+        "track": "expressions",
+        "start_s": 8.17,
+        "end_s": 12.495,
+        "character_id": "mira",
+        "label": "curious",
+        "payload": {
+          "intensity": 0.7
+        }
+      },
+      {
+        "clip_id": "exp:t3",
+        "track": "expressions",
+        "start_s": 12.715,
+        "end_s": 24.165,
+        "character_id": "kavi",
+        "label": "confident",
+        "payload": {
+          "intensity": 0.72
+        }
+      },
+      {
+        "clip_id": "exp:t4",
+        "track": "expressions",
+        "start_s": 24.405,
+        "end_s": 29.955,
+        "character_id": "mira",
+        "label": "worried",
+        "payload": {
+          "intensity": 0.62
+        }
+      },
+      {
+        "clip_id": "exp:t5",
+        "track": "expressions",
+        "start_s": 30.175,
+        "end_s": 40.525,
+        "character_id": "kavi",
+        "label": "calm",
+        "payload": {
+          "intensity": 0.6
+        }
+      },
+      {
+        "clip_id": "exp:t6",
+        "track": "expressions",
+        "start_s": 40.745,
+        "end_s": 45.47,
+        "character_id": "mira",
+        "label": "excited",
+        "payload": {
+          "intensity": 0.72
+        }
+      },
+      {
+        "clip_id": "exp:t7",
+        "track": "expressions",
+        "start_s": 45.69,
+        "end_s": 54.015,
+        "character_id": "kavi",
+        "label": "happy",
+        "payload": {
+          "intensity": 0.66
+        }
+      },
+      {
+        "clip_id": "exp:t8",
+        "track": "expressions",
+        "start_s": 54.235,
+        "end_s": 58.01,
+        "character_id": "mira",
+        "label": "happy",
+        "payload": {
+          "intensity": 0.7
+        }
+      }
+    ],
+    "gestures": [],
+    "scene_events": [],
+    "subtitles": [
+      {
+        "clip_id": "sub:t1",
+        "track": "subtitles",
+        "start_s": 0.35,
+        "end_s": 7.95,
+        "character_id": "kavi",
+        "label": "Welcome inside the CreatorOS Laboratory! Today Mira and I are testing VoiceForge, our new local speech system.",
+        "payload": {
+          "words": [
+            {
+              "word": "Welcome",
+              "start": 0.4,
+              "end": 0.838
+            },
+            {
+              "word": "inside",
+              "start": 0.838,
+              "end": 1.276
+            },
+            {
+              "word": "the",
+              "start": 1.276,
+              "end": 1.715
+            },
+            {
+              "word": "CreatorOS",
+              "start": 1.715,
+              "end": 2.153
+            },
+            {
+              "word": "Laboratory!",
+              "start": 2.153,
+              "end": 2.591
+            },
+            {
+              "word": "Today",
+              "start": 2.591,
+              "end": 3.029
+            },
+            {
+              "word": "Mira",
+              "start": 3.029,
+              "end": 3.468
+            },
+            {
+              "word": "and",
+              "start": 3.468,
+              "end": 3.906
+            },
+            {
+              "word": "I",
+              "start": 3.906,
+              "end": 4.344
+            },
+            {
+              "word": "are",
+              "start": 4.344,
+              "end": 4.782
+            },
+            {
+              "word": "testing",
+              "start": 4.782,
+              "end": 5.221
+            },
+            {
+              "word": "VoiceForge,",
+              "start": 5.221,
+              "end": 5.659
+            },
+            {
+              "word": "our",
+              "start": 5.659,
+              "end": 6.097
+            },
+            {
+              "word": "new",
+              "start": 6.097,
+              "end": 6.535
+            },
+            {
+              "word": "local",
+              "start": 6.535,
+              "end": 6.974
+            },
+            {
+              "word": "speech",
+              "start": 6.974,
+              "end": 7.412
+            },
+            {
+              "word": "system.",
+              "start": 7.412,
+              "end": 7.85
+            }
+          ]
+        }
+      },
+      {
+        "clip_id": "sub:t2",
+        "track": "subtitles",
+        "start_s": 8.17,
+        "end_s": 12.495,
+        "character_id": "mira",
+        "label": "Wait, why rebuild speech when text to speech already worked before?",
+        "payload": {
+          "words": [
+            {
+              "word": "Wait,",
+              "start": 8.22,
+              "end": 8.6
+            },
+            {
+              "word": "why",
+              "start": 8.6,
+              "end": 8.979
+            },
+            {
+              "word": "rebuild",
+              "start": 8.979,
+              "end": 9.359
+            },
+            {
+              "word": "speech",
+              "start": 9.359,
+              "end": 9.738
+            },
+            {
+              "word": "when",
+              "start": 9.738,
+              "end": 10.118
+            },
+            {
+              "word": "text",
+              "start": 10.118,
+              "end": 10.497
+            },
+            {
+              "word": "to",
+              "start": 10.497,
+              "end": 10.877
+            },
+            {
+              "word": "speech",
+              "start": 10.877,
+              "end": 11.256
+            },
+            {
+              "word": "already",
+              "start": 11.256,
+              "end": 11.636
+            },
+            {
+              "word": "worked",
+              "start": 11.636,
+              "end": 12.015
+            },
+            {
+              "word": "before?",
+              "start": 12.015,
+              "end": 12.395
+            }
+          ]
+        }
+      },
+      {
+        "clip_id": "sub:t3",
+        "track": "subtitles",
+        "start_s": 12.715,
+        "end_s": 24.165,
+        "character_id": "kavi",
+        "label": "Speed wasn't enough! Default Kokoro mispronounced both our names and botched acronyms. Plus we needed one shared timeline tying voices, visemes, and captions together.",
+        "payload": {
+          "words": [
+            {
+              "word": "Speed",
+              "start": 12.765,
+              "end": 13.236
+            },
+            {
+              "word": "wasn't",
+              "start": 13.236,
+              "end": 13.707
+            },
+            {
+              "word": "enough!",
+              "start": 13.707,
+              "end": 14.178
+            },
+            {
+              "word": "Default",
+              "start": 14.178,
+              "end": 14.648
+            },
+            {
+              "word": "Kokoro",
+              "start": 14.648,
+              "end": 15.119
+            },
+            {
+              "word": "mispronounced",
+              "start": 15.119,
+              "end": 15.59
+            },
+            {
+              "word": "both",
+              "start": 15.59,
+              "end": 16.061
+            },
+            {
+              "word": "our",
+              "start": 16.061,
+              "end": 16.532
+            },
+            {
+              "word": "names",
+              "start": 16.532,
+              "end": 17.003
+            },
+            {
+              "word": "and",
+              "start": 17.003,
+              "end": 17.473
+            },
+            {
+              "word": "botched",
+              "start": 17.473,
+              "end": 17.944
+            },
+            {
+              "word": "acronyms.",
+              "start": 17.944,
+              "end": 18.415
+            },
+            {
+              "word": "Plus",
+              "start": 18.415,
+              "end": 18.886
+            },
+            {
+              "word": "we",
+              "start": 18.886,
+              "end": 19.357
+            },
+            {
+              "word": "needed",
+              "start": 19.357,
+              "end": 19.828
+            },
+            {
+              "word": "one",
+              "start": 19.828,
+              "end": 20.298
+            },
+            {
+              "word": "shared",
+              "start": 20.298,
+              "end": 20.769
+            },
+            {
+              "word": "timeline",
+              "start": 20.769,
+              "end": 21.24
+            },
+            {
+              "word": "tying",
+              "start": 21.24,
+              "end": 21.711
+            },
+            {
+              "word": "voices,",
+              "start": 21.711,
+              "end": 22.182
+            },
+            {
+              "word": "visemes,",
+              "start": 22.182,
+              "end": 22.652
+            },
+            {
+              "word": "and",
+              "start": 22.652,
+              "end": 23.123
+            },
+            {
+              "word": "captions",
+              "start": 23.123,
+              "end": 23.594
+            },
+            {
+              "word": "together.",
+              "start": 23.594,
+              "end": 24.065
+            }
+          ]
+        }
+      },
+      {
+        "clip_id": "sub:t4",
+        "track": "subtitles",
+        "start_s": 24.405,
+        "end_s": 29.955,
+        "character_id": "mira",
+        "label": "Hold on, I'm lost. How do you fix pronunciation without downloading a giant model?",
+        "payload": {
+          "words": [
+            {
+              "word": "Hold",
+              "start": 24.455,
+              "end": 24.841
+            },
+            {
+              "word": "on,",
+              "start": 24.841,
+              "end": 25.226
+            },
+            {
+              "word": "I'm",
+              "start": 25.226,
+              "end": 25.612
+            },
+            {
+              "word": "lost.",
+              "start": 25.612,
+              "end": 25.998
+            },
+            {
+              "word": "How",
+              "start": 25.998,
+              "end": 26.384
+            },
+            {
+              "word": "do",
+              "start": 26.384,
+              "end": 26.769
+            },
+            {
+              "word": "you",
+              "start": 26.769,
+              "end": 27.155
+            },
+            {
+              "word": "fix",
+              "start": 27.155,
+              "end": 27.541
+            },
+            {
+              "word": "pronunciation",
+              "start": 27.541,
+              "end": 27.926
+            },
+            {
+              "word": "without",
+              "start": 27.926,
+              "end": 28.312
+            },
+            {
+              "word": "downloading",
+              "start": 28.312,
+              "end": 28.698
+            },
+            {
+              "word": "a",
+              "start": 28.698,
+              "end": 29.084
+            },
+            {
+              "word": "giant",
+              "start": 29.084,
+              "end": 29.469
+            },
+            {
+              "word": "model?",
+              "start": 29.469,
+              "end": 29.855
+            }
+          ]
+        }
+      },
+      {
+        "clip_id": "sub:t5",
+        "track": "subtitles",
+        "start_s": 30.175,
+        "end_s": 40.525,
+        "character_id": "kavi",
+        "label": "Simple! We feed exact phoneme symbols right into Kokoro for names like Mira and Kavi, while keeping clean captions on screen. Zero extra weights.",
+        "payload": {
+          "words": [
+            {
+              "word": "Simple!",
+              "start": 30.225,
+              "end": 30.65
+            },
+            {
+              "word": "We",
+              "start": 30.65,
+              "end": 31.075
+            },
+            {
+              "word": "feed",
+              "start": 31.075,
+              "end": 31.5
+            },
+            {
+              "word": "exact",
+              "start": 31.5,
+              "end": 31.925
+            },
+            {
+              "word": "phoneme",
+              "start": 31.925,
+              "end": 32.35
+            },
+            {
+              "word": "symbols",
+              "start": 32.35,
+              "end": 32.775
+            },
+            {
+              "word": "right",
+              "start": 32.775,
+              "end": 33.2
+            },
+            {
+              "word": "into",
+              "start": 33.2,
+              "end": 33.625
+            },
+            {
+              "word": "Kokoro",
+              "start": 33.625,
+              "end": 34.05
+            },
+            {
+              "word": "for",
+              "start": 34.05,
+              "end": 34.475
+            },
+            {
+              "word": "names",
+              "start": 34.475,
+              "end": 34.9
+            },
+            {
+              "word": "like",
+              "start": 34.9,
+              "end": 35.325
+            },
+            {
+              "word": "Mira",
+              "start": 35.325,
+              "end": 35.75
+            },
+            {
+              "word": "and",
+              "start": 35.75,
+              "end": 36.175
+            },
+            {
+              "word": "Kavi,",
+              "start": 36.175,
+              "end": 36.6
+            },
+            {
+              "word": "while",
+              "start": 36.6,
+              "end": 37.025
+            },
+            {
+              "word": "keeping",
+              "start": 37.025,
+              "end": 37.45
+            },
+            {
+              "word": "clean",
+              "start": 37.45,
+              "end": 37.875
+            },
+            {
+              "word": "captions",
+              "start": 37.875,
+              "end": 38.3
+            },
+            {
+              "word": "on",
+              "start": 38.3,
+              "end": 38.725
+            },
+            {
+              "word": "screen.",
+              "start": 38.725,
+              "end": 39.15
+            },
+            {
+              "word": "Zero",
+              "start": 39.15,
+              "end": 39.575
+            },
+            {
+              "word": "extra",
+              "start": 39.575,
+              "end": 40.0
+            },
+            {
+              "word": "weights.",
+              "start": 40.0,
+              "end": 40.425
+            }
+          ]
+        }
+      },
+      {
+        "clip_id": "sub:t6",
+        "track": "subtitles",
+        "start_s": 40.745,
+        "end_s": 45.47,
+        "character_id": "mira",
+        "label": "Oh, now I get it! And while you talk, my mouth stays locked until my turn?",
+        "payload": {
+          "words": [
+            {
+              "word": "Oh,",
+              "start": 40.795,
+              "end": 41.081
+            },
+            {
+              "word": "now",
+              "start": 41.081,
+              "end": 41.367
+            },
+            {
+              "word": "I",
+              "start": 41.367,
+              "end": 41.653
+            },
+            {
+              "word": "get",
+              "start": 41.653,
+              "end": 41.939
+            },
+            {
+              "word": "it!",
+              "start": 41.939,
+              "end": 42.225
+            },
+            {
+              "word": "And",
+              "start": 42.225,
+              "end": 42.511
+            },
+            {
+              "word": "while",
+              "start": 42.511,
+              "end": 42.797
+            },
+            {
+              "word": "you",
+              "start": 42.797,
+              "end": 43.082
+            },
+            {
+              "word": "talk,",
+              "start": 43.082,
+              "end": 43.368
+            },
+            {
+              "word": "my",
+              "start": 43.368,
+              "end": 43.654
+            },
+            {
+              "word": "mouth",
+              "start": 43.654,
+              "end": 43.94
+            },
+            {
+              "word": "stays",
+              "start": 43.94,
+              "end": 44.226
+            },
+            {
+              "word": "locked",
+              "start": 44.226,
+              "end": 44.512
+            },
+            {
+              "word": "until",
+              "start": 44.512,
+              "end": 44.798
+            },
+            {
+              "word": "my",
+              "start": 44.798,
+              "end": 45.084
+            },
+            {
+              "word": "turn?",
+              "start": 45.084,
+              "end": 45.37
+            }
+          ]
+        }
+      },
+      {
+        "clip_id": "sub:t7",
+        "track": "subtitles",
+        "start_s": 45.69,
+        "end_s": 54.015,
+        "character_id": "kavi",
+        "label": "Exactly! Zero overlap, natural pauses, loudness near minus fourteen point eight LUFS, all flowing through CreatorOS Core.",
+        "payload": {
+          "words": [
+            {
+              "word": "Exactly!",
+              "start": 45.74,
+              "end": 46.221
+            },
+            {
+              "word": "Zero",
+              "start": 46.221,
+              "end": 46.702
+            },
+            {
+              "word": "overlap,",
+              "start": 46.702,
+              "end": 47.183
+            },
+            {
+              "word": "natural",
+              "start": 47.183,
+              "end": 47.664
+            },
+            {
+              "word": "pauses,",
+              "start": 47.664,
+              "end": 48.144
+            },
+            {
+              "word": "loudness",
+              "start": 48.144,
+              "end": 48.625
+            },
+            {
+              "word": "near",
+              "start": 48.625,
+              "end": 49.106
+            },
+            {
+              "word": "minus",
+              "start": 49.106,
+              "end": 49.587
+            },
+            {
+              "word": "fourteen",
+              "start": 49.587,
+              "end": 50.068
+            },
+            {
+              "word": "point",
+              "start": 50.068,
+              "end": 50.549
+            },
+            {
+              "word": "eight",
+              "start": 50.549,
+              "end": 51.03
+            },
+            {
+              "word": "LUFS,",
+              "start": 51.03,
+              "end": 51.511
+            },
+            {
+              "word": "all",
+              "start": 51.511,
+              "end": 51.991
+            },
+            {
+              "word": "flowing",
+              "start": 51.991,
+              "end": 52.472
+            },
+            {
+              "word": "through",
+              "start": 52.472,
+              "end": 52.953
+            },
+            {
+              "word": "CreatorOS",
+              "start": 52.953,
+              "end": 53.434
+            },
+            {
+              "word": "Core.",
+              "start": 53.434,
+              "end": 53.915
+            }
+          ]
+        }
+      },
+      {
+        "clip_id": "sub:t8",
+        "track": "subtitles",
+        "start_s": 54.235,
+        "end_s": 58.01,
+        "character_id": "mira",
+        "label": "Now we sound like a real lab team. Nice work, Kavi!",
+        "payload": {
+          "words": [
+            {
+              "word": "Now",
+              "start": 54.285,
+              "end": 54.615
+            },
+            {
+              "word": "we",
+              "start": 54.615,
+              "end": 54.944
+            },
+            {
+              "word": "sound",
+              "start": 54.944,
+              "end": 55.274
+            },
+            {
+              "word": "like",
+              "start": 55.274,
+              "end": 55.603
+            },
+            {
+              "word": "a",
+              "start": 55.603,
+              "end": 55.933
+            },
+            {
+              "word": "real",
+              "start": 55.933,
+              "end": 56.262
+            },
+            {
+              "word": "lab",
+              "start": 56.262,
+              "end": 56.592
+            },
+            {
+              "word": "team.",
+              "start": 56.592,
+              "end": 56.921
+            },
+            {
+              "word": "Nice",
+              "start": 56.921,
+              "end": 57.251
+            },
+            {
+              "word": "work,",
+              "start": 57.251,
+              "end": 57.58
+            },
+            {
+              "word": "Kavi!",
+              "start": 57.58,
+              "end": 57.91
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

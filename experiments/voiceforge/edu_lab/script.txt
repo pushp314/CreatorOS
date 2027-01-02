@@ -1,0 +1,11 @@
+[HOOK] Default text to speech was calling Mira Myra, and Kavi Cavy. We built VoiceForge and CreatorOS Core to fix that locally.
+
+[TTS] Text turns into phonemes, then into waveforms on Apple M4. Kokoro ran at 0.16 real time factor, while Qwen3-TTS took 2.56.
+
+[IDENTITY] CreatorOS Core locks Kavi to am_puck and Mira to af_heart, with inline phoneme overrides dropping pronunciation error from 0.56 to 0.38.
+
+[EMOTION] We never fake emotion with pitch shifts. Kokoro uses phrasing only, while Qwen3-TTS natively steers all ten moods using text instructions.
+
+[SYNC] Every dialogue event flows through one shared Core timeline into nine espeak-ng visemes, keeping listening mouths closed with zero speech overlap.
+
+[RESULT] Our laboratory scene mastered cleanly at -14.9 LUFS and -2.3 dBTP. Full human listening review is still pending before final lock.

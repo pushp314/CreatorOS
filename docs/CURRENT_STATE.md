@@ -1,9 +1,9 @@
 # CreatorOS — Current State (`docs/CURRENT_STATE.md`)
 
 **Date:** 2027-01-02  
-**Active Branch:** `exp/motionforge-v` (isolated from `main`; created from `exp/motionforge-iv` @ `e959c8d`)  
+**Active Branch:** `exp/voiceforge` (isolated from `main`; created from `exp/motionforge-v` @ `1b4993e`)  
 **Stable Branch:** `main` / `origin/main` @ `11226bd6a633e67f19e317520a7b57655b9fb87e` (NOT merged)  
-**Highest Allocated RS ID:** **`RS-0086`** (**`86/86` synced on Drive**; next available: **`RS-0087`**)
+**Highest Allocated RS ID:** **`RS-0088`** (**`88/88` synced on Drive**; next available: **`RS-0089`**)
 
 ---
 
@@ -11,12 +11,12 @@
 
 | Area | Verified State |
 |---|---|
-| **Git history** | `main`: `11226bd` · `exp/motionforge-ii`: `695c16b` → `96df763` · `exp/motionforge-iii`: `c6c05ae` (`RS-0031..RS-0046`) · `exp/motionforge-iv`: `e959c8d` (`RS-0047..RS-0064`) · `exp/motionforge-v`: MotionForge V commit (`RS-0065..RS-0086`) |
+| **Git history** | `main`: `11226bd` · `exp/motionforge-ii`: `695c16b` → `96df763` · `exp/motionforge-iii`: `c6c05ae` · `exp/motionforge-iv`: `e959c8d` · `exp/motionforge-v`: `1b4993e` · `exp/voiceforge`: HEAD (`RS-0087..RS-0088`) |
 | **Hardware** | Apple M4 (`Mac16,13`), `10` cores (`4P + 6E`), `16 GiB` unified RAM, macOS `27.2.1`, AC power, `183 GiB` free SSD |
 | **Python envs** | `.venv-core` (`loguru`, `faster-whisper 1.2.1`, `soundfile`, `PIL`, `numpy`) · `.venv-kokoro` (`kokoro 0.9.4`) · `.venv-qwen-tts` (`qwen_tts 0.1.1`) · `.venv-mflux` (`mlx 0.32.5`, `cv2 5.1.0`, `PIL`, `numpy`, `torch 2.16.0`; NO `loguru`/`soundfile`) |
 | **Cached HF Models** | `flux2-klein-4b-mflux-q4` (Apache-2.0), `flux-1-schnell-mflux-q4` (Apache-2.0), `anima-turbo-mflux-q4` (NC), `Kokoro-82M` (Apache-2.0; `af_heart`, `am_michael`, `am_puck`, `bm_george`), `Qwen3-TTS-12Hz-0.6B-CustomVoice` (Apache-2.0), `Depth-Anything-V2-Small-hf` (Apache-2.0), `faster-whisper-small`/`tiny.en` (MIT), `BiRefNet_lite-ONNX`, `all-MiniLM-L6-v2` |
-| **Incomplete cache** | `mlx-community--MuseTalk-1.5-q4` contains only empty `refs/` (NOT usable offline) |
-| **Google Drive** | **`86/86` synced** via `rclone:gdrive-personal` (personal free OAuth quota, ₹0). Main `RS`: `41` meta / `41` vid (`Videos/` = `1JZMXiG014uKKsaiHKQ-LHW6g4tZnxbw-`, `Metadata/` = `1bkPF3rKnOkmptDXOHOZU5frK5gLYqRbl`). `Non_Publishable/`: `45` meta / `46` vid (incl. 1 untouched exact `RS-0067` dup `1LcQCve53jGvKCTjCMwX9EpHbX7GpNv7r`). |
+| **Incomplete cache** | `mlx-community--MuseTalk-1.5-q4` (empty `refs/`), `Systran--faster-whisper-small` (`256 MB` `.incomplete` blob — NOT usable offline) |
+| **Google Drive** | **`88/88` synced** via `rclone:gdrive-personal` (₹0). Main `RS`: `42` meta / `42` vid (`1JZMXiG014uKKsaiHKQ-LHW6g4tZnxbw-`, `1bkPF3rKnOkmptDXOHOZU5frK5gLYqRbl`). `Non_Publishable/`: `46` meta / `47` vid (incl. 1 untouched exact `RS-0067` dup `1LcQCve53jGvKCTjCMwX9EpHbX7GpNv7r`). |
 | **Disk footprint** | `output/`: `903M` (untouched) · `trainingdata/`: `54M` (untouched) · `assets/`: `21M` · `Render Sandbox/`: `535M` · `experiments/motionforge_v/`: `275M` (videos gitignored) |
 
 ---
@@ -44,6 +44,13 @@
   - `prepare_mf5_audio.py` (`EXP-47`): Honest Apache-2.0 synthesis comparison (`kokoro/am_puck` `4.52s` pacing-only vs `qwen3_tts/aiden` `12.44s` `instruct` emotion conditioning).
   - Flagship `MF5-K` (*The Explanation*, `RS-0085`/`RS-0086`): `36.27s`, 6 alternating `am_puck`/`af_heart` turns, **`0` overlaps**, **`0` dual-mouth-open frames**, `-15.0 LUFS`, `-2.5 dBTP`, `0.269 GB` RSS, `cool`.
   - Archive/QA: `22/22` rendered, automated QA passed, `11/11` edu publication audit passed (`0` `<`/`>` chars), **`22/22` `SYNCED` on Drive** (`RS-0065..RS-0086`; `memory_check`: `errors=0, warnings=12` legacy only).
+- **Operation VoiceForge & CreatorOS Core (`exp/voiceforge`, `RS-0087..RS-0088`):**
+  - `creatoros/core/` (6 stdlib-only modules): `CharacterRegistry`, `AssetRegistry` (SHA-256), `EventBus` (10 standard events), `TimelineEngine` (7 tracks), `ResourceManager`, subsystem `Protocol` hooks (`6/6` tests PASS).
+  - `creatoros/voiceforge/` (`VF-02..VF-10`, `7/7` tests PASS): versioned `CharacterVoiceProfile`, `PronunciationEngine` (Kokoro Misaki inline IPA vs Qwen plain respelling — **`VF-03` blind WER `0.5625 → 0.3750`**), `PROSODY_PRESETS`, 10-emotion honest matrix, `DialogueDirector` (cancel/recovery/overlap guard), `AudioEnhancer` (raw preserved separately from mastered), cached lang-aware `espeak-ng` 9-viseme bridge (`soundfile` lazy-imported), `multilingual.py`, `VoiceForgeEngine`.
+  - Worker upgrades: `tts_worker_kokoro.py` (`HF_HUB_OFFLINE=1`, RSS/phoneme telemetry) + `tts_worker_qwen.py` (warm per-segment `speaker`/`instruct`/`language`, removed crude `np.interp` pitch warp).
+  - Benchmarks (`results/vf_benchmarks.json`): `Kokoro` `RTF 0.063–0.157`, `WER 0.0000`, `1.0000` repeat cosine, `0.0 MB` swap delta; `Qwen3-TTS` `RTF 2.559–2.779`, `10/10` native `instruct` emotions `WER 0.000`; German `de_probe.wav` synthesized (`6.16s`).
+  - Integrated Demo (*Inside the CreatorOS Laboratory*, `RS-0087`/`RS-0088`, both `SYNCED`): `VF-LAB.mp4` (`58.46s`, `0` overlaps, `0` dual-mouth-open, `-14.9 LUFS` / `-2.3 dBTP`, `0.0%` flap, `100%` `MBP`, `5.13–11.9 ms` lag, `BGRA2RGBA` fixed!) + `VF-LAB_edu.mp4` (`67.0s`, `-14.6 LUFS` / `-2.4 dBTP`, `72.8%` talking frames, live RTF bars, `0` ASR typos).
+  - Tests: **`47/47` PASS** (`26/26` `.venv-core` + `21/21` `.venv-mflux` MF2–MF5 regressions).
 
 ---
 

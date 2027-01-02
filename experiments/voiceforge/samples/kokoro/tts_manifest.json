@@ -1,0 +1,191 @@
+{
+  "provider": "kokoro",
+  "model": "hexgrad/Kokoro-82M",
+  "model_version": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "license": "Apache-2.0",
+  "voice_id": "am_puck",
+  "device": "mps",
+  "speed": 1.0,
+  "load_seconds": 5.323,
+  "gen_seconds": 10.033,
+  "peak_rss_mb": 725.69,
+  "segments": [
+    {
+      "id": "puck_std",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/samples/kokoro/puck_std.wav",
+      "sample_rate": 24000,
+      "duration": 16.35,
+      "gen_seconds": 2.56,
+      "peak_amp": 0.71,
+      "phonemes": "h\u0259l\u02c8O! w\u02c8\u025blk\u0259m b\u02c8\u00e6k t\u0259 \u0279\u02c8\u025bnd\u0259\u0279 s\u02c8\u00e6ndb\u02cc\u0251ks. t\u0259d\u02c8A, w\u026a\u0279 \u026akspl\u02c8\u0254\u0279\u026a\u014b h\u02ccW \u02cc\u0251\u0279T\u0259f\u02c8\u026a\u0283\u1d4al \u026ant\u02c8\u025bl\u0259\u02a4\u1d4ans k\u00e6n \u02cc\u028cnd\u0259\u0279st\u02c8\u00e6nd l\u02c8\u00e6\u014b\u0261w\u026a\u02a4, p\u0279\u0259d\u02c8us n\u02c8\u00e6\u02a7\u0259\u0279\u1d4al sp\u02c8i\u02a7 \u00e6nd k\u0259mj\u02c8un\u0259k\u02ccAt Id\u02c8i\u0259z. b\u02cc\u028ct h\u02c8\u026a\u0279z \u0250n \u02c8\u026ant\u0279\u0259st\u026a\u014b kw\u02c8\u025bs\u02a7\u1d4an: k\u00e6n \u0250 k\u0259mpj\u02c8uT\u0259\u0279 s\u02c8Wnd \u026aksp\u0279\u02c8\u025bs\u026av w\u026a\u00f0\u02c8Wt s\u02c8\u00e6k\u0279\u1d7bf\u02ccIs\u026a\u014b kl\u02c8\u025b\u0279\u0259Ti?",
+      "text": "Hello! Welcome back to Render Sandbox. Today, we're exploring how artificial intelligence can understand language, produce natural speech and communicate ideas. But here's an interesting question: can a computer sound expressive without sacrificing clarity?"
+    },
+    {
+      "id": "puck_std_rep",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/samples/kokoro/puck_std_rep.wav",
+      "sample_rate": 24000,
+      "duration": 16.35,
+      "gen_seconds": 1.058,
+      "peak_amp": 0.71,
+      "phonemes": "h\u0259l\u02c8O! w\u02c8\u025blk\u0259m b\u02c8\u00e6k t\u0259 \u0279\u02c8\u025bnd\u0259\u0279 s\u02c8\u00e6ndb\u02cc\u0251ks. t\u0259d\u02c8A, w\u026a\u0279 \u026akspl\u02c8\u0254\u0279\u026a\u014b h\u02ccW \u02cc\u0251\u0279T\u0259f\u02c8\u026a\u0283\u1d4al \u026ant\u02c8\u025bl\u0259\u02a4\u1d4ans k\u00e6n \u02cc\u028cnd\u0259\u0279st\u02c8\u00e6nd l\u02c8\u00e6\u014b\u0261w\u026a\u02a4, p\u0279\u0259d\u02c8us n\u02c8\u00e6\u02a7\u0259\u0279\u1d4al sp\u02c8i\u02a7 \u00e6nd k\u0259mj\u02c8un\u0259k\u02ccAt Id\u02c8i\u0259z. b\u02cc\u028ct h\u02c8\u026a\u0279z \u0250n \u02c8\u026ant\u0279\u0259st\u026a\u014b kw\u02c8\u025bs\u02a7\u1d4an: k\u00e6n \u0250 k\u0259mpj\u02c8uT\u0259\u0279 s\u02c8Wnd \u026aksp\u0279\u02c8\u025bs\u026av w\u026a\u00f0\u02c8Wt s\u02c8\u00e6k\u0279\u1d7bf\u02ccIs\u026a\u014b kl\u02c8\u025b\u0279\u0259Ti?",
+      "text": "Hello! Welcome back to Render Sandbox. Today, we're exploring how artificial intelligence can understand language, produce natural speech and communicate ideas. But here's an interesting question: can a computer sound expressive without sacrificing clarity?"
+    },
+    {
+      "id": "heart_std",
+      "voice_id": "af_heart",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/samples/kokoro/heart_std.wav",
+      "sample_rate": 24000,
+      "duration": 17.0,
+      "gen_seconds": 1.072,
+      "peak_amp": 0.71,
+      "phonemes": "h\u0259l\u02c8O! w\u02c8\u025blk\u0259m b\u02c8\u00e6k t\u0259 \u0279\u02c8\u025bnd\u0259\u0279 s\u02c8\u00e6ndb\u02cc\u0251ks. t\u0259d\u02c8A, w\u026a\u0279 \u026akspl\u02c8\u0254\u0279\u026a\u014b h\u02ccW \u02cc\u0251\u0279T\u0259f\u02c8\u026a\u0283\u1d4al \u026ant\u02c8\u025bl\u0259\u02a4\u1d4ans k\u00e6n \u02cc\u028cnd\u0259\u0279st\u02c8\u00e6nd l\u02c8\u00e6\u014b\u0261w\u026a\u02a4, p\u0279\u0259d\u02c8us n\u02c8\u00e6\u02a7\u0259\u0279\u1d4al sp\u02c8i\u02a7 \u00e6nd k\u0259mj\u02c8un\u0259k\u02ccAt Id\u02c8i\u0259z. b\u02cc\u028ct h\u02c8\u026a\u0279z \u0250n \u02c8\u026ant\u0279\u0259st\u026a\u014b kw\u02c8\u025bs\u02a7\u1d4an: k\u00e6n \u0250 k\u0259mpj\u02c8uT\u0259\u0279 s\u02c8Wnd \u026aksp\u0279\u02c8\u025bs\u026av w\u026a\u00f0\u02c8Wt s\u02c8\u00e6k\u0279\u1d7bf\u02ccIs\u026a\u014b kl\u02c8\u025b\u0279\u0259Ti?",
+      "text": "Hello! Welcome back to Render Sandbox. Today, we're exploring how artificial intelligence can understand language, produce natural speech and communicate ideas. But here's an interesting question: can a computer sound expressive without sacrificing clarity?"
+    },
+    {
+      "id": "heart_std_rep",
+      "voice_id": "af_heart",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/samples/kokoro/heart_std_rep.wav",
+      "sample_rate": 24000,
+      "duration": 17.0,
+      "gen_seconds": 1.015,
+      "peak_amp": 0.71,
+      "phonemes": "h\u0259l\u02c8O! w\u02c8\u025blk\u0259m b\u02c8\u00e6k t\u0259 \u0279\u02c8\u025bnd\u0259\u0279 s\u02c8\u00e6ndb\u02cc\u0251ks. t\u0259d\u02c8A, w\u026a\u0279 \u026akspl\u02c8\u0254\u0279\u026a\u014b h\u02ccW \u02cc\u0251\u0279T\u0259f\u02c8\u026a\u0283\u1d4al \u026ant\u02c8\u025bl\u0259\u02a4\u1d4ans k\u00e6n \u02cc\u028cnd\u0259\u0279st\u02c8\u00e6nd l\u02c8\u00e6\u014b\u0261w\u026a\u02a4, p\u0279\u0259d\u02c8us n\u02c8\u00e6\u02a7\u0259\u0279\u1d4al sp\u02c8i\u02a7 \u00e6nd k\u0259mj\u02c8un\u0259k\u02ccAt Id\u02c8i\u0259z. b\u02cc\u028ct h\u02c8\u026a\u0279z \u0250n \u02c8\u026ant\u0279\u0259st\u026a\u014b kw\u02c8\u025bs\u02a7\u1d4an: k\u00e6n \u0250 k\u0259mpj\u02c8uT\u0259\u0279 s\u02c8Wnd \u026aksp\u0279\u02c8\u025bs\u026av w\u026a\u00f0\u02c8Wt s\u02c8\u00e6k\u0279\u1d7bf\u02ccIs\u026a\u014b kl\u02c8\u025b\u0279\u0259Ti?",
+      "text": "Hello! Welcome back to Render Sandbox. Today, we're exploring how artificial intelligence can understand language, produce natural speech and communicate ideas. But here's an interesting question: can a computer sound expressive without sacrificing clarity?"
+    },
+    {
+      "id": "puck_s1_bilabial",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/samples/kokoro/puck_s1_bilabial.wav",
+      "sample_rate": 24000,
+      "duration": 1.975,
+      "gen_seconds": 0.524,
+      "peak_amp": 0.71,
+      "phonemes": "p\u02c8iT\u0259\u0279 b\u02c8\u0254t \u0250 bl\u02c8u b\u0259l\u02c8un.",
+      "text": "Peter bought a blue balloon."
+    },
+    {
+      "id": "heart_s1_bilabial",
+      "voice_id": "af_heart",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/samples/kokoro/heart_s1_bilabial.wav",
+      "sample_rate": 24000,
+      "duration": 2.05,
+      "gen_seconds": 0.268,
+      "peak_amp": 0.6556,
+      "phonemes": "p\u02c8iT\u0259\u0279 b\u02c8\u0254t \u0250 bl\u02c8u b\u0259l\u02c8un.",
+      "text": "Peter bought a blue balloon."
+    },
+    {
+      "id": "puck_s2_technical",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/samples/kokoro/puck_s2_technical.wav",
+      "sample_rate": 24000,
+      "duration": 4.375,
+      "gen_seconds": 0.372,
+      "peak_amp": 0.71,
+      "phonemes": "m\u02cc\u00e6\u03b8\u1d4am\u02c8\u00e6T\u026aks, k\u02cc\u0251mpj\u0259t\u02c8A\u0283\u1d4an\u0259l \u0261\u0279\u02c8\u00e6f\u026aks \u00e6nd \u02cc\u0251\u0279T\u0259f\u02c8\u026a\u0283\u1d4al \u026ant\u02c8\u025bl\u0259\u02a4\u1d4ans.",
+      "text": "Mathematics, computational graphics and artificial intelligence."
+    },
+    {
+      "id": "heart_s2_technical",
+      "voice_id": "af_heart",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/samples/kokoro/heart_s2_technical.wav",
+      "sample_rate": 24000,
+      "duration": 4.5,
+      "gen_seconds": 0.367,
+      "peak_amp": 0.5766,
+      "phonemes": "m\u02cc\u00e6\u03b8\u1d4am\u02c8\u00e6T\u026aks, k\u02cc\u0251mpj\u0259t\u02c8A\u0283\u1d4an\u0259l \u0261\u0279\u02c8\u00e6f\u026aks \u00e6nd \u02cc\u0251\u0279T\u0259f\u02c8\u026a\u0283\u1d4al \u026ant\u02c8\u025bl\u0259\u02a4\u1d4ans.",
+      "text": "Mathematics, computational graphics and artificial intelligence."
+    },
+    {
+      "id": "puck_s3_exclaim",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/samples/kokoro/puck_s3_exclaim.wav",
+      "sample_rate": 24000,
+      "duration": 2.025,
+      "gen_seconds": 0.259,
+      "peak_amp": 0.71,
+      "phonemes": "\u0279\u02c8i\u1d4ali? \u00f0\u02c8\u00e6ts \u026ank\u0279\u02c8\u025bd\u0259b\u1d4al!",
+      "text": "Really? That's incredible!"
+    },
+    {
+      "id": "heart_s3_exclaim",
+      "voice_id": "af_heart",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/samples/kokoro/heart_s3_exclaim.wav",
+      "sample_rate": 24000,
+      "duration": 2.275,
+      "gen_seconds": 0.26,
+      "peak_amp": 0.601,
+      "phonemes": "\u0279\u02c8i\u1d4ali? \u00f0\u02c8\u00e6ts \u026ank\u0279\u02c8\u025bd\u0259b\u1d4al!",
+      "text": "Really? That's incredible!"
+    },
+    {
+      "id": "puck_s4_intonation",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/samples/kokoro/puck_s4_intonation.wav",
+      "sample_rate": 24000,
+      "duration": 2.025,
+      "gen_seconds": 0.219,
+      "peak_amp": 0.71,
+      "phonemes": "\u02ccI d\u02c8Ont \u03b8\u02c8\u026a\u014bk \u00f0\u02c8\u00e6ts kw\u02c8It \u0279\u02c8It.",
+      "text": "I don't think that's quite right."
+    },
+    {
+      "id": "heart_s4_intonation",
+      "voice_id": "af_heart",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/samples/kokoro/heart_s4_intonation.wav",
+      "sample_rate": 24000,
+      "duration": 2.075,
+      "gen_seconds": 0.247,
+      "peak_amp": 0.71,
+      "phonemes": "\u02ccI d\u02c8Ont \u03b8\u02c8\u026a\u014bk \u00f0\u02c8\u00e6ts kw\u02c8It \u0279\u02c8It.",
+      "text": "I don't think that's quite right."
+    },
+    {
+      "id": "puck_s5_pacing",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/samples/kokoro/puck_s5_pacing.wav",
+      "sample_rate": 24000,
+      "duration": 1.925,
+      "gen_seconds": 0.271,
+      "peak_amp": 0.71,
+      "phonemes": "l\u02c8\u025bts t\u0279\u02c8I \u0259\u0261\u02c8\u025bn, sl\u02c8Oli.",
+      "text": "Let's try again, slowly."
+    },
+    {
+      "id": "heart_s5_pacing",
+      "voice_id": "af_heart",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/samples/kokoro/heart_s5_pacing.wav",
+      "sample_rate": 24000,
+      "duration": 2.0,
+      "gen_seconds": 0.367,
+      "peak_amp": 0.5163,
+      "phonemes": "l\u02c8\u025bts t\u0279\u02c8I \u0259\u0261\u02c8\u025bn, sl\u02c8Oli.",
+      "text": "Let's try again, slowly."
+    },
+    {
+      "id": "pron_raw",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/samples/kokoro/pron_raw.wav",
+      "sample_rate": 24000,
+      "duration": 7.75,
+      "gen_seconds": 0.564,
+      "peak_amp": 0.71,
+      "phonemes": "k\u02c8\u00e6vi \u00e6nd m\u02c8I\u0259\u0279\u0259 m\u02c8\u025b\u0292\u0259\u0279d k\u0279i\u02c8AT\u0259\u0279O\u02cc\u025bs \u02c8\u0254diO \u00e6t m\u02c8In\u0259s f\u02cc\u0254\u0279t\u02c8in p\u02c8Ynt f\u02c8Iv \u02cc\u025blj\u02ccu\u02cc\u025bf\u02c8\u025bs \u00e6nd \u02a7\u02c8\u025bkt \u02c8\u025bv\u0259\u0279i v\u02c8Isim.",
+      "text": "Kavi and Mira measured CreatorOS audio at minus fourteen point five LUFS and checked every viseme."
+    },
+    {
+      "id": "pron_patched",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/samples/kokoro/pron_patched.wav",
+      "sample_rate": 24000,
+      "duration": 7.05,
+      "gen_seconds": 0.506,
+      "peak_amp": 0.71,
+      "phonemes": "k\u02c8\u0251vi \u00e6nd m\u02c8i\u0279\u0259 m\u02c8\u025b\u0292\u0259\u0279d k\u0279i\u02c8AT\u025aO\u02cc\u025bs \u02c8\u0254diO \u00e6t m\u02c8In\u0259s f\u02cc\u0254\u0279t\u02c8in p\u02c8Ynt f\u02c8Iv l\u02c8\u028cfs \u00e6nd \u02a7\u02c8\u025bkt \u02c8\u025bv\u0259\u0279i v\u02c8Izim.",
+      "text": "[Kavi](/k\u02c8\u0251vi/) and [Mira](/m\u02c8i\u0279\u0259/) measured [CreatorOS](/k\u0279i\u02c8AT\u025aO\u02cc\u025bs/) audio at minus fourteen point five [LUFS](/l\u02c8\u028cfs/) and checked every [viseme](/v\u02c8Izim/)."
+    }
+  ],
+  "elapsed_seconds": 27.759
+}

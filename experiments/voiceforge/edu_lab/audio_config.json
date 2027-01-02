@@ -1,0 +1,31 @@
+{
+  "edu_id": "VF-LAB_edu",
+  "provider": "kokoro",
+  "voice_id": "am_puck",
+  "pronunciation": "VoiceForge Misaki IPA",
+  "subtitle_mode": "dp_script_forced_whisper",
+  "license": "Apache-2.0",
+  "duration_s": 67.6,
+  "word_count": 126,
+  "mastering": {
+    "raw_audio_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/edu_lab/narration_full.wav",
+    "mastered_audio_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/edu_lab/audio_master.m4a",
+    "duration_s": 67.0,
+    "raw_stats": {
+      "integrated_lufs": -22.0,
+      "true_peak_dbtp": -2.82,
+      "lra": 7.1
+    },
+    "master_stats": {
+      "integrated_lufs": -14.68,
+      "true_peak_dbtp": -2.36,
+      "lra": 5.3
+    },
+    "config": {
+      "target_lufs": -14.6,
+      "target_tp_db": -2.0,
+      "limiter_ceiling": 0.76,
+      "bgm_ducked": true
+    }
+  }
+}

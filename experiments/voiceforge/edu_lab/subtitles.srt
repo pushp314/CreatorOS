@@ -1,0 +1,160 @@
+1
+00:00:00,030 --> 00:00:01,420
+Default text to speech
+
+2
+00:00:01,440 --> 00:00:02,760
+was calling Mira Myra,
+
+3
+00:00:02,780 --> 00:00:04,160
+and Kavi Cavy.
+
+4
+00:00:04,180 --> 00:00:05,380
+We built VoiceForge
+and
+
+5
+00:00:05,400 --> 00:00:06,740
+CreatorOS Core to fix
+
+6
+00:00:06,760 --> 00:00:07,360
+that locally.
+
+7
+00:00:08,610 --> 00:00:10,420
+Text turns into
+phonemes,
+
+8
+00:00:10,440 --> 00:00:11,880
+then into waveforms on
+
+9
+00:00:11,900 --> 00:00:12,960
+Apple M4.
+
+10
+00:00:12,980 --> 00:00:15,360
+Kokoro ran at 0.16
+
+11
+00:00:15,380 --> 00:00:16,860
+real time factor,
+while
+
+12
+00:00:16,880 --> 00:00:21,105
+Qwen3-TTS took 2.56.
+
+13
+00:00:21,215 --> 00:00:23,205
+CreatorOS Core locks
+Kavi
+
+14
+00:00:23,225 --> 00:00:24,785
+to am_puck and Mira
+
+15
+00:00:24,805 --> 00:00:26,245
+to af_heart, with
+inline
+
+16
+00:00:26,265 --> 00:00:27,765
+phoneme overrides
+dropping
+
+17
+00:00:27,785 --> 00:00:29,125
+pronunciation error
+from
+
+18
+00:00:29,145 --> 00:00:32,960
+0.56 to 0.38.
+
+19
+00:00:33,070 --> 00:00:34,600
+We never fake emotion
+
+20
+00:00:34,620 --> 00:00:35,700
+with pitch shifts.
+
+21
+00:00:35,720 --> 00:00:37,940
+Kokoro uses phrasing
+only,
+
+22
+00:00:38,240 --> 00:00:40,480
+while Qwen3-TTS
+natively
+
+23
+00:00:40,500 --> 00:00:41,720
+steers all ten moods
+
+24
+00:00:41,740 --> 00:00:42,920
+using text
+instructions.
+
+25
+00:00:44,375 --> 00:00:46,105
+Every dialogue event
+flows
+
+26
+00:00:46,125 --> 00:00:47,445
+through one shared
+Core
+
+27
+00:00:47,465 --> 00:00:48,625
+timeline into nine
+
+28
+00:00:48,645 --> 00:00:50,645
+espeak-ng visemes,
+keeping
+
+29
+00:00:50,665 --> 00:00:51,885
+listening mouths
+closed
+
+30
+00:00:51,905 --> 00:00:53,425
+with zero speech
+overlap.
+
+31
+00:00:54,855 --> 00:00:56,285
+Our laboratory scene
+
+32
+00:00:56,305 --> 00:00:58,425
+mastered cleanly at
+-14.9
+
+33
+00:00:58,445 --> 00:01:02,345
+LUFS and -2.3 dBTP.
+
+34
+00:01:02,365 --> 00:01:03,265
+Full human listening
+
+35
+00:01:03,285 --> 00:01:04,625
+review is still
+pending
+
+36
+00:01:04,645 --> 00:01:05,765
+before final lock.

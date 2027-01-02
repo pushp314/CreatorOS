@@ -1,0 +1,39 @@
+{
+  "edu_id": "VF-LAB_edu",
+  "video": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/videos/VF-LAB_edu.mp4",
+  "sheet": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/results/sheet_VF-LAB_edu.jpg",
+  "duration_s": 67.0,
+  "word_count": 126,
+  "mean_mouth_open": 0.3173,
+  "talking_frames_pct": 72.8,
+  "qa": {
+    "passed": true,
+    "file_size_mb": 18.86,
+    "format_duration_s": 67.0,
+    "video_duration_s": 67.0,
+    "audio_duration_s": 66.965,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -14.6,
+    "true_peak_dbfs": -2.4,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  },
+  "sha256": "b5605876177e53d926c66dbe1241c14bbdf33e73aecbb5361a3d00ca6af36552",
+  "file_size_bytes": 19777053
+}

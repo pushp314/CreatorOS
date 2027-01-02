@@ -1,0 +1,152 @@
+{
+  "voice_id": "aiden",
+  "lang_code": "a",
+  "speed": 1.0,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "aiden_std",
+      "speaker": "aiden",
+      "language": "English",
+      "narration": "Hello! Welcome back to Render Sandbox. Today, we're exploring how artificial intelligence can understand language, produce natural speech and communicate ideas. But here's an interesting question: can a computer sound expressive without sacrificing clarity?",
+      "instruct": "Speak clearly and naturally.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "serena_std",
+      "speaker": "serena",
+      "language": "English",
+      "narration": "Hello! Welcome back to Render Sandbox. Today, we're exploring how artificial intelligence can understand language, produce natural speech and communicate ideas. But here's an interesting question: can a computer sound expressive without sacrificing clarity?",
+      "instruct": "Speak clearly and naturally.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "aiden_s1_bilabial",
+      "speaker": "aiden",
+      "language": "English",
+      "narration": "Peter bought a blue balloon.",
+      "instruct": "Speak clearly and naturally.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "aiden_s2_technical",
+      "speaker": "aiden",
+      "language": "English",
+      "narration": "Mathematics, computational graphics and artificial intelligence.",
+      "instruct": "Speak clearly and naturally.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "aiden_s3_exclaim",
+      "speaker": "aiden",
+      "language": "English",
+      "narration": "Really? That's incredible!",
+      "instruct": "Speak clearly and naturally.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "aiden_s4_intonation",
+      "speaker": "aiden",
+      "language": "English",
+      "narration": "I don't think that's quite right.",
+      "instruct": "Speak clearly and naturally.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "aiden_s5_pacing",
+      "speaker": "aiden",
+      "language": "English",
+      "narration": "Let's try again, slowly.",
+      "instruct": "Speak clearly and naturally.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "emo_neutral",
+      "speaker": "aiden",
+      "language": "English",
+      "narration": "I wasn't expecting that result when we ran the test again.",
+      "instruct": "Speak clearly and naturally in a relaxed conversational tone.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "emo_happy",
+      "speaker": "aiden",
+      "language": "English",
+      "narration": "I wasn't expecting that result when we ran the test again.",
+      "instruct": "Speak warmly with a gentle smile and natural lightness, not overly theatrical.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "emo_excited",
+      "speaker": "aiden",
+      "language": "English",
+      "narration": "I wasn't expecting that result when we ran the test again.",
+      "instruct": "Speak with genuine enthusiasm and bright forward energy, keeping every word crisp.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "emo_sad",
+      "speaker": "aiden",
+      "language": "English",
+      "narration": "I wasn't expecting that result when we ran the test again.",
+      "instruct": "Speak softly and gently with subtle disappointment and slower natural pauses.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "emo_angry",
+      "speaker": "aiden",
+      "language": "English",
+      "narration": "I wasn't expecting that result when we ran the test again.",
+      "instruct": "Speak firmly with controlled frustration and crisp consonants, without shouting.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "emo_curious",
+      "speaker": "aiden",
+      "language": "English",
+      "narration": "I wasn't expecting that result when we ran the test again.",
+      "instruct": "Speak with genuine curiosity and a gentle upward inquisitive inflection.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "emo_worried",
+      "speaker": "aiden",
+      "language": "English",
+      "narration": "I wasn't expecting that result when we ran the test again.",
+      "instruct": "Speak with light concern and slightly tentative pacing, staying clear and natural.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "emo_confident",
+      "speaker": "aiden",
+      "language": "English",
+      "narration": "I wasn't expecting that result when we ran the test again.",
+      "instruct": "Speak steadily and clearly with calm authority and grounded sentence endings.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "emo_calm",
+      "speaker": "aiden",
+      "language": "English",
+      "narration": "I wasn't expecting that result when we ran the test again.",
+      "instruct": "Speak slowly, warmly, and reassuringly with gentle breathing pauses.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "emo_hesitant",
+      "speaker": "aiden",
+      "language": "English",
+      "narration": "I wasn't expecting that result when we ran the test again.",
+      "instruct": "Speak thoughtfully with slight uncertainty and a brief natural hesitation mid-thought.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "de_probe",
+      "speaker": "aiden",
+      "language": "German",
+      "narration": "Hallo! Willkommen im CreatorOS Labor. Heute testen wir nat\u00fcrliche Sprache.",
+      "instruct": "Speak clearly and warmly in German.",
+      "pause_after": 0.0
+    }
+  ]
+}

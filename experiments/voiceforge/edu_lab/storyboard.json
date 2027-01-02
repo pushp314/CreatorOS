@@ -1,0 +1,56 @@
+{
+  "edu_id": "VF-LAB_edu",
+  "title": "Inside VoiceForge and CreatorOS Core",
+  "raw_source": "experiments/voiceforge/videos/VF-LAB.mp4",
+  "total_duration_s": 67.0,
+  "shots": [
+    {
+      "beat": "hook",
+      "start_s": 0.0,
+      "end_s": 8.58,
+      "heading": "Why Fix Speech?",
+      "expression": "curious",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "comparison",
+      "start_s": 8.58,
+      "end_s": 21.185,
+      "heading": "How Local TTS Works",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "IDENTITY",
+      "start_s": 21.185,
+      "end_s": 33.04,
+      "heading": "Voice Identity & IPA",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "EMOTION",
+      "start_s": 33.04,
+      "end_s": 44.345,
+      "heading": "Honest Emotion Control",
+      "expression": "surprised",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "SYNC",
+      "start_s": 44.345,
+      "end_s": 54.825,
+      "heading": "Speech to Animation",
+      "expression": "neutral",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    },
+    {
+      "beat": "results",
+      "start_s": 54.825,
+      "end_s": 67.0,
+      "heading": "Measured Lab Results",
+      "expression": "happy",
+      "visual": "Raw benchmark playback + live metric card + Kavi lip-synced presenter"
+    }
+  ]
+}

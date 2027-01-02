@@ -1,0 +1,108 @@
+{
+  "experiment_id": "VF-LAB",
+  "video": "experiments/voiceforge/videos/VF-LAB.mp4",
+  "sheet": "experiments/voiceforge/results/sheet_VF-LAB.jpg",
+  "raw_wav": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/vf_lab_scene_raw.wav",
+  "mastered_wav": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/vf_lab_scene_mastered.wav",
+  "srt_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/vf_lab_scene.srt",
+  "sha256": "cbc3b9c40d48c5c83fec97c78e4524383c94e7f256f5d7d5a12d8215a23ccf97",
+  "file_size_bytes": 31213207,
+  "duration_s": 58.46,
+  "render_time_s": 186.537,
+  "effective_fps": 9.4,
+  "overlaps_detected": 0,
+  "dual_mouth_open_frames": 0,
+  "viseme_metrics": {
+    "kavi": {
+      "silence_flap_pct": 0.0,
+      "missed_speech_pct": 7.72,
+      "mbp_closure_hit_pct": 100.0,
+      "fv_active_pct": 100.0,
+      "aa_open_pct": 93.71,
+      "oo_round_pct": 100.0,
+      "active_viseme_types": 9,
+      "mean_onset_lag_ms": 11.9,
+      "viseme_counts": {
+        "X": 860,
+        "LT": 328,
+        "AA": 143,
+        "MBP": 69,
+        "EE": 161,
+        "TH": 12,
+        "OH": 91,
+        "OO": 59,
+        "FV": 31
+      }
+    },
+    "mira": {
+      "silence_flap_pct": 0.0,
+      "missed_speech_pct": 5.4,
+      "mbp_closure_hit_pct": 100.0,
+      "fv_active_pct": 100.0,
+      "aa_open_pct": 97.22,
+      "oo_round_pct": 100.0,
+      "active_viseme_types": 9,
+      "mean_onset_lag_ms": 5.13,
+      "viseme_counts": {
+        "X": 1365,
+        "EE": 73,
+        "LT": 139,
+        "OH": 57,
+        "OO": 57,
+        "AA": 36,
+        "MBP": 21,
+        "FV": 3,
+        "TH": 3
+      }
+    }
+  },
+  "mastering": {
+    "raw_audio_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/vf_lab_scene_raw.wav",
+    "mastered_audio_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/vf_lab_scene_mastered.wav",
+    "duration_s": 58.46,
+    "raw_stats": {
+      "integrated_lufs": -21.45,
+      "true_peak_dbtp": -5.02,
+      "lra": 5.6
+    },
+    "master_stats": {
+      "integrated_lufs": -14.97,
+      "true_peak_dbtp": -2.37,
+      "lra": 3.7
+    },
+    "config": {
+      "target_lufs": -14.8,
+      "target_tp_db": -2.0,
+      "limiter_ceiling": 0.76,
+      "bgm_ducked": true
+    }
+  },
+  "qa": {
+    "passed": true,
+    "file_size_mb": 29.77,
+    "format_duration_s": 58.46,
+    "video_duration_s": 58.433,
+    "audio_duration_s": 58.46,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -14.9,
+    "true_peak_dbfs": -2.3,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  }
+}

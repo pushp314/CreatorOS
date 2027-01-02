@@ -1,0 +1,38 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.01,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "Default text to speech was calling [Mira](/m\u02c8i\u0279\u0259/) Myra, and [Kavi](/k\u02c8\u0251vi/) Cavy. We built [VoiceForge](/v\u02ccYsf\u02c8\u0254\u0279\u02a4/) and [CreatorOS](/k\u0279i\u02c8AT\u025a \u02ccO\u02cc\u025bs/) Core to fix that locally.",
+      "pause_after": 0.28
+    },
+    {
+      "id": "s2",
+      "narration": "Text turns into phonemes, then into waveforms on Apple M4. Kokoro ran at 0.16 real time factor, while Qwen three T T S took 2.56.",
+      "pause_after": 0.28
+    },
+    {
+      "id": "s3",
+      "narration": "[CreatorOS](/k\u0279i\u02c8AT\u025a \u02ccO\u02cc\u025bs/) Core locks [Kavi](/k\u02c8\u0251vi/) to am_puck and [Mira](/m\u02c8i\u0279\u0259/) to af_heart, with inline phoneme overrides dropping pronunciation error from 0.56 to 0.38.",
+      "pause_after": 0.28
+    },
+    {
+      "id": "s4",
+      "narration": "We never fake emotion with pitch shifts. Kokoro uses phrasing only, while Qwen three T T S natively steers all ten moods using text instructions.",
+      "pause_after": 0.28
+    },
+    {
+      "id": "s5",
+      "narration": "Every dialogue event flows through one shared Core timeline into nine [espeak-ng](/\u02c8ispik \u02cc\u025bn\u02a4\u02c8i/) [visemes](/v\u02c8Izimz/), keeping listening mouths closed with zero speech overlap.",
+      "pause_after": 0.28
+    },
+    {
+      "id": "s6",
+      "narration": "Our laboratory scene mastered cleanly at -14.9 [LUFS](/l\u02c8\u028cfs/) and -2.3 decibels true peak. Full human listening review is still pending before final lock.",
+      "pause_after": 0.35
+    }
+  ]
+}

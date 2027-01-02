@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "assets": [
+    {
+      "asset_id": "audio:17dfc59e64d6f5e1",
+      "kind": "audio",
+      "path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t3.wav",
+      "sha256": "17dfc59e64d6f5e1ad438b7bdd85d317b53db9523cacd6b694213ad83197b5d9",
+      "size_bytes": 549644,
+      "license": "Apache-2.0",
+      "model_id": "hexgrad/Kokoro-82M",
+      "model_version": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "dependencies": [],
+      "tags": [
+        "voiceforge",
+        "vf_lab_scene",
+        "t3"
+      ],
+      "created_at": "2027-01-02T00:11:51.138268+00:00",
+      "metadata": {}
+    },
+    {
+      "asset_id": "audio:2354719d26f03b4b",
+      "kind": "audio",
+      "path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t4.wav",
+      "sha256": "2354719d26f03b4b270e1753111c6c52e283c212789e23512a939d122a2afb40",
+      "size_bytes": 266444,
+      "license": "Apache-2.0",
+      "model_id": "hexgrad/Kokoro-82M",
+      "model_version": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "dependencies": [],
+      "tags": [
+        "voiceforge",
+        "vf_lab_scene",
+        "t4"
+      ],
+      "created_at": "2027-01-02T00:11:51.139177+00:00",
+      "metadata": {}
+    },
+    {
+      "asset_id": "audio:5af34f036d851bf2",
+      "kind": "audio",
+      "path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t8.wav",
+      "sha256": "5af34f036d851bf2e37f4015b94c98a0ade410d7293b07faca24341d3af498bf",
+      "size_bytes": 181244,
+      "license": "Apache-2.0",
+      "model_id": "hexgrad/Kokoro-82M",
+      "model_version": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "dependencies": [],
+      "tags": [
+        "voiceforge",
+        "vf_lab_scene",
+        "t8"
+      ],
+      "created_at": "2027-01-02T00:11:51.142881+00:00",
+      "metadata": {}
+    },
+    {
+      "asset_id": "audio:9d4132330720111a",
+      "kind": "audio",
+      "path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t1.wav",
+      "sha256": "9d4132330720111ac3ef53fbd6a434966b666fcd95c08a6d3c5ceb62a2bb659a",
+      "size_bytes": 364844,
+      "license": "Apache-2.0",
+      "model_id": "hexgrad/Kokoro-82M",
+      "model_version": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "dependencies": [],
+      "tags": [
+        "voiceforge",
+        "vf_lab_scene",
+        "t1"
+      ],
+      "created_at": "2027-01-02T00:11:51.134812+00:00",
+      "metadata": {}
+    },
+    {
+      "asset_id": "audio:a702110ca04b3e4d",
+      "kind": "audio",
+      "path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t7.wav",
+      "sha256": "a702110ca04b3e4da9e18bf61b9c47c6377fc15f309a7d5a1780ba4b0e9ca1bf",
+      "size_bytes": 399644,
+      "license": "Apache-2.0",
+      "model_id": "hexgrad/Kokoro-82M",
+      "model_version": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "dependencies": [],
+      "tags": [
+        "voiceforge",
+        "vf_lab_scene",
+        "t7"
+      ],
+      "created_at": "2027-01-02T00:11:51.142169+00:00",
+      "metadata": {}
+    },
+    {
+      "asset_id": "audio:c28f519b600b31cc",
+      "kind": "audio",
+      "path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t5.wav",
+      "sha256": "c28f519b600b31cc384a35450ed7e2c98b017ff5ec8f1cfe316664f82234d01a",
+      "size_bytes": 496844,
+      "license": "Apache-2.0",
+      "model_id": "hexgrad/Kokoro-82M",
+      "model_version": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "dependencies": [],
+      "tags": [
+        "voiceforge",
+        "vf_lab_scene",
+        "t5"
+      ],
+      "created_at": "2027-01-02T00:11:51.140348+00:00",
+      "metadata": {}
+    },
+    {
+      "asset_id": "audio:ca46dda18a38f14d",
+      "kind": "audio",
+      "path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t2.wav",
+      "sha256": "ca46dda18a38f14dfc586485cc4708fb5659cd3c63d1c81d28a726e59ccf8d0a",
+      "size_bytes": 207644,
+      "license": "Apache-2.0",
+      "model_id": "hexgrad/Kokoro-82M",
+      "model_version": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "dependencies": [],
+      "tags": [
+        "voiceforge",
+        "vf_lab_scene",
+        "t2"
+      ],
+      "created_at": "2027-01-02T00:11:51.136863+00:00",
+      "metadata": {}
+    },
+    {
+      "asset_id": "audio:d843f313a49aa5a8",
+      "kind": "audio",
+      "path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t6.wav",
+      "sha256": "d843f313a49aa5a808040ef29f00b2810c9c2a8c8dd9743ff90cb06f0c02880d",
+      "size_bytes": 226844,
+      "license": "Apache-2.0",
+      "model_id": "hexgrad/Kokoro-82M",
+      "model_version": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "dependencies": [],
+      "tags": [
+        "voiceforge",
+        "vf_lab_scene",
+        "t6"
+      ],
+      "created_at": "2027-01-02T00:11:51.141142+00:00",
+      "metadata": {}
+    }
+  ]
+}

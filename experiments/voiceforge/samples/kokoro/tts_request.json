@@ -1,0 +1,104 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.0,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "puck_std",
+      "voice_id": "am_puck",
+      "narration": "Hello! Welcome back to Render Sandbox. Today, we're exploring how artificial intelligence can understand language, produce natural speech and communicate ideas. But here's an interesting question: can a computer sound expressive without sacrificing clarity?",
+      "pause_after": 0.0
+    },
+    {
+      "id": "puck_std_rep",
+      "voice_id": "am_puck",
+      "narration": "Hello! Welcome back to Render Sandbox. Today, we're exploring how artificial intelligence can understand language, produce natural speech and communicate ideas. But here's an interesting question: can a computer sound expressive without sacrificing clarity?",
+      "pause_after": 0.0
+    },
+    {
+      "id": "heart_std",
+      "voice_id": "af_heart",
+      "narration": "Hello! Welcome back to Render Sandbox. Today, we're exploring how artificial intelligence can understand language, produce natural speech and communicate ideas. But here's an interesting question: can a computer sound expressive without sacrificing clarity?",
+      "pause_after": 0.0
+    },
+    {
+      "id": "heart_std_rep",
+      "voice_id": "af_heart",
+      "narration": "Hello! Welcome back to Render Sandbox. Today, we're exploring how artificial intelligence can understand language, produce natural speech and communicate ideas. But here's an interesting question: can a computer sound expressive without sacrificing clarity?",
+      "pause_after": 0.0
+    },
+    {
+      "id": "puck_s1_bilabial",
+      "voice_id": "am_puck",
+      "narration": "Peter bought a blue balloon.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "heart_s1_bilabial",
+      "voice_id": "af_heart",
+      "narration": "Peter bought a blue balloon.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "puck_s2_technical",
+      "voice_id": "am_puck",
+      "narration": "Mathematics, computational graphics and artificial intelligence.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "heart_s2_technical",
+      "voice_id": "af_heart",
+      "narration": "Mathematics, computational graphics and artificial intelligence.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "puck_s3_exclaim",
+      "voice_id": "am_puck",
+      "narration": "Really? That's incredible!",
+      "pause_after": 0.0
+    },
+    {
+      "id": "heart_s3_exclaim",
+      "voice_id": "af_heart",
+      "narration": "Really? That's incredible!",
+      "pause_after": 0.0
+    },
+    {
+      "id": "puck_s4_intonation",
+      "voice_id": "am_puck",
+      "narration": "I don't think that's quite right.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "heart_s4_intonation",
+      "voice_id": "af_heart",
+      "narration": "I don't think that's quite right.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "puck_s5_pacing",
+      "voice_id": "am_puck",
+      "narration": "Let's try again, slowly.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "heart_s5_pacing",
+      "voice_id": "af_heart",
+      "narration": "Let's try again, slowly.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "pron_raw",
+      "voice_id": "am_puck",
+      "narration": "Kavi and Mira measured CreatorOS audio at minus fourteen point five LUFS and checked every viseme.",
+      "pause_after": 0.0
+    },
+    {
+      "id": "pron_patched",
+      "voice_id": "am_puck",
+      "narration": "[Kavi](/k\u02c8\u0251vi/) and [Mira](/m\u02c8i\u0279\u0259/) measured [CreatorOS](/k\u0279i\u02c8AT\u025aO\u02cc\u025bs/) audio at minus fourteen point five [LUFS](/l\u02c8\u028cfs/) and checked every [viseme](/v\u02c8Izim/).",
+      "pause_after": 0.0
+    }
+  ]
+}

@@ -6,12 +6,23 @@ import argparse
 import gc
 import json
 import os
+import resource
 import sys
+import time
 from pathlib import Path
+
+os.environ.setdefault("HF_HUB_OFFLINE", "1")
+os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
 
 import numpy as np
 import soundfile as sf
 import torch
+
+
+def _peak_rss_mb() -> float:
+    raw = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+    # macOS reports ru_maxrss in bytes; Linux reports kilobytes.
+    return round(raw / (1024 * 1024) if sys.platform == "darwin" else raw / 1024, 2)
 
 
 def synthesize_segments(manifest_path: Path, out_dir: Path, device: str) -> None:
@@ -25,17 +36,25 @@ def synthesize_segments(manifest_path: Path, out_dir: Path, device: str) -> None
     segments = data["segments"]
 
     out_dir.mkdir(parents=True, exist_ok=True)
+    t_load0 = time.perf_counter()
     pipeline = KPipeline(lang_code=lang_code, device=device, repo_id="hexgrad/Kokoro-82M")
+    load_s = round(time.perf_counter() - t_load0, 3)
     sr = 24_000
 
     results = []
+    t_gen0 = time.perf_counter()
     for seg in segments:
         seg_id = seg["id"]
         text = seg["narration"].strip()
+        seg_voice = str(seg.get("voice_id") or voice)
         seg_speed = float(seg.get("speed", speed))
         pause_after = float(seg.get("pause_after", 0.35))
+        t_s0 = time.perf_counter()
         chunks: list[np.ndarray] = []
-        for _, _, audio in pipeline(text, voice=voice, speed=seg_speed):
+        phonemes_list: list[str] = []
+        for _, ps, audio in pipeline(text, voice=seg_voice, speed=seg_speed):
+            if ps:
+                phonemes_list.append(str(ps))
             if audio is None:
                 continue
             arr = audio.detach().cpu().numpy() if hasattr(audio, "detach") else np.asarray(audio)
@@ -43,6 +62,7 @@ def synthesize_segments(manifest_path: Path, out_dir: Path, device: str) -> None
         if not chunks:
             raise RuntimeError(f"Kokoro returned empty audio for segment {seg_id}")
         wav = np.concatenate(chunks)
+        seg_gen_s = round(time.perf_counter() - t_s0, 3)
 
         # Gentle 15ms fade-in/out to eliminate clicks at segment boundaries
         fade = min(int(sr * 0.015), len(wav) // 4)
@@ -68,23 +88,32 @@ def synthesize_segments(manifest_path: Path, out_dir: Path, device: str) -> None
         results.append(
             {
                 "id": seg_id,
+                "voice_id": seg_voice,
                 "wav_path": str(wav_path),
                 "sample_rate": sr,
                 "duration": round(len(wav) / sr, 4),
+                "gen_seconds": seg_gen_s,
                 "peak_amp": round(float(np.max(np.abs(wav))), 4),
+                "phonemes": " ".join(phonemes_list),
+                "text": text,
             }
         )
 
+    gen_s = round(time.perf_counter() - t_gen0, 3)
     summary_path = out_dir / "tts_manifest.json"
     summary_path.write_text(
         json.dumps(
             {
                 "provider": "kokoro",
                 "model": "hexgrad/Kokoro-82M",
+                "model_version": "f3ff3571791e39611d31c381e3a41a3af07b4987",
                 "license": "Apache-2.0",
                 "voice_id": voice,
                 "device": device,
                 "speed": speed,
+                "load_seconds": load_s,
+                "gen_seconds": gen_s,
+                "peak_rss_mb": _peak_rss_mb(),
                 "segments": results,
             },
             indent=2,

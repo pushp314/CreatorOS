@@ -1,0 +1,81 @@
+{
+  "provider": "kokoro",
+  "model": "hexgrad/Kokoro-82M",
+  "model_version": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "license": "Apache-2.0",
+  "voice_id": "am_puck",
+  "device": "mps",
+  "speed": 1.01,
+  "load_seconds": 4.509,
+  "gen_seconds": 5.641,
+  "peak_rss_mb": 796.09,
+  "segments": [
+    {
+      "id": "s1",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/edu_lab/tts/s1.wav",
+      "sample_rate": 24000,
+      "duration": 8.58,
+      "gen_seconds": 1.929,
+      "peak_amp": 0.71,
+      "phonemes": "d\u0259f\u02c8\u0254lt t\u02c8\u025bkst t\u0259 sp\u02c8i\u02a7 w\u028cz k\u02c8\u0254l\u026a\u014b m\u02c8i\u0279\u0259 m\u02c8I\u0279\u0259, \u00e6nd k\u02c8\u0251vi k\u02c8Avi. w\u02cci b\u02c8\u026alt v\u02ccYsf\u02c8\u0254\u0279\u02a4 \u00e6nd k\u0279i\u02c8AT\u025a \u02ccO\u02cc\u025bs k\u02c8\u0254\u0279 t\u0259 f\u02c8\u026aks \u00f0\u02c8\u00e6t l\u02c8Ok\u0259li.",
+      "text": "Default text to speech was calling [Mira](/m\u02c8i\u0279\u0259/) Myra, and [Kavi](/k\u02c8\u0251vi/) Cavy. We built [VoiceForge](/v\u02ccYsf\u02c8\u0254\u0279\u02a4/) and [CreatorOS](/k\u0279i\u02c8AT\u025a \u02ccO\u02cc\u025bs/) Core to fix that locally."
+    },
+    {
+      "id": "s2",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/edu_lab/tts/s2.wav",
+      "sample_rate": 24000,
+      "duration": 12.605,
+      "gen_seconds": 0.795,
+      "peak_amp": 0.71,
+      "phonemes": "t\u02c8\u025bkst t\u02c8\u025c\u0279nz \u02c8\u026antu f\u02c8On\u02ccimz, \u00f0\u02c8\u025bn \u02c8\u026antu w\u02c8Avf\u02cc\u0254\u0279mz \u02cc\u0254n \u02c8\u00e6p\u1d4al \u02c8\u025bm f\u02c8\u0254\u0279. k\u0259k\u02c8\u0254\u0279O \u0279\u02c8\u00e6n \u00e6t z\u02c8\u026a\u0279O pYnt w\u02c8\u028cn s\u02c8\u026aks \u0279\u02c8i\u1d4al t\u02c8Im f\u02c8\u00e6kt\u0259\u0279, w\u02ccIl kj\u02c8uw\u02c8\u025bn \u03b8\u0279\u02c8i t\u02c8i t\u02c8i \u02c8\u025bs t\u02c8\u028ak t\u02c8u pYnt f\u02c8Iv s\u02c8\u026aks.",
+      "text": "Text turns into phonemes, then into waveforms on Apple M4. Kokoro ran at 0.16 real time factor, while Qwen three T T S took 2.56."
+    },
+    {
+      "id": "s3",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/edu_lab/tts/s3.wav",
+      "sample_rate": 24000,
+      "duration": 11.855,
+      "gen_seconds": 0.729,
+      "peak_amp": 0.71,
+      "phonemes": "k\u0279i\u02c8AT\u025a \u02ccO\u02cc\u025bs k\u02c8\u0254\u0279 l\u02c8\u0251ks k\u02c8\u0251vi t\u028a \u02ccA\u02c8\u025bmp\u02cc\u028ck \u00e6nd m\u02c8i\u0279\u0259 t\u0259 \u02c8\u00e6f h\u02c8\u0251\u0279t, w\u026a\u00f0 \u02c8\u026anlIn f\u02c8On\u02ccim \u02c8Ov\u0259\u0279\u0279\u02ccIdz d\u0279\u02c8\u0251p\u026a\u014b p\u0279\u0259n\u02cc\u028cnsi\u02c8A\u0283\u0259n \u02c8\u025b\u0279\u0259\u0279 f\u0279\u028cm z\u02c8\u026a\u0279O pYnt f\u02c8Iv s\u02c8\u026aks t\u0259 z\u02c8\u026a\u0279O pYnt \u03b8\u0279\u02c8i \u02c8At.",
+      "text": "[CreatorOS](/k\u0279i\u02c8AT\u025a \u02ccO\u02cc\u025bs/) Core locks [Kavi](/k\u02c8\u0251vi/) to am_puck and [Mira](/m\u02c8i\u0279\u0259/) to af_heart, with inline phoneme overrides dropping pronunciation error from 0.56 to 0.38."
+    },
+    {
+      "id": "s4",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/edu_lab/tts/s4.wav",
+      "sample_rate": 24000,
+      "duration": 11.305,
+      "gen_seconds": 0.706,
+      "peak_amp": 0.71,
+      "phonemes": "w\u02cci n\u02c8\u025bv\u0259\u0279 f\u02c8Ak \u0259m\u02c8O\u0283\u0259n w\u026a\u00f0 p\u02c8\u026a\u02a7 \u0283\u02c8\u026afts. k\u0259k\u02c8\u0254\u0279O j\u02c8uz\u1d7bz f\u0279\u02c8Az\u026a\u014b \u02c8Onli, w\u02ccIl kj\u02c8uw\u02c8\u025bn \u03b8\u0279\u02c8i t\u02c8i t\u02c8i \u02c8\u025bs n\u02c8AT\u026avli st\u02c8\u026a\u0279z \u02c8\u0254l t\u02c8\u025bn m\u02c8udz j\u02c8uz\u026a\u014b t\u02c8\u025bkst \u026anst\u0279\u02c8\u028ck\u0283\u0259nz.",
+      "text": "We never fake emotion with pitch shifts. Kokoro uses phrasing only, while Qwen three T T S natively steers all ten moods using text instructions."
+    },
+    {
+      "id": "s5",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/edu_lab/tts/s5.wav",
+      "sample_rate": 24000,
+      "duration": 10.48,
+      "gen_seconds": 0.698,
+      "peak_amp": 0.71,
+      "phonemes": "\u02c8\u025bv\u0259\u0279i d\u02c8I\u0259l\u02cc\u0254\u0261 \u0259v\u02c8\u025bnt fl\u02c8Oz \u03b8\u0279u w\u02c8\u028cn \u0283\u02c8\u025b\u0279d k\u02c8\u0254\u0279 t\u02c8Iml\u02ccIn \u02c8\u026antu n\u02c8In \u02c8ispik \u02cc\u025bn\u02a4\u02c8i v\u02c8Izimz, k\u02c8ip\u026a\u014b l\u02c8\u026as\u0259n\u026a\u014b m\u02c8W\u03b8s kl\u02c8Ozd w\u026a\u00f0 z\u02c8\u026a\u0279O sp\u02c8i\u02a7 \u02c8Ov\u0259\u0279l\u02cc\u00e6p.",
+      "text": "Every dialogue event flows through one shared Core timeline into nine [espeak-ng](/\u02c8ispik \u02cc\u025bn\u02a4\u02c8i/) [visemes](/v\u02c8Izimz/), keeping listening mouths closed with zero speech overlap."
+    },
+    {
+      "id": "s6",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/edu_lab/tts/s6.wav",
+      "sample_rate": 24000,
+      "duration": 12.175,
+      "gen_seconds": 0.728,
+      "peak_amp": 0.71,
+      "phonemes": "\u02ccW\u0259\u0279 l\u02c8\u00e6b\u0279\u0259t\u02cc\u0254\u0279i s\u02c8in m\u02c8\u00e6st\u0259\u0279d kl\u02c8inli \u00e6t m\u02c8In\u0259s f\u02cc\u0254\u0279t\u02c8in pYnt n\u02c8In l\u02c8\u028cfs \u00e6nd m\u02c8In\u0259s t\u02c8u pYnt \u03b8\u0279\u02c8i d\u02c8\u025bs\u0259b\u1d4alz t\u0279\u02c8u p\u02c8ik. f\u02c8\u028al hj\u02c8um\u0259n l\u02c8\u026as\u0259n\u026a\u014b \u0279\u0259vj\u02c8u \u026az st\u02c8\u026al p\u02c8\u025bnd\u026a\u014b b\u0259f\u02c8\u0254\u0279 f\u02c8In\u1d4al l\u02c8\u0251k.",
+      "text": "Our laboratory scene mastered cleanly at -14.9 [LUFS](/l\u02c8\u028cfs/) and -2.3 decibels true peak. Full human listening review is still pending before final lock."
+    }
+  ],
+  "elapsed_seconds": 22.98
+}

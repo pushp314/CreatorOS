@@ -1,0 +1,103 @@
+{
+  "provider": "kokoro",
+  "model": "hexgrad/Kokoro-82M",
+  "model_version": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "license": "Apache-2.0",
+  "voice_id": "am_puck",
+  "device": "mps",
+  "speed": 1.0,
+  "load_seconds": 4.513,
+  "gen_seconds": 5.644,
+  "peak_rss_mb": 707.47,
+  "segments": [
+    {
+      "id": "t1",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t1.wav",
+      "sample_rate": 24000,
+      "duration": 7.6,
+      "gen_seconds": 1.926,
+      "peak_amp": 0.71,
+      "phonemes": "w\u02c8\u025blk\u0259m \u026ans\u02c8Id \u00f0\u0259 k\u0279i\u02c8AT\u025a \u02ccO\u02cc\u025bs l\u02c8\u00e6b\u0279\u0259t\u02cc\u0254\u0279i! t\u0259d\u02c8A m\u02c8i\u0279\u0259 \u00e6nd \u02ccI \u0251\u0279 t\u02c8\u025bst\u026a\u014b v\u02ccYsf\u02c8\u0254\u0279\u02a4, \u02ccW\u0259\u0279 n\u02c8u l\u02c8Ok\u0259l sp\u02c8i\u02a7 s\u02c8\u026ast\u0259m.",
+      "text": "Welcome inside the [CreatorOS](/k\u0279i\u02c8AT\u025a \u02ccO\u02cc\u025bs/) Laboratory! Today [Mira](/m\u02c8i\u0279\u0259/) and I are testing [VoiceForge](/v\u02ccYsf\u02c8\u0254\u0279\u02a4/), our new local speech system."
+    },
+    {
+      "id": "t2",
+      "voice_id": "af_heart",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t2.wav",
+      "sample_rate": 24000,
+      "duration": 4.325,
+      "gen_seconds": 0.486,
+      "peak_amp": 0.6745,
+      "phonemes": "w\u02c8At, w\u02ccI \u0279ib\u02c8\u026ald sp\u02c8i\u02a7 w\u02cc\u025bn t\u02c8\u025bkst t\u0259 sp\u02c8i\u02a7 \u02cc\u0254l\u0279\u02c8\u025bdi w\u02c8\u025c\u0279kt b\u0259f\u02c8\u0254\u0279?",
+      "text": "Wait, why rebuild speech when text to speech already worked before?"
+    },
+    {
+      "id": "t3",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t3.wav",
+      "sample_rate": 24000,
+      "duration": 11.45,
+      "gen_seconds": 0.756,
+      "peak_amp": 0.71,
+      "phonemes": "sp\u02c8id w\u02c8\u028cz\u1d4ant \u026an\u02c8\u028cf! d\u0259f\u02c8\u0254lt k\u0259k\u02c8\u0254\u0279O m\u02cc\u026asp\u0279\u0259n\u02c8Wnst b\u02c8O\u03b8 \u02ccW\u0259\u0279 n\u02c8Amz \u00e6nd b\u02c8\u0251\u02a7t \u02c8\u00e6k\u0279\u0259n\u02cc\u026amz. pl\u02c8\u028cs wi n\u02c8id\u1d7bd w\u02c8\u028cn \u0283\u02c8\u025b\u0279d t\u02c8Iml\u02ccIn t\u02c8I\u026a\u014b v\u02c8Ys\u1d7bz, v\u02c8Izimz, \u00e6nd k\u02c8\u00e6p\u0283\u0259nz t\u0259\u0261\u02c8\u025b\u00f0\u0259\u0279.",
+      "text": "Speed wasn't enough! Default Kokoro mispronounced both our names and botched acronyms. Plus we needed one shared timeline tying voices, [visemes](/v\u02c8Izimz/), and captions together."
+    },
+    {
+      "id": "t4",
+      "voice_id": "af_heart",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t4.wav",
+      "sample_rate": 24000,
+      "duration": 5.55,
+      "gen_seconds": 0.435,
+      "peak_amp": 0.6498,
+      "phonemes": "h\u02c8Old \u02cc\u0254n, \u02ccIm l\u02c8\u0254st. h\u02ccW d\u02c8u ju f\u02c8\u026aks p\u0279\u0259n\u02cc\u028cnsi\u02c8A\u0283\u0259n w\u026a\u00f0\u02c8Wt d\u02c8WnlOd\u026a\u014b \u0250 \u02a4\u02c8I\u0259nt m\u02c8\u0251d\u1d4al?",
+      "text": "Hold on, I'm lost. How do you fix pronunciation without downloading a giant model?"
+    },
+    {
+      "id": "t5",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t5.wav",
+      "sample_rate": 24000,
+      "duration": 10.35,
+      "gen_seconds": 0.702,
+      "peak_amp": 0.71,
+      "phonemes": "s\u02c8\u026amp\u0259l! w\u02cci f\u02c8id \u026a\u0261z\u02c8\u00e6kt f\u02c8On\u02ccim s\u02c8\u026amb\u1d4alz \u0279\u02c8It \u02c8\u026antu k\u0259k\u02c8\u0254\u0279O f\u0254\u0279 n\u02c8Amz l\u02c8Ik m\u02c8i\u0279\u0259 \u00e6nd k\u02c8\u0251vi, w\u02ccIl k\u02c8ip\u026a\u014b kl\u02c8in k\u02c8\u00e6p\u0283\u0259nz \u02cc\u0254n sk\u0279\u02c8in. z\u02c8\u026a\u0279O \u02c8\u025bkst\u0279\u0259 w\u02c8Ats.",
+      "text": "Simple! We feed exact phoneme symbols right into Kokoro for names like [Mira](/m\u02c8i\u0279\u0259/) and [Kavi](/k\u02c8\u0251vi/), while keeping clean captions on screen. Zero extra weights."
+    },
+    {
+      "id": "t6",
+      "voice_id": "af_heart",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t6.wav",
+      "sample_rate": 24000,
+      "duration": 4.725,
+      "gen_seconds": 0.388,
+      "peak_amp": 0.6168,
+      "phonemes": "\u02c8O, n\u02c8W \u02ccI \u0261\u025bt \u026at! \u02cc\u00e6nd w\u02ccIl ju t\u02c8\u0254k, mI m\u02c8W\u03b8 st\u02c8Az l\u02c8\u0251kt \u02cc\u028cnt\u02c8\u026al mI t\u02c8\u025c\u0279n?",
+      "text": "Oh, now I get it! And while you talk, my mouth stays locked until my turn?"
+    },
+    {
+      "id": "t7",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t7.wav",
+      "sample_rate": 24000,
+      "duration": 8.325,
+      "gen_seconds": 0.541,
+      "peak_amp": 0.71,
+      "phonemes": "\u026a\u0261z\u02c8\u00e6ktli! z\u02c8\u026a\u0279O \u02c8Ov\u0259\u0279l\u02cc\u00e6p, n\u02c8\u00e6\u02a7\u0259\u0279\u1d4al p\u02c8\u0254z\u1d7bz, l\u02c8Wdn\u0259s n\u02cc\u026a\u0279 m\u02c8In\u0259s f\u02cc\u0254\u0279t\u02c8in p\u02c8Ynt \u02c8At l\u02c8\u028cfs, \u02c8\u0254l fl\u02c8O\u026a\u014b \u03b8\u0279u k\u0279i\u02c8AT\u025a \u02ccO\u02cc\u025bs k\u02c8\u0254\u0279.",
+      "text": "Exactly! Zero overlap, natural pauses, loudness near minus fourteen point eight [LUFS](/l\u02c8\u028cfs/), all flowing through [CreatorOS](/k\u0279i\u02c8AT\u025a \u02ccO\u02cc\u025bs/) Core."
+    },
+    {
+      "id": "t8",
+      "voice_id": "af_heart",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/voiceforge/lab_scene/tts_kokoro_a/t8.wav",
+      "sample_rate": 24000,
+      "duration": 3.775,
+      "gen_seconds": 0.351,
+      "peak_amp": 0.6919,
+      "phonemes": "n\u02c8W wi s\u02c8Wnd l\u02c8Ik \u0250 \u0279\u02c8i\u1d4al l\u02c8\u00e6b t\u02c8im. n\u02c8Is w\u02c8\u025c\u0279k, k\u02c8\u0251vi!",
+      "text": "Now we sound like a real lab team. Nice work, [Kavi](/k\u02c8\u0251vi/)!"
+    }
+  ],
+  "elapsed_seconds": 22.989
+}

@@ -1,0 +1,123 @@
+1
+00:00:00,380 --> 00:00:03,050
+Kavi: Welcome inside the CreatorOS Laboratory!
+
+2
+00:00:03,510 --> 00:00:04,510
+Today Mira and I are
+
+3
+00:00:04,510 --> 00:00:06,410
+testing VoiceForge, our new local
+
+4
+00:00:06,410 --> 00:00:07,130
+speech system.
+
+5
+00:00:08,200 --> 00:00:10,250
+Mira: Wait, why rebuild speech when
+
+6
+00:00:10,250 --> 00:00:11,590
+text to speech already worked
+
+7
+00:00:11,590 --> 00:00:12,010
+before?
+
+8
+00:00:12,745 --> 00:00:15,015
+Kavi: Speed wasn't enough! Default Kokoro
+
+9
+00:00:15,015 --> 00:00:17,035
+mispronounced both our names and
+
+10
+00:00:17,035 --> 00:00:19,095
+botched acronyms. Plus we needed
+
+11
+00:00:19,095 --> 00:00:21,335
+one shared timeline tying voices,
+
+12
+00:00:21,335 --> 00:00:23,115
+visemes, and captions together.
+
+13
+00:00:24,435 --> 00:00:26,545
+Mira: Hold on, I'm lost. How
+
+14
+00:00:26,545 --> 00:00:28,265
+do you fix pronunciation without
+
+15
+00:00:28,265 --> 00:00:29,405
+downloading a giant model?
+
+16
+00:00:30,205 --> 00:00:32,355
+Kavi: Simple! We feed exact phoneme
+
+17
+00:00:32,355 --> 00:00:34,115
+symbols right into Kokoro for
+
+18
+00:00:34,115 --> 00:00:35,575
+names like Mira and Kavi,
+
+19
+00:00:35,875 --> 00:00:37,515
+while keeping clean captions on
+
+20
+00:00:37,515 --> 00:00:39,595
+screen. Zero extra weights.
+
+21
+00:00:40,775 --> 00:00:42,065
+Mira: Oh, now I get it!
+
+22
+00:00:42,285 --> 00:00:43,405
+And while you talk, my
+
+23
+00:00:43,405 --> 00:00:44,765
+mouth stays locked until my
+
+24
+00:00:44,765 --> 00:00:44,985
+turn?
+
+25
+00:00:45,720 --> 00:00:48,490
+Kavi: Exactly! Zero overlap, natural pauses,
+
+26
+00:00:48,490 --> 00:00:50,450
+loudness near minus fourteen point
+
+27
+00:00:50,450 --> 00:00:52,170
+eight LUFS, all flowing through
+
+28
+00:00:52,170 --> 00:00:53,210
+CreatorOS Core.
+
+29
+00:00:54,265 --> 00:00:55,575
+Mira: Now we sound like a
+
+30
+00:00:55,575 --> 00:00:57,275
+real lab team. Nice work,
+
+31
+00:00:57,275 --> 00:00:57,930
+Kavi!
