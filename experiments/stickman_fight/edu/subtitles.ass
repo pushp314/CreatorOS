@@ -1,0 +1,217 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,50,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:00.40,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} built a fifteen-second
+Dialogue: 0,0:00:00.40,0:00:00.62,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}built{\r} a fifteen-second
+Dialogue: 0,0:00:00.62,0:00:00.90,Default,,0,0,0,,We built {\c&H0064D5FF&\fscx108\fscy108}a{\r} fifteen-second
+Dialogue: 0,0:00:00.90,0:00:01.58,Default,,0,0,0,,We built a {\c&H0064D5FF&\fscx108\fscy108}fifteen-second{\r}
+Dialogue: 0,0:00:01.60,0:00:02.30,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}two-stickman{\r} anime fight
+Dialogue: 0,0:00:02.30,0:00:02.60,Default,,0,0,0,,two-stickman {\c&H0064D5FF&\fscx108\fscy108}anime{\r} fight
+Dialogue: 0,0:00:02.60,0:00:03.00,Default,,0,0,0,,two-stickman anime {\c&H0064D5FF&\fscx108\fscy108}fight{\r}
+Dialogue: 0,0:00:03.02,0:00:03.44,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}combining{\r} local Flux two
+Dialogue: 0,0:00:03.44,0:00:03.86,Default,,0,0,0,,combining {\c&H0064D5FF&\fscx108\fscy108}local{\r} Flux two
+Dialogue: 0,0:00:03.86,0:00:04.14,Default,,0,0,0,,combining local {\c&H0064D5FF&\fscx108\fscy108}Flux{\r} two
+Dialogue: 0,0:00:04.14,0:00:04.52,Default,,0,0,0,,combining local Flux {\c&H0064D5FF&\fscx108\fscy108}two{\r}
+Dialogue: 0,0:00:04.54,0:00:04.94,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Klein{\r} four-B images with
+Dialogue: 0,0:00:04.94,0:00:05.34,Default,,0,0,0,,Klein {\c&H0064D5FF&\fscx108\fscy108}four-B{\r} images with
+Dialogue: 0,0:00:05.34,0:00:05.62,Default,,0,0,0,,Klein four-B {\c&H0064D5FF&\fscx108\fscy108}images{\r} with
+Dialogue: 0,0:00:05.62,0:00:06.04,Default,,0,0,0,,Klein four-B images {\c&H0064D5FF&\fscx108\fscy108}with{\r}
+Dialogue: 0,0:00:06.06,0:00:06.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}procedural{\r} two-bone IK
+Dialogue: 0,0:00:06.48,0:00:07.06,Default,,0,0,0,,procedural {\c&H0064D5FF&\fscx108\fscy108}two-bone{\r} IK
+Dialogue: 0,0:00:07.06,0:00:07.62,Default,,0,0,0,,procedural two-bone {\c&H0064D5FF&\fscx108\fscy108}IK{\r}
+Dialogue: 0,0:00:07.64,0:00:08.64,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}animation,{\r} solving missing
+Dialogue: 0,0:00:08.64,0:00:08.78,Default,,0,0,0,,animation, {\c&H0064D5FF&\fscx108\fscy108}solving{\r} missing
+Dialogue: 0,0:00:08.78,0:00:09.16,Default,,0,0,0,,animation, solving {\c&H0064D5FF&\fscx108\fscy108}missing{\r}
+Dialogue: 0,0:00:09.18,0:00:09.54,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}local{\r} video models.
+Dialogue: 0,0:00:09.54,0:00:09.82,Default,,0,0,0,,local {\c&H0064D5FF&\fscx108\fscy108}video{\r} models.
+Dialogue: 0,0:00:09.82,0:00:10.24,Default,,0,0,0,,local video {\c&H0064D5FF&\fscx108\fscy108}models.{\r}
+Dialogue: 0,0:00:11.22,0:00:11.76,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}No{\r} local video diffusion
+Dialogue: 0,0:00:11.76,0:00:12.04,Default,,0,0,0,,No {\c&H0064D5FF&\fscx108\fscy108}local{\r} video diffusion
+Dialogue: 0,0:00:12.04,0:00:12.32,Default,,0,0,0,,No local {\c&H0064D5FF&\fscx108\fscy108}video{\r} diffusion
+Dialogue: 0,0:00:12.32,0:00:12.76,Default,,0,0,0,,No local video {\c&H0064D5FF&\fscx108\fscy108}diffusion{\r}
+Dialogue: 0,0:00:12.78,0:00:13.04,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}weights{\r} are cached on
+Dialogue: 0,0:00:13.04,0:00:13.28,Default,,0,0,0,,weights {\c&H0064D5FF&\fscx108\fscy108}are{\r} cached on
+Dialogue: 0,0:00:13.28,0:00:13.54,Default,,0,0,0,,weights are {\c&H0064D5FF&\fscx108\fscy108}cached{\r} on
+Dialogue: 0,0:00:13.54,0:00:13.68,Default,,0,0,0,,weights are cached {\c&H0064D5FF&\fscx108\fscy108}on{\r}
+Dialogue: 0,0:00:13.70,0:00:13.88,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}this{\r} Mac, and earlier
+Dialogue: 0,0:00:13.88,0:00:14.14,Default,,0,0,0,,this {\c&H0064D5FF&\fscx108\fscy108}Mac,{\r} and earlier
+Dialogue: 0,0:00:14.14,0:00:14.40,Default,,0,0,0,,this Mac, {\c&H0064D5FF&\fscx108\fscy108}and{\r} earlier
+Dialogue: 0,0:00:14.40,0:00:14.74,Default,,0,0,0,,this Mac, and {\c&H0064D5FF&\fscx108\fscy108}earlier{\r}
+Dialogue: 0,0:00:14.76,0:00:15.20,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}remote{\r} tests warped combat
+Dialogue: 0,0:00:15.20,0:00:15.60,Default,,0,0,0,,remote {\c&H0064D5FF&\fscx108\fscy108}tests{\r} warped combat
+Dialogue: 0,0:00:15.60,0:00:16.00,Default,,0,0,0,,remote tests {\c&H0064D5FF&\fscx108\fscy108}warped{\r} combat
+Dialogue: 0,0:00:16.00,0:00:16.34,Default,,0,0,0,,remote tests warped {\c&H0064D5FF&\fscx108\fscy108}combat{\r}
+Dialogue: 0,0:00:16.36,0:00:17.05,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}limbs.{\r}
+Dialogue: 0,0:00:17.50,0:00:17.56,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Hybrid{\r} rendering stays
+Dialogue: 0,0:00:17.50,0:00:17.86,Default,,0,0,0,,Hybrid {\c&H0064D5FF&\fscx108\fscy108}rendering{\r} stays
+Dialogue: 0,0:00:17.86,0:00:18.30,Default,,0,0,0,,Hybrid rendering {\c&H0064D5FF&\fscx108\fscy108}stays{\r}
+Dialogue: 0,0:00:18.32,0:00:18.94,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}crisp,{\r} fast, and free.
+Dialogue: 0,0:00:18.94,0:00:19.20,Default,,0,0,0,,crisp, {\c&H0064D5FF&\fscx108\fscy108}fast,{\r} and free.
+Dialogue: 0,0:00:19.20,0:00:19.40,Default,,0,0,0,,crisp, fast, {\c&H0064D5FF&\fscx108\fscy108}and{\r} free.
+Dialogue: 0,0:00:19.40,0:00:19.73,Default,,0,0,0,,crisp, fast, and {\c&H0064D5FF&\fscx108\fscy108}free.{\r}
+Dialogue: 0,0:00:20.65,0:00:21.16,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Flux{\r} two paints the
+Dialogue: 0,0:00:21.16,0:00:21.48,Default,,0,0,0,,Flux {\c&H0064D5FF&\fscx108\fscy108}two{\r} paints the
+Dialogue: 0,0:00:21.48,0:00:21.70,Default,,0,0,0,,Flux two {\c&H0064D5FF&\fscx108\fscy108}paints{\r} the
+Dialogue: 0,0:00:21.70,0:00:21.92,Default,,0,0,0,,Flux two paints {\c&H0064D5FF&\fscx108\fscy108}the{\r}
+Dialogue: 0,0:00:21.94,0:00:22.16,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}dusk{\r} arena and clash
+Dialogue: 0,0:00:22.16,0:00:22.56,Default,,0,0,0,,dusk {\c&H0064D5FF&\fscx108\fscy108}arena{\r} and clash
+Dialogue: 0,0:00:22.56,0:00:22.90,Default,,0,0,0,,dusk arena {\c&H0064D5FF&\fscx108\fscy108}and{\r} clash
+Dialogue: 0,0:00:22.90,0:00:23.20,Default,,0,0,0,,dusk arena and {\c&H0064D5FF&\fscx108\fscy108}clash{\r}
+Dialogue: 0,0:00:23.22,0:00:23.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}keyframe{\r} once.
+Dialogue: 0,0:00:23.68,0:00:24.38,Default,,0,0,0,,keyframe {\c&H0064D5FF&\fscx108\fscy108}once.{\r}
+Dialogue: 0,0:00:24.56,0:00:24.78,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Python{\r} then calculates
+Dialogue: 0,0:00:24.78,0:00:25.16,Default,,0,0,0,,Python {\c&H0064D5FF&\fscx108\fscy108}then{\r} calculates
+Dialogue: 0,0:00:25.16,0:00:25.60,Default,,0,0,0,,Python then {\c&H0064D5FF&\fscx108\fscy108}calculates{\r}
+Dialogue: 0,0:00:25.62,0:00:26.10,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}every{\r} arm, leg, headband,
+Dialogue: 0,0:00:26.10,0:00:26.84,Default,,0,0,0,,every {\c&H0064D5FF&\fscx108\fscy108}arm,{\r} leg, headband,
+Dialogue: 0,0:00:26.84,0:00:27.00,Default,,0,0,0,,every arm, {\c&H0064D5FF&\fscx108\fscy108}leg,{\r} headband,
+Dialogue: 0,0:00:27.00,0:00:27.58,Default,,0,0,0,,every arm, leg, {\c&H0064D5FF&\fscx108\fscy108}headband,{\r}
+Dialogue: 0,0:00:27.82,0:00:27.94,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}weapon{\r} smear, spark, and
+Dialogue: 0,0:00:27.94,0:00:28.72,Default,,0,0,0,,weapon {\c&H0064D5FF&\fscx108\fscy108}smear,{\r} spark, and
+Dialogue: 0,0:00:28.72,0:00:28.84,Default,,0,0,0,,weapon smear, {\c&H0064D5FF&\fscx108\fscy108}spark,{\r} and
+Dialogue: 0,0:00:28.84,0:00:28.92,Default,,0,0,0,,weapon smear, spark, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:28.92,0:00:29.42,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}hit-stop{\r} frame
+Dialogue: 0,0:00:29.42,0:00:29.70,Default,,0,0,0,,hit-stop {\c&H0064D5FF&\fscx108\fscy108}frame{\r}
+Dialogue: 0,0:00:29.72,0:00:30.58,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}mathematically.{\r}
+Dialogue: 0,0:00:31.54,0:00:31.98,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} reused CreatorOS
+Dialogue: 0,0:00:31.98,0:00:32.38,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}reused{\r} CreatorOS
+Dialogue: 0,0:00:32.38,0:00:33.18,Default,,0,0,0,,We reused {\c&H0064D5FF&\fscx108\fscy108}CreatorOS{\r}
+Dialogue: 0,0:00:33.20,0:00:33.76,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}analytical{\r} two-bone IK,
+Dialogue: 0,0:00:33.76,0:00:34.33,Default,,0,0,0,,analytical {\c&H0064D5FF&\fscx108\fscy108}two-bone{\r} IK,
+Dialogue: 0,0:00:34.33,0:00:35.00,Default,,0,0,0,,analytical two-bone {\c&H0064D5FF&\fscx108\fscy108}IK,{\r}
+Dialogue: 0,0:00:35.02,0:00:35.54,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}NumPy{\r} taiko and clash
+Dialogue: 0,0:00:35.54,0:00:36.06,Default,,0,0,0,,NumPy {\c&H0064D5FF&\fscx108\fscy108}taiko{\r} and clash
+Dialogue: 0,0:00:36.06,0:00:36.34,Default,,0,0,0,,NumPy taiko {\c&H0064D5FF&\fscx108\fscy108}and{\r} clash
+Dialogue: 0,0:00:36.34,0:00:36.64,Default,,0,0,0,,NumPy taiko and {\c&H0064D5FF&\fscx108\fscy108}clash{\r}
+Dialogue: 0,0:00:36.66,0:00:37.34,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}SFX{\r} mastered to minus
+Dialogue: 0,0:00:37.34,0:00:37.70,Default,,0,0,0,,SFX {\c&H0064D5FF&\fscx108\fscy108}mastered{\r} to minus
+Dialogue: 0,0:00:37.70,0:00:38.04,Default,,0,0,0,,SFX mastered {\c&H0064D5FF&\fscx108\fscy108}to{\r} minus
+Dialogue: 0,0:00:38.04,0:00:38.20,Default,,0,0,0,,SFX mastered to {\c&H0064D5FF&\fscx108\fscy108}minus{\r}
+Dialogue: 0,0:00:38.22,0:00:38.51,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}fourteen{\r} point six LUFS,
+Dialogue: 0,0:00:38.51,0:00:38.78,Default,,0,0,0,,fourteen {\c&H0064D5FF&\fscx108\fscy108}point{\r} six LUFS,
+Dialogue: 0,0:00:38.78,0:00:39.06,Default,,0,0,0,,fourteen point {\c&H0064D5FF&\fscx108\fscy108}six{\r} LUFS,
+Dialogue: 0,0:00:39.06,0:00:39.32,Default,,0,0,0,,fourteen point six {\c&H0064D5FF&\fscx108\fscy108}LUFS,{\r}
+Dialogue: 0,0:00:39.34,0:00:39.90,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} Apple VideoToolbox
+Dialogue: 0,0:00:39.90,0:00:40.18,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}Apple{\r} VideoToolbox
+Dialogue: 0,0:00:40.18,0:00:40.92,Default,,0,0,0,,and Apple {\c&H0064D5FF&\fscx108\fscy108}VideoToolbox{\r}
+Dialogue: 0,0:00:40.94,0:00:41.94,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}H.264.{\r}
+Dialogue: 0,0:00:43.04,0:00:43.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} ran offline Flux
+Dialogue: 0,0:00:43.48,0:00:43.74,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}ran{\r} offline Flux
+Dialogue: 0,0:00:43.74,0:00:44.30,Default,,0,0,0,,We ran {\c&H0064D5FF&\fscx108\fscy108}offline{\r} Flux
+Dialogue: 0,0:00:44.30,0:00:44.56,Default,,0,0,0,,We ran offline {\c&H0064D5FF&\fscx108\fscy108}Flux{\r}
+Dialogue: 0,0:00:44.58,0:00:44.92,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}two{\r} generation under eco
+Dialogue: 0,0:00:44.92,0:00:45.46,Default,,0,0,0,,two {\c&H0064D5FF&\fscx108\fscy108}generation{\r} under eco
+Dialogue: 0,0:00:45.46,0:00:45.78,Default,,0,0,0,,two generation {\c&H0064D5FF&\fscx108\fscy108}under{\r} eco
+Dialogue: 0,0:00:45.78,0:00:46.04,Default,,0,0,0,,two generation under {\c&H0064D5FF&\fscx108\fscy108}eco{\r}
+Dialogue: 0,0:00:46.06,0:00:46.34,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}four{\r} gigabytes,
+Dialogue: 0,0:00:46.34,0:00:46.96,Default,,0,0,0,,four {\c&H0064D5FF&\fscx108\fscy108}gigabytes,{\r}
+Dialogue: 0,0:00:47.30,0:00:47.34,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}rendered{\r} four hundred
+Dialogue: 0,0:00:47.34,0:00:47.59,Default,,0,0,0,,rendered {\c&H0064D5FF&\fscx108\fscy108}four{\r} hundred
+Dialogue: 0,0:00:47.59,0:00:47.81,Default,,0,0,0,,rendered four {\c&H0064D5FF&\fscx108\fscy108}hundred{\r}
+Dialogue: 0,0:00:47.83,0:00:48.08,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}fifty{\r} frames at thirty
+Dialogue: 0,0:00:48.08,0:00:48.64,Default,,0,0,0,,fifty {\c&H0064D5FF&\fscx108\fscy108}frames{\r} at thirty
+Dialogue: 0,0:00:48.64,0:00:48.92,Default,,0,0,0,,fifty frames {\c&H0064D5FF&\fscx108\fscy108}at{\r} thirty
+Dialogue: 0,0:00:48.92,0:00:49.82,Default,,0,0,0,,fifty frames at {\c&H0064D5FF&\fscx108\fscy108}thirty{\r}
+Dialogue: 0,0:00:49.84,0:00:50.78,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}FPS,{\r} inspected a
+Dialogue: 0,0:00:50.78,0:00:50.82,Default,,0,0,0,,FPS, {\c&H0064D5FF&\fscx108\fscy108}inspected{\r} a
+Dialogue: 0,0:00:50.82,0:00:51.08,Default,,0,0,0,,FPS, inspected {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:51.10,0:00:51.56,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}twelve-tile{\r} sheet, and ran
+Dialogue: 0,0:00:51.56,0:00:52.12,Default,,0,0,0,,twelve-tile {\c&H0064D5FF&\fscx108\fscy108}sheet,{\r} and ran
+Dialogue: 0,0:00:52.12,0:00:52.28,Default,,0,0,0,,twelve-tile sheet, {\c&H0064D5FF&\fscx108\fscy108}and{\r} ran
+Dialogue: 0,0:00:52.28,0:00:52.46,Default,,0,0,0,,twelve-tile sheet, and {\c&H0064D5FF&\fscx108\fscy108}ran{\r}
+Dialogue: 0,0:00:52.48,0:00:52.92,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}eleven{\r} automated QA
+Dialogue: 0,0:00:52.92,0:00:53.48,Default,,0,0,0,,eleven {\c&H0064D5FF&\fscx108\fscy108}automated{\r} QA
+Dialogue: 0,0:00:53.48,0:00:53.97,Default,,0,0,0,,eleven automated {\c&H0064D5FF&\fscx108\fscy108}QA{\r}
+Dialogue: 0,0:00:54.00,0:00:54.38,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}checks.{\r}
+Dialogue: 0,0:00:55.30,0:00:55.82,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}All{\r} eleven QA checks
+Dialogue: 0,0:00:55.82,0:00:56.22,Default,,0,0,0,,All {\c&H0064D5FF&\fscx108\fscy108}eleven{\r} QA checks
+Dialogue: 0,0:00:56.22,0:00:56.70,Default,,0,0,0,,All eleven {\c&H0064D5FF&\fscx108\fscy108}QA{\r} checks
+Dialogue: 0,0:00:56.70,0:00:56.90,Default,,0,0,0,,All eleven QA {\c&H0064D5FF&\fscx108\fscy108}checks{\r}
+Dialogue: 0,0:00:56.92,0:00:57.30,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}passed{\r} with sharp
+Dialogue: 0,0:00:57.30,0:00:57.56,Default,,0,0,0,,passed {\c&H0064D5FF&\fscx108\fscy108}with{\r} sharp
+Dialogue: 0,0:00:57.56,0:00:57.79,Default,,0,0,0,,passed with {\c&H0064D5FF&\fscx108\fscy108}sharp{\r}
+Dialogue: 0,0:00:57.82,0:00:58.62,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}silhouettes,{\r} zero limb
+Dialogue: 0,0:00:58.62,0:00:58.86,Default,,0,0,0,,silhouettes, {\c&H0064D5FF&\fscx108\fscy108}zero{\r} limb
+Dialogue: 0,0:00:58.86,0:00:59.08,Default,,0,0,0,,silhouettes, zero {\c&H0064D5FF&\fscx108\fscy108}limb{\r}
+Dialogue: 0,0:00:59.10,0:00:59.62,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}morphing,{\r} frame-synced
+Dialogue: 0,0:00:59.62,0:01:00.22,Default,,0,0,0,,morphing, {\c&H0064D5FF&\fscx108\fscy108}frame-synced{\r}
+Dialogue: 0,0:01:00.24,0:01:00.86,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}hit-stops,{\r} and balanced
+Dialogue: 0,0:01:00.86,0:01:00.94,Default,,0,0,0,,hit-stops, {\c&H0064D5FF&\fscx108\fscy108}and{\r} balanced
+Dialogue: 0,0:01:00.94,0:01:01.36,Default,,0,0,0,,hit-stops, and {\c&H0064D5FF&\fscx108\fscy108}balanced{\r}
+Dialogue: 0,0:01:01.38,0:01:01.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}stereo{\r} sound effects.
+Dialogue: 0,0:01:01.72,0:01:02.06,Default,,0,0,0,,stereo {\c&H0064D5FF&\fscx108\fscy108}sound{\r} effects.
+Dialogue: 0,0:01:02.06,0:01:02.47,Default,,0,0,0,,stereo sound {\c&H0064D5FF&\fscx108\fscy108}effects.{\r}
+Dialogue: 0,0:01:03.39,0:01:03.80,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}This{\r} is not AI
+Dialogue: 0,0:01:03.80,0:01:03.98,Default,,0,0,0,,This {\c&H0064D5FF&\fscx108\fscy108}is{\r} not AI
+Dialogue: 0,0:01:03.98,0:01:04.28,Default,,0,0,0,,This is {\c&H0064D5FF&\fscx108\fscy108}not{\r} AI
+Dialogue: 0,0:01:04.28,0:01:04.64,Default,,0,0,0,,This is not {\c&H0064D5FF&\fscx108\fscy108}AI{\r}
+Dialogue: 0,0:01:04.66,0:01:04.98,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}video{\r} diffusion;
+Dialogue: 0,0:01:04.98,0:01:05.56,Default,,0,0,0,,video {\c&H0064D5FF&\fscx108\fscy108}diffusion;{\r}
+Dialogue: 0,0:01:05.98,0:01:06.26,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}stickmen{\r} are simple
+Dialogue: 0,0:01:06.26,0:01:06.50,Default,,0,0,0,,stickmen {\c&H0064D5FF&\fscx108\fscy108}are{\r} simple
+Dialogue: 0,0:01:06.50,0:01:06.90,Default,,0,0,0,,stickmen are {\c&H0064D5FF&\fscx108\fscy108}simple{\r}
+Dialogue: 0,0:01:06.92,0:01:07.32,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}glowing{\r} silhouettes
+Dialogue: 0,0:01:07.32,0:01:07.82,Default,,0,0,0,,glowing {\c&H0064D5FF&\fscx108\fscy108}silhouettes{\r}
+Dialogue: 0,0:01:07.84,0:01:08.24,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}without{\r} full hand-drawn
+Dialogue: 0,0:01:08.24,0:01:08.62,Default,,0,0,0,,without {\c&H0064D5FF&\fscx108\fscy108}full{\r} hand-drawn
+Dialogue: 0,0:01:08.62,0:01:09.16,Default,,0,0,0,,without full {\c&H0064D5FF&\fscx108\fscy108}hand-drawn{\r}
+Dialogue: 0,0:01:09.18,0:01:09.56,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}anime{\r} anatomy, and human
+Dialogue: 0,0:01:09.56,0:01:10.36,Default,,0,0,0,,anime {\c&H0064D5FF&\fscx108\fscy108}anatomy,{\r} and human
+Dialogue: 0,0:01:10.36,0:01:10.50,Default,,0,0,0,,anime anatomy, {\c&H0064D5FF&\fscx108\fscy108}and{\r} human
+Dialogue: 0,0:01:10.50,0:01:10.76,Default,,0,0,0,,anime anatomy, and {\c&H0064D5FF&\fscx108\fscy108}human{\r}
+Dialogue: 0,0:01:10.78,0:01:11.20,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}playback{\r} review is still
+Dialogue: 0,0:01:11.20,0:01:11.56,Default,,0,0,0,,playback {\c&H0064D5FF&\fscx108\fscy108}review{\r} is still
+Dialogue: 0,0:01:11.56,0:01:11.82,Default,,0,0,0,,playback review {\c&H0064D5FF&\fscx108\fscy108}is{\r} still
+Dialogue: 0,0:01:11.82,0:01:12.06,Default,,0,0,0,,playback review is {\c&H0064D5FF&\fscx108\fscy108}still{\r}
+Dialogue: 0,0:01:12.08,0:01:12.46,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}pending.{\r}
+Dialogue: 0,0:01:13.45,0:01:13.98,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Two{\r} strong AI keyframes
+Dialogue: 0,0:01:13.98,0:01:14.28,Default,,0,0,0,,Two {\c&H0064D5FF&\fscx108\fscy108}strong{\r} AI keyframes
+Dialogue: 0,0:01:14.28,0:01:14.64,Default,,0,0,0,,Two strong {\c&H0064D5FF&\fscx108\fscy108}AI{\r} keyframes
+Dialogue: 0,0:01:14.64,0:01:15.10,Default,,0,0,0,,Two strong AI {\c&H0064D5FF&\fscx108\fscy108}keyframes{\r}
+Dialogue: 0,0:01:15.12,0:01:15.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}plus{\r} crisp IK
+Dialogue: 0,0:01:15.52,0:01:15.92,Default,,0,0,0,,plus {\c&H0064D5FF&\fscx108\fscy108}crisp{\r} IK
+Dialogue: 0,0:01:15.92,0:01:16.38,Default,,0,0,0,,plus crisp {\c&H0064D5FF&\fscx108\fscy108}IK{\r}
+Dialogue: 0,0:01:16.40,0:01:17.40,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}choreography,{\r} impact
+Dialogue: 0,0:01:17.40,0:01:17.64,Default,,0,0,0,,choreography, {\c&H0064D5FF&\fscx108\fscy108}impact{\r}
+Dialogue: 0,0:01:17.66,0:01:18.38,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}frames,{\r} and punchy SFX
+Dialogue: 0,0:01:18.38,0:01:18.60,Default,,0,0,0,,frames, {\c&H0064D5FF&\fscx108\fscy108}and{\r} punchy SFX
+Dialogue: 0,0:01:18.60,0:01:18.94,Default,,0,0,0,,frames, and {\c&H0064D5FF&\fscx108\fscy108}punchy{\r} SFX
+Dialogue: 0,0:01:18.94,0:01:19.42,Default,,0,0,0,,frames, and punchy {\c&H0064D5FF&\fscx108\fscy108}SFX{\r}
+Dialogue: 0,0:01:19.44,0:01:19.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}deliver{\r} far cleaner action
+Dialogue: 0,0:01:19.72,0:01:20.08,Default,,0,0,0,,deliver {\c&H0064D5FF&\fscx108\fscy108}far{\r} cleaner action
+Dialogue: 0,0:01:20.08,0:01:20.36,Default,,0,0,0,,deliver far {\c&H0064D5FF&\fscx108\fscy108}cleaner{\r} action
+Dialogue: 0,0:01:20.36,0:01:20.76,Default,,0,0,0,,deliver far cleaner {\c&H0064D5FF&\fscx108\fscy108}action{\r}
+Dialogue: 0,0:01:20.78,0:01:21.06,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}on{\r} sixteen gigabytes than
+Dialogue: 0,0:01:21.06,0:01:21.47,Default,,0,0,0,,on {\c&H0064D5FF&\fscx108\fscy108}sixteen{\r} gigabytes than
+Dialogue: 0,0:01:21.47,0:01:21.88,Default,,0,0,0,,on sixteen {\c&H0064D5FF&\fscx108\fscy108}gigabytes{\r} than
+Dialogue: 0,0:01:21.88,0:01:22.34,Default,,0,0,0,,on sixteen gigabytes {\c&H0064D5FF&\fscx108\fscy108}than{\r}
+Dialogue: 0,0:01:22.36,0:01:22.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}smeared{\r} video guesses.
+Dialogue: 0,0:01:22.72,0:01:22.96,Default,,0,0,0,,smeared {\c&H0064D5FF&\fscx108\fscy108}video{\r} guesses.
+Dialogue: 0,0:01:22.96,0:01:23.36,Default,,0,0,0,,smeared video {\c&H0064D5FF&\fscx108\fscy108}guesses.{\r}
+Dialogue: 0,0:01:24.36,0:01:24.91,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next{\r} steps include full
+Dialogue: 0,0:01:24.91,0:01:25.19,Default,,0,0,0,,Next {\c&H0064D5FF&\fscx108\fscy108}steps{\r} include full
+Dialogue: 0,0:01:25.19,0:01:25.59,Default,,0,0,0,,Next steps {\c&H0064D5FF&\fscx108\fscy108}include{\r} full
+Dialogue: 0,0:01:25.59,0:01:25.87,Default,,0,0,0,,Next steps include {\c&H0064D5FF&\fscx108\fscy108}full{\r}
+Dialogue: 0,0:01:25.89,0:01:26.41,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}sword-draw{\r} skills,
+Dialogue: 0,0:01:26.41,0:01:26.95,Default,,0,0,0,,sword-draw {\c&H0064D5FF&\fscx108\fscy108}skills,{\r}
+Dialogue: 0,0:01:27.17,0:01:27.33,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}character{\r} rig combat
+Dialogue: 0,0:01:27.33,0:01:27.71,Default,,0,0,0,,character {\c&H0064D5FF&\fscx108\fscy108}rig{\r} combat
+Dialogue: 0,0:01:27.71,0:01:28.01,Default,,0,0,0,,character rig {\c&H0064D5FF&\fscx108\fscy108}combat{\r}
+Dialogue: 0,0:01:28.03,0:01:28.93,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}transfers,{\r} or an approved
+Dialogue: 0,0:01:28.93,0:01:29.05,Default,,0,0,0,,transfers, {\c&H0064D5FF&\fscx108\fscy108}or{\r} an approved
+Dialogue: 0,0:01:29.05,0:01:29.17,Default,,0,0,0,,transfers, or {\c&H0064D5FF&\fscx108\fscy108}an{\r} approved
+Dialogue: 0,0:01:29.17,0:01:29.57,Default,,0,0,0,,transfers, or an {\c&H0064D5FF&\fscx108\fscy108}approved{\r}
+Dialogue: 0,0:01:29.59,0:01:30.03,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}remote{\r} video-model
+Dialogue: 0,0:01:30.03,0:01:30.63,Default,,0,0,0,,remote {\c&H0064D5FF&\fscx108\fscy108}video-model{\r}
+Dialogue: 0,0:01:30.65,0:01:31.11,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}comparison.{\r}

@@ -1,0 +1,17 @@
+[Q1/Q3 · What & Problem] We built a fifteen-second two-stickman anime fight combining local Flux two Klein four-B images with procedural two-bone IK animation, solving missing local video models.
+
+[Q2 · Why Necessary] No local video diffusion weights are cached on this Mac, and earlier remote tests warped combat limbs. Hybrid rendering stays crisp, fast, and free.
+
+[Q4 · How It Works] Flux two paints the dusk arena and clash keyframe once. Python then calculates every arm, leg, headband, weapon smear, spark, and hit-stop frame mathematically.
+
+[Q5 · How Implemented] We reused CreatorOS analytical two-bone IK, NumPy taiko and clash SFX mastered to minus fourteen point six LUFS, and Apple VideoToolbox H.264.
+
+[Q6 · Tests Run] We ran offline Flux two generation under eco four gigabytes, rendered four hundred fifty frames at thirty FPS, inspected a twelve-tile sheet, and ran eleven automated QA checks.
+
+[Q7 · Actual Results] All eleven QA checks passed with sharp silhouettes, zero limb morphing, frame-synced hit-stops, and balanced stereo sound effects.
+
+[Q8 · What Failed] This is not AI video diffusion; stickmen are simple glowing silhouettes without full hand-drawn anime anatomy, and human playback review is still pending.
+
+[Q9 · What We Learned] Two strong AI keyframes plus crisp IK choreography, impact frames, and punchy SFX deliver far cleaner action on sixteen gigabytes than smeared video guesses.
+
+[Q10 · What Next] Next steps include full sword-draw skills, character rig combat transfers, or an approved remote video-model comparison.

@@ -1,0 +1,281 @@
+1
+00:00:00,030 --> 00:00:01,580
+We built a fifteen-
+second
+
+2
+00:00:01,600 --> 00:00:03,000
+two-stickman anime
+fight
+
+3
+00:00:03,020 --> 00:00:04,520
+combining local Flux
+two
+
+4
+00:00:04,540 --> 00:00:06,040
+Klein four-B images
+with
+
+5
+00:00:06,060 --> 00:00:07,620
+procedural two-bone IK
+
+6
+00:00:07,640 --> 00:00:09,160
+animation, solving
+missing
+
+7
+00:00:09,180 --> 00:00:10,120
+local video models.
+
+8
+00:00:11,215 --> 00:00:12,765
+No local video
+diffusion
+
+9
+00:00:12,785 --> 00:00:13,685
+weights are cached on
+
+10
+00:00:13,705 --> 00:00:14,745
+this Mac, and earlier
+
+11
+00:00:14,765 --> 00:00:16,345
+remote tests warped
+combat
+
+12
+00:00:16,365 --> 00:00:16,925
+limbs.
+
+13
+00:00:17,505 --> 00:00:18,305
+Hybrid rendering stays
+
+14
+00:00:18,325 --> 00:00:19,605
+crisp, fast, and free.
+
+15
+00:00:20,650 --> 00:00:21,920
+Flux two paints the
+
+16
+00:00:21,940 --> 00:00:23,200
+dusk arena and clash
+
+17
+00:00:23,220 --> 00:00:24,260
+keyframe once.
+
+18
+00:00:24,560 --> 00:00:25,600
+Python then calculates
+
+19
+00:00:25,620 --> 00:00:27,460
+every arm, leg,
+headband,
+
+20
+00:00:27,820 --> 00:00:28,900
+weapon smear, spark,
+and
+
+21
+00:00:28,920 --> 00:00:29,700
+hit-stop frame
+
+22
+00:00:29,720 --> 00:00:30,460
+mathematically.
+
+23
+00:00:31,535 --> 00:00:33,185
+We reused CreatorOS
+
+24
+00:00:33,205 --> 00:00:35,005
+analytical two-bone
+IK,
+
+25
+00:00:35,025 --> 00:00:36,645
+NumPy taiko and clash
+
+26
+00:00:36,665 --> 00:00:38,205
+SFX mastered to minus
+
+27
+00:00:38,225 --> 00:00:39,325
+fourteen point six
+LUFS,
+
+28
+00:00:39,345 --> 00:00:40,925
+and Apple VideoToolbox
+
+29
+00:00:40,945 --> 00:00:41,825
+H.264.
+
+30
+00:00:43,045 --> 00:00:44,555
+We ran offline Flux
+
+31
+00:00:44,575 --> 00:00:46,035
+two generation under
+eco
+
+32
+00:00:46,055 --> 00:00:46,835
+four gigabytes,
+
+33
+00:00:47,295 --> 00:00:47,812
+rendered four hundred
+
+34
+00:00:47,832 --> 00:00:49,825
+fifty frames at thirty
+
+35
+00:00:49,845 --> 00:00:51,075
+FPS, inspected a
+
+36
+00:00:51,095 --> 00:00:52,455
+twelve-tile sheet, and
+ran
+
+37
+00:00:52,475 --> 00:00:53,975
+eleven automated QA
+
+38
+00:00:53,995 --> 00:00:54,255
+checks.
+
+39
+00:00:55,305 --> 00:00:56,895
+All eleven QA checks
+
+40
+00:00:56,915 --> 00:00:57,795
+passed with sharp
+
+41
+00:00:57,815 --> 00:00:59,075
+silhouettes, zero limb
+
+42
+00:00:59,095 --> 00:01:00,215
+morphing, frame-synced
+
+43
+00:01:00,235 --> 00:01:01,355
+hit-stops, and
+balanced
+
+44
+00:01:01,375 --> 00:01:02,355
+stereo sound effects.
+
+45
+00:01:03,390 --> 00:01:04,640
+This is not AI
+
+46
+00:01:04,660 --> 00:01:05,440
+video diffusion;
+
+47
+00:01:05,980 --> 00:01:06,900
+stickmen are simple
+
+48
+00:01:06,920 --> 00:01:07,820
+glowing silhouettes
+
+49
+00:01:07,840 --> 00:01:09,160
+without full hand-
+drawn
+
+50
+00:01:09,180 --> 00:01:10,760
+anime anatomy, and
+human
+
+51
+00:01:10,780 --> 00:01:12,060
+playback review is
+still
+
+52
+00:01:12,080 --> 00:01:12,340
+pending.
+
+53
+00:01:13,450 --> 00:01:15,100
+Two strong AI
+keyframes
+
+54
+00:01:15,120 --> 00:01:16,380
+plus crisp IK
+
+55
+00:01:16,400 --> 00:01:17,640
+choreography, impact
+
+56
+00:01:17,660 --> 00:01:19,420
+frames, and punchy SFX
+
+57
+00:01:19,440 --> 00:01:20,760
+deliver far cleaner
+action
+
+58
+00:01:20,780 --> 00:01:22,340
+on sixteen gigabytes
+than
+
+59
+00:01:22,360 --> 00:01:23,240
+smeared video guesses.
+
+60
+00:01:24,360 --> 00:01:25,870
+Next steps include
+full
+
+61
+00:01:25,890 --> 00:01:26,830
+sword-draw skills,
+
+62
+00:01:27,170 --> 00:01:28,010
+character rig combat
+
+63
+00:01:28,030 --> 00:01:29,570
+transfers, or an
+approved
+
+64
+00:01:29,590 --> 00:01:30,630
+remote video-model
+
+65
+00:01:30,650 --> 00:01:31,110
+comparison.

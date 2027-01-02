@@ -1,22 +1,19 @@
 # CreatorOS — Active Research Checkpoint (`docs/ACTIVE_RESEARCH_CHECKPOINT.md`)
 
-**Programme:** Operation AnimeForge Genesis (**COMPLETE — `RS-0093` & `RS-0094` `SYNCED`; Human QA Pending**)  
-**Branch:** `exp/animeforge-genesis` (base: `exp/freecanvas @ 5824487`; `main` untouched @ `11226bd`)  
+**Programme:** FLUX.2 Klein 4B + 2-Bone IK Stickman Fight (**COMPLETE — `RS-0095` & `RS-0096` `SYNCED`; Human QA Pending**)  
+**Branch:** `exp/stickman-fight` (base: `exp/animeforge-genesis @ e5a6fec`; `main` untouched @ `11226bd`)  
 **Updated:** 2027-01-02  
-**Highest Local RS ID:** **`RS-0094`** (**`94/94` `SYNCED`** via `rclone:gdrive-personal`; next available: **`RS-0095`**)
+**Highest Local RS ID:** **`RS-0096`** (**`96/96` `SYNCED`** via `rclone:gdrive-personal`; next available: **`RS-0097`**)
 
 ## 1. Completed Milestones
-- [x] Phase AF-01 Repository Audit (`docs/ANIMEFORGE_AUDIT.md`, conflicts surfaced cleanly)
-- [x] Phase AF-02 Permanent Learning Docs (`LEARNING_MEMORY.md`, `ANIMATION_STANDARDS.md`, `PRODUCTION_RULES.md`) + `creatoros/animeforge/` + `creatoros/learnforge/` SQLite DB & JSONL export
-- [x] Phase AF-03 Bounded learning loop (`GENERATE -> EVALUATE -> IDENTIFY DEFECT -> CORRECT -> REGENERATE -> COMPARE -> VALIDATE -> PRESERVE`) + strict regression rejection
-- [x] Phase AF-04 Bounded walking cycle `AF-WALK-00..10` (`12.19 -> 95.01/100`, `0.00 px/f` slide, `0.0 px` pen, `12.6°/f` knee vel, `1.2 px` stop jump, `0` defects; `AF-WALK-09`/`10` rejected)
-- [x] Phase AF-05 Unseen transfer validation `T1..T4` (`all_passed=True`) → promoted `skill_library/locomotion/walk.json` v1.0.0
-- [x] Phase AF-06 `14.0s` original anime scene (`AF-SCENE-SIGNAL.mp4`, `-14.4 LUFS`, `11/11` QA PASS) using validated `walk.json` + SceneForge + MF5 face + VoiceForge
-- [x] Video A (`AF-GENESIS-RAW.mp4`, `42.0s`, `RS-0093` `Non_Publishable/` `HOLD`) + Video B (`AF-GENESIS_edu.mp4`, `99.433s`, 10/10 questions, `-14.6 LUFS`, `RS-0094` `RS_Main` `ALLOW_PUBLIC`) rendered, inspected & **`SYNCED`** via `rclone:gdrive-personal`
-- [x] Unit tests PASS (`4/4` AnimeForge, `5/5` SceneForge, `16/16` Core/VoiceForge/Memory)
+- [x] Verified no local video diffusion weights cached offline; founder selected local `FLUX.2 Klein 4B` + procedural 2-bone IK (`₹0`, zero downloads)
+- [x] Generated `arena_bg.png` & `keyframe_clash.png` (`3.18 GB` peak MLX, `1m28s` total, `Apache-2.0`)
+- [x] Synthesized original 142 BPM taiko + clash SFX (`fight_audio.py`, zero NaNs)
+- [x] Rendered `STICKMAN-FIGHT-RAW.mp4` (`15.0s`, `17.82s` render, `-15.6 LUFS`, `-1.4 dBTP`, `11/11` auto QA PASS) + `thumbnail.jpg` + 12-tile `sheet_fight.jpg`
+- [x] Rendered separate 10-question `STICKMAN-FIGHT_edu.mp4` (`92.233s`, `-14.6 LUFS`, `-2.2 dBTP`, `11/11` auto QA PASS) + `sheet_edu.jpg`
+- [x] Synced `RS-0095` (`Non_Publishable/`, `HOLD`) & `RS-0096` (`RS_Main`, `ALLOW_PUBLIC`) via `rclone:gdrive-personal`
 
-## 2. Pending Human Items (Before Next Operation)
-- Human playback & preference scoring (`human_score` in `trainingdata/animeforge/learnforge.sqlite`) for `AF-GENESIS-RAW.mp4`, `AF-SCENE-SIGNAL.mp4`, and `AF-GENESIS_edu.mp4`.
-- Review honest defects logged in `experiments/animeforge_genesis/RESULTS.md` (scarf occlusion behind torso, slight crouched knees, `arm_reach` stopping shy of beacon, mild `knee_pop_snap` at `240 px/s`).
+## 2. Pending Human Items
+- Human playback & listening review of `STICKMAN-FIGHT-RAW.mp4` and `STICKMAN-FIGHT_edu.mp4` (plus earlier `AF-GENESIS` / `FreeCanvas` videos).
 - Optional manual Drive UI trash of duplicate `RS-0067` (`1LcQCve53jGvKCTjCMwX9EpHbX7GpNv7r`).
-- Next AnimeForge operation (**running / jumping / sword draw / Mira 14-part cut / StoryForge**) NOT started automatically — awaiting founder review.
+- Waiting on Claude's Naamkhor extraction (if desired) or next AnimeForge skill cycle.

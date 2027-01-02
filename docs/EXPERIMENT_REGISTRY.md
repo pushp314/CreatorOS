@@ -121,5 +121,7 @@
 | `RS-0092` | `FREECANVAS` | edu | RS (`SYNCED`) | `ALLOW_PUBLIC` | 59.7 | 114.72 | null | `RS-0091` | True |
 | `RS-0093` | `AF-GENESIS` | raw | NP (`SYNCED`) | `HOLD` | 42.0 | 322.01 | null | null | True |
 | `RS-0094` | `AF-GENESIS` | edu | RS (`SYNCED`) | `ALLOW_PUBLIC` | 99.4 | 232.82 | null | `RS-0093` | True |
+| `RS-0095` | `STICKMAN-FIGHT` | raw | NP (`SYNCED`) | `HOLD` | 15.0 | 17.82 | 3.18 | null | True |
+| `RS-0096` | `STICKMAN-FIGHT` | edu | RS (`SYNCED`) | `ALLOW_PUBLIC` | 92.2 | 203.88 | null | `RS-0095` | True |
 
-**Current Totals:** `94` local archived (`RS-0001..RS-0094`, next expected: **`RS-0095`**) · **`94/94` synced on Drive** (`45` main `RS`, `49` `Non_Publishable/` + 1 untouched exact `RS-0067` dup). Transport for `RS-0070..RS-0094`: `rclone:gdrive-personal`. Internal AnimeForge iteration ledger (`AF-WALK-00..10`): `trainingdata/animeforge/learnforge.sqlite` & `experiments_export.jsonl`.
+**Current Totals:** `96` local archived (`RS-0001..RS-0096`, next expected: **`RS-0097`**) · **`96/96` synced on Drive** (`46` main `RS`, `50` `Non_Publishable/` + 1 untouched exact `RS-0067` dup). Transport for `RS-0070..RS-0096`: `rclone:gdrive-personal`. Internal AnimeForge iteration ledger (`AF-WALK-00..10`): `trainingdata/animeforge/learnforge.sqlite` & `experiments_export.jsonl`.
