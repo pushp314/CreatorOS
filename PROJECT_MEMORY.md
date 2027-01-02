@@ -2,7 +2,8 @@
 
 **Repository:** `https://github.com/pushp314/creatoros`  
 **Copyright:** Pushp (MIT License for CreatorOS source code; models/assets retain upstream licenses)  
-**Last Updated:** 2027-01-02 (`exp/voiceforge`, branched from `exp/motionforge-v` @ `1b4993e`; `main` untouched @ `11226bd`)
+**Last Updated:** 2027-01-02 (`docs/research-constitution`, branched from `exp/voiceforge` @ `41f1cf7`; `main` untouched @ `11226bd`)  
+**Canonical Research Standard:** **`docs/CREATOROS_RESEARCH_CONSTITUTION.md`** (*mandatory for ALL current & future CreatorOS programmes — loaded via `AGENTS.md`*)
 
 > **Fact-Status Legend:**  
 > - **[VERIFIED]** Confirmed directly from repository source, logs, tool outputs, or primary docs.  
@@ -39,7 +40,11 @@
 - **[PERMANENT]** **No unauthorized voice cloning** or imitation of identifiable real people.
 - **[PERMANENT]** **Research honesty:** Never fabricate benchmark values, clamp metrics to pass, conceal failures, or claim artistic smoothness from contact sheets alone. Always distinguish measured telemetry from subjective assessment.
 
-### C. Animation, Storytelling & Audio Quality
+### C. Mandatory Two-Video Standard, Animation, Storytelling & Audio Quality
+- **[PERMANENT]** **Canonical Directive (`docs/CREATOROS_RESEARCH_CONSTITUTION.md`):** Every meaningful CreatorOS research experiment or milestone across ALL Forges must follow `BUILD → TEST → EXPLAIN → LEARN → IMPROVE → ARCHIVE`, define an 8-item **learning specification** before coding, pass **10 independent completion gates**, and produce **two separate videos** linked via `parent_experiment_id`:
+  - **Video A — Engineering Test / Demonstration (`raw_benchmark`)** showing the real working implementation, comparisons, measurements, and informative failures.
+  - **Video B — Educational Explanation (`educational`)** answering all **10 required questions** in plain, beginner-friendly English with Kavi (default presenter) or Mira narration, independently understandable without Video A.
+- **[PERMANENT]** **Never silently drop permanent standards:** Future prompts/plans automatically include items `A`–`L` from the constitution and flag any conflict instead of discarding permanent rules.
 - **[PERMANENT]** **Meaningful procedural motion > static sprite sliding:** Continuous frame-by-frame skeletal calculation (FK/IK, alternating legs, opposing arms, knee bends, pelvis bob, ground locking, physics) is mandatory for character locomotion; camera pans/blur/VFX must never mask poor animation.
 - **[PERMANENT]** **Character consistency:** Maintain consistent identity, proportions, clothing, palette, and voice for recurring characters (specifically **Kavi** for MotionForge/Render Sandbox).
 - **[PERMANENT]** **Clean, natural voiceovers & educational explanations:** Every new Render Sandbox publishable video should clearly explain *what we tested, with what tools, what we got, and honest limitations* in simple, natural English (`creatoros/sandbox_narrator.py` / Kavi presenter). Avoid robotic or overly dramatic reads.

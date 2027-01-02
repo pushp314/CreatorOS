@@ -7,15 +7,17 @@ This file governs every AI coding, research, animation, audio, QA, and archival 
 Before designing, modifying code, running benchmarks, or generating videos, ALWAYS read:
 
 1. `AGENTS.md` (this file)
-2. `PROJECT_MEMORY.md` (permanent founder requirements, mission, constraints, preferences)
-3. `docs/CURRENT_STATE.md` (current branch, latest commit, verified capabilities, open defects)
-4. Task-relevant standards:
+2. **`docs/CREATOROS_RESEARCH_CONSTITUTION.md`** (**MANDATORY** permanent founder directive: two-video rule, 10-question educational standard, voiceover/learning spec, 10 completion gates, Drive sync & automation protection)
+3. `PROJECT_MEMORY.md` (permanent founder requirements, mission, constraints, preferences)
+4. `docs/CURRENT_STATE.md` (current branch, latest commit, verified capabilities, open defects)
+5. `docs/ACTIVE_RESEARCH_CHECKPOINT.md` (resumable milestone state)
+6. Task-relevant standards:
    - `docs/HARDWARE_PROFILE.md` (Apple M4 16 GB limits, Eco-Cap, Python venvs, cached models)
    - `docs/CHARACTER_BIBLE.md` (Kavi specs, palette, multi-view rigs, voice profile, expression rules)
    - `docs/CONTENT_STANDARD.md` (educational video structure, audio targets, branding, accuracy)
    - `docs/PUBLICATION_POLICY.md` (`codev2.gs` exact contract, Drive IDs, `Non_Publishable/`, holds)
    - `docs/EXPERIMENT_REGISTRY.md` & `docs/LESSONS_LEARNED.md` (avoid repeating failed work!)
-5. Explicitly check for conflicts between new task instructions and permanent founder requirements. Do not silently overwrite permanent requirements.
+7. Explicitly check for conflicts between new task instructions and permanent founder requirements (including the constitution). Do not silently overwrite permanent requirements.
 
 ## Mandatory End-of-Assignment Protocol
 

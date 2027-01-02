@@ -2,39 +2,44 @@
 
 **Brand:** Render Sandbox (`https://www.youtube.com/@rendersandbox`)  
 **Repository:** `https://github.com/pushp314/creatoros`  
-**Presenter:** Kavi (see `docs/CHARACTER_BIBLE.md`)
+**Presenter:** Kavi (see `docs/CHARACTER_BIBLE.md`)  
+**Parent Directive:** **`docs/CREATOROS_RESEARCH_CONSTITUTION.md`** *(mandatory two-video rule, 10-question standard, learning spec, 10 completion gates)*
 
 ---
 
-## 1. Two-Variant Research Format
+## 1. Two-Variant Research Format (Mandatory — Never Combine)
 
-Every major R&D experiment should produce two **separate** linked files (never overwrite raw evidence with edited educational cuts):
+Every meaningful R&D experiment **must** produce two **separate** linked files (never combine into one video or overwrite raw evidence with edited educational cuts):
 
 | Variant | Role | Default Duration | Typical Destination |
 |---|---|---:|---|
-| **A. Raw Technical Benchmark** | Controlled evaluation, frame inspection, regression tests, reproducible algorithm proof | `10–20 s` | `Non_Publishable/` if redundant/raw-only, or main `RS` if self-contained & narrated |
-| **B. Educational Research Video** | Viewer-friendly explanation in simple English presented by Kavi | `30–60 s` | Main `RS` (`ALLOW_PUBLIC`) when all QA & license checks pass |
+| **A. Engineering Test / Demonstration (`raw_benchmark`)** | Live technical proof, frame inspection, regression tests, before/after, reproducible algorithm output | `10–60 s` | `Non_Publishable/` if raw-only/short/failed, or main `RS` if self-contained & eligible |
+| **B. Educational Explanation (`educational`)** | Independently understandable plain-English teaching video presented by Kavi (or Kavi + Mira) | `30–75 s` | Main `RS` (`ALLOW_PUBLIC`) when all QA & license checks pass |
 
-Link both variants via `parent_experiment_id` (and shared `experiment_group` / `variant_type` metadata fields in `experiments/motionforge_iii/` manifests).
+Link both variants via `parent_experiment_id` (and shared `experiment_group` / `variant_type` metadata fields).
 
 ---
 
-## 2. Seven Required Questions (Educational Variant)
+## 2. Ten Required Questions (Educational Variant — Aligns With Constitution §2)
 
-Every educational research video MUST answer:
+Every educational research video MUST answer (expanding the earlier 7-question baseline; `DEC-016`):
 
-1. **What are we investigating?**
-2. **Why does the problem matter?**
-3. **How did the previous approach work?**
-4. **What new method are we testing?**
-5. **What does the visual comparison demonstrate?**
-6. **What did we actually achieve?** *(real measured numbers only)*
-7. **What limitations remain?** *(honest defects / open questions)*
+1. **WHAT** did we build or investigate?
+2. **WHY** was this necessary?
+3. **WHAT** problem were we solving?
+4. **HOW** does the underlying technology work?
+5. **HOW** did we implement it?
+6. **WHAT** tests did we perform?
+7. **WHAT** were the actual results? *(real measured numbers only)*
+8. **WHAT** did not work? *(honest defects / failures)*
+9. **WHAT** did we learn?
+10. **WHAT** comes next?
 
 ---
 
 ## 3. Pacing & Structure
 
+- **Narration Structure (Constitution §3):** `OPENING HOOK → INTRODUCE THE PROBLEM → EXPLAIN THE CONCEPT → SHOW THE IMPLEMENTATION → DEMONSTRATE THE RESULT → EXPLAIN LIMITATIONS → SUMMARIZE WHAT WE LEARNED → NEXT RESEARCH DIRECTION`.
 - **Opening (0–3 s):** Immediate visual hook — show the bug, artifact, or striking comparison + ask a clear question. No long logo intros.
 - **Explanation (3–18 s):** Explain the concept with simple non-jargon language, readable diagrams, bone/mesh/vector overlays, and live algorithm visualization.
 - **Comparison (18–42 s):** Side-by-side baseline vs improved result under identical conditions, clearly labeled with actual measured benchmarks (never use `Δ` glyph in `DM Sans` — use ASCII `Delta` or `%`!).
