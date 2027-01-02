@@ -1,21 +1,22 @@
 # CreatorOS — Active Research Checkpoint (`docs/ACTIVE_RESEARCH_CHECKPOINT.md`)
 
-**Programme:** Project FreeCanvas (**COMPLETE — `RS-0091` & `RS-0092` `SYNCED`; Human QA Pending**)  
-**Branch:** `exp/freecanvas` (base: `exp/sceneforge @ 43f1a2c`; `main` untouched @ `11226bd`)  
+**Programme:** Operation AnimeForge Genesis (**COMPLETE — `RS-0093` & `RS-0094` `SYNCED`; Human QA Pending**)  
+**Branch:** `exp/animeforge-genesis` (base: `exp/freecanvas @ 5824487`; `main` untouched @ `11226bd`)  
 **Updated:** 2027-01-02  
-**Highest Local RS ID:** **`RS-0092`** (**`92/92` `SYNCED`** via `rclone:gdrive-personal`; next available: **`RS-0093`**)
+**Highest Local RS ID:** **`RS-0094`** (**`94/94` `SYNCED`** via `rclone:gdrive-personal`; next available: **`RS-0095`**)
 
 ## 1. Completed Milestones
-- [x] Original concept ***THE LAST BELL (Aakhiri Ghanti)*** — 10-shot vertical supernatural mystery short (`1080×1920`, `30 FPS`, `72.00s`)
-- [x] Original 3-voice Hinglish audio + 48 kHz NumPy DSP score/SFX (`build_audio.py`, `sound_design.py`, `-14.75 LUFS` pre-mux / `-14.6 LUFS` final, `-2.3 dBTP`)
-- [x] Luminous Ukiyo-Noir v2 procedural animation engine (`anime_art.py`, `render_film.py`) — visual defect polish pass completed (haori flare, wagasa umbrella-blade, smooth jaw/iris close-ups, kintsugi fox-mask, centered title card, unobstructed `thumbnail.jpg`, exact `ffprobe` duration)
-- [x] Separate Kavi-narrated breakdown (`FreeCanvas_EDU.mp4`, `59.667s`, `131` DP-aligned words, `-14.6 LUFS`, `-2.4 dBTP`, `11/11` QA PASS)
-- [x] All 8 deliverables packaged incl. `FreeCanvas_Source.zip` (`50,077` B), `the_last_bell_en.srt`, `youtube_metadata.md`, `PRODUCTION_REPORT.md`, `RESULTS.md`, `film_qa.json`, `edu_qa.json`
-- [x] Both contact sheets & `thumbnail.jpg` visually inspected; `RS-0091` (`Non_Publishable/`, `HOLD`) & `RS-0092` (`RS_Main`, `ALLOW_PUBLIC`) **`SYNCED`** via `rclone:gdrive-personal`
-- [x] `CURRENT_STATE.md`, `DECISIONS.md` (`DEC-018`), `EXPERIMENT_REGISTRY.md` (`RS-0091..RS-0092`), `PROJECT_MEMORY.md` updated
+- [x] Phase AF-01 Repository Audit (`docs/ANIMEFORGE_AUDIT.md`, conflicts surfaced cleanly)
+- [x] Phase AF-02 Permanent Learning Docs (`LEARNING_MEMORY.md`, `ANIMATION_STANDARDS.md`, `PRODUCTION_RULES.md`) + `creatoros/animeforge/` + `creatoros/learnforge/` SQLite DB & JSONL export
+- [x] Phase AF-03 Bounded learning loop (`GENERATE -> EVALUATE -> IDENTIFY DEFECT -> CORRECT -> REGENERATE -> COMPARE -> VALIDATE -> PRESERVE`) + strict regression rejection
+- [x] Phase AF-04 Bounded walking cycle `AF-WALK-00..10` (`12.19 -> 95.01/100`, `0.00 px/f` slide, `0.0 px` pen, `12.6°/f` knee vel, `1.2 px` stop jump, `0` defects; `AF-WALK-09`/`10` rejected)
+- [x] Phase AF-05 Unseen transfer validation `T1..T4` (`all_passed=True`) → promoted `skill_library/locomotion/walk.json` v1.0.0
+- [x] Phase AF-06 `14.0s` original anime scene (`AF-SCENE-SIGNAL.mp4`, `-14.4 LUFS`, `11/11` QA PASS) using validated `walk.json` + SceneForge + MF5 face + VoiceForge
+- [x] Video A (`AF-GENESIS-RAW.mp4`, `42.0s`, `RS-0093` `Non_Publishable/` `HOLD`) + Video B (`AF-GENESIS_edu.mp4`, `99.433s`, 10/10 questions, `-14.6 LUFS`, `RS-0094` `RS_Main` `ALLOW_PUBLIC`) rendered, inspected & **`SYNCED`** via `rclone:gdrive-personal`
+- [x] Unit tests PASS (`4/4` AnimeForge, `5/5` SceneForge, `16/16` Core/VoiceForge/Memory)
 
-## 2. Pending Human Items (Not Blocking Next Stage)
-- Human full-motion playback & listening review of `The_Last_Bell_FreeCanvas.mp4` (incl. phonetic Hinglish TTS evaluation) and `FreeCanvas_EDU.mp4`.
-- Optional approval for adding a local open-weight Hindi/Indic TTS model for future Hinglish episodes.
+## 2. Pending Human Items (Before Next Operation)
+- Human playback & preference scoring (`human_score` in `trainingdata/animeforge/learnforge.sqlite`) for `AF-GENESIS-RAW.mp4`, `AF-SCENE-SIGNAL.mp4`, and `AF-GENESIS_edu.mp4`.
+- Review honest defects logged in `experiments/animeforge_genesis/RESULTS.md` (scarf occlusion behind torso, slight crouched knees, `arm_reach` stopping shy of beacon, mild `knee_pop_snap` at `240 px/s`).
 - Optional manual Drive UI trash of duplicate `RS-0067` (`1LcQCve53jGvKCTjCMwX9EpHbX7GpNv7r`).
-- Next stage (**StoryForge** or **Episode 02**) NOT started automatically — awaiting founder go-ahead.
+- Next AnimeForge operation (**running / jumping / sword draw / Mira 14-part cut / StoryForge**) NOT started automatically — awaiting founder review.

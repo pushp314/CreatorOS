@@ -1,0 +1,124 @@
+{
+  "skill_id": "walk",
+  "category": "locomotion",
+  "version": "1.0.0",
+  "status": "VALIDATED_SKILL",
+  "params": {
+    "use_ik": true,
+    "use_world_lock": true,
+    "pelvis_drop_enabled": true,
+    "stride_leg_ratio": 0.44,
+    "duty_factor": 0.6,
+    "lift_leg_ratio": 0.13,
+    "heel_strike_deg": -10.0,
+    "toe_off_deg": 15.0,
+    "sole_pivot_comp": true,
+    "hip_bob_ratio": 0.042,
+    "torso_lean_deg": 2.0,
+    "torso_bob_deg": 0.0,
+    "pelvis_tilt_deg": 0.0,
+    "head_lag_phase": 0.0,
+    "arm_swing_deg": 32.0,
+    "arm_phase_lag": 0.02,
+    "elbow_flex_deg": 30.0,
+    "stop_decel_s": 0.45
+  },
+  "source_experiment_id": "AF-WALK-08",
+  "baseline_experiment_id": "AF-WALK-00",
+  "git_commit": "5824487",
+  "auto_score": 95.01,
+  "baseline_auto_score": 12.19,
+  "human_score": null,
+  "transfer_checks": {
+    "T1_different_rig_taro": {
+      "rig_id": "taro",
+      "auto_score": 94.46,
+      "metrics": {
+        "world_stance_slide_mean_px_f": 0.003,
+        "world_stance_slide_p95_px_f": 0.016,
+        "stance_slide_samples": 104,
+        "max_ground_penetration_px": 0.0,
+        "max_toe_dip_px": 0.0,
+        "max_bone_len_err_px": 0.0,
+        "max_knee_vel_deg_f": 13.92,
+        "arm_leg_counter_corr": -0.5763,
+        "arm_swing_range_deg": 63.99,
+        "hip_bob_ratio_eff": 0.0321,
+        "stop_foot_jump_px": 1.22
+      },
+      "defects": [],
+      "passed": true
+    },
+    "T2_speed_sweep": {
+      "cases": {
+        "slow_95": {
+          "speed_px_s": 95.0,
+          "auto_score": 93.84,
+          "slide_mean": 0.002,
+          "defects": [],
+          "passed": true
+        },
+        "normal_155": {
+          "speed_px_s": 155.0,
+          "auto_score": 95.01,
+          "slide_mean": 0.003,
+          "defects": [],
+          "passed": true
+        },
+        "brisk_240": {
+          "speed_px_s": 240.0,
+          "auto_score": 92.34,
+          "slide_mean": 0.004,
+          "defects": [
+            "knee_pop_snap"
+          ],
+          "passed": true
+        }
+      },
+      "passed": true
+    },
+    "T3_different_scene_sceneforge": {
+      "scene_id": "city_alley_rain",
+      "ground_y_scene": 1460,
+      "auto_score": 94.27,
+      "metrics": {
+        "world_stance_slide_mean_px_f": 0.002,
+        "world_stance_slide_p95_px_f": 0.01,
+        "stance_slide_samples": 129,
+        "max_ground_penetration_px": 0.0,
+        "max_toe_dip_px": 0.0,
+        "max_bone_len_err_px": 0.0,
+        "max_knee_vel_deg_f": 14.64,
+        "arm_leg_counter_corr": -0.6034,
+        "arm_swing_range_deg": 63.97,
+        "hip_bob_ratio_eff": 0.032,
+        "stop_foot_jump_px": 0.0
+      },
+      "defects": [],
+      "passed": true
+    },
+    "T4_idle_walk_stop_transition": {
+      "kavi": {
+        "auto_score": 93.01,
+        "stop_jump_px": 1.22,
+        "defects": [],
+        "passed": true
+      },
+      "taro": {
+        "auto_score": 93.47,
+        "stop_jump_px": 1.22,
+        "defects": [],
+        "passed": true
+      },
+      "passed": true
+    },
+    "all_passed": true
+  },
+  "known_limitations": [
+    "Side/3-4 planar 2D walking cycle only (no front/rear depth foreshortening).",
+    "Validated on Kavi (14-part sprite) and Taro (procedural rig); Mira still lacks 14-part limb cut.",
+    "Automated kinematic score only; human full-motion evaluation remains PENDING."
+  ],
+  "notes": "Validated via AnimeForge Genesis bounded learning loop + 4 unseen transfer tests.",
+  "mechanism": "controlled_parameter_optimization_and_code_fix"
+}

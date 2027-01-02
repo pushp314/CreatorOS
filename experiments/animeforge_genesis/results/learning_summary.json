@@ -1,0 +1,343 @@
+{
+  "git_commit": "5824487",
+  "baseline_exp_id": "AF-WALK-00",
+  "baseline_score": 12.19,
+  "best_exp_id": "AF-WALK-08",
+  "best_score": 95.01,
+  "total_iterations_run": 10,
+  "stop_reason": "completed_plan",
+  "elapsed_s": 29.113,
+  "promoted": true,
+  "promotion_reason": "promoted",
+  "skill_path": "skill_library/locomotion/walk.json",
+  "transfer": {
+    "T1_different_rig_taro": {
+      "rig_id": "taro",
+      "auto_score": 94.46,
+      "metrics": {
+        "world_stance_slide_mean_px_f": 0.003,
+        "world_stance_slide_p95_px_f": 0.016,
+        "stance_slide_samples": 104,
+        "max_ground_penetration_px": 0.0,
+        "max_toe_dip_px": 0.0,
+        "max_bone_len_err_px": 0.0,
+        "max_knee_vel_deg_f": 13.92,
+        "arm_leg_counter_corr": -0.5763,
+        "arm_swing_range_deg": 63.99,
+        "hip_bob_ratio_eff": 0.0321,
+        "stop_foot_jump_px": 1.22
+      },
+      "defects": [],
+      "passed": true
+    },
+    "T2_speed_sweep": {
+      "cases": {
+        "slow_95": {
+          "speed_px_s": 95.0,
+          "auto_score": 93.84,
+          "slide_mean": 0.002,
+          "defects": [],
+          "passed": true
+        },
+        "normal_155": {
+          "speed_px_s": 155.0,
+          "auto_score": 95.01,
+          "slide_mean": 0.003,
+          "defects": [],
+          "passed": true
+        },
+        "brisk_240": {
+          "speed_px_s": 240.0,
+          "auto_score": 92.34,
+          "slide_mean": 0.004,
+          "defects": [
+            "knee_pop_snap"
+          ],
+          "passed": true
+        }
+      },
+      "passed": true
+    },
+    "T3_different_scene_sceneforge": {
+      "scene_id": "city_alley_rain",
+      "ground_y_scene": 1460,
+      "auto_score": 94.27,
+      "metrics": {
+        "world_stance_slide_mean_px_f": 0.002,
+        "world_stance_slide_p95_px_f": 0.01,
+        "stance_slide_samples": 129,
+        "max_ground_penetration_px": 0.0,
+        "max_toe_dip_px": 0.0,
+        "max_bone_len_err_px": 0.0,
+        "max_knee_vel_deg_f": 14.64,
+        "arm_leg_counter_corr": -0.6034,
+        "arm_swing_range_deg": 63.97,
+        "hip_bob_ratio_eff": 0.032,
+        "stop_foot_jump_px": 0.0
+      },
+      "defects": [],
+      "passed": true
+    },
+    "T4_idle_walk_stop_transition": {
+      "kavi": {
+        "auto_score": 93.01,
+        "stop_jump_px": 1.22,
+        "defects": [],
+        "passed": true
+      },
+      "taro": {
+        "auto_score": 93.47,
+        "stop_jump_px": 1.22,
+        "defects": [],
+        "passed": true
+      },
+      "passed": true
+    },
+    "all_passed": true
+  },
+  "jsonl_export": "trainingdata/animeforge/experiments_export.jsonl",
+  "iterations": [
+    {
+      "exp_id": "AF-WALK-00",
+      "iter": 0,
+      "mechanism": "baseline",
+      "status": "BASELINE",
+      "auto_score": 12.19,
+      "slide_mean": 11.891,
+      "slide_p95": 23.233,
+      "ground_pen": 19.826,
+      "knee_vel": 50.6,
+      "arm_corr": -0.0308,
+      "hip_bob": 0.0,
+      "stop_jump": 103.05,
+      "defects": [
+        "foot_sliding",
+        "ground_penetration",
+        "knee_pop_snap",
+        "stiff_arms",
+        "no_weight_transfer",
+        "abrupt_stop_snap"
+      ],
+      "peak_rss_mb": 72.08,
+      "render_s": 2.3102,
+      "preview": "experiments/animeforge_genesis/previews/AF-WALK-00.mp4"
+    },
+    {
+      "exp_id": "AF-WALK-01",
+      "iter": 1,
+      "mechanism": "code_fix",
+      "status": "RETAINED",
+      "auto_score": 45.33,
+      "slide_mean": 2.288,
+      "slide_p95": 1.55,
+      "ground_pen": 0.832,
+      "knee_vel": 27.4,
+      "arm_corr": -0.6135,
+      "hip_bob": 0.0,
+      "stop_jump": 18.03,
+      "defects": [
+        "foot_sliding",
+        "knee_pop_snap",
+        "stiff_arms",
+        "no_weight_transfer",
+        "abrupt_stop_snap"
+      ],
+      "peak_rss_mb": 73.47,
+      "render_s": 1.9778,
+      "preview": "experiments/animeforge_genesis/previews/AF-WALK-01.mp4"
+    },
+    {
+      "exp_id": "AF-WALK-02",
+      "iter": 2,
+      "mechanism": "code_fix",
+      "status": "RETAINED",
+      "auto_score": 64.62,
+      "slide_mean": 0.002,
+      "slide_p95": 0.0,
+      "ground_pen": 0.0,
+      "knee_vel": 27.02,
+      "arm_corr": -0.3777,
+      "hip_bob": 0.0,
+      "stop_jump": 43.52,
+      "defects": [
+        "knee_pop_snap",
+        "stiff_arms",
+        "no_weight_transfer",
+        "abrupt_stop_snap"
+      ],
+      "peak_rss_mb": 73.81,
+      "render_s": 2.6617,
+      "preview": "experiments/animeforge_genesis/previews/AF-WALK-02.mp4"
+    },
+    {
+      "exp_id": "AF-WALK-03",
+      "iter": 3,
+      "mechanism": "code_fix",
+      "status": "REJECTED",
+      "auto_score": 64.59,
+      "slide_mean": 0.002,
+      "slide_p95": 0.0,
+      "ground_pen": 0.0,
+      "knee_vel": 27.02,
+      "arm_corr": -0.3732,
+      "hip_bob": 0.0,
+      "stop_jump": 43.52,
+      "defects": [
+        "knee_pop_snap",
+        "stiff_arms",
+        "no_weight_transfer",
+        "abrupt_stop_snap"
+      ],
+      "peak_rss_mb": 73.86,
+      "render_s": 2.713,
+      "preview": "experiments/animeforge_genesis/previews/AF-WALK-03.mp4"
+    },
+    {
+      "exp_id": "AF-WALK-04",
+      "iter": 4,
+      "mechanism": "param_opt",
+      "status": "RETAINED",
+      "auto_score": 75.27,
+      "slide_mean": 0.003,
+      "slide_p95": 0.022,
+      "ground_pen": 0.0,
+      "knee_vel": 31.41,
+      "arm_corr": -0.5256,
+      "hip_bob": 0.0261,
+      "stop_jump": 21.32,
+      "defects": [
+        "knee_pop_snap",
+        "stiff_arms",
+        "abrupt_stop_snap"
+      ],
+      "peak_rss_mb": 73.92,
+      "render_s": 2.8001,
+      "preview": "experiments/animeforge_genesis/previews/AF-WALK-04.mp4"
+    },
+    {
+      "exp_id": "AF-WALK-05",
+      "iter": 5,
+      "mechanism": "param_opt",
+      "status": "RETAINED",
+      "auto_score": 78.52,
+      "slide_mean": 0.003,
+      "slide_p95": 0.016,
+      "ground_pen": 0.0,
+      "knee_vel": 26.96,
+      "arm_corr": -0.5604,
+      "hip_bob": 0.032,
+      "stop_jump": 21.32,
+      "defects": [
+        "knee_pop_snap",
+        "stiff_arms",
+        "abrupt_stop_snap"
+      ],
+      "peak_rss_mb": 73.95,
+      "render_s": 2.8936,
+      "preview": "experiments/animeforge_genesis/previews/AF-WALK-05.mp4"
+    },
+    {
+      "exp_id": "AF-WALK-06",
+      "iter": 6,
+      "mechanism": "param_opt",
+      "status": "REJECTED",
+      "auto_score": 78.24,
+      "slide_mean": 0.003,
+      "slide_p95": 0.016,
+      "ground_pen": 0.0,
+      "knee_vel": 26.96,
+      "arm_corr": -0.5206,
+      "hip_bob": 0.032,
+      "stop_jump": 21.32,
+      "defects": [
+        "knee_pop_snap",
+        "stiff_arms",
+        "abrupt_stop_snap"
+      ],
+      "peak_rss_mb": 73.98,
+      "render_s": 2.6506,
+      "preview": "experiments/animeforge_genesis/previews/AF-WALK-06.mp4"
+    },
+    {
+      "exp_id": "AF-WALK-07",
+      "iter": 7,
+      "mechanism": "param_opt",
+      "status": "RETAINED",
+      "auto_score": 80.61,
+      "slide_mean": 0.003,
+      "slide_p95": 0.016,
+      "ground_pen": 0.0,
+      "knee_vel": 26.96,
+      "arm_corr": -0.5558,
+      "hip_bob": 0.032,
+      "stop_jump": 21.32,
+      "defects": [
+        "knee_pop_snap",
+        "abrupt_stop_snap"
+      ],
+      "peak_rss_mb": 74.0,
+      "render_s": 2.7685,
+      "preview": "experiments/animeforge_genesis/previews/AF-WALK-07.mp4"
+    },
+    {
+      "exp_id": "AF-WALK-08",
+      "iter": 8,
+      "mechanism": "param_opt",
+      "status": "RETAINED",
+      "auto_score": 95.01,
+      "slide_mean": 0.003,
+      "slide_p95": 0.016,
+      "ground_pen": 0.0,
+      "knee_vel": 12.56,
+      "arm_corr": -0.5558,
+      "hip_bob": 0.032,
+      "stop_jump": 1.22,
+      "defects": [],
+      "peak_rss_mb": 74.02,
+      "render_s": 2.6762,
+      "preview": "experiments/animeforge_genesis/previews/AF-WALK-08.mp4"
+    },
+    {
+      "exp_id": "AF-WALK-09",
+      "iter": 9,
+      "mechanism": "ablation_negative",
+      "status": "REJECTED",
+      "auto_score": 73.28,
+      "slide_mean": 0.002,
+      "slide_p95": 0.009,
+      "ground_pen": 0.0,
+      "knee_vel": 46.97,
+      "arm_corr": -0.122,
+      "hip_bob": 0.1039,
+      "stop_jump": 1.69,
+      "defects": [
+        "knee_pop_snap",
+        "stiff_arms",
+        "excessive_bounce"
+      ],
+      "peak_rss_mb": 74.05,
+      "render_s": 2.9296,
+      "preview": "experiments/animeforge_genesis/previews/AF-WALK-09.mp4"
+    },
+    {
+      "exp_id": "AF-WALK-10",
+      "iter": 10,
+      "mechanism": "param_opt",
+      "status": "REJECTED",
+      "auto_score": 91.42,
+      "slide_mean": 0.003,
+      "slide_p95": 0.016,
+      "ground_pen": 0.0,
+      "knee_vel": 20.11,
+      "arm_corr": -0.5867,
+      "hip_bob": 0.0321,
+      "stop_jump": 1.22,
+      "defects": [
+        "knee_pop_snap"
+      ],
+      "peak_rss_mb": 74.05,
+      "render_s": 2.7016,
+      "preview": "experiments/animeforge_genesis/previews/AF-WALK-10.mp4"
+    }
+  ]
+}

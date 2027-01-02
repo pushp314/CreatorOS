@@ -119,5 +119,7 @@
 | `RS-0090` | `SF-LAB` | edu | RS (`SYNCED`) | `ALLOW_PUBLIC` | 68.5 | 142.68 | null | `RS-0089` | True |
 | `RS-0091` | `FREECANVAS` | raw | NP (`SYNCED`) | `HOLD` | 72.0 | 244.35 | null | null | True |
 | `RS-0092` | `FREECANVAS` | edu | RS (`SYNCED`) | `ALLOW_PUBLIC` | 59.7 | 114.72 | null | `RS-0091` | True |
+| `RS-0093` | `AF-GENESIS` | raw | NP (`SYNCED`) | `HOLD` | 42.0 | 322.01 | null | null | True |
+| `RS-0094` | `AF-GENESIS` | edu | RS (`SYNCED`) | `ALLOW_PUBLIC` | 99.4 | 232.82 | null | `RS-0093` | True |
 
-**Current Totals:** `92` local archived (`RS-0001..RS-0092`, next expected: **`RS-0093`**) · **`92/92` synced on Drive** (`44` main `RS`, `48` `Non_Publishable/` + 1 untouched exact `RS-0067` dup). Transport for `RS-0070..RS-0092`: `rclone:gdrive-personal`.
+**Current Totals:** `94` local archived (`RS-0001..RS-0094`, next expected: **`RS-0095`**) · **`94/94` synced on Drive** (`45` main `RS`, `49` `Non_Publishable/` + 1 untouched exact `RS-0067` dup). Transport for `RS-0070..RS-0094`: `rclone:gdrive-personal`. Internal AnimeForge iteration ledger (`AF-WALK-00..10`): `trainingdata/animeforge/learnforge.sqlite` & `experiments_export.jsonl`.

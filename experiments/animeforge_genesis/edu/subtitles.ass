@@ -1,0 +1,258 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,50,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:00.38,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} built AnimeForge
+Dialogue: 0,0:00:00.38,0:00:00.70,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}built{\r} AnimeForge
+Dialogue: 0,0:00:00.70,0:00:01.34,Default,,0,0,0,,We built {\c&H0064D5FF&\fscx108\fscy108}AnimeForge{\r}
+Dialogue: 0,0:00:01.36,0:00:01.74,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Genesis{\r} to stop CreatorOS
+Dialogue: 0,0:00:01.74,0:00:02.08,Default,,0,0,0,,Genesis {\c&H0064D5FF&\fscx108\fscy108}to{\r} stop CreatorOS
+Dialogue: 0,0:00:02.08,0:00:02.38,Default,,0,0,0,,Genesis to {\c&H0064D5FF&\fscx108\fscy108}stop{\r} CreatorOS
+Dialogue: 0,0:00:02.38,0:00:03.14,Default,,0,0,0,,Genesis to stop {\c&H0064D5FF&\fscx108\fscy108}CreatorOS{\r}
+Dialogue: 0,0:00:03.16,0:00:03.44,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}from{\r} inventing walking
+Dialogue: 0,0:00:03.44,0:00:03.88,Default,,0,0,0,,from {\c&H0064D5FF&\fscx108\fscy108}inventing{\r} walking
+Dialogue: 0,0:00:03.88,0:00:04.18,Default,,0,0,0,,from inventing {\c&H0064D5FF&\fscx108\fscy108}walking{\r}
+Dialogue: 0,0:00:04.20,0:00:04.58,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}from{\r} scratch and to
+Dialogue: 0,0:00:04.58,0:00:04.94,Default,,0,0,0,,from {\c&H0064D5FF&\fscx108\fscy108}scratch{\r} and to
+Dialogue: 0,0:00:04.94,0:00:05.13,Default,,0,0,0,,from scratch {\c&H0064D5FF&\fscx108\fscy108}and{\r} to
+Dialogue: 0,0:00:05.13,0:00:05.31,Default,,0,0,0,,from scratch and {\c&H0064D5FF&\fscx108\fscy108}to{\r}
+Dialogue: 0,0:00:05.33,0:00:05.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}fix{\r} foot sliding,
+Dialogue: 0,0:00:05.52,0:00:05.76,Default,,0,0,0,,fix {\c&H0064D5FF&\fscx108\fscy108}foot{\r} sliding,
+Dialogue: 0,0:00:05.76,0:00:06.22,Default,,0,0,0,,fix foot {\c&H0064D5FF&\fscx108\fscy108}sliding,{\r}
+Dialogue: 0,0:00:06.60,0:00:06.65,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}floor{\r} sinking, stiff arms,
+Dialogue: 0,0:00:06.65,0:00:07.40,Default,,0,0,0,,floor {\c&H0064D5FF&\fscx108\fscy108}sinking,{\r} stiff arms,
+Dialogue: 0,0:00:07.40,0:00:07.46,Default,,0,0,0,,floor sinking, {\c&H0064D5FF&\fscx108\fscy108}stiff{\r} arms,
+Dialogue: 0,0:00:07.46,0:00:07.90,Default,,0,0,0,,floor sinking, stiff {\c&H0064D5FF&\fscx108\fscy108}arms,{\r}
+Dialogue: 0,0:00:08.00,0:00:08.05,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} abrupt stops.
+Dialogue: 0,0:00:08.04,0:00:08.32,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}abrupt{\r} stops.
+Dialogue: 0,0:00:08.32,0:00:08.84,Default,,0,0,0,,and abrupt {\c&H0064D5FF&\fscx108\fscy108}stops.{\r}
+Dialogue: 0,0:00:09.79,0:00:10.24,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Good{\r} anime needs
+Dialogue: 0,0:00:10.24,0:00:10.46,Default,,0,0,0,,Good {\c&H0064D5FF&\fscx108\fscy108}anime{\r} needs
+Dialogue: 0,0:00:10.46,0:00:10.94,Default,,0,0,0,,Good anime {\c&H0064D5FF&\fscx108\fscy108}needs{\r}
+Dialogue: 0,0:00:10.96,0:00:11.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}consistent{\r} motion across
+Dialogue: 0,0:00:11.48,0:00:11.88,Default,,0,0,0,,consistent {\c&H0064D5FF&\fscx108\fscy108}motion{\r} across
+Dialogue: 0,0:00:11.88,0:00:12.36,Default,,0,0,0,,consistent motion {\c&H0064D5FF&\fscx108\fscy108}across{\r}
+Dialogue: 0,0:00:12.38,0:00:12.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}dozens{\r} of shots.
+Dialogue: 0,0:00:12.68,0:00:12.92,Default,,0,0,0,,dozens {\c&H0064D5FF&\fscx108\fscy108}of{\r} shots.
+Dialogue: 0,0:00:12.92,0:00:13.48,Default,,0,0,0,,dozens of {\c&H0064D5FF&\fscx108\fscy108}shots.{\r}
+Dialogue: 0,0:00:13.80,0:00:13.85,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Fixing{\r} one video by
+Dialogue: 0,0:00:13.84,0:00:14.22,Default,,0,0,0,,Fixing {\c&H0064D5FF&\fscx108\fscy108}one{\r} video by
+Dialogue: 0,0:00:14.22,0:00:14.56,Default,,0,0,0,,Fixing one {\c&H0064D5FF&\fscx108\fscy108}video{\r} by
+Dialogue: 0,0:00:14.56,0:00:14.82,Default,,0,0,0,,Fixing one video {\c&H0064D5FF&\fscx108\fscy108}by{\r}
+Dialogue: 0,0:00:14.84,0:00:15.10,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}hand{\r} never scales unless
+Dialogue: 0,0:00:15.10,0:00:15.44,Default,,0,0,0,,hand {\c&H0064D5FF&\fscx108\fscy108}never{\r} scales unless
+Dialogue: 0,0:00:15.44,0:00:15.82,Default,,0,0,0,,hand never {\c&H0064D5FF&\fscx108\fscy108}scales{\r} unless
+Dialogue: 0,0:00:15.82,0:00:16.14,Default,,0,0,0,,hand never scales {\c&H0064D5FF&\fscx108\fscy108}unless{\r}
+Dialogue: 0,0:00:16.16,0:00:16.74,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}successful{\r} improvements
+Dialogue: 0,0:00:16.74,0:00:17.26,Default,,0,0,0,,successful {\c&H0064D5FF&\fscx108\fscy108}improvements{\r}
+Dialogue: 0,0:00:17.28,0:00:17.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}are{\r} saved permanently.
+Dialogue: 0,0:00:17.72,0:00:17.94,Default,,0,0,0,,are {\c&H0064D5FF&\fscx108\fscy108}saved{\r} permanently.
+Dialogue: 0,0:00:17.94,0:00:18.54,Default,,0,0,0,,are saved {\c&H0064D5FF&\fscx108\fscy108}permanently.{\r}
+Dialogue: 0,0:00:19.55,0:00:20.08,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Instead{\r} of training a
+Dialogue: 0,0:00:20.08,0:00:20.26,Default,,0,0,0,,Instead {\c&H0064D5FF&\fscx108\fscy108}of{\r} training a
+Dialogue: 0,0:00:20.26,0:00:20.50,Default,,0,0,0,,Instead of {\c&H0064D5FF&\fscx108\fscy108}training{\r} a
+Dialogue: 0,0:00:20.50,0:00:20.70,Default,,0,0,0,,Instead of training {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:20.72,0:00:21.14,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}giant{\r} neural video model,
+Dialogue: 0,0:00:21.14,0:00:21.50,Default,,0,0,0,,giant {\c&H0064D5FF&\fscx108\fscy108}neural{\r} video model,
+Dialogue: 0,0:00:21.50,0:00:21.82,Default,,0,0,0,,giant neural {\c&H0064D5FF&\fscx108\fscy108}video{\r} model,
+Dialogue: 0,0:00:21.82,0:00:22.28,Default,,0,0,0,,giant neural video {\c&H0064D5FF&\fscx108\fscy108}model,{\r}
+Dialogue: 0,0:00:22.36,0:00:22.44,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}we{\r} pair an un-clamped
+Dialogue: 0,0:00:22.44,0:00:22.62,Default,,0,0,0,,we {\c&H0064D5FF&\fscx108\fscy108}pair{\r} an un-clamped
+Dialogue: 0,0:00:22.62,0:00:22.82,Default,,0,0,0,,we pair {\c&H0064D5FF&\fscx108\fscy108}an{\r} un-clamped
+Dialogue: 0,0:00:22.82,0:00:23.34,Default,,0,0,0,,we pair an {\c&H0064D5FF&\fscx108\fscy108}un-clamped{\r}
+Dialogue: 0,0:00:23.36,0:00:24.02,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}kinematic{\r} critic with a
+Dialogue: 0,0:00:24.02,0:00:24.32,Default,,0,0,0,,kinematic {\c&H0064D5FF&\fscx108\fscy108}critic{\r} with a
+Dialogue: 0,0:00:24.32,0:00:24.56,Default,,0,0,0,,kinematic critic {\c&H0064D5FF&\fscx108\fscy108}with{\r} a
+Dialogue: 0,0:00:24.56,0:00:24.90,Default,,0,0,0,,kinematic critic with {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:24.92,0:00:24.97,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}bounded{\r} loop:
+Dialogue: 0,0:00:24.92,0:00:25.44,Default,,0,0,0,,bounded {\c&H0064D5FF&\fscx108\fscy108}loop:{\r}
+Dialogue: 0,0:00:25.54,0:00:26.26,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}generate,{\r}
+Dialogue: 0,0:00:26.62,0:00:26.74,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}evaluate,{\r} fix one defect,
+Dialogue: 0,0:00:26.74,0:00:26.96,Default,,0,0,0,,evaluate, {\c&H0064D5FF&\fscx108\fscy108}fix{\r} one defect,
+Dialogue: 0,0:00:26.96,0:00:27.26,Default,,0,0,0,,evaluate, fix {\c&H0064D5FF&\fscx108\fscy108}one{\r} defect,
+Dialogue: 0,0:00:27.26,0:00:27.62,Default,,0,0,0,,evaluate, fix one {\c&H0064D5FF&\fscx108\fscy108}defect,{\r}
+Dialogue: 0,0:00:27.64,0:00:28.34,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}compare,{\r} and keep only
+Dialogue: 0,0:00:28.34,0:00:28.40,Default,,0,0,0,,compare, {\c&H0064D5FF&\fscx108\fscy108}and{\r} keep only
+Dialogue: 0,0:00:28.40,0:00:28.64,Default,,0,0,0,,compare, and {\c&H0064D5FF&\fscx108\fscy108}keep{\r} only
+Dialogue: 0,0:00:28.64,0:00:28.92,Default,,0,0,0,,compare, and keep {\c&H0064D5FF&\fscx108\fscy108}only{\r}
+Dialogue: 0,0:00:28.94,0:00:29.20,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}real{\r} wins.
+Dialogue: 0,0:00:29.20,0:00:29.62,Default,,0,0,0,,real {\c&H0064D5FF&\fscx108\fscy108}wins.{\r}
+Dialogue: 0,0:00:30.58,0:00:31.02,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} added AnimeForge
+Dialogue: 0,0:00:31.02,0:00:31.34,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}added{\r} AnimeForge
+Dialogue: 0,0:00:31.34,0:00:32.07,Default,,0,0,0,,We added {\c&H0064D5FF&\fscx108\fscy108}AnimeForge{\r}
+Dialogue: 0,0:00:32.10,0:00:32.82,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}schemas,{\r} a
+Dialogue: 0,0:00:32.82,0:00:33.06,Default,,0,0,0,,schemas, {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:33.08,0:00:33.80,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}character-agnostic{\r} walk
+Dialogue: 0,0:00:33.80,0:00:34.11,Default,,0,0,0,,character-agnostic {\c&H0064D5FF&\fscx108\fscy108}walk{\r}
+Dialogue: 0,0:00:34.14,0:00:34.82,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}engine,{\r} a skill library,
+Dialogue: 0,0:00:34.82,0:00:34.88,Default,,0,0,0,,engine, {\c&H0064D5FF&\fscx108\fscy108}a{\r} skill library,
+Dialogue: 0,0:00:34.88,0:00:35.12,Default,,0,0,0,,engine, a {\c&H0064D5FF&\fscx108\fscy108}skill{\r} library,
+Dialogue: 0,0:00:35.12,0:00:35.70,Default,,0,0,0,,engine, a skill {\c&H0064D5FF&\fscx108\fscy108}library,{\r}
+Dialogue: 0,0:00:35.84,0:00:35.96,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} a SQLite LearnForge
+Dialogue: 0,0:00:35.96,0:00:36.12,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}a{\r} SQLite LearnForge
+Dialogue: 0,0:00:36.12,0:00:36.60,Default,,0,0,0,,and a {\c&H0064D5FF&\fscx108\fscy108}SQLite{\r} LearnForge
+Dialogue: 0,0:00:36.60,0:00:37.15,Default,,0,0,0,,and a SQLite {\c&H0064D5FF&\fscx108\fscy108}LearnForge{\r}
+Dialogue: 0,0:00:37.17,0:00:37.56,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}database{\r} that logs every
+Dialogue: 0,0:00:37.56,0:00:37.96,Default,,0,0,0,,database {\c&H0064D5FF&\fscx108\fscy108}that{\r} logs every
+Dialogue: 0,0:00:37.96,0:00:38.24,Default,,0,0,0,,database that {\c&H0064D5FF&\fscx108\fscy108}logs{\r} every
+Dialogue: 0,0:00:38.24,0:00:38.65,Default,,0,0,0,,database that logs {\c&H0064D5FF&\fscx108\fscy108}every{\r}
+Dialogue: 0,0:00:38.67,0:00:39.42,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}parameter,{\r} defect, and
+Dialogue: 0,0:00:39.42,0:00:39.84,Default,,0,0,0,,parameter, {\c&H0064D5FF&\fscx108\fscy108}defect,{\r} and
+Dialogue: 0,0:00:39.84,0:00:39.96,Default,,0,0,0,,parameter, defect, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:39.98,0:00:40.35,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}decision.{\r}
+Dialogue: 0,0:00:41.34,0:00:41.78,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} ran ten controlled
+Dialogue: 0,0:00:41.78,0:00:42.00,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}ran{\r} ten controlled
+Dialogue: 0,0:00:42.00,0:00:42.36,Default,,0,0,0,,We ran {\c&H0064D5FF&\fscx108\fscy108}ten{\r} controlled
+Dialogue: 0,0:00:42.36,0:00:42.70,Default,,0,0,0,,We ran ten {\c&H0064D5FF&\fscx108\fscy108}controlled{\r}
+Dialogue: 0,0:00:42.72,0:00:43.16,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}iterations{\r} from an
+Dialogue: 0,0:00:43.16,0:00:43.54,Default,,0,0,0,,iterations {\c&H0064D5FF&\fscx108\fscy108}from{\r} an
+Dialogue: 0,0:00:43.54,0:00:43.72,Default,,0,0,0,,iterations from {\c&H0064D5FF&\fscx108\fscy108}an{\r}
+Dialogue: 0,0:00:43.74,0:00:44.20,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}open-loop{\r} baseline, added
+Dialogue: 0,0:00:44.20,0:00:45.00,Default,,0,0,0,,open-loop {\c&H0064D5FF&\fscx108\fscy108}baseline,{\r} added
+Dialogue: 0,0:00:45.00,0:00:45.08,Default,,0,0,0,,open-loop baseline, {\c&H0064D5FF&\fscx108\fscy108}added{\r}
+Dialogue: 0,0:00:45.06,0:00:45.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}a{\r} deliberately bad bounce
+Dialogue: 0,0:00:45.72,0:00:45.78,Default,,0,0,0,,a {\c&H0064D5FF&\fscx108\fscy108}deliberately{\r} bad bounce
+Dialogue: 0,0:00:45.78,0:00:46.12,Default,,0,0,0,,a deliberately {\c&H0064D5FF&\fscx108\fscy108}bad{\r} bounce
+Dialogue: 0,0:00:46.12,0:00:46.40,Default,,0,0,0,,a deliberately bad {\c&H0064D5FF&\fscx108\fscy108}bounce{\r}
+Dialogue: 0,0:00:46.42,0:00:47.10,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}test,{\r} then tested the
+Dialogue: 0,0:00:47.10,0:00:47.20,Default,,0,0,0,,test, {\c&H0064D5FF&\fscx108\fscy108}then{\r} tested the
+Dialogue: 0,0:00:47.20,0:00:47.46,Default,,0,0,0,,test, then {\c&H0064D5FF&\fscx108\fscy108}tested{\r} the
+Dialogue: 0,0:00:47.46,0:00:47.65,Default,,0,0,0,,test, then tested {\c&H0064D5FF&\fscx108\fscy108}the{\r}
+Dialogue: 0,0:00:47.68,0:00:47.90,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}winner{\r} untouched on a
+Dialogue: 0,0:00:47.90,0:00:48.34,Default,,0,0,0,,winner {\c&H0064D5FF&\fscx108\fscy108}untouched{\r} on a
+Dialogue: 0,0:00:48.34,0:00:48.64,Default,,0,0,0,,winner untouched {\c&H0064D5FF&\fscx108\fscy108}on{\r} a
+Dialogue: 0,0:00:48.64,0:00:49.01,Default,,0,0,0,,winner untouched on {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:49.04,0:00:49.08,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}taller{\r} rig named Taro,
+Dialogue: 0,0:00:49.04,0:00:49.30,Default,,0,0,0,,taller {\c&H0064D5FF&\fscx108\fscy108}rig{\r} named Taro,
+Dialogue: 0,0:00:49.30,0:00:49.64,Default,,0,0,0,,taller rig {\c&H0064D5FF&\fscx108\fscy108}named{\r} Taro,
+Dialogue: 0,0:00:49.64,0:00:50.28,Default,,0,0,0,,taller rig named {\c&H0064D5FF&\fscx108\fscy108}Taro,{\r}
+Dialogue: 0,0:00:50.30,0:00:50.56,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}three{\r} speeds, and a
+Dialogue: 0,0:00:50.56,0:00:51.16,Default,,0,0,0,,three {\c&H0064D5FF&\fscx108\fscy108}speeds,{\r} and a
+Dialogue: 0,0:00:51.16,0:00:51.22,Default,,0,0,0,,three speeds, {\c&H0064D5FF&\fscx108\fscy108}and{\r} a
+Dialogue: 0,0:00:51.22,0:00:51.30,Default,,0,0,0,,three speeds, and {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:51.32,0:00:51.58,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}rainy{\r} SceneForge alley.
+Dialogue: 0,0:00:51.58,0:00:52.45,Default,,0,0,0,,rainy {\c&H0064D5FF&\fscx108\fscy108}SceneForge{\r} alley.
+Dialogue: 0,0:00:52.45,0:00:53.41,Default,,0,0,0,,rainy SceneForge {\c&H0064D5FF&\fscx108\fscy108}alley.{\r}
+Dialogue: 0,0:00:53.43,0:00:54.22,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Automated{\r} motion score
+Dialogue: 0,0:00:54.22,0:00:54.52,Default,,0,0,0,,Automated {\c&H0064D5FF&\fscx108\fscy108}motion{\r} score
+Dialogue: 0,0:00:54.52,0:00:54.94,Default,,0,0,0,,Automated motion {\c&H0064D5FF&\fscx108\fscy108}score{\r}
+Dialogue: 0,0:00:54.96,0:00:55.24,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}rose{\r} from twelve point
+Dialogue: 0,0:00:55.24,0:00:55.48,Default,,0,0,0,,rose {\c&H0064D5FF&\fscx108\fscy108}from{\r} twelve point
+Dialogue: 0,0:00:55.48,0:00:55.79,Default,,0,0,0,,rose from {\c&H0064D5FF&\fscx108\fscy108}twelve{\r} point
+Dialogue: 0,0:00:55.79,0:00:56.07,Default,,0,0,0,,rose from twelve {\c&H0064D5FF&\fscx108\fscy108}point{\r}
+Dialogue: 0,0:00:56.09,0:00:56.40,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}two{\r} to ninety-five point
+Dialogue: 0,0:00:56.40,0:00:56.60,Default,,0,0,0,,two {\c&H0064D5FF&\fscx108\fscy108}to{\r} ninety-five point
+Dialogue: 0,0:00:56.60,0:00:57.04,Default,,0,0,0,,two to {\c&H0064D5FF&\fscx108\fscy108}ninety-five{\r} point
+Dialogue: 0,0:00:57.04,0:00:57.47,Default,,0,0,0,,two to ninety-five {\c&H0064D5FF&\fscx108\fscy108}point{\r}
+Dialogue: 0,0:00:57.49,0:00:57.91,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}zero.{\r}
+Dialogue: 0,0:00:57.93,0:00:58.38,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Foot{\r} sliding dropped from
+Dialogue: 0,0:00:58.38,0:00:58.82,Default,,0,0,0,,Foot {\c&H0064D5FF&\fscx108\fscy108}sliding{\r} dropped from
+Dialogue: 0,0:00:58.82,0:00:59.14,Default,,0,0,0,,Foot sliding {\c&H0064D5FF&\fscx108\fscy108}dropped{\r} from
+Dialogue: 0,0:00:59.14,0:00:59.32,Default,,0,0,0,,Foot sliding dropped {\c&H0064D5FF&\fscx108\fscy108}from{\r}
+Dialogue: 0,0:00:59.34,0:00:59.65,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}eleven{\r} point nine to
+Dialogue: 0,0:00:59.65,0:00:59.97,Default,,0,0,0,,eleven {\c&H0064D5FF&\fscx108\fscy108}point{\r} nine to
+Dialogue: 0,0:00:59.97,0:01:00.28,Default,,0,0,0,,eleven point {\c&H0064D5FF&\fscx108\fscy108}nine{\r} to
+Dialogue: 0,0:01:00.28,0:01:00.44,Default,,0,0,0,,eleven point nine {\c&H0064D5FF&\fscx108\fscy108}to{\r}
+Dialogue: 0,0:01:00.46,0:01:00.75,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}zero{\r} point zero pixels
+Dialogue: 0,0:01:00.75,0:01:01.05,Default,,0,0,0,,zero {\c&H0064D5FF&\fscx108\fscy108}point{\r} zero pixels
+Dialogue: 0,0:01:01.05,0:01:01.34,Default,,0,0,0,,zero point {\c&H0064D5FF&\fscx108\fscy108}zero{\r} pixels
+Dialogue: 0,0:01:01.34,0:01:01.64,Default,,0,0,0,,zero point zero {\c&H0064D5FF&\fscx108\fscy108}pixels{\r}
+Dialogue: 0,0:01:01.66,0:01:02.08,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}per{\r} frame, ground
+Dialogue: 0,0:01:02.08,0:01:02.82,Default,,0,0,0,,per {\c&H0064D5FF&\fscx108\fscy108}frame,{\r} ground
+Dialogue: 0,0:01:02.82,0:01:02.90,Default,,0,0,0,,per frame, {\c&H0064D5FF&\fscx108\fscy108}ground{\r}
+Dialogue: 0,0:01:02.90,0:01:03.30,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}penetration{\r} hit zero, and
+Dialogue: 0,0:01:03.30,0:01:03.68,Default,,0,0,0,,penetration {\c&H0064D5FF&\fscx108\fscy108}hit{\r} zero, and
+Dialogue: 0,0:01:03.68,0:01:04.28,Default,,0,0,0,,penetration hit {\c&H0064D5FF&\fscx108\fscy108}zero,{\r} and
+Dialogue: 0,0:01:04.28,0:01:04.40,Default,,0,0,0,,penetration hit zero, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:01:04.42,0:01:04.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}stop{\r} snap fell from
+Dialogue: 0,0:01:04.68,0:01:04.98,Default,,0,0,0,,stop {\c&H0064D5FF&\fscx108\fscy108}snap{\r} fell from
+Dialogue: 0,0:01:04.98,0:01:05.20,Default,,0,0,0,,stop snap {\c&H0064D5FF&\fscx108\fscy108}fell{\r} from
+Dialogue: 0,0:01:05.20,0:01:05.42,Default,,0,0,0,,stop snap fell {\c&H0064D5FF&\fscx108\fscy108}from{\r}
+Dialogue: 0,0:01:05.44,0:01:05.61,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}one{\r} hundred three to
+Dialogue: 0,0:01:05.61,0:01:05.79,Default,,0,0,0,,one {\c&H0064D5FF&\fscx108\fscy108}hundred{\r} three to
+Dialogue: 0,0:01:05.79,0:01:05.96,Default,,0,0,0,,one hundred {\c&H0064D5FF&\fscx108\fscy108}three{\r} to
+Dialogue: 0,0:01:05.96,0:01:06.38,Default,,0,0,0,,one hundred three {\c&H0064D5FF&\fscx108\fscy108}to{\r}
+Dialogue: 0,0:01:06.40,0:01:06.61,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}one{\r} point two pixels.
+Dialogue: 0,0:01:06.61,0:01:06.81,Default,,0,0,0,,one {\c&H0064D5FF&\fscx108\fscy108}point{\r} two pixels.
+Dialogue: 0,0:01:06.81,0:01:07.02,Default,,0,0,0,,one point {\c&H0064D5FF&\fscx108\fscy108}two{\r} pixels.
+Dialogue: 0,0:01:07.02,0:01:07.50,Default,,0,0,0,,one point two {\c&H0064D5FF&\fscx108\fscy108}pixels.{\r}
+Dialogue: 0,0:01:08.56,0:01:09.18,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Iteration{\r} six hurt
+Dialogue: 0,0:01:09.18,0:01:09.72,Default,,0,0,0,,Iteration {\c&H0064D5FF&\fscx108\fscy108}six{\r} hurt
+Dialogue: 0,0:01:09.72,0:01:09.96,Default,,0,0,0,,Iteration six {\c&H0064D5FF&\fscx108\fscy108}hurt{\r}
+Dialogue: 0,0:01:09.97,0:01:10.42,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}slightly{\r} and was rejected.
+Dialogue: 0,0:01:10.42,0:01:10.61,Default,,0,0,0,,slightly {\c&H0064D5FF&\fscx108\fscy108}and{\r} was rejected.
+Dialogue: 0,0:01:10.61,0:01:10.82,Default,,0,0,0,,slightly and {\c&H0064D5FF&\fscx108\fscy108}was{\r} rejected.
+Dialogue: 0,0:01:10.82,0:01:11.32,Default,,0,0,0,,slightly and was {\c&H0064D5FF&\fscx108\fscy108}rejected.{\r}
+Dialogue: 0,0:01:11.33,0:01:11.94,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Iteration{\r} nine, our
+Dialogue: 0,0:01:11.94,0:01:12.56,Default,,0,0,0,,Iteration {\c&H0064D5FF&\fscx108\fscy108}nine,{\r} our
+Dialogue: 0,0:01:12.56,0:01:12.74,Default,,0,0,0,,Iteration nine, {\c&H0064D5FF&\fscx108\fscy108}our{\r}
+Dialogue: 0,0:01:12.76,0:01:13.28,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}bad-bounce{\r} control,
+Dialogue: 0,0:01:13.28,0:01:13.84,Default,,0,0,0,,bad-bounce {\c&H0064D5FF&\fscx108\fscy108}control,{\r}
+Dialogue: 0,0:01:13.86,0:01:14.22,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}crashed{\r} to seventy-three
+Dialogue: 0,0:01:14.22,0:01:14.64,Default,,0,0,0,,crashed {\c&H0064D5FF&\fscx108\fscy108}to{\r} seventy-three
+Dialogue: 0,0:01:14.64,0:01:14.92,Default,,0,0,0,,crashed to {\c&H0064D5FF&\fscx108\fscy108}seventy-three{\r}
+Dialogue: 0,0:01:14.94,0:01:15.24,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} was rejected.
+Dialogue: 0,0:01:15.24,0:01:15.50,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}was{\r} rejected.
+Dialogue: 0,0:01:15.50,0:01:16.00,Default,,0,0,0,,and was {\c&H0064D5FF&\fscx108\fscy108}rejected.{\r}
+Dialogue: 0,0:01:16.02,0:01:16.44,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}At{\r} brisk speed, a
+Dialogue: 0,0:01:16.44,0:01:16.61,Default,,0,0,0,,At {\c&H0064D5FF&\fscx108\fscy108}brisk{\r} speed, a
+Dialogue: 0,0:01:16.61,0:01:17.14,Default,,0,0,0,,At brisk {\c&H0064D5FF&\fscx108\fscy108}speed,{\r} a
+Dialogue: 0,0:01:17.14,0:01:17.42,Default,,0,0,0,,At brisk speed, {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:01:17.44,0:01:17.66,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}mild{\r} knee velocity warning
+Dialogue: 0,0:01:17.66,0:01:17.94,Default,,0,0,0,,mild {\c&H0064D5FF&\fscx108\fscy108}knee{\r} velocity warning
+Dialogue: 0,0:01:17.94,0:01:18.42,Default,,0,0,0,,mild knee {\c&H0064D5FF&\fscx108\fscy108}velocity{\r} warning
+Dialogue: 0,0:01:18.42,0:01:18.68,Default,,0,0,0,,mild knee velocity {\c&H0064D5FF&\fscx108\fscy108}warning{\r}
+Dialogue: 0,0:01:18.69,0:01:19.08,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}still{\r} appears.
+Dialogue: 0,0:01:19.08,0:01:19.62,Default,,0,0,0,,still {\c&H0064D5FF&\fscx108\fscy108}appears.{\r}
+Dialogue: 0,0:01:20.50,0:01:21.27,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Parameter{\r} tuning is not
+Dialogue: 0,0:01:21.27,0:01:21.51,Default,,0,0,0,,Parameter {\c&H0064D5FF&\fscx108\fscy108}tuning{\r} is not
+Dialogue: 0,0:01:21.51,0:01:21.87,Default,,0,0,0,,Parameter tuning {\c&H0064D5FF&\fscx108\fscy108}is{\r} not
+Dialogue: 0,0:01:21.87,0:01:22.09,Default,,0,0,0,,Parameter tuning is {\c&H0064D5FF&\fscx108\fscy108}not{\r}
+Dialogue: 0,0:01:22.11,0:01:22.39,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}neural{\r} network training,
+Dialogue: 0,0:01:22.39,0:01:22.83,Default,,0,0,0,,neural {\c&H0064D5FF&\fscx108\fscy108}network{\r} training,
+Dialogue: 0,0:01:22.83,0:01:23.33,Default,,0,0,0,,neural network {\c&H0064D5FF&\fscx108\fscy108}training,{\r}
+Dialogue: 0,0:01:23.49,0:01:23.57,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}yet{\r} it delivers huge
+Dialogue: 0,0:01:23.57,0:01:24.01,Default,,0,0,0,,yet {\c&H0064D5FF&\fscx108\fscy108}it{\r} delivers huge
+Dialogue: 0,0:01:24.01,0:01:24.06,Default,,0,0,0,,yet it {\c&H0064D5FF&\fscx108\fscy108}delivers{\r} huge
+Dialogue: 0,0:01:24.01,0:01:24.57,Default,,0,0,0,,yet it delivers {\c&H0064D5FF&\fscx108\fscy108}huge{\r}
+Dialogue: 0,0:01:24.59,0:01:25.27,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}reproducible{\r} gains when
+Dialogue: 0,0:01:25.27,0:01:25.63,Default,,0,0,0,,reproducible {\c&H0064D5FF&\fscx108\fscy108}gains{\r} when
+Dialogue: 0,0:01:25.63,0:01:25.95,Default,,0,0,0,,reproducible gains {\c&H0064D5FF&\fscx108\fscy108}when{\r}
+Dialogue: 0,0:01:25.97,0:01:26.21,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}paired{\r} with world-space
+Dialogue: 0,0:01:26.21,0:01:26.51,Default,,0,0,0,,paired {\c&H0064D5FF&\fscx108\fscy108}with{\r} world-space
+Dialogue: 0,0:01:26.51,0:01:27.13,Default,,0,0,0,,paired with {\c&H0064D5FF&\fscx108\fscy108}world-space{\r}
+Dialogue: 0,0:01:27.15,0:01:27.43,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}foot{\r} locks, sole-pivot
+Dialogue: 0,0:01:27.43,0:01:27.81,Default,,0,0,0,,foot {\c&H0064D5FF&\fscx108\fscy108}locks,{\r} sole-pivot
+Dialogue: 0,0:01:27.81,0:01:28.45,Default,,0,0,0,,foot locks, {\c&H0064D5FF&\fscx108\fscy108}sole-pivot{\r}
+Dialogue: 0,0:01:28.47,0:01:29.09,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}math,{\r} and strict
+Dialogue: 0,0:01:29.09,0:01:29.17,Default,,0,0,0,,math, {\c&H0064D5FF&\fscx108\fscy108}and{\r} strict
+Dialogue: 0,0:01:29.17,0:01:29.39,Default,,0,0,0,,math, and {\c&H0064D5FF&\fscx108\fscy108}strict{\r}
+Dialogue: 0,0:01:29.41,0:01:29.89,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}regression{\r} rejection.
+Dialogue: 0,0:01:29.89,0:01:30.47,Default,,0,0,0,,regression {\c&H0064D5FF&\fscx108\fscy108}rejection.{\r}
+Dialogue: 0,0:01:31.51,0:01:32.16,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next{\r} come human playback
+Dialogue: 0,0:01:32.16,0:01:32.24,Default,,0,0,0,,Next {\c&H0064D5FF&\fscx108\fscy108}come{\r} human playback
+Dialogue: 0,0:01:32.24,0:01:32.52,Default,,0,0,0,,Next come {\c&H0064D5FF&\fscx108\fscy108}human{\r} playback
+Dialogue: 0,0:01:32.52,0:01:32.90,Default,,0,0,0,,Next come human {\c&H0064D5FF&\fscx108\fscy108}playback{\r}
+Dialogue: 0,0:01:32.92,0:01:33.32,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}ratings{\r} for future
+Dialogue: 0,0:01:33.32,0:01:33.66,Default,,0,0,0,,ratings {\c&H0064D5FF&\fscx108\fscy108}for{\r} future
+Dialogue: 0,0:01:33.66,0:01:33.88,Default,,0,0,0,,ratings for {\c&H0064D5FF&\fscx108\fscy108}future{\r}
+Dialogue: 0,0:01:33.90,0:01:34.36,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}preference{\r} learning,
+Dialogue: 0,0:01:34.36,0:01:35.00,Default,,0,0,0,,preference {\c&H0064D5FF&\fscx108\fscy108}learning,{\r}
+Dialogue: 0,0:01:35.46,0:01:35.63,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}running,{\r}
+Dialogue: 0,0:01:35.98,0:01:36.20,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}jumping,{\r} sword drawing,
+Dialogue: 0,0:01:36.20,0:01:36.42,Default,,0,0,0,,jumping, {\c&H0064D5FF&\fscx108\fscy108}sword{\r} drawing,
+Dialogue: 0,0:01:36.42,0:01:36.90,Default,,0,0,0,,jumping, sword {\c&H0064D5FF&\fscx108\fscy108}drawing,{\r}
+Dialogue: 0,0:01:37.18,0:01:37.23,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} multi-view character
+Dialogue: 0,0:01:37.23,0:01:37.64,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}multi-view{\r} character
+Dialogue: 0,0:01:37.64,0:01:37.98,Default,,0,0,0,,and multi-view {\c&H0064D5FF&\fscx108\fscy108}character{\r}
+Dialogue: 0,0:01:38.00,0:01:38.38,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}rigs.{\r}

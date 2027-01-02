@@ -1,0 +1,35 @@
+{
+  "video": "experiments/animeforge_genesis/videos/AF-GENESIS_edu.mp4",
+  "sha256": "135fe7cbe6fa134367beafa700f43492d78063c158c188f3c72ad500e1c8603b",
+  "file_size_bytes": 52344652,
+  "duration_s": 99.433,
+  "render_time_s": 232.817,
+  "qa": {
+    "passed": true,
+    "file_size_mb": 49.92,
+    "format_duration_s": 99.433,
+    "video_duration_s": 99.433,
+    "audio_duration_s": 99.424,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -14.6,
+    "true_peak_dbfs": -2.4,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  }
+}

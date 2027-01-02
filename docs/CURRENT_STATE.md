@@ -1,9 +1,9 @@
 # CreatorOS — Current State (`docs/CURRENT_STATE.md`)
 
 **Date:** 2027-01-02  
-**Active Branch:** `exp/freecanvas` (isolated from `main`; created from `exp/sceneforge @ 43f1a2c`)  
+**Active Branch:** `exp/animeforge-genesis` (isolated from `main`; created from `exp/freecanvas @ 5824487`)  
 **Stable Branch:** `main` / `origin/main` @ `11226bd6a633e67f19e317520a7b57655b9fb87e` (NOT merged)  
-**Highest Allocated RS ID:** **`RS-0092`** (**`92/92` synced on Drive**; next available: **`RS-0093`**)
+**Highest Allocated RS ID:** **`RS-0094`** (**`94/94` synced on Drive**; next available: **`RS-0095`**)
 
 ---
 
@@ -11,12 +11,12 @@
 
 | Area | Verified State |
 |---|---|
-| **Git history** | `main`: `11226bd` · `exp/motionforge-ii..v` · `exp/voiceforge`: `41f1cf7` · `docs/research-constitution`: `cc7ed98` · `exp/sceneforge`: `43f1a2c` · `exp/freecanvas`: HEAD (`RS-0091..RS-0092`) |
+| **Git history** | `main`: `11226bd` · `exp/motionforge-ii..v` · `exp/voiceforge`: `41f1cf7` · `docs/research-constitution`: `cc7ed98` · `exp/sceneforge`: `43f1a2c` · `exp/freecanvas`: `5824487` · `exp/animeforge-genesis`: HEAD (`RS-0093..RS-0094`) |
 | **Hardware** | Apple M4 (`Mac16,13`), `10` cores (`4P + 6E`), `16 GiB` unified RAM, macOS `27.2.1`, AC power, `183 GiB` free SSD |
 | **Python envs** | `.venv-core` (`loguru`, `faster-whisper 1.2.1`, `soundfile`, `PIL`, `numpy`) · `.venv-kokoro` (`kokoro 0.9.4`) · `.venv-qwen-tts` (`qwen_tts 0.1.1`) · `.venv-mflux` (`mlx 0.32.5`, `cv2 5.1.0`, `PIL`, `numpy`, `torch 2.16.0`; NO `loguru`/`soundfile`) |
 | **Cached HF Models** | `flux2-klein-4b-mflux-q4` (Apache-2.0), `flux-1-schnell-mflux-q4` (Apache-2.0), `anima-turbo-mflux-q4` (NC), `Kokoro-82M` (Apache-2.0; `af_heart`, `am_michael`, `am_puck`, `bm_george`), `Qwen3-TTS-12Hz-0.6B-CustomVoice` (Apache-2.0), `Depth-Anything-V2-Small-hf` (Apache-2.0), `faster-whisper-small`/`tiny.en` (MIT), `BiRefNet_lite-ONNX`, `all-MiniLM-L6-v2` |
 | **Incomplete cache** | `mlx-community--MuseTalk-1.5-q4` (empty `refs/`), `Systran--faster-whisper-small` (`256 MB` `.incomplete` blob — NOT usable offline) |
-| **Google Drive** | **`92/92` synced** via `rclone:gdrive-personal` (₹0). Main `RS`: `44` meta / `44` vid (`1JZMXiG014uKKsaiHKQ-LHW6g4tZnxbw-`, `1bkPF3rKnOkmptDXOHOZU5frK5gLYqRbl`). `Non_Publishable/`: `48` meta / `49` vid (incl. 1 untouched exact `RS-0067` dup `1LcQCve53jGvKCTjCMwX9EpHbX7GpNv7r`). |
+| **Google Drive** | **`94/94` synced** via `rclone:gdrive-personal` (₹0). Main `RS`: `45` meta / `45` vid (`1JZMXiG014uKKsaiHKQ-LHW6g4tZnxbw-`, `1bkPF3rKnOkmptDXOHOZU5frK5gLYqRbl`). `Non_Publishable/`: `49` meta / `50` vid (incl. 1 untouched exact `RS-0067` dup `1LcQCve53jGvKCTjCMwX9EpHbX7GpNv7r`). |
 | **Disk footprint** | `output/`: `903M` (untouched) · `trainingdata/`: `54M` (untouched) · `assets/`: `21M` · `Render Sandbox/`: `535M` · `experiments/motionforge_v/`: `275M` (videos gitignored) |
 
 ---
@@ -61,6 +61,12 @@
   - 3-voice Hinglish cast (`kokoro/af_heart` Rhea, `kokoro/bm_george` + cave echo Bell Echo, `qwen3_tts/ryan` warm `instruct` Dev) + original 48 kHz NumPy DSP score/SFX (`sound_design.py`, FM bronze bell, koto, taiko, rain bed) + English `.srt` & burned-in subs.
   - Separate Kavi-narrated educational breakdown (`FreeCanvas_EDU.mp4`, `59.667s`, `30.87 MiB`, `114.72s` render, `-14.6 LUFS` / `-2.4 dBTP`, `131` DP-aligned words, `11/11` auto QA PASS, **`RS-0092`** `RS_Main` `ALLOW_PUBLIC`).
   - Editable source archive `experiments/freecanvas/FreeCanvas_Source.zip` (`50,077` B, `15` source/config/report files). Honest caveat: phonetic English-trained TTS for Hinglish (no local Hindi weights cached); human listening/full-motion QA pending.
+- **Operation AnimeForge Genesis (`exp/animeforge-genesis`, `RS-0093..RS-0094`):**
+  - Docs: `docs/{ANIMEFORGE_AUDIT,LEARNING_MEMORY,ANIMATION_STANDARDS,PRODUCTION_RULES}.md` (single `docs/EXPERIMENT_REGISTRY.md` preserved).
+  - Subsystems: `creatoros/animeforge/{schema,skill_library,walk_engine,critic}.py` + `creatoros/learnforge/{store,loop}.py` (`trainingdata/animeforge/learnforge.sqlite`, JSONL export, 10 foundational curriculum skills) + `tests/test_animeforge.py` (`4/4` PASS).
+  - Bounded walking loop (`AF-WALK-00..10`, `30s`, `360×640 @ 15 FPS` previews): **`12.19 → 95.01/100`** (`AF-WALK-08`), foot slide **`11.89 → 0.00 px/f`**, ground pen **`19.8 → 0.0 px`**, knee vel **`50.6 → 12.6°/f`**, stop jump **`103.0 → 1.2 px`**, defects **`6 → 0`**; rejected `AF-WALK-03/06/09/10` cleanly.
+  - Skill transfer (`T1..T4` **`all_passed=True`**): promoted **`skill_library/locomotion/walk.json` v1.0.0** (`T1` Taro `+18%` legs `94.46`, `T2` speeds `93.84/95.01/92.34` w/ mild `knee_pop_snap` at `240 px/s`, `T3` SceneForge `city_alley_rain` `94.27`, `T4` `idle→walk→stop` Kavi `93.01` / Taro `93.47`).
+  - Deliverables: `AF-GENESIS-RAW.mp4` (`42.0s`, `-16.9 LUFS`, `RS-0093` `NP`/`HOLD`), standalone `AF-SCENE-SIGNAL.mp4` (`14.0s`, `-14.4 LUFS`, `11/11` QA PASS), `AF-GENESIS_edu.mp4` (`99.433s`, 10/10 questions, `-14.6 LUFS`, `-2.4 dBTP`, `RS-0094` `RS_Main`/`ALLOW_PUBLIC`). Not neural network training; human QA pending.
 
 ---
 

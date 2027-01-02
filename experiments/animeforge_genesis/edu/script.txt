@@ -1,0 +1,17 @@
+[Q1/Q3 · What & Problem] We built AnimeForge Genesis to stop CreatorOS from inventing walking from scratch and to fix foot sliding, floor sinking, stiff arms, and abrupt stops.
+
+[Q2 · Why Necessary] Good anime needs consistent motion across dozens of shots. Fixing one video by hand never scales unless successful improvements are saved permanently.
+
+[Q4 · How It Works] Instead of training a giant neural video model, we pair an un-clamped kinematic critic with a bounded loop: generate, evaluate, fix one defect, compare, and keep only real wins.
+
+[Q5 · How Implemented] We added AnimeForge schemas, a character-agnostic walk engine, a skill library, and a SQLite LearnForge database that logs every parameter, defect, and decision.
+
+[Q6 · Tests Run] We ran ten controlled iterations from an open-loop baseline, added a deliberately bad bounce test, then tested the winner untouched on a taller rig named Taro, three speeds, and a rainy SceneForge alley.
+
+[Q7 · Actual Results] Automated motion score rose from twelve point two to ninety-five point zero. Foot sliding dropped from eleven point nine to zero point zero pixels per frame, ground penetration hit zero, and stop snap fell from one hundred three to one point two pixels.
+
+[Q8 · What Failed] Iteration six hurt slightly and was rejected. Iteration nine, our bad-bounce control, crashed to seventy-three and was rejected. At brisk speed, a mild knee velocity warning still appears.
+
+[Q9 · What We Learned] Parameter tuning is not neural network training, yet it delivers huge reproducible gains when paired with world-space foot locks, sole-pivot math, and strict regression rejection.
+
+[Q10 · What Next] Next come human playback ratings for future preference learning, running, jumping, sword drawing, and multi-view character rigs.

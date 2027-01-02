@@ -1,0 +1,331 @@
+1
+00:00:00,030 --> 00:00:01,340
+We built AnimeForge
+
+2
+00:00:01,360 --> 00:00:03,140
+Genesis to stop
+CreatorOS
+
+3
+00:00:03,160 --> 00:00:04,180
+from inventing walking
+
+4
+00:00:04,200 --> 00:00:05,307
+from scratch and to
+
+5
+00:00:05,327 --> 00:00:06,100
+fix foot sliding,
+
+6
+00:00:06,600 --> 00:00:07,780
+floor sinking, stiff
+arms,
+
+7
+00:00:08,000 --> 00:00:08,720
+and abrupt stops.
+
+8
+00:00:09,790 --> 00:00:10,940
+Good anime needs
+
+9
+00:00:10,960 --> 00:00:12,360
+consistent motion
+across
+
+10
+00:00:12,380 --> 00:00:13,360
+dozens of shots.
+
+11
+00:00:13,800 --> 00:00:14,820
+Fixing one video by
+
+12
+00:00:14,840 --> 00:00:16,140
+hand never scales
+unless
+
+13
+00:00:16,160 --> 00:00:17,260
+successful
+improvements
+
+14
+00:00:17,280 --> 00:00:18,420
+are saved permanently.
+
+15
+00:00:19,550 --> 00:00:20,700
+Instead of training a
+
+16
+00:00:20,720 --> 00:00:22,160
+giant neural video
+model,
+
+17
+00:00:22,360 --> 00:00:23,340
+we pair an un-clamped
+
+18
+00:00:23,360 --> 00:00:24,900
+kinematic critic with
+a
+
+19
+00:00:24,920 --> 00:00:25,320
+bounded loop:
+
+20
+00:00:25,540 --> 00:00:26,140
+generate,
+
+21
+00:00:26,620 --> 00:00:27,620
+evaluate, fix one
+defect,
+
+22
+00:00:27,640 --> 00:00:28,920
+compare, and keep only
+
+23
+00:00:28,940 --> 00:00:29,500
+real wins.
+
+24
+00:00:30,585 --> 00:00:32,075
+We added AnimeForge
+
+25
+00:00:32,095 --> 00:00:33,055
+schemas, a
+
+26
+00:00:33,075 --> 00:00:34,115
+character-agnostic
+walk
+
+27
+00:00:34,135 --> 00:00:35,575
+engine, a skill
+library,
+
+28
+00:00:35,835 --> 00:00:37,155
+and a SQLite
+LearnForge
+
+29
+00:00:37,175 --> 00:00:38,655
+database that logs
+every
+
+30
+00:00:38,675 --> 00:00:39,955
+parameter, defect, and
+
+31
+00:00:39,975 --> 00:00:40,235
+decision.
+
+32
+00:00:41,345 --> 00:00:42,695
+We ran ten controlled
+
+33
+00:00:42,715 --> 00:00:43,715
+iterations from an
+
+34
+00:00:43,735 --> 00:00:45,035
+open-loop baseline,
+added
+
+35
+00:00:45,055 --> 00:00:46,395
+a deliberately bad
+bounce
+
+36
+00:00:46,415 --> 00:00:47,655
+test, then tested the
+
+37
+00:00:47,675 --> 00:00:49,015
+winner untouched on a
+
+38
+00:00:49,035 --> 00:00:50,275
+taller rig named Taro,
+
+39
+00:00:50,295 --> 00:00:51,295
+three speeds, and a
+
+40
+00:00:51,315 --> 00:00:53,320
+rainy SceneForge
+alley.
+
+41
+00:00:53,430 --> 00:00:54,940
+Automated motion score
+
+42
+00:00:54,960 --> 00:00:56,073
+rose from twelve point
+
+43
+00:00:56,093 --> 00:00:57,468
+two to ninety-five
+point
+
+44
+00:00:57,488 --> 00:00:57,912
+zero.
+
+45
+00:00:57,932 --> 00:00:59,320
+Foot sliding dropped
+from
+
+46
+00:00:59,340 --> 00:01:00,440
+eleven point nine to
+
+47
+00:01:00,460 --> 00:01:01,640
+zero point zero pixels
+
+48
+00:01:01,660 --> 00:01:02,880
+per frame, ground
+
+49
+00:01:02,900 --> 00:01:04,400
+penetration hit zero,
+and
+
+50
+00:01:04,420 --> 00:01:05,420
+stop snap fell from
+
+51
+00:01:05,440 --> 00:01:06,380
+one hundred three to
+
+52
+00:01:06,400 --> 00:01:07,380
+one point two pixels.
+
+53
+00:01:08,565 --> 00:01:09,955
+Iteration six hurt
+
+54
+00:01:09,975 --> 00:01:11,315
+slightly and was
+rejected.
+
+55
+00:01:11,335 --> 00:01:12,735
+Iteration nine, our
+
+56
+00:01:12,755 --> 00:01:13,835
+bad-bounce control,
+
+57
+00:01:13,855 --> 00:01:14,915
+crashed to seventy-
+three
+
+58
+00:01:14,935 --> 00:01:15,995
+and was rejected.
+
+59
+00:01:16,015 --> 00:01:17,415
+At brisk speed, a
+
+60
+00:01:17,435 --> 00:01:18,675
+mild knee velocity
+warning
+
+61
+00:01:18,695 --> 00:01:19,495
+still appears.
+
+62
+00:01:20,500 --> 00:01:22,090
+Parameter tuning is
+not
+
+63
+00:01:22,110 --> 00:01:23,210
+neural network
+training,
+
+64
+00:01:23,490 --> 00:01:24,570
+yet it delivers huge
+
+65
+00:01:24,590 --> 00:01:25,950
+reproducible gains
+when
+
+66
+00:01:25,970 --> 00:01:27,130
+paired with world-
+space
+
+67
+00:01:27,150 --> 00:01:28,450
+foot locks, sole-pivot
+
+68
+00:01:28,470 --> 00:01:29,390
+math, and strict
+
+69
+00:01:29,410 --> 00:01:30,350
+regression rejection.
+
+70
+00:01:31,510 --> 00:01:32,900
+Next come human
+playback
+
+71
+00:01:32,920 --> 00:01:33,880
+ratings for future
+
+72
+00:01:33,900 --> 00:01:34,880
+preference learning,
+
+73
+00:01:35,460 --> 00:01:35,510
+running,
+
+74
+00:01:35,980 --> 00:01:36,780
+jumping, sword
+drawing,
+
+75
+00:01:37,180 --> 00:01:37,980
+and multi-view
+character
+
+76
+00:01:38,000 --> 00:01:38,380
+rigs.
