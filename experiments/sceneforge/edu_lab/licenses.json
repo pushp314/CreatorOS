@@ -1,0 +1,4 @@
+{
+  "status": "COMMERCIAL_SAFE",
+  "models": "Kokoro-82M (Apache-2.0) + FLUX.2 Klein 4B (Apache-2.0) + faster-whisper tiny.en (MIT) + espeak-ng 1.52.0 + DM Sans (SIL OFL 1.1) + original CreatorOS procedural code/audio"
+}

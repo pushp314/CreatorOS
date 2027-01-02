@@ -1,0 +1,11 @@
+[HOOK] Instead of regenerating a brand new AI background for every shot, we built SceneForge — reusable worlds with lighting, weather, and continuity checks.
+
+[PROBLEM] Before this, every script hardcoded its own sky, floor height, and rain. Moving Kavi between scenes risked floating feet or backward shadows.
+
+[CONCEPT] Far layers drift slower than close layers to fake depth. One light rig sets sky color, practical lamps, and shadow throw together, while one wind value steers all weather.
+
+[IMPLEMENTATION] Each scene is a versioned JSON file with a SHA-256 layer cache, seven lighting presets, pooled weather particles, and an automated spatial continuity checker.
+
+[RESULTS] On Apple M4 CPU, cached layers rendered in 25.4 milliseconds on the lab, 35.4 on the rooftop, and 49.0 in the rainy alley, catching floor drift automatically.
+
+[LIMITS] Procedural walls stay simpler than hand-painted art, and human playback review is pending. Next up is StoryForge to plan full multi-scene episodes on top of CreatorOS Core.

@@ -1,0 +1,38 @@
+{
+  "experiment_id": "SF-LAB_edu",
+  "video": "experiments/sceneforge/videos/SF-LAB_edu.mp4",
+  "sheet": "experiments/sceneforge/results/sheet_SF-LAB_edu.jpg",
+  "sha256": "f5c05fc1fa5eface64a978eb0e798a61a0bf8135ad0e72f219e8c9fe70b093d3",
+  "file_size_bytes": 36409699,
+  "duration_s": 68.53,
+  "render_time_s": 142.677,
+  "word_count": 152,
+  "qa": {
+    "passed": true,
+    "file_size_mb": 34.72,
+    "format_duration_s": 68.533,
+    "video_duration_s": 68.533,
+    "audio_duration_s": 68.529,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -14.6,
+    "true_peak_dbfs": -2.4,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  }
+}

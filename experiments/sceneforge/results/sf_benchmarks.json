@@ -1,0 +1,58 @@
+{
+  "cache_hits": 73,
+  "cache_misses": 7,
+  "environments": {
+    "city_alley_rain": {
+      "cold_ms": 187.43,
+      "warm_ms": 49.05,
+      "warm_fps_cpu": 20.4,
+      "speedup_x": 3.82,
+      "default_lighting": "night",
+      "prop_count": 5,
+      "content_hash": "24b6ff5819196acb"
+    },
+    "creatoros_lab": {
+      "cold_ms": 34.65,
+      "warm_ms": 25.36,
+      "warm_fps_cpu": 39.4,
+      "speedup_x": 1.37,
+      "default_lighting": "lab_cool",
+      "prop_count": 5,
+      "content_hash": "493179149c08d793"
+    },
+    "rooftop_sunset": {
+      "cold_ms": 85.33,
+      "warm_ms": 35.35,
+      "warm_fps_cpu": 28.3,
+      "speedup_x": 2.41,
+      "default_lighting": "golden_hour",
+      "prop_count": 3,
+      "content_hash": "aa7bbb2d1fc39b75"
+    }
+  },
+  "lighting_presets_count": 7,
+  "weather": {
+    "clear": {
+      "particles": 0,
+      "step_plus_render_ms": 0.22
+    },
+    "dust": {
+      "particles": 110,
+      "step_plus_render_ms": 0.88
+    },
+    "rain": {
+      "particles": 420,
+      "step_plus_render_ms": 1.65
+    },
+    "storm": {
+      "particles": 680,
+      "step_plus_render_ms": 2.08
+    }
+  },
+  "continuity": {
+    "latency_ms": 0.06,
+    "clean_errors": 0,
+    "drift_caught": true,
+    "light_flip_caught": true
+  }
+}

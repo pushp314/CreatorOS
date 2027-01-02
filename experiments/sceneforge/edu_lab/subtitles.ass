@@ -1,0 +1,166 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,52,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:00.62,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Instead{\r} of regenerating a
+Dialogue: 0,0:00:00.62,0:00:00.86,Default,,0,0,0,,Instead {\c&H0064D5FF&\fscx108\fscy108}of{\r} regenerating a
+Dialogue: 0,0:00:00.86,0:00:01.40,Default,,0,0,0,,Instead of {\c&H0064D5FF&\fscx108\fscy108}regenerating{\r} a
+Dialogue: 0,0:00:01.40,0:00:01.60,Default,,0,0,0,,Instead of regenerating {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:01.62,0:00:01.92,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}brand{\r} new AI background
+Dialogue: 0,0:00:01.92,0:00:02.22,Default,,0,0,0,,brand {\c&H0064D5FF&\fscx108\fscy108}new{\r} AI background
+Dialogue: 0,0:00:02.22,0:00:02.66,Default,,0,0,0,,brand new {\c&H0064D5FF&\fscx108\fscy108}AI{\r} background
+Dialogue: 0,0:00:02.66,0:00:03.04,Default,,0,0,0,,brand new AI {\c&H0064D5FF&\fscx108\fscy108}background{\r}
+Dialogue: 0,0:00:03.06,0:00:03.44,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}for{\r} every shot, we
+Dialogue: 0,0:00:03.44,0:00:03.74,Default,,0,0,0,,for {\c&H0064D5FF&\fscx108\fscy108}every{\r} shot, we
+Dialogue: 0,0:00:03.74,0:00:04.36,Default,,0,0,0,,for every {\c&H0064D5FF&\fscx108\fscy108}shot,{\r} we
+Dialogue: 0,0:00:04.36,0:00:04.44,Default,,0,0,0,,for every shot, {\c&H0064D5FF&\fscx108\fscy108}we{\r}
+Dialogue: 0,0:00:04.38,0:00:04.70,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}built{\r} SceneForge —
+Dialogue: 0,0:00:04.70,0:00:05.14,Default,,0,0,0,,built {\c&H0064D5FF&\fscx108\fscy108}SceneForge{\r} —
+Dialogue: 0,0:00:05.14,0:00:05.56,Default,,0,0,0,,built SceneForge {\c&H0064D5FF&\fscx108\fscy108}—{\r}
+Dialogue: 0,0:00:05.58,0:00:06.02,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}reusable{\r} worlds with
+Dialogue: 0,0:00:06.02,0:00:06.58,Default,,0,0,0,,reusable {\c&H0064D5FF&\fscx108\fscy108}worlds{\r} with
+Dialogue: 0,0:00:06.58,0:00:06.84,Default,,0,0,0,,reusable worlds {\c&H0064D5FF&\fscx108\fscy108}with{\r}
+Dialogue: 0,0:00:06.86,0:00:07.50,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}lighting,{\r} weather, and
+Dialogue: 0,0:00:07.50,0:00:07.74,Default,,0,0,0,,lighting, {\c&H0064D5FF&\fscx108\fscy108}weather,{\r} and
+Dialogue: 0,0:00:07.74,0:00:08.14,Default,,0,0,0,,lighting, weather, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:08.16,0:00:08.44,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}continuity{\r} checks.
+Dialogue: 0,0:00:08.44,0:00:09.02,Default,,0,0,0,,continuity {\c&H0064D5FF&\fscx108\fscy108}checks.{\r}
+Dialogue: 0,0:00:10.12,0:00:10.63,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Before{\r} this, every script
+Dialogue: 0,0:00:10.63,0:00:11.31,Default,,0,0,0,,Before {\c&H0064D5FF&\fscx108\fscy108}this,{\r} every script
+Dialogue: 0,0:00:11.31,0:00:11.37,Default,,0,0,0,,Before this, {\c&H0064D5FF&\fscx108\fscy108}every{\r} script
+Dialogue: 0,0:00:11.37,0:00:11.61,Default,,0,0,0,,Before this, every {\c&H0064D5FF&\fscx108\fscy108}script{\r}
+Dialogue: 0,0:00:11.63,0:00:12.15,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}hardcoded{\r} its own sky,
+Dialogue: 0,0:00:12.15,0:00:12.49,Default,,0,0,0,,hardcoded {\c&H0064D5FF&\fscx108\fscy108}its{\r} own sky,
+Dialogue: 0,0:00:12.49,0:00:12.79,Default,,0,0,0,,hardcoded its {\c&H0064D5FF&\fscx108\fscy108}own{\r} sky,
+Dialogue: 0,0:00:12.79,0:00:13.35,Default,,0,0,0,,hardcoded its own {\c&H0064D5FF&\fscx108\fscy108}sky,{\r}
+Dialogue: 0,0:00:13.37,0:00:13.57,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}floor{\r} height, and rain.
+Dialogue: 0,0:00:13.57,0:00:14.03,Default,,0,0,0,,floor {\c&H0064D5FF&\fscx108\fscy108}height,{\r} and rain.
+Dialogue: 0,0:00:14.03,0:00:14.08,Default,,0,0,0,,floor height, {\c&H0064D5FF&\fscx108\fscy108}and{\r} rain.
+Dialogue: 0,0:00:14.07,0:00:14.65,Default,,0,0,0,,floor height, and {\c&H0064D5FF&\fscx108\fscy108}rain.{\r}
+Dialogue: 0,0:00:14.89,0:00:15.09,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Moving{\r} Kavi between scenes
+Dialogue: 0,0:00:15.09,0:00:15.39,Default,,0,0,0,,Moving {\c&H0064D5FF&\fscx108\fscy108}Kavi{\r} between scenes
+Dialogue: 0,0:00:15.39,0:00:15.87,Default,,0,0,0,,Moving Kavi {\c&H0064D5FF&\fscx108\fscy108}between{\r} scenes
+Dialogue: 0,0:00:15.87,0:00:16.21,Default,,0,0,0,,Moving Kavi between {\c&H0064D5FF&\fscx108\fscy108}scenes{\r}
+Dialogue: 0,0:00:16.23,0:00:16.59,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}risked{\r} floating feet or
+Dialogue: 0,0:00:16.59,0:00:16.89,Default,,0,0,0,,risked {\c&H0064D5FF&\fscx108\fscy108}floating{\r} feet or
+Dialogue: 0,0:00:16.89,0:00:17.27,Default,,0,0,0,,risked floating {\c&H0064D5FF&\fscx108\fscy108}feet{\r} or
+Dialogue: 0,0:00:17.27,0:00:17.65,Default,,0,0,0,,risked floating feet {\c&H0064D5FF&\fscx108\fscy108}or{\r}
+Dialogue: 0,0:00:17.67,0:00:17.91,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}backward{\r} shadows.
+Dialogue: 0,0:00:17.91,0:00:18.41,Default,,0,0,0,,backward {\c&H0064D5FF&\fscx108\fscy108}shadows.{\r}
+Dialogue: 0,0:00:19.56,0:00:20.19,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Far{\r} layers drift slower
+Dialogue: 0,0:00:20.19,0:00:20.53,Default,,0,0,0,,Far {\c&H0064D5FF&\fscx108\fscy108}layers{\r} drift slower
+Dialogue: 0,0:00:20.53,0:00:21.01,Default,,0,0,0,,Far layers {\c&H0064D5FF&\fscx108\fscy108}drift{\r} slower
+Dialogue: 0,0:00:21.01,0:00:21.35,Default,,0,0,0,,Far layers drift {\c&H0064D5FF&\fscx108\fscy108}slower{\r}
+Dialogue: 0,0:00:21.37,0:00:21.67,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}than{\r} close layers to
+Dialogue: 0,0:00:21.67,0:00:22.01,Default,,0,0,0,,than {\c&H0064D5FF&\fscx108\fscy108}close{\r} layers to
+Dialogue: 0,0:00:22.01,0:00:22.37,Default,,0,0,0,,than close {\c&H0064D5FF&\fscx108\fscy108}layers{\r} to
+Dialogue: 0,0:00:22.37,0:00:22.69,Default,,0,0,0,,than close layers {\c&H0064D5FF&\fscx108\fscy108}to{\r}
+Dialogue: 0,0:00:22.71,0:00:22.95,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}fake{\r} depth.
+Dialogue: 0,0:00:22.95,0:00:23.51,Default,,0,0,0,,fake {\c&H0064D5FF&\fscx108\fscy108}depth.{\r}
+Dialogue: 0,0:00:23.95,0:00:24.03,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}One{\r} light rig sets
+Dialogue: 0,0:00:24.03,0:00:24.31,Default,,0,0,0,,One {\c&H0064D5FF&\fscx108\fscy108}light{\r} rig sets
+Dialogue: 0,0:00:24.31,0:00:24.61,Default,,0,0,0,,One light {\c&H0064D5FF&\fscx108\fscy108}rig{\r} sets
+Dialogue: 0,0:00:24.61,0:00:24.91,Default,,0,0,0,,One light rig {\c&H0064D5FF&\fscx108\fscy108}sets{\r}
+Dialogue: 0,0:00:24.93,0:00:25.31,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}sky{\r} color,
+Dialogue: 0,0:00:25.31,0:00:25.81,Default,,0,0,0,,sky {\c&H0064D5FF&\fscx108\fscy108}color,{\r}
+Dialogue: 0,0:00:26.21,0:00:26.26,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}practical{\r} lamps, and
+Dialogue: 0,0:00:26.21,0:00:26.59,Default,,0,0,0,,practical {\c&H0064D5FF&\fscx108\fscy108}lamps,{\r} and
+Dialogue: 0,0:00:26.59,0:00:26.85,Default,,0,0,0,,practical lamps, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:26.87,0:00:27.09,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}shadow{\r} throw together,
+Dialogue: 0,0:00:27.09,0:00:27.47,Default,,0,0,0,,shadow {\c&H0064D5FF&\fscx108\fscy108}throw{\r} together,
+Dialogue: 0,0:00:27.47,0:00:27.85,Default,,0,0,0,,shadow throw {\c&H0064D5FF&\fscx108\fscy108}together,{\r}
+Dialogue: 0,0:00:27.87,0:00:28.25,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}while{\r} one wind value
+Dialogue: 0,0:00:28.25,0:00:28.49,Default,,0,0,0,,while {\c&H0064D5FF&\fscx108\fscy108}one{\r} wind value
+Dialogue: 0,0:00:28.49,0:00:28.73,Default,,0,0,0,,while one {\c&H0064D5FF&\fscx108\fscy108}wind{\r} value
+Dialogue: 0,0:00:28.73,0:00:29.13,Default,,0,0,0,,while one wind {\c&H0064D5FF&\fscx108\fscy108}value{\r}
+Dialogue: 0,0:00:29.15,0:00:29.53,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}steers{\r} all weather.
+Dialogue: 0,0:00:29.53,0:00:29.79,Default,,0,0,0,,steers {\c&H0064D5FF&\fscx108\fscy108}all{\r} weather.
+Dialogue: 0,0:00:29.79,0:00:30.13,Default,,0,0,0,,steers all {\c&H0064D5FF&\fscx108\fscy108}weather.{\r}
+Dialogue: 0,0:00:31.28,0:00:31.86,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Each{\r} scene is a
+Dialogue: 0,0:00:31.86,0:00:32.16,Default,,0,0,0,,Each {\c&H0064D5FF&\fscx108\fscy108}scene{\r} is a
+Dialogue: 0,0:00:32.16,0:00:32.44,Default,,0,0,0,,Each scene {\c&H0064D5FF&\fscx108\fscy108}is{\r} a
+Dialogue: 0,0:00:32.44,0:00:32.54,Default,,0,0,0,,Each scene is {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:32.56,0:00:33.18,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}versioned{\r} JSON file with
+Dialogue: 0,0:00:33.18,0:00:33.80,Default,,0,0,0,,versioned {\c&H0064D5FF&\fscx108\fscy108}JSON{\r} file with
+Dialogue: 0,0:00:33.80,0:00:34.06,Default,,0,0,0,,versioned JSON {\c&H0064D5FF&\fscx108\fscy108}file{\r} with
+Dialogue: 0,0:00:34.06,0:00:34.28,Default,,0,0,0,,versioned JSON file {\c&H0064D5FF&\fscx108\fscy108}with{\r}
+Dialogue: 0,0:00:34.30,0:00:34.56,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}a{\r} SHA-256 layer cache,
+Dialogue: 0,0:00:34.56,0:00:35.80,Default,,0,0,0,,a {\c&H0064D5FF&\fscx108\fscy108}SHA-256{\r} layer cache,
+Dialogue: 0,0:00:35.80,0:00:36.44,Default,,0,0,0,,a SHA-256 {\c&H0064D5FF&\fscx108\fscy108}layer{\r} cache,
+Dialogue: 0,0:00:36.44,0:00:36.90,Default,,0,0,0,,a SHA-256 layer {\c&H0064D5FF&\fscx108\fscy108}cache,{\r}
+Dialogue: 0,0:00:36.92,0:00:37.47,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}seven{\r} lighting presets,
+Dialogue: 0,0:00:37.47,0:00:37.80,Default,,0,0,0,,seven {\c&H0064D5FF&\fscx108\fscy108}lighting{\r} presets,
+Dialogue: 0,0:00:37.80,0:00:38.36,Default,,0,0,0,,seven lighting {\c&H0064D5FF&\fscx108\fscy108}presets,{\r}
+Dialogue: 0,0:00:38.62,0:00:38.86,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}pooled{\r} weather particles,
+Dialogue: 0,0:00:38.86,0:00:39.16,Default,,0,0,0,,pooled {\c&H0064D5FF&\fscx108\fscy108}weather{\r} particles,
+Dialogue: 0,0:00:39.16,0:00:39.64,Default,,0,0,0,,pooled weather {\c&H0064D5FF&\fscx108\fscy108}particles,{\r}
+Dialogue: 0,0:00:39.83,0:00:39.94,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} an automated spatial
+Dialogue: 0,0:00:39.94,0:00:40.16,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}an{\r} automated spatial
+Dialogue: 0,0:00:40.16,0:00:40.56,Default,,0,0,0,,and an {\c&H0064D5FF&\fscx108\fscy108}automated{\r} spatial
+Dialogue: 0,0:00:40.56,0:00:41.12,Default,,0,0,0,,and an automated {\c&H0064D5FF&\fscx108\fscy108}spatial{\r}
+Dialogue: 0,0:00:41.14,0:00:41.64,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}continuity{\r} checker.
+Dialogue: 0,0:00:41.64,0:00:42.30,Default,,0,0,0,,continuity {\c&H0064D5FF&\fscx108\fscy108}checker.{\r}
+Dialogue: 0,0:00:43.36,0:00:43.88,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}On{\r} Apple M4 CPU,
+Dialogue: 0,0:00:43.88,0:00:44.14,Default,,0,0,0,,On {\c&H0064D5FF&\fscx108\fscy108}Apple{\r} M4 CPU,
+Dialogue: 0,0:00:44.14,0:00:44.84,Default,,0,0,0,,On Apple {\c&H0064D5FF&\fscx108\fscy108}M4{\r} CPU,
+Dialogue: 0,0:00:44.84,0:00:45.43,Default,,0,0,0,,On Apple M4 {\c&H0064D5FF&\fscx108\fscy108}CPU,{\r}
+Dialogue: 0,0:00:46.00,0:00:46.04,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}cached{\r} layers rendered in
+Dialogue: 0,0:00:46.04,0:00:46.44,Default,,0,0,0,,cached {\c&H0064D5FF&\fscx108\fscy108}layers{\r} rendered in
+Dialogue: 0,0:00:46.44,0:00:46.88,Default,,0,0,0,,cached layers {\c&H0064D5FF&\fscx108\fscy108}rendered{\r} in
+Dialogue: 0,0:00:46.88,0:00:47.24,Default,,0,0,0,,cached layers rendered {\c&H0064D5FF&\fscx108\fscy108}in{\r}
+Dialogue: 0,0:00:47.26,0:00:48.42,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}25.4{\r} milliseconds on the
+Dialogue: 0,0:00:48.42,0:00:48.78,Default,,0,0,0,,25.4 {\c&H0064D5FF&\fscx108\fscy108}milliseconds{\r} on the
+Dialogue: 0,0:00:48.78,0:00:49.10,Default,,0,0,0,,25.4 milliseconds {\c&H0064D5FF&\fscx108\fscy108}on{\r} the
+Dialogue: 0,0:00:49.10,0:00:49.18,Default,,0,0,0,,25.4 milliseconds on {\c&H0064D5FF&\fscx108\fscy108}the{\r}
+Dialogue: 0,0:00:49.20,0:00:49.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}lab,{\r} 35.4 on the
+Dialogue: 0,0:00:49.48,0:00:50.90,Default,,0,0,0,,lab, {\c&H0064D5FF&\fscx108\fscy108}35.4{\r} on the
+Dialogue: 0,0:00:50.90,0:00:51.08,Default,,0,0,0,,lab, 35.4 {\c&H0064D5FF&\fscx108\fscy108}on{\r} the
+Dialogue: 0,0:00:51.08,0:00:51.16,Default,,0,0,0,,lab, 35.4 on {\c&H0064D5FF&\fscx108\fscy108}the{\r}
+Dialogue: 0,0:00:51.18,0:00:51.82,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}rooftop,{\r} and 49.0 in
+Dialogue: 0,0:00:51.82,0:00:51.94,Default,,0,0,0,,rooftop, {\c&H0064D5FF&\fscx108\fscy108}and{\r} 49.0 in
+Dialogue: 0,0:00:51.94,0:00:52.28,Default,,0,0,0,,rooftop, and {\c&H0064D5FF&\fscx108\fscy108}49.0{\r} in
+Dialogue: 0,0:00:52.28,0:00:52.64,Default,,0,0,0,,rooftop, and 49.0 {\c&H0064D5FF&\fscx108\fscy108}in{\r}
+Dialogue: 0,0:00:52.66,0:00:52.74,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}the{\r} rainy alley,
+Dialogue: 0,0:00:52.74,0:00:53.02,Default,,0,0,0,,the {\c&H0064D5FF&\fscx108\fscy108}rainy{\r} alley,
+Dialogue: 0,0:00:53.02,0:00:53.52,Default,,0,0,0,,the rainy {\c&H0064D5FF&\fscx108\fscy108}alley,{\r}
+Dialogue: 0,0:00:53.88,0:00:53.92,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}catching{\r} floor drift
+Dialogue: 0,0:00:53.88,0:00:54.22,Default,,0,0,0,,catching {\c&H0064D5FF&\fscx108\fscy108}floor{\r} drift
+Dialogue: 0,0:00:54.22,0:00:54.56,Default,,0,0,0,,catching floor {\c&H0064D5FF&\fscx108\fscy108}drift{\r}
+Dialogue: 0,0:00:54.58,0:00:55.24,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}automatically.{\r}
+Dialogue: 0,0:00:56.53,0:00:57.38,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Procedural{\r} walls stay
+Dialogue: 0,0:00:57.38,0:00:57.80,Default,,0,0,0,,Procedural {\c&H0064D5FF&\fscx108\fscy108}walls{\r} stay
+Dialogue: 0,0:00:57.80,0:00:58.14,Default,,0,0,0,,Procedural walls {\c&H0064D5FF&\fscx108\fscy108}stay{\r}
+Dialogue: 0,0:00:58.16,0:00:58.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}simpler{\r} than hand-painted
+Dialogue: 0,0:00:58.52,0:00:58.88,Default,,0,0,0,,simpler {\c&H0064D5FF&\fscx108\fscy108}than{\r} hand-painted
+Dialogue: 0,0:00:58.88,0:00:59.40,Default,,0,0,0,,simpler than {\c&H0064D5FF&\fscx108\fscy108}hand-painted{\r}
+Dialogue: 0,0:00:59.42,0:00:59.90,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}art,{\r} and human playback
+Dialogue: 0,0:00:59.90,0:01:00.18,Default,,0,0,0,,art, {\c&H0064D5FF&\fscx108\fscy108}and{\r} human playback
+Dialogue: 0,0:01:00.18,0:01:00.44,Default,,0,0,0,,art, and {\c&H0064D5FF&\fscx108\fscy108}human{\r} playback
+Dialogue: 0,0:01:00.44,0:01:00.86,Default,,0,0,0,,art, and human {\c&H0064D5FF&\fscx108\fscy108}playback{\r}
+Dialogue: 0,0:01:00.88,0:01:01.28,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}review{\r} is pending.
+Dialogue: 0,0:01:01.28,0:01:01.58,Default,,0,0,0,,review {\c&H0064D5FF&\fscx108\fscy108}is{\r} pending.
+Dialogue: 0,0:01:01.58,0:01:02.14,Default,,0,0,0,,review is {\c&H0064D5FF&\fscx108\fscy108}pending.{\r}
+Dialogue: 0,0:01:02.62,0:01:02.68,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next{\r} up is StoryForge
+Dialogue: 0,0:01:02.68,0:01:02.92,Default,,0,0,0,,Next {\c&H0064D5FF&\fscx108\fscy108}up{\r} is StoryForge
+Dialogue: 0,0:01:02.92,0:01:03.16,Default,,0,0,0,,Next up {\c&H0064D5FF&\fscx108\fscy108}is{\r} StoryForge
+Dialogue: 0,0:01:03.16,0:01:03.72,Default,,0,0,0,,Next up is {\c&H0064D5FF&\fscx108\fscy108}StoryForge{\r}
+Dialogue: 0,0:01:03.74,0:01:03.98,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}to{\r} plan full multi-scene
+Dialogue: 0,0:01:03.98,0:01:04.26,Default,,0,0,0,,to {\c&H0064D5FF&\fscx108\fscy108}plan{\r} full multi-scene
+Dialogue: 0,0:01:04.26,0:01:04.56,Default,,0,0,0,,to plan {\c&H0064D5FF&\fscx108\fscy108}full{\r} multi-scene
+Dialogue: 0,0:01:04.56,0:01:05.10,Default,,0,0,0,,to plan full {\c&H0064D5FF&\fscx108\fscy108}multi-scene{\r}
+Dialogue: 0,0:01:05.12,0:01:05.58,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}episodes{\r} on top of
+Dialogue: 0,0:01:05.58,0:01:05.92,Default,,0,0,0,,episodes {\c&H0064D5FF&\fscx108\fscy108}on{\r} top of
+Dialogue: 0,0:01:05.92,0:01:06.14,Default,,0,0,0,,episodes on {\c&H0064D5FF&\fscx108\fscy108}top{\r} of
+Dialogue: 0,0:01:06.14,0:01:06.32,Default,,0,0,0,,episodes on top {\c&H0064D5FF&\fscx108\fscy108}of{\r}
+Dialogue: 0,0:01:06.34,0:01:07.02,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}CreatorOS{\r} Core.
+Dialogue: 0,0:01:07.02,0:01:07.34,Default,,0,0,0,,CreatorOS {\c&H0064D5FF&\fscx108\fscy108}Core.{\r}

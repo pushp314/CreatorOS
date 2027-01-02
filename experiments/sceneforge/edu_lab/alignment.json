@@ -1,0 +1,766 @@
+{
+  "words": [
+    {
+      "word": "Instead",
+      "start": 0.03,
+      "end": 0.62
+    },
+    {
+      "word": "of",
+      "start": 0.62,
+      "end": 0.86
+    },
+    {
+      "word": "regenerating",
+      "start": 0.86,
+      "end": 1.4
+    },
+    {
+      "word": "a",
+      "start": 1.4,
+      "end": 1.62
+    },
+    {
+      "word": "brand",
+      "start": 1.62,
+      "end": 1.92
+    },
+    {
+      "word": "new",
+      "start": 1.92,
+      "end": 2.22
+    },
+    {
+      "word": "AI",
+      "start": 2.22,
+      "end": 2.66
+    },
+    {
+      "word": "background",
+      "start": 2.66,
+      "end": 3.06
+    },
+    {
+      "word": "for",
+      "start": 3.06,
+      "end": 3.44
+    },
+    {
+      "word": "every",
+      "start": 3.44,
+      "end": 3.74
+    },
+    {
+      "word": "shot,",
+      "start": 3.74,
+      "end": 4.06
+    },
+    {
+      "word": "we",
+      "start": 4.36,
+      "end": 4.41
+    },
+    {
+      "word": "built",
+      "start": 4.38,
+      "end": 4.7
+    },
+    {
+      "word": "SceneForge",
+      "start": 4.7,
+      "end": 5.14
+    },
+    {
+      "word": "\u2014",
+      "start": 5.14,
+      "end": 5.58
+    },
+    {
+      "word": "reusable",
+      "start": 5.58,
+      "end": 6.02
+    },
+    {
+      "word": "worlds",
+      "start": 6.02,
+      "end": 6.58
+    },
+    {
+      "word": "with",
+      "start": 6.58,
+      "end": 6.86
+    },
+    {
+      "word": "lighting,",
+      "start": 6.86,
+      "end": 7.22
+    },
+    {
+      "word": "weather,",
+      "start": 7.5,
+      "end": 7.74
+    },
+    {
+      "word": "and",
+      "start": 7.74,
+      "end": 8.16
+    },
+    {
+      "word": "continuity",
+      "start": 8.16,
+      "end": 8.44
+    },
+    {
+      "word": "checks.",
+      "start": 8.44,
+      "end": 8.9
+    },
+    {
+      "word": "Before",
+      "start": 10.12,
+      "end": 10.63
+    },
+    {
+      "word": "this,",
+      "start": 10.63,
+      "end": 10.99
+    },
+    {
+      "word": "every",
+      "start": 11.31,
+      "end": 11.37
+    },
+    {
+      "word": "script",
+      "start": 11.37,
+      "end": 11.63
+    },
+    {
+      "word": "hardcoded",
+      "start": 11.63,
+      "end": 12.15
+    },
+    {
+      "word": "its",
+      "start": 12.15,
+      "end": 12.49
+    },
+    {
+      "word": "own",
+      "start": 12.49,
+      "end": 12.79
+    },
+    {
+      "word": "sky,",
+      "start": 12.79,
+      "end": 13.25
+    },
+    {
+      "word": "floor",
+      "start": 13.37,
+      "end": 13.57
+    },
+    {
+      "word": "height,",
+      "start": 13.57,
+      "end": 13.83
+    },
+    {
+      "word": "and",
+      "start": 14.03,
+      "end": 14.08
+    },
+    {
+      "word": "rain.",
+      "start": 14.07,
+      "end": 14.53
+    },
+    {
+      "word": "Moving",
+      "start": 14.89,
+      "end": 15.09
+    },
+    {
+      "word": "Kavi",
+      "start": 15.09,
+      "end": 15.39
+    },
+    {
+      "word": "between",
+      "start": 15.39,
+      "end": 15.87
+    },
+    {
+      "word": "scenes",
+      "start": 15.87,
+      "end": 16.23
+    },
+    {
+      "word": "risked",
+      "start": 16.23,
+      "end": 16.59
+    },
+    {
+      "word": "floating",
+      "start": 16.59,
+      "end": 16.89
+    },
+    {
+      "word": "feet",
+      "start": 16.89,
+      "end": 17.27
+    },
+    {
+      "word": "or",
+      "start": 17.27,
+      "end": 17.67
+    },
+    {
+      "word": "backward",
+      "start": 17.67,
+      "end": 17.91
+    },
+    {
+      "word": "shadows.",
+      "start": 17.91,
+      "end": 18.29
+    },
+    {
+      "word": "Far",
+      "start": 19.56,
+      "end": 20.19
+    },
+    {
+      "word": "layers",
+      "start": 20.19,
+      "end": 20.53
+    },
+    {
+      "word": "drift",
+      "start": 20.53,
+      "end": 21.01
+    },
+    {
+      "word": "slower",
+      "start": 21.01,
+      "end": 21.37
+    },
+    {
+      "word": "than",
+      "start": 21.37,
+      "end": 21.67
+    },
+    {
+      "word": "close",
+      "start": 21.67,
+      "end": 22.01
+    },
+    {
+      "word": "layers",
+      "start": 22.01,
+      "end": 22.37
+    },
+    {
+      "word": "to",
+      "start": 22.37,
+      "end": 22.71
+    },
+    {
+      "word": "fake",
+      "start": 22.71,
+      "end": 22.95
+    },
+    {
+      "word": "depth.",
+      "start": 22.95,
+      "end": 23.39
+    },
+    {
+      "word": "One",
+      "start": 23.95,
+      "end": 24.03
+    },
+    {
+      "word": "light",
+      "start": 24.03,
+      "end": 24.31
+    },
+    {
+      "word": "rig",
+      "start": 24.31,
+      "end": 24.61
+    },
+    {
+      "word": "sets",
+      "start": 24.61,
+      "end": 24.93
+    },
+    {
+      "word": "sky",
+      "start": 24.93,
+      "end": 25.31
+    },
+    {
+      "word": "color,",
+      "start": 25.31,
+      "end": 25.69
+    },
+    {
+      "word": "practical",
+      "start": 26.21,
+      "end": 26.26
+    },
+    {
+      "word": "lamps,",
+      "start": 26.21,
+      "end": 26.59
+    },
+    {
+      "word": "and",
+      "start": 26.59,
+      "end": 26.87
+    },
+    {
+      "word": "shadow",
+      "start": 26.87,
+      "end": 27.09
+    },
+    {
+      "word": "throw",
+      "start": 27.09,
+      "end": 27.47
+    },
+    {
+      "word": "together,",
+      "start": 27.47,
+      "end": 27.87
+    },
+    {
+      "word": "while",
+      "start": 27.87,
+      "end": 28.25
+    },
+    {
+      "word": "one",
+      "start": 28.25,
+      "end": 28.49
+    },
+    {
+      "word": "wind",
+      "start": 28.49,
+      "end": 28.73
+    },
+    {
+      "word": "value",
+      "start": 28.73,
+      "end": 29.15
+    },
+    {
+      "word": "steers",
+      "start": 29.15,
+      "end": 29.53
+    },
+    {
+      "word": "all",
+      "start": 29.53,
+      "end": 29.79
+    },
+    {
+      "word": "weather.",
+      "start": 29.79,
+      "end": 30.01
+    },
+    {
+      "word": "Each",
+      "start": 31.275,
+      "end": 31.865
+    },
+    {
+      "word": "scene",
+      "start": 31.865,
+      "end": 32.165
+    },
+    {
+      "word": "is",
+      "start": 32.165,
+      "end": 32.445
+    },
+    {
+      "word": "a",
+      "start": 32.445,
+      "end": 32.565
+    },
+    {
+      "word": "versioned",
+      "start": 32.565,
+      "end": 33.185
+    },
+    {
+      "word": "JSON",
+      "start": 33.185,
+      "end": 33.805
+    },
+    {
+      "word": "file",
+      "start": 33.805,
+      "end": 34.065
+    },
+    {
+      "word": "with",
+      "start": 34.065,
+      "end": 34.305
+    },
+    {
+      "word": "a",
+      "start": 34.305,
+      "end": 34.565
+    },
+    {
+      "word": "SHA-256",
+      "start": 34.565,
+      "end": 35.805
+    },
+    {
+      "word": "layer",
+      "start": 35.805,
+      "end": 36.445
+    },
+    {
+      "word": "cache,",
+      "start": 36.445,
+      "end": 36.925
+    },
+    {
+      "word": "seven",
+      "start": 36.925,
+      "end": 37.465
+    },
+    {
+      "word": "lighting",
+      "start": 37.465,
+      "end": 37.805
+    },
+    {
+      "word": "presets,",
+      "start": 37.805,
+      "end": 38.245
+    },
+    {
+      "word": "pooled",
+      "start": 38.625,
+      "end": 38.865
+    },
+    {
+      "word": "weather",
+      "start": 38.865,
+      "end": 39.165
+    },
+    {
+      "word": "particles,",
+      "start": 39.165,
+      "end": 39.525
+    },
+    {
+      "word": "and",
+      "start": 39.825,
+      "end": 39.945
+    },
+    {
+      "word": "an",
+      "start": 39.945,
+      "end": 40.165
+    },
+    {
+      "word": "automated",
+      "start": 40.165,
+      "end": 40.565
+    },
+    {
+      "word": "spatial",
+      "start": 40.565,
+      "end": 41.145
+    },
+    {
+      "word": "continuity",
+      "start": 41.145,
+      "end": 41.645
+    },
+    {
+      "word": "checker.",
+      "start": 41.645,
+      "end": 42.185
+    },
+    {
+      "word": "On",
+      "start": 43.365,
+      "end": 43.875
+    },
+    {
+      "word": "Apple",
+      "start": 43.875,
+      "end": 44.135
+    },
+    {
+      "word": "M4",
+      "start": 44.135,
+      "end": 44.835
+    },
+    {
+      "word": "CPU,",
+      "start": 44.835,
+      "end": 45.315
+    },
+    {
+      "word": "cached",
+      "start": 45.995,
+      "end": 46.045
+    },
+    {
+      "word": "layers",
+      "start": 46.035,
+      "end": 46.435
+    },
+    {
+      "word": "rendered",
+      "start": 46.435,
+      "end": 46.875
+    },
+    {
+      "word": "in",
+      "start": 46.875,
+      "end": 47.255
+    },
+    {
+      "word": "25.4",
+      "start": 47.255,
+      "end": 48.415
+    },
+    {
+      "word": "milliseconds",
+      "start": 48.415,
+      "end": 48.775
+    },
+    {
+      "word": "on",
+      "start": 48.775,
+      "end": 49.095
+    },
+    {
+      "word": "the",
+      "start": 49.095,
+      "end": 49.195
+    },
+    {
+      "word": "lab,",
+      "start": 49.195,
+      "end": 49.475
+    },
+    {
+      "word": "35.4",
+      "start": 49.475,
+      "end": 50.895
+    },
+    {
+      "word": "on",
+      "start": 50.895,
+      "end": 51.075
+    },
+    {
+      "word": "the",
+      "start": 51.075,
+      "end": 51.175
+    },
+    {
+      "word": "rooftop,",
+      "start": 51.175,
+      "end": 51.475
+    },
+    {
+      "word": "and",
+      "start": 51.815,
+      "end": 51.935
+    },
+    {
+      "word": "49.0",
+      "start": 51.935,
+      "end": 52.275
+    },
+    {
+      "word": "in",
+      "start": 52.275,
+      "end": 52.655
+    },
+    {
+      "word": "the",
+      "start": 52.655,
+      "end": 52.735
+    },
+    {
+      "word": "rainy",
+      "start": 52.735,
+      "end": 53.015
+    },
+    {
+      "word": "alley,",
+      "start": 53.015,
+      "end": 53.395
+    },
+    {
+      "word": "catching",
+      "start": 53.875,
+      "end": 53.925
+    },
+    {
+      "word": "floor",
+      "start": 53.875,
+      "end": 54.215
+    },
+    {
+      "word": "drift",
+      "start": 54.215,
+      "end": 54.575
+    },
+    {
+      "word": "automatically.",
+      "start": 54.575,
+      "end": 55.115
+    },
+    {
+      "word": "Procedural",
+      "start": 56.53,
+      "end": 57.38
+    },
+    {
+      "word": "walls",
+      "start": 57.38,
+      "end": 57.8
+    },
+    {
+      "word": "stay",
+      "start": 57.8,
+      "end": 58.16
+    },
+    {
+      "word": "simpler",
+      "start": 58.16,
+      "end": 58.52
+    },
+    {
+      "word": "than",
+      "start": 58.52,
+      "end": 58.88
+    },
+    {
+      "word": "hand-painted",
+      "start": 58.88,
+      "end": 59.42
+    },
+    {
+      "word": "art,",
+      "start": 59.42,
+      "end": 59.9
+    },
+    {
+      "word": "and",
+      "start": 59.9,
+      "end": 60.18
+    },
+    {
+      "word": "human",
+      "start": 60.18,
+      "end": 60.44
+    },
+    {
+      "word": "playback",
+      "start": 60.44,
+      "end": 60.88
+    },
+    {
+      "word": "review",
+      "start": 60.88,
+      "end": 61.28
+    },
+    {
+      "word": "is",
+      "start": 61.28,
+      "end": 61.58
+    },
+    {
+      "word": "pending.",
+      "start": 61.58,
+      "end": 62.02
+    },
+    {
+      "word": "Next",
+      "start": 62.62,
+      "end": 62.68
+    },
+    {
+      "word": "up",
+      "start": 62.68,
+      "end": 62.92
+    },
+    {
+      "word": "is",
+      "start": 62.92,
+      "end": 63.16
+    },
+    {
+      "word": "StoryForge",
+      "start": 63.16,
+      "end": 63.74
+    },
+    {
+      "word": "to",
+      "start": 63.74,
+      "end": 63.98
+    },
+    {
+      "word": "plan",
+      "start": 63.98,
+      "end": 64.26
+    },
+    {
+      "word": "full",
+      "start": 64.26,
+      "end": 64.56
+    },
+    {
+      "word": "multi-scene",
+      "start": 64.56,
+      "end": 65.12
+    },
+    {
+      "word": "episodes",
+      "start": 65.12,
+      "end": 65.58
+    },
+    {
+      "word": "on",
+      "start": 65.58,
+      "end": 65.92
+    },
+    {
+      "word": "top",
+      "start": 65.92,
+      "end": 66.14
+    },
+    {
+      "word": "of",
+      "start": 66.14,
+      "end": 66.34
+    },
+    {
+      "word": "CreatorOS",
+      "start": 66.34,
+      "end": 67.02
+    },
+    {
+      "word": "Core.",
+      "start": 67.02,
+      "end": 67.34
+    }
+  ],
+  "phrase_count": 45,
+  "event_count": 152
+}

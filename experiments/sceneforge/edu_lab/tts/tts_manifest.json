@@ -1,0 +1,81 @@
+{
+  "provider": "kokoro",
+  "model": "hexgrad/Kokoro-82M",
+  "model_version": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "license": "Apache-2.0",
+  "voice_id": "am_puck",
+  "device": "mps",
+  "speed": 1.02,
+  "load_seconds": 2.021,
+  "gen_seconds": 5.804,
+  "peak_rss_mb": 996.17,
+  "segments": [
+    {
+      "id": "s1",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/sceneforge/edu_lab/tts/s1.wav",
+      "sample_rate": 24000,
+      "duration": 10.09,
+      "gen_seconds": 1.374,
+      "peak_amp": 0.71,
+      "phonemes": "\u026anst\u02c8\u025bd \u028cv \u0279i\u02a4\u02c8\u025bn\u0259\u0279\u02ccAT\u026a\u014b \u0250 b\u0279\u02c8\u00e6nd n\u02c8u \u02c8A\u02ccI b\u02c8\u00e6k\u0261\u0279\u02ccWnd f\u0254\u0279 \u02c8\u025bv\u0259\u0279i \u0283\u02c8\u0251t, wi b\u02c8\u026alt s\u02c8inf\u02cc\u0254\u0279\u02a4 \u2014 \u0279ij\u02c8uz\u0259b\u1d4al w\u02c8\u025c\u0279ldz w\u026a\u00f0 l\u02c8IT\u026a\u014b, w\u02c8\u025b\u00f0\u0259\u0279, \u00e6nd k\u02cc\u0251nt\u0259n\u02c8u\u0259Ti \u02a7\u02c8\u025bks.",
+      "text": "Instead of regenerating a brand new AI background for every shot, we built [SceneForge](/s\u02c8inf\u02cc\u0254\u0279\u02a4/) \u2014 reusable worlds with lighting, weather, and continuity checks."
+    },
+    {
+      "id": "s2",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/sceneforge/edu_lab/tts/s2.wav",
+      "sample_rate": 24000,
+      "duration": 9.44,
+      "gen_seconds": 0.702,
+      "peak_amp": 0.71,
+      "phonemes": "b\u0259f\u02c8\u0254\u0279 \u00f0\u02c8\u026as, \u02c8\u025bv\u0259\u0279i sk\u0279\u02c8\u026apt h\u02c8\u0251\u0279dkOd\u1d7bd \u026ats \u02c8On sk\u02c8I, fl\u02c8\u0254\u0279 h\u02c8It, \u00e6nd \u0279\u02c8An. m\u02c8uv\u026a\u014b k\u02c8\u0251vi b\u0259tw\u02c8in s\u02c8inz \u0279\u02c8\u026askt fl\u02c8OT\u026a\u014b f\u02c8it \u0254\u0279 b\u02c8\u00e6kw\u0259\u0279d \u0283\u02c8\u00e6dOz.",
+      "text": "Before this, every script hardcoded its own sky, floor height, and rain. Moving [Kavi](/k\u02c8\u0251vi/) between scenes risked floating feet or backward shadows."
+    },
+    {
+      "id": "s3",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/sceneforge/edu_lab/tts/s3.wav",
+      "sample_rate": 24000,
+      "duration": 11.715,
+      "gen_seconds": 0.883,
+      "peak_amp": 0.71,
+      "phonemes": "f\u02c8\u0251\u0279 l\u02c8A\u0259\u0279z d\u0279\u02c8\u026aft sl\u02c8O\u0259\u0279 \u00f0\u0259n kl\u02c8Os l\u02c8A\u0259\u0279z t\u0259 f\u02c8Ak d\u02c8\u025bp\u03b8. w\u02c8\u028cn l\u02c8It \u0279\u02c8\u026a\u0261 s\u02c8\u025bts sk\u02c8I k\u02c8\u028cl\u0259\u0279, p\u0279\u02c8\u00e6kt\u0259k\u1d4al l\u02c8\u00e6mps, \u00e6nd \u0283\u02c8\u00e6dO \u03b8\u0279\u02c8O t\u0259\u0261\u02c8\u025b\u00f0\u0259\u0279, w\u02ccIl w\u02c8\u028cn w\u02c8\u026and v\u02c8\u00e6lju st\u02c8\u026a\u0279z \u02c8\u0254l w\u02c8\u025b\u00f0\u0259\u0279.",
+      "text": "Far layers drift slower than close layers to fake depth. One light rig sets sky color, practical lamps, and shadow throw together, while one wind value steers all weather."
+    },
+    {
+      "id": "s4",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/sceneforge/edu_lab/tts/s4.wav",
+      "sample_rate": 24000,
+      "duration": 12.09,
+      "gen_seconds": 0.927,
+      "peak_amp": 0.71,
+      "phonemes": "\u02c8i\u02a7 s\u02c8in \u026az \u0250 v\u02c8\u025c\u0279\u0292\u0259nd \u02a4\u02ccA\u02cc\u025bs\u02ccO\u02c8\u025bn f\u02c8Il w\u026a\u00f0 \u0250 \u02cc\u025bs\u02ccA\u02a7\u02c8A t\u02c8u f\u02c8\u026afti s\u02c8\u026aks l\u02c8A\u0259\u0279 k\u02c8\u00e6\u0283, s\u02c8\u025bv\u0259n l\u02c8IT\u026a\u014b p\u0279\u02ccis\u02c8\u025bts, p\u02c8uld w\u02c8\u025b\u00f0\u0259\u0279 p\u02c8\u0251\u0279T\u0259k\u1d4alz, \u00e6nd \u0250n \u02c8\u0254T\u0259m\u02ccAT\u1d7bd sp\u02c8A\u0283\u1d4al k\u02cc\u0251nt\u0259n\u02c8u\u0259Ti \u02a7\u02c8\u025bk\u0259\u0279.",
+      "text": "Each scene is a versioned JSON file with a SHA-256 layer cache, seven lighting presets, pooled weather particles, and an automated spatial continuity checker."
+    },
+    {
+      "id": "s5",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/sceneforge/edu_lab/tts/s5.wav",
+      "sample_rate": 24000,
+      "duration": 13.165,
+      "gen_seconds": 0.991,
+      "peak_amp": 0.71,
+      "phonemes": "\u02cc\u0254n \u02c8\u00e6p\u1d4al \u02c8\u025bm f\u02c8\u0254\u0279 s\u02ccip\u02ccij\u02c8u, k\u02c8\u00e6\u0283t l\u02c8A\u0259\u0279z \u0279\u02c8\u025bnd\u0259\u0279d \u026an tw\u02c8\u025bnti f\u02c8Iv pYnt f\u02c8\u0254\u0279 m\u02c8\u026al\u0259s\u02cc\u025bk\u0259ndz \u02cc\u0254n \u00f0\u0259 l\u02c8\u00e6b, \u03b8\u02c8\u025c\u0279Ti f\u02c8Iv pYnt f\u02c8\u0254\u0279 \u02cc\u0254n \u00f0\u0259 \u0279\u02c8uft\u02cc\u0251p, \u00e6nd f\u02c8\u0254\u0279Ti n\u02c8In \u026an \u00f0\u0259 \u0279\u02c8Ani \u02c8\u00e6li, k\u02c8\u00e6\u02a7\u026a\u014b fl\u02c8\u0254\u0279 d\u0279\u02c8\u026aft \u02cc\u0254T\u0259m\u02c8\u00e6T\u0259k\u1d4ali.",
+      "text": "On Apple M4 CPU, cached layers rendered in 25.4 milliseconds on the lab, 35.4 on the rooftop, and 49.0 in the rainy alley, catching floor drift automatically."
+    },
+    {
+      "id": "s6",
+      "voice_id": "am_puck",
+      "wav_path": "/Users/pushp/Desktop/CreatorOS/experiments/sceneforge/edu_lab/tts/s6.wav",
+      "sample_rate": 24000,
+      "duration": 12.03,
+      "gen_seconds": 0.907,
+      "peak_amp": 0.71,
+      "phonemes": "p\u0279\u0259s\u02c8i\u02a4\u0259\u0279\u0259l w\u02c8\u0254lz st\u02c8A s\u02c8\u026amp\u1d4al\u0259\u0279 \u00f0\u0259n h\u02cc\u00e6ndp\u02c8Ant\u1d7bd \u02c8\u0251\u0279t, \u00e6nd hj\u02c8um\u0259n pl\u02c8Ab\u02cc\u00e6k \u0279\u0259vj\u02c8u \u026az p\u02c8\u025bnd\u026a\u014b. n\u02c8\u025bkst \u02cc\u028cp \u026az st\u02c8\u0254\u0279if\u02cc\u0254\u0279\u02a4 t\u0259 pl\u02c8\u00e6n f\u02c8\u028al m\u02c8\u028cltis\u02ccin \u02c8\u025bp\u0259s\u02ccOdz \u02cc\u0254n t\u02c8\u0251p \u028cv k\u0279i\u02c8AT\u025a \u02ccO\u02cc\u025bs k\u02c8\u0254\u0279.",
+      "text": "Procedural walls stay simpler than hand-painted art, and human playback review is pending. Next up is [StoryForge](/st\u02c8\u0254\u0279if\u02cc\u0254\u0279\u02a4/) to plan full multi-scene episodes on top of [CreatorOS](/k\u0279i\u02c8AT\u025a \u02ccO\u02cc\u025bs/) Core."
+    }
+  ],
+  "elapsed_seconds": 12.299
+}

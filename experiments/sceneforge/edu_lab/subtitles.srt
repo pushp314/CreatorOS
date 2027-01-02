@@ -1,0 +1,195 @@
+1
+00:00:00,030 --> 00:00:01,600
+Instead of
+regenerating a
+
+2
+00:00:01,620 --> 00:00:03,040
+brand new AI
+background
+
+3
+00:00:03,060 --> 00:00:04,360
+for every shot, we
+
+4
+00:00:04,380 --> 00:00:05,560
+built SceneForge —
+
+5
+00:00:05,580 --> 00:00:06,840
+reusable worlds with
+
+6
+00:00:06,860 --> 00:00:08,140
+lighting, weather, and
+
+7
+00:00:08,160 --> 00:00:08,900
+continuity checks.
+
+8
+00:00:10,120 --> 00:00:11,610
+Before this, every
+script
+
+9
+00:00:11,630 --> 00:00:13,250
+hardcoded its own sky,
+
+10
+00:00:13,370 --> 00:00:14,530
+floor height, and
+rain.
+
+11
+00:00:14,890 --> 00:00:16,210
+Moving Kavi between
+scenes
+
+12
+00:00:16,230 --> 00:00:17,650
+risked floating feet
+or
+
+13
+00:00:17,670 --> 00:00:18,290
+backward shadows.
+
+14
+00:00:19,560 --> 00:00:21,350
+Far layers drift
+slower
+
+15
+00:00:21,370 --> 00:00:22,690
+than close layers to
+
+16
+00:00:22,710 --> 00:00:23,390
+fake depth.
+
+17
+00:00:23,950 --> 00:00:24,910
+One light rig sets
+
+18
+00:00:24,930 --> 00:00:25,690
+sky color,
+
+19
+00:00:26,210 --> 00:00:26,850
+practical lamps, and
+
+20
+00:00:26,870 --> 00:00:27,850
+shadow throw together,
+
+21
+00:00:27,870 --> 00:00:29,130
+while one wind value
+
+22
+00:00:29,150 --> 00:00:30,010
+steers all weather.
+
+23
+00:00:31,275 --> 00:00:32,545
+Each scene is a
+
+24
+00:00:32,565 --> 00:00:34,285
+versioned JSON file
+with
+
+25
+00:00:34,305 --> 00:00:36,905
+a SHA-256 layer cache,
+
+26
+00:00:36,925 --> 00:00:38,245
+seven lighting
+presets,
+
+27
+00:00:38,625 --> 00:00:39,525
+pooled weather
+particles,
+
+28
+00:00:39,825 --> 00:00:41,125
+and an automated
+spatial
+
+29
+00:00:41,145 --> 00:00:42,185
+continuity checker.
+
+30
+00:00:43,365 --> 00:00:45,315
+On Apple M4 CPU,
+
+31
+00:00:45,995 --> 00:00:47,235
+cached layers rendered
+in
+
+32
+00:00:47,255 --> 00:00:49,175
+25.4 milliseconds on
+the
+
+33
+00:00:49,195 --> 00:00:51,155
+lab, 35.4 on the
+
+34
+00:00:51,175 --> 00:00:52,635
+rooftop, and 49.0 in
+
+35
+00:00:52,655 --> 00:00:53,395
+the rainy alley,
+
+36
+00:00:53,875 --> 00:00:54,555
+catching floor drift
+
+37
+00:00:54,575 --> 00:00:55,115
+automatically.
+
+38
+00:00:56,530 --> 00:00:58,140
+Procedural walls stay
+
+39
+00:00:58,160 --> 00:00:59,400
+simpler than hand-
+painted
+
+40
+00:00:59,420 --> 00:01:00,860
+art, and human
+playback
+
+41
+00:01:00,880 --> 00:01:02,020
+review is pending.
+
+42
+00:01:02,620 --> 00:01:03,720
+Next up is StoryForge
+
+43
+00:01:03,740 --> 00:01:05,100
+to plan full multi-
+scene
+
+44
+00:01:05,120 --> 00:01:06,320
+episodes on top of
+
+45
+00:01:06,340 --> 00:01:07,340
+CreatorOS Core.

@@ -1,0 +1,38 @@
+{
+  "voice_id": "am_puck",
+  "lang_code": "a",
+  "speed": 1.02,
+  "instruct": "",
+  "segments": [
+    {
+      "id": "s1",
+      "narration": "Instead of regenerating a brand new AI background for every shot, we built [SceneForge](/s\u02c8inf\u02cc\u0254\u0279\u02a4/) \u2014 reusable worlds with lighting, weather, and continuity checks.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s2",
+      "narration": "Before this, every script hardcoded its own sky, floor height, and rain. Moving [Kavi](/k\u02c8\u0251vi/) between scenes risked floating feet or backward shadows.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s3",
+      "narration": "Far layers drift slower than close layers to fake depth. One light rig sets sky color, practical lamps, and shadow throw together, while one wind value steers all weather.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s4",
+      "narration": "Each scene is a versioned JSON file with a SHA-256 layer cache, seven lighting presets, pooled weather particles, and an automated spatial continuity checker.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s5",
+      "narration": "On Apple M4 CPU, cached layers rendered in 25.4 milliseconds on the lab, 35.4 on the rooftop, and 49.0 in the rainy alley, catching floor drift automatically.",
+      "pause_after": 0.24
+    },
+    {
+      "id": "s6",
+      "narration": "Procedural walls stay simpler than hand-painted art, and human playback review is pending. Next up is [StoryForge](/st\u02c8\u0254\u0279if\u02cc\u0254\u0279\u02a4/) to plan full multi-scene episodes on top of [CreatorOS](/k\u0279i\u02c8AT\u025a \u02ccO\u02cc\u025bs/) Core.",
+      "pause_after": 0.28
+    }
+  ]
+}

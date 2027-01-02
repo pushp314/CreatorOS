@@ -2,7 +2,7 @@
 
 **Repository:** `https://github.com/pushp314/creatoros`  
 **Copyright:** Pushp (MIT License for CreatorOS source code; models/assets retain upstream licenses)  
-**Last Updated:** 2027-01-02 (`docs/research-constitution`, branched from `exp/voiceforge` @ `41f1cf7`; `main` untouched @ `11226bd`)  
+**Last Updated:** 2027-01-02 (`exp/sceneforge`, branched from `docs/research-constitution @ cc7ed98`; `main` untouched @ `11226bd`)  
 **Canonical Research Standard:** **`docs/CREATOROS_RESEARCH_CONSTITUTION.md`** (*mandatory for ALL current & future CreatorOS programmes — loaded via `AGENTS.md`*)
 
 > **Fact-Status Legend:**  
@@ -91,11 +91,12 @@
 10. **MotionForge IV (RS-0047–RS-0064, commit `e959c8d`):** SAT collision + `SpatialHashGrid` (`22.0×`) + CCD, 240 Hz rigid bodies, prop handoff IK (`0.0 px`), **Mira** (`af_heart`), A\* pathfinding, XPBD vs spring (`0.786%` vs `446.881%`), 1,000-particle wind field, stereo material SFX, *"The Rooftop Delivery"*, script-forced captions (`0` ASR typos).
 11. **MotionForge V (RS-0065–RS-0086, commit `8111650`):** Character-agnostic 14-ch hybrid facial rig (`0.965 ms/f` 1 head / `7.306 ms/f` 8 heads CPU), zero-halo Mira (`int32` fix), 15 expressions × 3 intensities, local `espeak-ng 1.52.0` IPA 9-viseme lip sync (`0.0%` silence flap, `100.0%` `MBP`), DP script-to-Whisper alignment, 6D emotion engine, eye saccades/blinks, 7-layer acting stack, Kokoro vs Qwen3-TTS `instruct` comparison, 10 silent listening states, 9 multi-char scenarios, *"The Explanation"* (`MF5-K`, `0` overlaps).
 12. **Personal Drive Transport (₹0, 2027-01-01):** Configured `rclone:gdrive-personal` using founder's own free Google Cloud OAuth app (`~/.config/rclone/rclone.conf`, `chmod 600`, zero secrets in git) to bypass the `gdrive` plugin's shared `12,000 req/min` project quota. All **`88/88`** RS entries synced (`42` main, `46` NP + 1 untouched `RS-0067` dup).
-13. **Operation VoiceForge & CreatorOS Core (RS-0087–RS-0088, `exp/voiceforge`):** Stdlib-only `creatoros/core/` (`CharacterRegistry`, `AssetRegistry`, `EventBus`, `TimelineEngine`, `ResourceManager`, subsystem `Protocol` hooks) + `creatoros/voiceforge/` (`VF-02..VF-10`). Misaki inline IPA fixed `Kavi`/`Mira`/`LUFS`/`CreatorOS` (`VF-03` WER `0.5625 → 0.3750`); warm per-segment `tts_worker_qwen.py` ran all 10 native `instruct` emotions (`WER 0.000`); `VF-LAB` (*Inside the CreatorOS Laboratory*, `58.46s`, `0` overlaps, `0` dual-mouth-open, `-14.9 LUFS` / `-2.3 dBTP`) + `VF-LAB_edu` (`67.0s`, `-14.6 LUFS` / `-2.4 dBTP`). Caught incomplete `faster-whisper-small` cache (`256 MB` `.incomplete`) and halted silent download immediately.
+13. **Operation VoiceForge & CreatorOS Core (RS-0087–RS-0088, `exp/voiceforge` @ `41f1cf7`):** Stdlib-only `creatoros/core/` + `creatoros/voiceforge/` (`VF-02..VF-10`), Misaki IPA (`WER 0.5625 → 0.3750`), warm per-segment Qwen3-TTS (`10/10` moods `WER 0.000`), `VF-LAB` + `VF-LAB_edu`.
+14. **Operation SceneForge (RS-0089–RS-0090, `exp/sceneforge`):** First full Forge executed under `CREATOROS_RESEARCH_CONSTITUTION.md` (`DEC-016`): `creatoros/sceneforge/` (`schema`, `lighting`, `weather`, `library`, `continuity`, `composer`) implementing `SceneForgeHook`, 3 reusable envs, 7 lighting presets w/ directional contact shadows, unified wind/weather, SHA-256 layer cache (**`2,201/19` hits = `99.1%`**, `1.37–3.82×` speedup), continuity validator (`0.060 ms`), `SF-LAB.mp4` (`32.0s`) + `SF-LAB_edu.mp4` (`68.53s`, 10 questions, warm Kavi badge fixed). **`90/90` RS entries synced on Drive.**
 
 ---
 
 ## 5. Active Research Roadmap
 
-- **Completed:** MotionForge I–V (`RS-0014..RS-0086`) + **Operation VoiceForge & CreatorOS Core** (`RS-0087..RS-0088`), all Drive-synced.
-- **Next (awaiting founder assignment — do NOT start automatically):** **SceneForge** (reusable environments, lighting, spatial continuity), then **StoryForge**, **DirectorForge**, **SoundForge**, **RenderForge**, and **MotionForge VI** (`docs/MOTIONFORGE_VI_HANDOFF.md`).
+- **Completed:** MotionForge I–V (`RS-0014..RS-0086`), **VoiceForge & Core** (`RS-0087..RS-0088`), **SceneForge** (`RS-0089..RS-0090`), all Drive-synced.
+- **Next (awaiting founder assignment — do NOT start automatically):** **StoryForge** (scripts, storyboards, narrative continuity), then **DirectorForge**, **SoundForge**, **RenderForge**, and **MotionForge VI**.
