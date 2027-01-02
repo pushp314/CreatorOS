@@ -1,0 +1,228 @@
+[Script Info]
+Title: CreatorOS Subtitles
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DM Sans,50,&H00FFFFFF,&H0064D5FF,&H50080E14,&H50080E14,1,0,0,0,100,100,0.5,0,3,18,0,2,80,80,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:00.40,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} built ContinuityForge,
+Dialogue: 0,0:00:00.40,0:00:00.78,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}built{\r} ContinuityForge,
+Dialogue: 0,0:00:00.78,0:00:01.92,Default,,0,0,0,,We built {\c&H0064D5FF&\fscx108\fscy108}ContinuityForge,{\r}
+Dialogue: 0,0:00:01.94,0:00:02.00,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}a{\r} local pipeline that
+Dialogue: 0,0:00:02.00,0:00:02.26,Default,,0,0,0,,a {\c&H0064D5FF&\fscx108\fscy108}local{\r} pipeline that
+Dialogue: 0,0:00:02.26,0:00:02.68,Default,,0,0,0,,a local {\c&H0064D5FF&\fscx108\fscy108}pipeline{\r} that
+Dialogue: 0,0:00:02.68,0:00:03.12,Default,,0,0,0,,a local pipeline {\c&H0064D5FF&\fscx108\fscy108}that{\r}
+Dialogue: 0,0:00:03.14,0:00:03.44,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}stitches{\r} clips from
+Dialogue: 0,0:00:03.44,0:00:03.68,Default,,0,0,0,,stitches {\c&H0064D5FF&\fscx108\fscy108}clips{\r} from
+Dialogue: 0,0:00:03.68,0:00:03.96,Default,,0,0,0,,stitches clips {\c&H0064D5FF&\fscx108\fscy108}from{\r}
+Dialogue: 0,0:00:03.98,0:00:04.36,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}different{\r} AI video tools
+Dialogue: 0,0:00:04.36,0:00:04.70,Default,,0,0,0,,different {\c&H0064D5FF&\fscx108\fscy108}AI{\r} video tools
+Dialogue: 0,0:00:04.70,0:00:05.04,Default,,0,0,0,,different AI {\c&H0064D5FF&\fscx108\fscy108}video{\r} tools
+Dialogue: 0,0:00:05.04,0:00:05.42,Default,,0,0,0,,different AI video {\c&H0064D5FF&\fscx108\fscy108}tools{\r}
+Dialogue: 0,0:00:05.44,0:00:05.74,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}into{\r} one consistent
+Dialogue: 0,0:00:05.74,0:00:06.08,Default,,0,0,0,,into {\c&H0064D5FF&\fscx108\fscy108}one{\r} consistent
+Dialogue: 0,0:00:06.08,0:00:06.44,Default,,0,0,0,,into one {\c&H0064D5FF&\fscx108\fscy108}consistent{\r}
+Dialogue: 0,0:00:06.46,0:00:07.00,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}episode{\r} on a
+Dialogue: 0,0:00:07.00,0:00:07.34,Default,,0,0,0,,episode {\c&H0064D5FF&\fscx108\fscy108}on{\r} a
+Dialogue: 0,0:00:07.34,0:00:07.56,Default,,0,0,0,,episode on {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:07.58,0:00:08.20,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}sixteen-gigabyte{\r} Mac.
+Dialogue: 0,0:00:08.20,0:00:08.82,Default,,0,0,0,,sixteen-gigabyte {\c&H0064D5FF&\fscx108\fscy108}Mac.{\r}
+Dialogue: 0,0:00:09.69,0:00:10.34,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}AI{\r} clip makers produce
+Dialogue: 0,0:00:10.34,0:00:10.56,Default,,0,0,0,,AI {\c&H0064D5FF&\fscx108\fscy108}clip{\r} makers produce
+Dialogue: 0,0:00:10.56,0:00:10.88,Default,,0,0,0,,AI clip {\c&H0064D5FF&\fscx108\fscy108}makers{\r} produce
+Dialogue: 0,0:00:10.88,0:00:11.34,Default,,0,0,0,,AI clip makers {\c&H0064D5FF&\fscx108\fscy108}produce{\r}
+Dialogue: 0,0:00:11.36,0:00:11.80,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}mismatched{\r} colors, frame
+Dialogue: 0,0:00:11.80,0:00:12.62,Default,,0,0,0,,mismatched {\c&H0064D5FF&\fscx108\fscy108}colors,{\r} frame
+Dialogue: 0,0:00:12.62,0:00:12.70,Default,,0,0,0,,mismatched colors, {\c&H0064D5FF&\fscx108\fscy108}frame{\r}
+Dialogue: 0,0:00:12.68,0:00:13.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}rates,{\r} aspect ratios, and
+Dialogue: 0,0:00:13.48,0:00:13.53,Default,,0,0,0,,rates, {\c&H0064D5FF&\fscx108\fscy108}aspect{\r} ratios, and
+Dialogue: 0,0:00:13.50,0:00:14.14,Default,,0,0,0,,rates, aspect {\c&H0064D5FF&\fscx108\fscy108}ratios,{\r} and
+Dialogue: 0,0:00:14.14,0:00:14.26,Default,,0,0,0,,rates, aspect ratios, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:14.28,0:00:14.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}drifting{\r} voices.
+Dialogue: 0,0:00:14.52,0:00:15.12,Default,,0,0,0,,drifting {\c&H0064D5FF&\fscx108\fscy108}voices.{\r}
+Dialogue: 0,0:00:15.48,0:00:15.64,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Without{\r} a continuity
+Dialogue: 0,0:00:15.64,0:00:16.00,Default,,0,0,0,,Without {\c&H0064D5FF&\fscx108\fscy108}a{\r} continuity
+Dialogue: 0,0:00:16.00,0:00:16.20,Default,,0,0,0,,Without a {\c&H0064D5FF&\fscx108\fscy108}continuity{\r}
+Dialogue: 0,0:00:16.22,0:00:17.04,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}layer,{\r} stitched shots look
+Dialogue: 0,0:00:17.04,0:00:17.30,Default,,0,0,0,,layer, {\c&H0064D5FF&\fscx108\fscy108}stitched{\r} shots look
+Dialogue: 0,0:00:17.30,0:00:17.60,Default,,0,0,0,,layer, stitched {\c&H0064D5FF&\fscx108\fscy108}shots{\r} look
+Dialogue: 0,0:00:17.60,0:00:17.88,Default,,0,0,0,,layer, stitched shots {\c&H0064D5FF&\fscx108\fscy108}look{\r}
+Dialogue: 0,0:00:17.90,0:00:18.28,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}broken.{\r}
+Dialogue: 0,0:00:19.27,0:00:19.70,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} extract the tail
+Dialogue: 0,0:00:19.70,0:00:20.10,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}extract{\r} the tail
+Dialogue: 0,0:00:20.10,0:00:20.34,Default,,0,0,0,,We extract {\c&H0064D5FF&\fscx108\fscy108}the{\r} tail
+Dialogue: 0,0:00:20.34,0:00:20.56,Default,,0,0,0,,We extract the {\c&H0064D5FF&\fscx108\fscy108}tail{\r}
+Dialogue: 0,0:00:20.58,0:00:21.08,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}frame,{\r}
+Dialogue: 0,0:00:21.46,0:00:21.52,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}generate{\r} a locked
+Dialogue: 0,0:00:21.46,0:00:21.72,Default,,0,0,0,,generate {\c&H0064D5FF&\fscx108\fscy108}a{\r} locked
+Dialogue: 0,0:00:21.72,0:00:21.92,Default,,0,0,0,,generate a {\c&H0064D5FF&\fscx108\fscy108}locked{\r}
+Dialogue: 0,0:00:21.94,0:00:22.54,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}continuation{\r} frame,
+Dialogue: 0,0:00:22.54,0:00:23.26,Default,,0,0,0,,continuation {\c&H0064D5FF&\fscx108\fscy108}frame,{\r}
+Dialogue: 0,0:00:23.44,0:00:23.56,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}transfer{\r} lighting in
+Dialogue: 0,0:00:23.56,0:00:23.98,Default,,0,0,0,,transfer {\c&H0064D5FF&\fscx108\fscy108}lighting{\r} in
+Dialogue: 0,0:00:23.98,0:00:24.26,Default,,0,0,0,,transfer lighting {\c&H0064D5FF&\fscx108\fscy108}in{\r}
+Dialogue: 0,0:00:24.28,0:00:24.66,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}perceptual{\r} LAB color
+Dialogue: 0,0:00:24.66,0:00:25.10,Default,,0,0,0,,perceptual {\c&H0064D5FF&\fscx108\fscy108}LAB{\r} color
+Dialogue: 0,0:00:25.10,0:00:25.34,Default,,0,0,0,,perceptual LAB {\c&H0064D5FF&\fscx108\fscy108}color{\r}
+Dialogue: 0,0:00:25.36,0:00:26.02,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}space,{\r} and track subjects
+Dialogue: 0,0:00:26.02,0:00:26.12,Default,,0,0,0,,space, {\c&H0064D5FF&\fscx108\fscy108}and{\r} track subjects
+Dialogue: 0,0:00:26.12,0:00:26.36,Default,,0,0,0,,space, and {\c&H0064D5FF&\fscx108\fscy108}track{\r} subjects
+Dialogue: 0,0:00:26.36,0:00:26.78,Default,,0,0,0,,space, and track {\c&H0064D5FF&\fscx108\fscy108}subjects{\r}
+Dialogue: 0,0:00:26.80,0:00:27.10,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}into{\r} nine-by-sixteen.
+Dialogue: 0,0:00:27.10,0:00:29.02,Default,,0,0,0,,into {\c&H0064D5FF&\fscx108\fscy108}nine-by-sixteen.{\r}
+Dialogue: 0,0:00:29.04,0:00:29.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} audited FastMetal, LTX
+Dialogue: 0,0:00:29.48,0:00:29.88,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}audited{\r} FastMetal, LTX
+Dialogue: 0,0:00:29.88,0:00:30.58,Default,,0,0,0,,We audited {\c&H0064D5FF&\fscx108\fscy108}FastMetal,{\r} LTX
+Dialogue: 0,0:00:30.58,0:00:31.30,Default,,0,0,0,,We audited FastMetal, {\c&H0064D5FF&\fscx108\fscy108}LTX{\r}
+Dialogue: 0,0:00:31.32,0:00:32.20,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}two-point-three,{\r} and Wan
+Dialogue: 0,0:00:32.20,0:00:32.44,Default,,0,0,0,,two-point-three, {\c&H0064D5FF&\fscx108\fscy108}and{\r} Wan
+Dialogue: 0,0:00:32.44,0:00:32.98,Default,,0,0,0,,two-point-three, and {\c&H0064D5FF&\fscx108\fscy108}Wan{\r}
+Dialogue: 0,0:00:33.01,0:00:33.56,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}two-point-one{\r} directly
+Dialogue: 0,0:00:33.56,0:00:33.84,Default,,0,0,0,,two-point-one {\c&H0064D5FF&\fscx108\fscy108}directly{\r}
+Dialogue: 0,0:00:33.86,0:00:34.24,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}from{\r} Hugging Face.
+Dialogue: 0,0:00:34.24,0:00:34.56,Default,,0,0,0,,from {\c&H0064D5FF&\fscx108\fscy108}Hugging{\r} Face.
+Dialogue: 0,0:00:34.56,0:00:35.08,Default,,0,0,0,,from Hugging {\c&H0064D5FF&\fscx108\fscy108}Face.{\r}
+Dialogue: 0,0:00:35.38,0:00:35.48,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} wrote modular adapters,
+Dialogue: 0,0:00:35.48,0:00:35.68,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}wrote{\r} modular adapters,
+Dialogue: 0,0:00:35.68,0:00:36.04,Default,,0,0,0,,We wrote {\c&H0064D5FF&\fscx108\fscy108}modular{\r} adapters,
+Dialogue: 0,0:00:36.04,0:00:36.78,Default,,0,0,0,,We wrote modular {\c&H0064D5FF&\fscx108\fscy108}adapters,{\r}
+Dialogue: 0,0:00:37.18,0:00:37.24,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}LAB{\r} matching, damped
+Dialogue: 0,0:00:37.20,0:00:37.78,Default,,0,0,0,,LAB {\c&H0064D5FF&\fscx108\fscy108}matching,{\r} damped
+Dialogue: 0,0:00:37.78,0:00:38.00,Default,,0,0,0,,LAB matching, {\c&H0064D5FF&\fscx108\fscy108}damped{\r}
+Dialogue: 0,0:00:38.02,0:00:38.86,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}reframing,{\r} and EBU
+Dialogue: 0,0:00:38.86,0:00:38.92,Default,,0,0,0,,reframing, {\c&H0064D5FF&\fscx108\fscy108}and{\r} EBU
+Dialogue: 0,0:00:38.90,0:00:39.28,Default,,0,0,0,,reframing, and {\c&H0064D5FF&\fscx108\fscy108}EBU{\r}
+Dialogue: 0,0:00:39.30,0:00:39.72,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}loudness{\r} fixes.
+Dialogue: 0,0:00:39.72,0:00:40.16,Default,,0,0,0,,loudness {\c&H0064D5FF&\fscx108\fscy108}fixes.{\r}
+Dialogue: 0,0:00:41.20,0:00:41.58,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}We{\r} passed four unit
+Dialogue: 0,0:00:41.58,0:00:41.84,Default,,0,0,0,,We {\c&H0064D5FF&\fscx108\fscy108}passed{\r} four unit
+Dialogue: 0,0:00:41.84,0:00:42.20,Default,,0,0,0,,We passed {\c&H0064D5FF&\fscx108\fscy108}four{\r} unit
+Dialogue: 0,0:00:42.20,0:00:42.40,Default,,0,0,0,,We passed four {\c&H0064D5FF&\fscx108\fscy108}unit{\r}
+Dialogue: 0,0:00:42.42,0:00:43.06,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}tests,{\r} ran a Flux
+Dialogue: 0,0:00:43.06,0:00:43.11,Default,,0,0,0,,tests, {\c&H0064D5FF&\fscx108\fscy108}ran{\r} a Flux
+Dialogue: 0,0:00:43.10,0:00:43.32,Default,,0,0,0,,tests, ran {\c&H0064D5FF&\fscx108\fscy108}a{\r} Flux
+Dialogue: 0,0:00:43.32,0:00:43.50,Default,,0,0,0,,tests, ran a {\c&H0064D5FF&\fscx108\fscy108}Flux{\r}
+Dialogue: 0,0:00:43.52,0:00:43.90,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}two{\r} Klein Edit
+Dialogue: 0,0:00:43.90,0:00:44.26,Default,,0,0,0,,two {\c&H0064D5FF&\fscx108\fscy108}Klein{\r} Edit
+Dialogue: 0,0:00:44.26,0:00:44.48,Default,,0,0,0,,two Klein {\c&H0064D5FF&\fscx108\fscy108}Edit{\r}
+Dialogue: 0,0:00:44.50,0:00:45.16,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}continuation{\r} under eco
+Dialogue: 0,0:00:45.16,0:00:45.52,Default,,0,0,0,,continuation {\c&H0064D5FF&\fscx108\fscy108}under{\r} eco
+Dialogue: 0,0:00:45.52,0:00:45.88,Default,,0,0,0,,continuation under {\c&H0064D5FF&\fscx108\fscy108}eco{\r}
+Dialogue: 0,0:00:45.90,0:00:46.14,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}four{\r} gigabytes, stitched a
+Dialogue: 0,0:00:46.14,0:00:46.98,Default,,0,0,0,,four {\c&H0064D5FF&\fscx108\fscy108}gigabytes,{\r} stitched a
+Dialogue: 0,0:00:46.98,0:00:47.20,Default,,0,0,0,,four gigabytes, {\c&H0064D5FF&\fscx108\fscy108}stitched{\r} a
+Dialogue: 0,0:00:47.20,0:00:47.38,Default,,0,0,0,,four gigabytes, stitched {\c&H0064D5FF&\fscx108\fscy108}a{\r}
+Dialogue: 0,0:00:47.40,0:00:47.94,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}nine-second{\r} episode, and
+Dialogue: 0,0:00:47.94,0:00:48.42,Default,,0,0,0,,nine-second {\c&H0064D5FF&\fscx108\fscy108}episode,{\r} and
+Dialogue: 0,0:00:48.42,0:00:48.84,Default,,0,0,0,,nine-second episode, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:00:48.86,0:00:49.08,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}tested{\r} native Hindi Kokoro
+Dialogue: 0,0:00:49.08,0:00:49.50,Default,,0,0,0,,tested {\c&H0064D5FF&\fscx108\fscy108}native{\r} Hindi Kokoro
+Dialogue: 0,0:00:49.50,0:00:49.80,Default,,0,0,0,,tested native {\c&H0064D5FF&\fscx108\fscy108}Hindi{\r} Kokoro
+Dialogue: 0,0:00:49.80,0:00:50.16,Default,,0,0,0,,tested native Hindi {\c&H0064D5FF&\fscx108\fscy108}Kokoro{\r}
+Dialogue: 0,0:00:50.18,0:00:50.64,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}voices.{\r}
+Dialogue: 0,0:00:51.68,0:00:52.27,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}LAB{\r} matching cut color
+Dialogue: 0,0:00:52.27,0:00:52.59,Default,,0,0,0,,LAB {\c&H0064D5FF&\fscx108\fscy108}matching{\r} cut color
+Dialogue: 0,0:00:52.59,0:00:52.95,Default,,0,0,0,,LAB matching {\c&H0064D5FF&\fscx108\fscy108}cut{\r} color
+Dialogue: 0,0:00:52.95,0:00:53.27,Default,,0,0,0,,LAB matching cut {\c&H0064D5FF&\fscx108\fscy108}color{\r}
+Dialogue: 0,0:00:53.29,0:00:53.57,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}shift{\r} from thirty-eight
+Dialogue: 0,0:00:53.57,0:00:53.83,Default,,0,0,0,,shift {\c&H0064D5FF&\fscx108\fscy108}from{\r} thirty-eight
+Dialogue: 0,0:00:53.83,0:00:54.19,Default,,0,0,0,,shift from {\c&H0064D5FF&\fscx108\fscy108}thirty-eight{\r}
+Dialogue: 0,0:00:54.21,0:00:54.59,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}point{\r} six down to
+Dialogue: 0,0:00:54.59,0:00:54.97,Default,,0,0,0,,point {\c&H0064D5FF&\fscx108\fscy108}six{\r} down to
+Dialogue: 0,0:00:54.97,0:00:55.25,Default,,0,0,0,,point six {\c&H0064D5FF&\fscx108\fscy108}down{\r} to
+Dialogue: 0,0:00:55.25,0:00:55.53,Default,,0,0,0,,point six down {\c&H0064D5FF&\fscx108\fscy108}to{\r}
+Dialogue: 0,0:00:55.55,0:00:55.97,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}seven{\r} point two delta-E,
+Dialogue: 0,0:00:55.97,0:00:56.39,Default,,0,0,0,,seven {\c&H0064D5FF&\fscx108\fscy108}point{\r} two delta-E,
+Dialogue: 0,0:00:56.39,0:00:56.81,Default,,0,0,0,,seven point {\c&H0064D5FF&\fscx108\fscy108}two{\r} delta-E,
+Dialogue: 0,0:00:56.81,0:00:57.21,Default,,0,0,0,,seven point two {\c&H0064D5FF&\fscx108\fscy108}delta-E,{\r}
+Dialogue: 0,0:00:57.23,0:00:57.28,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}raised{\r} SSIM from point
+Dialogue: 0,0:00:57.25,0:00:58.13,Default,,0,0,0,,raised {\c&H0064D5FF&\fscx108\fscy108}SSIM{\r} from point
+Dialogue: 0,0:00:58.13,0:00:58.39,Default,,0,0,0,,raised SSIM {\c&H0064D5FF&\fscx108\fscy108}from{\r} point
+Dialogue: 0,0:00:58.39,0:00:58.68,Default,,0,0,0,,raised SSIM from {\c&H0064D5FF&\fscx108\fscy108}point{\r}
+Dialogue: 0,0:00:58.70,0:00:59.01,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}three-four{\r} to point
+Dialogue: 0,0:00:59.01,0:00:59.31,Default,,0,0,0,,three-four {\c&H0064D5FF&\fscx108\fscy108}to{\r} point
+Dialogue: 0,0:00:59.31,0:00:59.68,Default,,0,0,0,,three-four to {\c&H0064D5FF&\fscx108\fscy108}point{\r}
+Dialogue: 0,0:00:59.70,0:01:00.09,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}five-one,{\r} and Hindi voices
+Dialogue: 0,0:01:00.09,0:01:00.51,Default,,0,0,0,,five-one, {\c&H0064D5FF&\fscx108\fscy108}and{\r} Hindi voices
+Dialogue: 0,0:01:00.51,0:01:00.69,Default,,0,0,0,,five-one, and {\c&H0064D5FF&\fscx108\fscy108}Hindi{\r} voices
+Dialogue: 0,0:01:00.69,0:01:01.11,Default,,0,0,0,,five-one, and Hindi {\c&H0064D5FF&\fscx108\fscy108}voices{\r}
+Dialogue: 0,0:01:01.13,0:01:01.45,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}ran{\r} cleanly.
+Dialogue: 0,0:01:01.45,0:01:01.99,Default,,0,0,0,,ran {\c&H0064D5FF&\fscx108\fscy108}cleanly.{\r}
+Dialogue: 0,0:01:02.89,0:01:03.78,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}FastMetal{\r} one-point-three-B
+Dialogue: 0,0:01:03.78,0:01:04.66,Default,,0,0,0,,FastMetal {\c&H0064D5FF&\fscx108\fscy108}one-point-three-B{\r}
+Dialogue: 0,0:01:04.68,0:01:04.92,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}is{\r} thirteen-point-four
+Dialogue: 0,0:01:04.92,0:01:05.56,Default,,0,0,0,,is {\c&H0064D5FF&\fscx108\fscy108}thirteen-point-four{\r}
+Dialogue: 0,0:01:05.58,0:01:06.23,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}gigabytes{\r} and
+Dialogue: 0,0:01:06.23,0:01:06.87,Default,,0,0,0,,gigabytes {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:01:06.89,0:01:07.54,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}text-to-video{\r} only.
+Dialogue: 0,0:01:07.54,0:01:08.22,Default,,0,0,0,,text-to-video {\c&H0064D5FF&\fscx108\fscy108}only.{\r}
+Dialogue: 0,0:01:08.42,0:01:09.16,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Also,{\r} global LAB fixes
+Dialogue: 0,0:01:09.16,0:01:09.21,Default,,0,0,0,,Also, {\c&H0064D5FF&\fscx108\fscy108}global{\r} LAB fixes
+Dialogue: 0,0:01:09.16,0:01:09.50,Default,,0,0,0,,Also, global {\c&H0064D5FF&\fscx108\fscy108}LAB{\r} fixes
+Dialogue: 0,0:01:09.50,0:01:09.82,Default,,0,0,0,,Also, global LAB {\c&H0064D5FF&\fscx108\fscy108}fixes{\r}
+Dialogue: 0,0:01:09.84,0:01:10.64,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}exposure,{\r} but could not
+Dialogue: 0,0:01:10.64,0:01:10.80,Default,,0,0,0,,exposure, {\c&H0064D5FF&\fscx108\fscy108}but{\r} could not
+Dialogue: 0,0:01:10.80,0:01:10.88,Default,,0,0,0,,exposure, but {\c&H0064D5FF&\fscx108\fscy108}could{\r} not
+Dialogue: 0,0:01:10.88,0:01:11.10,Default,,0,0,0,,exposure, but could {\c&H0064D5FF&\fscx108\fscy108}not{\r}
+Dialogue: 0,0:01:11.12,0:01:11.42,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}restore{\r} Kira's red glow
+Dialogue: 0,0:01:11.42,0:01:11.98,Default,,0,0,0,,restore {\c&H0064D5FF&\fscx108\fscy108}Kira's{\r} red glow
+Dialogue: 0,0:01:11.98,0:01:12.22,Default,,0,0,0,,restore Kira's {\c&H0064D5FF&\fscx108\fscy108}red{\r} glow
+Dialogue: 0,0:01:12.22,0:01:12.48,Default,,0,0,0,,restore Kira's red {\c&H0064D5FF&\fscx108\fscy108}glow{\r}
+Dialogue: 0,0:01:12.50,0:01:12.84,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}after{\r} the blue edit
+Dialogue: 0,0:01:12.84,0:01:12.96,Default,,0,0,0,,after {\c&H0064D5FF&\fscx108\fscy108}the{\r} blue edit
+Dialogue: 0,0:01:12.96,0:01:13.14,Default,,0,0,0,,after the {\c&H0064D5FF&\fscx108\fscy108}blue{\r} edit
+Dialogue: 0,0:01:13.14,0:01:13.40,Default,,0,0,0,,after the blue {\c&H0064D5FF&\fscx108\fscy108}edit{\r}
+Dialogue: 0,0:01:13.42,0:01:13.86,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}prompt.{\r}
+Dialogue: 0,0:01:14.80,0:01:15.45,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Always{\r} inspect full
+Dialogue: 0,0:01:15.45,0:01:15.87,Default,,0,0,0,,Always {\c&H0064D5FF&\fscx108\fscy108}inspect{\r} full
+Dialogue: 0,0:01:15.87,0:01:16.23,Default,,0,0,0,,Always inspect {\c&H0064D5FF&\fscx108\fscy108}full{\r}
+Dialogue: 0,0:01:16.25,0:01:16.83,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}repository{\r} weight sizes
+Dialogue: 0,0:01:16.83,0:01:17.27,Default,,0,0,0,,repository {\c&H0064D5FF&\fscx108\fscy108}weight{\r} sizes
+Dialogue: 0,0:01:17.27,0:01:17.67,Default,,0,0,0,,repository weight {\c&H0064D5FF&\fscx108\fscy108}sizes{\r}
+Dialogue: 0,0:01:17.69,0:01:18.13,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}before{\r} downloading, and
+Dialogue: 0,0:01:18.13,0:01:18.61,Default,,0,0,0,,before {\c&H0064D5FF&\fscx108\fscy108}downloading,{\r} and
+Dialogue: 0,0:01:18.61,0:01:19.05,Default,,0,0,0,,before downloading, {\c&H0064D5FF&\fscx108\fscy108}and{\r}
+Dialogue: 0,0:01:19.07,0:01:19.31,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}pair{\r} manual external clip
+Dialogue: 0,0:01:19.31,0:01:19.77,Default,,0,0,0,,pair {\c&H0064D5FF&\fscx108\fscy108}manual{\r} external clip
+Dialogue: 0,0:01:19.77,0:01:20.31,Default,,0,0,0,,pair manual {\c&H0064D5FF&\fscx108\fscy108}external{\r} clip
+Dialogue: 0,0:01:20.31,0:01:20.53,Default,,0,0,0,,pair manual external {\c&H0064D5FF&\fscx108\fscy108}clip{\r}
+Dialogue: 0,0:01:20.55,0:01:20.93,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}imports{\r} with local color,
+Dialogue: 0,0:01:20.93,0:01:21.27,Default,,0,0,0,,imports {\c&H0064D5FF&\fscx108\fscy108}with{\r} local color,
+Dialogue: 0,0:01:21.27,0:01:21.57,Default,,0,0,0,,imports with {\c&H0064D5FF&\fscx108\fscy108}local{\r} color,
+Dialogue: 0,0:01:21.57,0:01:22.25,Default,,0,0,0,,imports with local {\c&H0064D5FF&\fscx108\fscy108}color,{\r}
+Dialogue: 0,0:01:22.27,0:01:22.79,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}framing,{\r} and locked voices
+Dialogue: 0,0:01:22.79,0:01:22.89,Default,,0,0,0,,framing, {\c&H0064D5FF&\fscx108\fscy108}and{\r} locked voices
+Dialogue: 0,0:01:22.89,0:01:23.09,Default,,0,0,0,,framing, and {\c&H0064D5FF&\fscx108\fscy108}locked{\r} voices
+Dialogue: 0,0:01:23.09,0:01:23.49,Default,,0,0,0,,framing, and locked {\c&H0064D5FF&\fscx108\fscy108}voices{\r}
+Dialogue: 0,0:01:23.51,0:01:23.85,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}instead{\r} of chasing OOM
+Dialogue: 0,0:01:23.85,0:01:24.05,Default,,0,0,0,,instead {\c&H0064D5FF&\fscx108\fscy108}of{\r} chasing OOM
+Dialogue: 0,0:01:24.05,0:01:24.47,Default,,0,0,0,,instead of {\c&H0064D5FF&\fscx108\fscy108}chasing{\r} OOM
+Dialogue: 0,0:01:24.47,0:01:24.97,Default,,0,0,0,,instead of chasing {\c&H0064D5FF&\fscx108\fscy108}OOM{\r}
+Dialogue: 0,0:01:24.99,0:01:25.43,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}models.{\r}
+Dialogue: 0,0:01:26.44,0:01:27.42,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}Next,{\r} pending founder
+Dialogue: 0,0:01:27.42,0:01:27.48,Default,,0,0,0,,Next, {\c&H0064D5FF&\fscx108\fscy108}pending{\r} founder
+Dialogue: 0,0:01:27.44,0:01:27.79,Default,,0,0,0,,Next, pending {\c&H0064D5FF&\fscx108\fscy108}founder{\r}
+Dialogue: 0,0:01:27.80,0:01:28.42,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}approval,{\r} we can benchmark
+Dialogue: 0,0:01:28.42,0:01:28.48,Default,,0,0,0,,approval, {\c&H0064D5FF&\fscx108\fscy108}we{\r} can benchmark
+Dialogue: 0,0:01:28.46,0:01:28.64,Default,,0,0,0,,approval, we {\c&H0064D5FF&\fscx108\fscy108}can{\r} benchmark
+Dialogue: 0,0:01:28.64,0:01:29.06,Default,,0,0,0,,approval, we can {\c&H0064D5FF&\fscx108\fscy108}benchmark{\r}
+Dialogue: 0,0:01:29.08,0:01:30.12,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}FastMetal{\r} one-point-three-B
+Dialogue: 0,0:01:30.12,0:01:31.13,Default,,0,0,0,,FastMetal {\c&H0064D5FF&\fscx108\fscy108}one-point-three-B{\r}
+Dialogue: 0,0:01:31.15,0:01:32.18,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}text-to-video,{\r} test real
+Dialogue: 0,0:01:32.18,0:01:32.24,Default,,0,0,0,,text-to-video, {\c&H0064D5FF&\fscx108\fscy108}test{\r} real
+Dialogue: 0,0:01:32.24,0:01:32.52,Default,,0,0,0,,text-to-video, test {\c&H0064D5FF&\fscx108\fscy108}real{\r}
+Dialogue: 0,0:01:32.54,0:01:33.00,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}external{\r} reference clips,
+Dialogue: 0,0:01:33.00,0:01:33.42,Default,,0,0,0,,external {\c&H0064D5FF&\fscx108\fscy108}reference{\r} clips,
+Dialogue: 0,0:01:33.42,0:01:33.68,Default,,0,0,0,,external reference {\c&H0064D5FF&\fscx108\fscy108}clips,{\r}
+Dialogue: 0,0:01:33.70,0:01:33.98,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}and{\r} run human playback
+Dialogue: 0,0:01:33.98,0:01:34.30,Default,,0,0,0,,and {\c&H0064D5FF&\fscx108\fscy108}run{\r} human playback
+Dialogue: 0,0:01:34.30,0:01:34.68,Default,,0,0,0,,and run {\c&H0064D5FF&\fscx108\fscy108}human{\r} playback
+Dialogue: 0,0:01:34.68,0:01:35.04,Default,,0,0,0,,and run human {\c&H0064D5FF&\fscx108\fscy108}playback{\r}
+Dialogue: 0,0:01:35.06,0:01:35.38,Default,,0,0,0,,{\c&H0064D5FF&\fscx108\fscy108}review.{\r}

@@ -1,0 +1,76 @@
+{
+  "scope": "LOCAL_ONLY_EXCLUDED_FROM_RENDER_SANDBOX",
+  "external_gemini_mp4_supplied": false,
+  "gemini_clips_found": [],
+  "metadata": {
+    "file_name": "final.mp4",
+    "file_size_bytes": 19732941,
+    "duration_s": 30.9667,
+    "nb_frames": 929,
+    "width": 1080,
+    "height": 1920,
+    "aspect_ratio": "1080:1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "pix_fmt": "yuv420p",
+    "bitrate_kbps": 5097.9,
+    "has_audio": true,
+    "audio_codec": "aac",
+    "audio_sr": 48000,
+    "audio_channels": 2,
+    "integrated_lufs": -14.3,
+    "true_peak_dbfs": -0.7
+  },
+  "scene_boundaries": {
+    "video": "final.mp4",
+    "fps": 30.0,
+    "total_frames": 929,
+    "duration_s": 30.967,
+    "cut_count": 6,
+    "cuts": [
+      {
+        "frame_idx": 188,
+        "timestamp_s": 6.267,
+        "hist_dist": 0.9158,
+        "luma_delta": 19.41
+      },
+      {
+        "frame_idx": 406,
+        "timestamp_s": 13.533,
+        "hist_dist": 0.9038,
+        "luma_delta": 52.72
+      },
+      {
+        "frame_idx": 468,
+        "timestamp_s": 15.6,
+        "hist_dist": 0.7062,
+        "luma_delta": 5.24
+      },
+      {
+        "frame_idx": 530,
+        "timestamp_s": 17.667,
+        "hist_dist": 0.8623,
+        "luma_delta": 32.36
+      },
+      {
+        "frame_idx": 666,
+        "timestamp_s": 22.2,
+        "hist_dist": 0.911,
+        "luma_delta": 3.14
+      },
+      {
+        "frame_idx": 928,
+        "timestamp_s": 30.933,
+        "hist_dist": 0.5292,
+        "luma_delta": 9.65
+      }
+    ]
+  },
+  "temporal_stability": {
+    "frames_sampled": 180,
+    "mean_motion_mad": 1.553,
+    "mean_luma_flicker": 0.271,
+    "max_luma_flicker": 8.845
+  },
+  "audio_note": "True peak exceeds -1.0 dBTP target; requires normalization pass before episode assembly."
+}

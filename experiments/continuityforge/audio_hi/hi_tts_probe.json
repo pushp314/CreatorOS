@@ -1,0 +1,26 @@
+[
+  {
+    "clip": "kavi_hi_c1",
+    "voice": "hm_omega",
+    "dur_s": 6.925,
+    "rms": 0.0955,
+    "peak": 0.5906,
+    "phonemes": "nəmˈʌsteː mɛ̃ kˈʌʋɪ hũ ˈaːɟ hˌəm dˈoː ˈʌləɡ eːˈaːi ʋˈiːɖɪjˌoː klˈɪp koː ˈeːk sˈaːtʰ ɟˈoːr. ɾˌəheː hɛ̃"
+  },
+  {
+    "clip": "mira_hi_c1",
+    "voice": "hf_alpha",
+    "dur_s": 7.225,
+    "rms": 0.1078,
+    "peak": 0.5167,
+    "phonemes": "ɔːɾ mɛ̃ mˈiːɾaː hũ ɾˈʌŋɡ ɔːɾ ɾˈoːʃnˌi mɪlˈaːneː keː bˈaːd dˈoːnõ ʃˈɔʈ ˈeːk hˈi pʰˈɪlmə ɟˈɛːseː lˈʌɡtˌeː hɛ̃"
+  },
+  {
+    "clip": "kavi_hi_c2",
+    "voice": "hm_omega",
+    "dur_s": 6.1,
+    "rms": 0.0945,
+    "peak": 0.5874,
+    "phonemes": "ˌʌɡəɾ aːʋˈaːz ki pˌəhəcˈaːn lˈɔk hoː, tˈoː hˈʌɾ sˈiːn mẽː ʋˈʌhi kˌɪɾdˈaːɾ bˈoːltˌaː hɛː"
+  }
+]

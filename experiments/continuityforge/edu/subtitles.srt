@@ -1,0 +1,306 @@
+1
+00:00:00,030 --> 00:00:01,920
+We built
+ContinuityForge,
+
+2
+00:00:01,940 --> 00:00:03,120
+a local pipeline that
+
+3
+00:00:03,140 --> 00:00:03,960
+stitches clips from
+
+4
+00:00:03,980 --> 00:00:05,420
+different AI video
+tools
+
+5
+00:00:05,440 --> 00:00:06,440
+into one consistent
+
+6
+00:00:06,460 --> 00:00:07,560
+episode on a
+
+7
+00:00:07,580 --> 00:00:08,700
+sixteen-gigabyte Mac.
+
+8
+00:00:09,690 --> 00:00:11,340
+AI clip makers produce
+
+9
+00:00:11,360 --> 00:00:12,660
+mismatched colors,
+frame
+
+10
+00:00:12,680 --> 00:00:14,260
+rates, aspect ratios,
+and
+
+11
+00:00:14,280 --> 00:00:15,000
+drifting voices.
+
+12
+00:00:15,480 --> 00:00:16,200
+Without a continuity
+
+13
+00:00:16,220 --> 00:00:17,880
+layer, stitched shots
+look
+
+14
+00:00:17,900 --> 00:00:18,160
+broken.
+
+15
+00:00:19,275 --> 00:00:20,565
+We extract the tail
+
+16
+00:00:20,585 --> 00:00:20,965
+frame,
+
+17
+00:00:21,465 --> 00:00:21,925
+generate a locked
+
+18
+00:00:21,945 --> 00:00:23,145
+continuation frame,
+
+19
+00:00:23,445 --> 00:00:24,265
+transfer lighting in
+
+20
+00:00:24,285 --> 00:00:25,345
+perceptual LAB color
+
+21
+00:00:25,365 --> 00:00:26,785
+space, and track
+subjects
+
+22
+00:00:26,805 --> 00:00:28,925
+into nine-by-sixteen.
+
+23
+00:00:29,035 --> 00:00:31,305
+We audited FastMetal,
+LTX
+
+24
+00:00:31,325 --> 00:00:32,985
+two-point-three, and
+Wan
+
+25
+00:00:33,005 --> 00:00:33,845
+two-point-one directly
+
+26
+00:00:33,865 --> 00:00:34,965
+from Hugging Face.
+
+27
+00:00:35,385 --> 00:00:36,665
+We wrote modular
+adapters,
+
+28
+00:00:37,185 --> 00:00:38,005
+LAB matching, damped
+
+29
+00:00:38,025 --> 00:00:39,285
+reframing, and EBU
+
+30
+00:00:39,305 --> 00:00:40,045
+loudness fixes.
+
+31
+00:00:41,195 --> 00:00:42,405
+We passed four unit
+
+32
+00:00:42,425 --> 00:00:43,505
+tests, ran a Flux
+
+33
+00:00:43,525 --> 00:00:44,485
+two Klein Edit
+
+34
+00:00:44,505 --> 00:00:45,885
+continuation under eco
+
+35
+00:00:45,905 --> 00:00:47,385
+four gigabytes,
+stitched a
+
+36
+00:00:47,405 --> 00:00:48,845
+nine-second episode,
+and
+
+37
+00:00:48,865 --> 00:00:50,165
+tested native Hindi
+Kokoro
+
+38
+00:00:50,185 --> 00:00:50,525
+voices.
+
+39
+00:00:51,680 --> 00:00:53,270
+LAB matching cut color
+
+40
+00:00:53,290 --> 00:00:54,190
+shift from thirty-
+eight
+
+41
+00:00:54,210 --> 00:00:55,530
+point six down to
+
+42
+00:00:55,550 --> 00:00:57,210
+seven point two
+delta-E,
+
+43
+00:00:57,230 --> 00:00:58,680
+raised SSIM from point
+
+44
+00:00:58,700 --> 00:00:59,680
+three-four to point
+
+45
+00:00:59,700 --> 00:01:01,110
+five-one, and Hindi
+voices
+
+46
+00:01:01,130 --> 00:01:01,870
+ran cleanly.
+
+47
+00:01:02,890 --> 00:01:04,660
+FastMetal one-point-
+three-B
+
+48
+00:01:04,680 --> 00:01:05,555
+is thirteen-point-four
+
+49
+00:01:05,575 --> 00:01:06,865
+gigabytes and
+
+50
+00:01:06,885 --> 00:01:08,100
+text-to-video only.
+
+51
+00:01:08,420 --> 00:01:09,820
+Also, global LAB fixes
+
+52
+00:01:09,840 --> 00:01:11,100
+exposure, but could
+not
+
+53
+00:01:11,120 --> 00:01:12,480
+restore Kira's red
+glow
+
+54
+00:01:12,500 --> 00:01:13,400
+after the blue edit
+
+55
+00:01:13,420 --> 00:01:13,740
+prompt.
+
+56
+00:01:14,800 --> 00:01:16,230
+Always inspect full
+
+57
+00:01:16,250 --> 00:01:17,670
+repository weight
+sizes
+
+58
+00:01:17,690 --> 00:01:19,050
+before downloading,
+and
+
+59
+00:01:19,070 --> 00:01:20,530
+pair manual external
+clip
+
+60
+00:01:20,550 --> 00:01:22,150
+imports with local
+color,
+
+61
+00:01:22,270 --> 00:01:23,490
+framing, and locked
+voices
+
+62
+00:01:23,510 --> 00:01:24,970
+instead of chasing OOM
+
+63
+00:01:24,990 --> 00:01:25,310
+models.
+
+64
+00:01:26,435 --> 00:01:27,785
+Next, pending founder
+
+65
+00:01:27,805 --> 00:01:29,065
+approval, we can
+benchmark
+
+66
+00:01:29,085 --> 00:01:31,132
+FastMetal one-point-
+three-B
+
+67
+00:01:31,152 --> 00:01:32,525
+text-to-video, test
+real
+
+68
+00:01:32,545 --> 00:01:33,685
+external reference
+clips,
+
+69
+00:01:33,705 --> 00:01:35,045
+and run human playback
+
+70
+00:01:35,065 --> 00:01:35,385
+review.

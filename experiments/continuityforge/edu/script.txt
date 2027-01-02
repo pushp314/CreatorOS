@@ -1,0 +1,17 @@
+[Q1/Q3 · What & Problem] We built ContinuityForge, a local pipeline that stitches clips from different AI video tools into one consistent episode on a sixteen-gigabyte Mac.
+
+[Q2 · Why Necessary] AI clip makers produce mismatched colors, frame rates, aspect ratios, and drifting voices. Without a continuity layer, stitched shots look broken.
+
+[Q4 · How It Works] We extract the tail frame, generate a locked continuation frame, transfer lighting in perceptual LAB color space, and track subjects into nine-by-sixteen.
+
+[Q5 · How Implemented] We audited FastMetal, LTX two-point-three, and Wan two-point-one directly from Hugging Face. We wrote modular adapters, LAB matching, damped reframing, and EBU loudness fixes.
+
+[Q6 · Tests Run] We passed four unit tests, ran a Flux two Klein Edit continuation under eco four gigabytes, stitched a nine-second episode, and tested native Hindi Kokoro voices.
+
+[Q7 · Actual Results] LAB matching cut color shift from thirty-eight point six down to seven point two delta-E, raised SSIM from point three-four to point five-one, and Hindi voices ran cleanly.
+
+[Q8 · What Did Not Work] FastMetal one-point-three-B is thirteen-point-four gigabytes and text-to-video only. Also, global LAB fixes exposure, but could not restore Kira's red glow after the blue edit prompt.
+
+[Q9 · What We Learned] Always inspect full repository weight sizes before downloading, and pair manual external clip imports with local color, framing, and locked voices instead of chasing OOM models.
+
+[Q10 · What Comes Next] Next, pending founder approval, we can benchmark FastMetal one-point-three-B text-to-video, test real external reference clips, and run human playback review.

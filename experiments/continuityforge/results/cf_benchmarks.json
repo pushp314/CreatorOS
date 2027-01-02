@@ -1,0 +1,267 @@
+{
+  "benchmark_id": "CF-BENCH-001",
+  "branch": "exp/continuityforge",
+  "resource_profile": "eco_4gb",
+  "spend_inr": 0,
+  "large_models_downloaded_gb": 0.0,
+  "tiny_hindi_voices_downloaded_mb": 1.05,
+  "total_runtime_s": 17.77,
+  "adapters": [
+    {
+      "adapter_id": "manual_import",
+      "supports_i2v": true,
+      "runs_locally_m4_16gb": true,
+      "requires_download_gb": 0.0,
+      "license": "PROVIDER_TERMS_USER_SUPPLIED",
+      "commercial_safe": false,
+      "status": "MANUAL_IMPORT",
+      "notes": "Drop authorized exported MP4s into inbox; zero API scraping or quota bypass."
+    },
+    {
+      "adapter_id": "flux2_klein_4b_edit",
+      "supports_i2v": false,
+      "runs_locally_m4_16gb": true,
+      "requires_download_gb": 0.0,
+      "license": "Apache-2.0",
+      "commercial_safe": true,
+      "status": "READY",
+      "notes": "Already cached (4.3 GB); txt2img ~3.18 GB MLX, edit ~4.05 GB MLX."
+    },
+    {
+      "adapter_id": "fastmetal_1_3b_qad",
+      "supports_i2v": false,
+      "runs_locally_m4_16gb": true,
+      "requires_download_gb": 13.4,
+      "license": "Apache-2.0",
+      "commercial_safe": true,
+      "status": "HOLD_AWAITING_APPROVAL",
+      "notes": "Exact HF repo size 13.40 GB (DiT 1.51 GB + fp16 UMT5 11.36 GB + VAE 0.51 GB). No native MLX I2V conditioning. Awaiting explicit founder approval before download."
+    },
+    {
+      "adapter_id": "procedural_parallax",
+      "supports_i2v": true,
+      "runs_locally_m4_16gb": true,
+      "requires_download_gb": 0.0,
+      "license": "CreatorOS-MIT",
+      "commercial_safe": true,
+      "status": "READY",
+      "notes": "Smooth camera push/pan + depth-split embers/rain + optional color match; zero morphing."
+    }
+  ],
+  "rs_safe_source": {
+    "name": "STICKMAN-FIGHT-RAW.mp4",
+    "info": {
+      "file_name": "STICKMAN-FIGHT-RAW.mp4",
+      "file_size_bytes": 12429583,
+      "duration_s": 15.0,
+      "nb_frames": 450,
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": "1080:1920",
+      "fps": 30.0,
+      "video_codec": "h264",
+      "pix_fmt": "yuv420p",
+      "bitrate_kbps": 6629.1,
+      "has_audio": true,
+      "audio_codec": "aac",
+      "audio_sr": 48000,
+      "audio_channels": 2,
+      "integrated_lufs": -15.6,
+      "true_peak_dbfs": -1.4
+    },
+    "scene_cuts": 7,
+    "tail_frame": {
+      "frame_idx": 448,
+      "total_frames": 450,
+      "timestamp_s": 14.933,
+      "width": 1080,
+      "height": 1920,
+      "path": "experiments/continuityforge/work/src_tail.png"
+    },
+    "keyframes_count": 4,
+    "char_ref_bbox_px": [
+      0,
+      0,
+      1080,
+      1920
+    ]
+  },
+  "freecanvas_scene_detection": {
+    "name": "The_Last_Bell_FreeCanvas.mp4",
+    "duration_s": 72.0,
+    "cut_count": 10
+  },
+  "flux2_edit_continuation": {
+    "adapter": "flux2_klein_4b_edit",
+    "output_png": "experiments/continuityforge/work/cont_flux2_edit.png",
+    "bytes": 793415,
+    "seed": 901,
+    "reused": true,
+    "elapsed_s": 123.27
+  },
+  "seam_before_lab": {
+    "ssim_first_frame": 0.3396,
+    "psnr_db": 9.58,
+    "hsv_hist_corr": 0.042,
+    "lab_mean_delta_e": 38.62,
+    "luma_delta": 46.52
+  },
+  "seam_after_lab": {
+    "ssim_first_frame": 0.5094,
+    "psnr_db": 19.19,
+    "hsv_hist_corr": 0.3137,
+    "lab_mean_delta_e": 7.17,
+    "luma_delta": 8.63
+  },
+  "temporal_stability_source_tail": {
+    "frames_sampled": 120,
+    "mean_motion_mad": 6.187,
+    "mean_luma_flicker": 2.582,
+    "max_luma_flicker": 123.963
+  },
+  "temporal_stability_continuation": {
+    "frames_sampled": 120,
+    "mean_motion_mad": 1.797,
+    "mean_luma_flicker": 0.043,
+    "max_luma_flicker": 0.193
+  },
+  "stitched_episode": {
+    "path": "experiments/continuityforge/work/cf_stitched_9s.mp4",
+    "info": {
+      "file_name": "cf_stitched_9s.mp4",
+      "file_size_bytes": 6146469,
+      "duration_s": 9.0333,
+      "nb_frames": 270,
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": "1080:1920",
+      "fps": 30.0,
+      "video_codec": "h264",
+      "pix_fmt": "yuv420p",
+      "bitrate_kbps": 5443.4,
+      "has_audio": true,
+      "audio_codec": "aac",
+      "audio_sr": 48000,
+      "audio_channels": 2,
+      "integrated_lufs": -16.2,
+      "true_peak_dbfs": -2.3
+    },
+    "qa_passed": true
+  },
+  "vertical_reframe_test": {
+    "wide_size": [
+      1920,
+      1080
+    ],
+    "crop_box": [
+      1076,
+      0,
+      1684,
+      1080
+    ],
+    "crop_center_x": 1380.0,
+    "subject_x": 1380,
+    "error_px": 0.0
+  },
+  "hindi_voice_continuity": {
+    "cache": {
+      "kavi_en": {
+        "provider": "kokoro",
+        "voice_id": "am_puck",
+        "lang_code": "a",
+        "cached": true,
+        "size_bytes": 523420,
+        "license": "Apache-2.0",
+        "notes": "Default Render Sandbox English presenter (cached)."
+      },
+      "mira_en": {
+        "provider": "kokoro",
+        "voice_id": "af_heart",
+        "lang_code": "a",
+        "cached": true,
+        "size_bytes": 523425,
+        "license": "Apache-2.0",
+        "notes": "Courier partner English voice (cached)."
+      },
+      "kavi_hi": {
+        "provider": "kokoro",
+        "voice_id": "hm_omega",
+        "lang_code": "h",
+        "cached": true,
+        "size_bytes": 523425,
+        "license": "Apache-2.0",
+        "notes": "Native Hindi male voice (~511 KB voice file on HF hexgrad/Kokoro-82M)."
+      },
+      "mira_hi": {
+        "provider": "kokoro",
+        "voice_id": "hf_alpha",
+        "lang_code": "h",
+        "cached": true,
+        "size_bytes": 523425,
+        "license": "Apache-2.0",
+        "notes": "Native Hindi female voice (~511 KB voice file on HF hexgrad/Kokoro-82M)."
+      }
+    },
+    "voice_lock_check": {
+      "ok": true,
+      "unique_characters": 2,
+      "drift_events": []
+    },
+    "spectral_consistency": {
+      "kavi_hi_c1": {
+        "spectral_centroid_hz": 1398.8,
+        "zcr": 0.131
+      },
+      "mira_hi_c1": {
+        "spectral_centroid_hz": 2030.9,
+        "zcr": 0.1267
+      },
+      "kavi_hi_c2": {
+        "spectral_centroid_hz": 1892.2,
+        "zcr": 0.1438
+      }
+    },
+    "master_stats": {
+      "integrated_lufs": -14.7,
+      "true_peak_dbtp": -2.18,
+      "lra": 2.7
+    },
+    "total_dur_s": 20.75
+  },
+  "criteria_a_to_h": {
+    "A_character_consistency": {
+      "status": "MEASURED_PARTIAL_DRIFT",
+      "evidence": "FLUX.2 Klein 4B Edit seed=901 locked silhouette pose, but indigo prompt drifted right fighter's crimson hue to cyan (global LAB fixes exposure, NOT per-character hue!). HSV hist corr 0.042 -> 0.3137."
+    },
+    "B_actual_body_movement": {
+      "status": "PARTIAL_PROCEDURAL_ONLY",
+      "evidence": "Source clip motion MAD=6.187; parallax continuation motion MAD=1.797 (camera push + rain/embers, zero new limb articulation)."
+    },
+    "C_facial_consistency": {
+      "status": "NOT_APPLICABLE_SILHOUETTE_RS",
+      "evidence": "RS-safe benchmark uses stylized stickman silhouettes; real face-identity drift test awaits supplied external Gemini MP4 clips."
+    },
+    "D_clothing_preservation": {
+      "status": "NOT_APPLICABLE_SILHOUETTE_RS",
+      "evidence": "RS-safe benchmark excludes Ash & Thunder IP; clothing preservation test awaits external reference footage."
+    },
+    "E_environmental_continuity": {
+      "status": "MEASURED",
+      "evidence": "LAB delta-E 38.62 -> 7.17, luma delta 46.52 -> 8.63 (strength=0.85 Reinhard LAB)."
+    },
+    "F_supernatural_energy_effects": {
+      "status": "PROCEDURAL_RAIN_EMBERS",
+      "evidence": "260 rain streaks + 18 drifting amber embers composited deterministically in ProceduralParallaxAdapter."
+    },
+    "G_first_frame_continuity": {
+      "status": "MEASURED",
+      "evidence": "SSIM 0.3396 -> 0.5094, PSNR 9.58 -> 19.19 dB."
+    },
+    "H_temporal_stability": {
+      "status": "MEASURED",
+      "evidence": "Mean/max luma flicker: source 2.582/123.963 vs continuation 0.043/0.193."
+    }
+  },
+  "fastmetal_status": "HOLD_AWAITING_FOUNDER_APPROVAL (13.40 GB download; MLX runtime is T2V-only, no native I2V)",
+  "gemini_reference_status": "NOT_SUPPLIED (output/ash-and-thunder-flow/clips/ is empty)"
+}

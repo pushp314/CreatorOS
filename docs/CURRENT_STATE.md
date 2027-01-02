@@ -1,9 +1,9 @@
 # CreatorOS — Current State (`docs/CURRENT_STATE.md`)
 
 **Date:** 2027-01-02  
-**Active Branch:** `exp/stickman-fight` (isolated from `main`; created from `exp/animeforge-genesis @ e5a6fec`)  
+**Active Branch:** `exp/continuityforge` (isolated from `main`; created from `exp/stickman-fight @ 682ee53`)  
 **Stable Branch:** `main` / `origin/main` @ `11226bd6a633e67f19e317520a7b57655b9fb87e` (NOT merged)  
-**Highest Allocated RS ID:** **`RS-0096`** (**`96/96` synced on Drive**; next available: **`RS-0097`**)
+**Highest Allocated RS ID:** **`RS-0098`** (**`98/98` synced on Drive**; next available: **`RS-0099`**)
 
 ---
 
@@ -11,12 +11,12 @@
 
 | Area | Verified State |
 |---|---|
-| **Git history** | `main`: `11226bd` · `exp/motionforge-ii..v` · `exp/voiceforge`: `41f1cf7` · `docs/research-constitution`: `cc7ed98` · `exp/sceneforge`: `43f1a2c` · `exp/freecanvas`: `5824487` · `exp/animeforge-genesis`: `e5a6fec` · `exp/stickman-fight`: HEAD (`RS-0095..RS-0096`) |
-| **Hardware** | Apple M4 (`Mac16,13`), `10` cores (`4P + 6E`), `16 GiB` unified RAM, macOS `27.2.1`, AC power, `183 GiB` free SSD |
+| **Git history** | `main`: `11226bd` · `exp/motionforge-ii..v` · `exp/voiceforge`: `41f1cf7` · `docs/research-constitution`: `cc7ed98` · `exp/sceneforge`: `43f1a2c` · `exp/freecanvas`: `5824487` · `exp/animeforge-genesis`: `e5a6fec` · `exp/stickman-fight`: `682ee53` · `exp/continuityforge`: HEAD (`RS-0097..RS-0098`) |
+| **Hardware** | Apple M4 (`Mac16,13`), `10` cores (`4P + 6E`), `16 GiB` unified RAM, macOS `27.2.1`, AC power, `177 GiB` free SSD |
 | **Python envs** | `.venv-core` (`loguru`, `faster-whisper 1.2.1`, `soundfile`, `PIL`, `numpy`) · `.venv-kokoro` (`kokoro 0.9.4`) · `.venv-qwen-tts` (`qwen_tts 0.1.1`) · `.venv-mflux` (`mlx 0.32.5`, `cv2 5.1.0`, `PIL`, `numpy`, `torch 2.16.0`; NO `loguru`/`soundfile`) |
-| **Cached HF Models** | `flux2-klein-4b-mflux-q4` (Apache-2.0), `flux-1-schnell-mflux-q4` (Apache-2.0), `anima-turbo-mflux-q4` (NC), `Kokoro-82M` (Apache-2.0; `af_heart`, `am_michael`, `am_puck`, `bm_george`), `Qwen3-TTS-12Hz-0.6B-CustomVoice` (Apache-2.0), `Depth-Anything-V2-Small-hf` (Apache-2.0), `faster-whisper-small`/`tiny.en` (MIT), `BiRefNet_lite-ONNX`, `all-MiniLM-L6-v2` |
+| **Cached HF Models** | `flux2-klein-4b-mflux-q4` (Apache-2.0), `flux-1-schnell-mflux-q4` (Apache-2.0), `anima-turbo-mflux-q4` (NC), `Kokoro-82M` (Apache-2.0; `af_heart`, `am_michael`, `am_puck`, `bm_george`, **`hf_alpha` HI, `hm_omega` HI**), `Qwen3-TTS-12Hz-0.6B-CustomVoice` (Apache-2.0), `Depth-Anything-V2-Small-hf` (Apache-2.0), `faster-whisper-small`/`tiny.en` (MIT), `BiRefNet_lite-ONNX`, `all-MiniLM-L6-v2` |
 | **Incomplete cache** | `mlx-community--MuseTalk-1.5-q4` (empty `refs/`), `Systran--faster-whisper-small` (`256 MB` `.incomplete` blob — NOT usable offline) |
-| **Google Drive** | **`96/96` synced** via `rclone:gdrive-personal` (₹0). Main `RS`: `46` meta / `46` vid (`1JZMXiG014uKKsaiHKQ-LHW6g4tZnxbw-`, `1bkPF3rKnOkmptDXOHOZU5frK5gLYqRbl`). `Non_Publishable/`: `50` meta / `51` vid (incl. 1 untouched exact `RS-0067` dup `1LcQCve53jGvKCTjCMwX9EpHbX7GpNv7r`). |
+| **Google Drive** | **`98/98` synced** via `rclone:gdrive-personal` (₹0). Main `RS`: `47` meta / `47` vid (`1JZMXiG014uKKsaiHKQ-LHW6g4tZnxbw-`, `1bkPF3rKnOkmptDXOHOZU5frK5gLYqRbl`). `Non_Publishable/`: `51` meta / `52` vid (incl. 1 untouched exact `RS-0067` dup `1LcQCve53jGvKCTjCMwX9EpHbX7GpNv7r`). |
 | **Disk footprint** | `output/`: `903M` (untouched) · `trainingdata/`: `54M` (untouched) · `assets/`: `21M` · `Render Sandbox/`: `535M` · `experiments/motionforge_v/`: `275M` (videos gitignored) |
 
 ---
@@ -70,6 +70,13 @@
 - **FLUX.2 Stickman Fight (`exp/stickman-fight`, `RS-0095..RS-0096`):**
   - Hybrid local `mflux-community/flux2-klein-4b-mflux-q4` (`arena_bg.png` + `keyframe_clash.png`, `3.18 GB` peak MLX, `1m28s`, Apache-2.0, zero downloads) + procedural 2-bone IK stickman fight (`Kaze vs Kira`, `15.0s`, `17.82s` render, hit-stops, B&W impact frames, smear crescents, dust skids, `-15.6 LUFS` / `-1.4 dBTP`, `11/11` auto QA PASS, **`RS-0095`** `NP`/`HOLD`).
   - Separate 10-question Kavi EDU breakdown (`STICKMAN-FIGHT_edu.mp4`, `92.233s`, `-14.6 LUFS` / `-2.2 dBTP`, `11/11` auto QA PASS, **`RS-0096`** `RS_Main`/`ALLOW_PUBLIC`). Human playback/listening QA pending.
+- **Operation ContinuityForge I (`exp/continuityforge`, `RS-0097..RS-0098`):**
+  - Live HF REST audit (`docs/CONTINUITYFORGE_RESEARCH.md`): `FastMetal-1.3B-QAD` is **`13.40 GB`** (fp16 UMT5 `11.36 GB`) and **T2V-only on MLX** (`HOLD` awaiting founder approval); `FastMetal-5B-QAD` `19.52 GB` (gated); `14B` excluded; `LTX-2.3` `59.69 GB` (`other` license); `Wan2.1 14B` `30–100+ GB` (OOM on 16 GB Air). Zero large downloads executed.
+  - Reusable modules (`experiments/continuityforge/`): `inspector.py`, `frames.py`, `scenes.py`, `adapters.py`, `color_match.py`, `normalize.py`, `voice_continuity.py`, `assembler.py`; unit tests **`4/4` PASS** (`tests/test_continuityforge.py`).
+  - Native Hindi TTS (`Kokoro-82M` `hm_omega`, `hf_alpha`, `1.05 MB` total, `Apache-2.0`): `20.75s` mastered at `-14.7 LUFS` / `-2.18 dBTP`, `0` voice drift across 3 clips (minor `espeak-ng inc/hi` artifact noted).
+  - Benchmark `CF-BENCH-001` (`eco_4gb`, ₹0): `FLUX.2 Edit` continuation `123.27s`; Reinhard LAB reduced seam ΔE **`38.62 → 7.17`** (`-81.4%`), luma Δ **`46.52 → 8.63`**, SSIM **`0.3396 → 0.5094`**, PSNR **`9.58 → 19.19 dB`**, hist corr **`0.042 → 0.3137`**; vertical `16:9 → 9:16` reframe error fixed **`420.0 → 0.0 px`** (`Y >= 65` skin floor + vertical Sobel); stitched `9.03s` episode `QA=True` (`-16.2 LUFS`, `-2.3 dBTP`).
+  - Honest defects: global LAB cannot restore Kira's red hue after cool indigo edit prompt; `extract_character_ref` returned full frame on dark stickman arena; local non-RS `ash-and-thunder-001/final.mp4` `-0.7 dBTP` (hot) and `0` external Gemini `.mp4` clips supplied.
+  - Deliverables (`98/98` `SYNCED`): **`RS-0097`** `CF-RAW.mp4` (`26.5s`, `-15.3 LUFS`, `NP`/`HOLD`) & **`RS-0098`** `CF_edu.mp4` (`96.6s`, `-14.6 LUFS`, `RS_Main`/`ALLOW_PUBLIC`, 10/10 Qs). Human QA pending.
 
 ---
 

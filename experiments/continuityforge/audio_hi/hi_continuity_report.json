@@ -1,0 +1,65 @@
+{
+  "cache": {
+    "kavi_en": {
+      "provider": "kokoro",
+      "voice_id": "am_puck",
+      "lang_code": "a",
+      "cached": true,
+      "size_bytes": 523420,
+      "license": "Apache-2.0",
+      "notes": "Default Render Sandbox English presenter (cached)."
+    },
+    "mira_en": {
+      "provider": "kokoro",
+      "voice_id": "af_heart",
+      "lang_code": "a",
+      "cached": true,
+      "size_bytes": 523425,
+      "license": "Apache-2.0",
+      "notes": "Courier partner English voice (cached)."
+    },
+    "kavi_hi": {
+      "provider": "kokoro",
+      "voice_id": "hm_omega",
+      "lang_code": "h",
+      "cached": true,
+      "size_bytes": 523425,
+      "license": "Apache-2.0",
+      "notes": "Native Hindi male voice (~511 KB voice file on HF hexgrad/Kokoro-82M)."
+    },
+    "mira_hi": {
+      "provider": "kokoro",
+      "voice_id": "hf_alpha",
+      "lang_code": "h",
+      "cached": true,
+      "size_bytes": 523425,
+      "license": "Apache-2.0",
+      "notes": "Native Hindi female voice (~511 KB voice file on HF hexgrad/Kokoro-82M)."
+    }
+  },
+  "voice_lock_check": {
+    "ok": true,
+    "unique_characters": 2,
+    "drift_events": []
+  },
+  "spectral_consistency": {
+    "kavi_hi_c1": {
+      "spectral_centroid_hz": 1398.8,
+      "zcr": 0.131
+    },
+    "mira_hi_c1": {
+      "spectral_centroid_hz": 2030.9,
+      "zcr": 0.1267
+    },
+    "kavi_hi_c2": {
+      "spectral_centroid_hz": 1892.2,
+      "zcr": 0.1438
+    }
+  },
+  "master_stats": {
+    "integrated_lufs": -14.7,
+    "true_peak_dbtp": -2.18,
+    "lra": 2.7
+  },
+  "total_dur_s": 20.75
+}
