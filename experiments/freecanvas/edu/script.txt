@@ -1,0 +1,11 @@
+[HOOK] We built The Last Bell — an original 72-second supernatural anime short created entirely on an Apple M4 laptop with zero paid APIs.
+
+[STYLE] Instead of stiff pasted photos or smeared video AI, we invented Luminous Ukiyo-Noir: crisp angular cel silhouettes, bold ink lines, and dynamic rim lighting.
+
+[ANIM] Every frame computes real two-bone IK limbs, cloth scarf waves, swinging bell physics, frozen rain particles, manga split panels, and two-frame impact flashes.
+
+[AUDIO] Three distinct local voices play Rhea, Dev, and the echoing bell spirit in Hinglish with English subtitles, backed by an original synthesized koto, taiko, and bronze bell score.
+
+[RENDER] Python streamed frames directly into Apple VideoToolbox H.264, mastered through VoiceForge sidechain ducking to broadcast-safe loudness.
+
+[NEXT] Next upgrades include multi-angle character heads, hand-painted matte layers, and fuller native Hindi speech models when approved.

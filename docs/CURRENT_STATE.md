@@ -1,9 +1,9 @@
 # CreatorOS — Current State (`docs/CURRENT_STATE.md`)
 
 **Date:** 2027-01-02  
-**Active Branch:** `exp/sceneforge` (isolated from `main`; created from `docs/research-constitution @ cc7ed98`)  
+**Active Branch:** `exp/freecanvas` (isolated from `main`; created from `exp/sceneforge @ 43f1a2c`)  
 **Stable Branch:** `main` / `origin/main` @ `11226bd6a633e67f19e317520a7b57655b9fb87e` (NOT merged)  
-**Highest Allocated RS ID:** **`RS-0090`** (**`90/90` synced on Drive**; next available: **`RS-0091`**)
+**Highest Allocated RS ID:** **`RS-0092`** (**`92/92` synced on Drive**; next available: **`RS-0093`**)
 
 ---
 
@@ -11,12 +11,12 @@
 
 | Area | Verified State |
 |---|---|
-| **Git history** | `main`: `11226bd` · `exp/motionforge-ii..v` · `exp/voiceforge`: `41f1cf7` · `docs/research-constitution`: `cc7ed98` · `exp/sceneforge`: HEAD (`RS-0089..RS-0090`) |
+| **Git history** | `main`: `11226bd` · `exp/motionforge-ii..v` · `exp/voiceforge`: `41f1cf7` · `docs/research-constitution`: `cc7ed98` · `exp/sceneforge`: `43f1a2c` · `exp/freecanvas`: HEAD (`RS-0091..RS-0092`) |
 | **Hardware** | Apple M4 (`Mac16,13`), `10` cores (`4P + 6E`), `16 GiB` unified RAM, macOS `27.2.1`, AC power, `183 GiB` free SSD |
 | **Python envs** | `.venv-core` (`loguru`, `faster-whisper 1.2.1`, `soundfile`, `PIL`, `numpy`) · `.venv-kokoro` (`kokoro 0.9.4`) · `.venv-qwen-tts` (`qwen_tts 0.1.1`) · `.venv-mflux` (`mlx 0.32.5`, `cv2 5.1.0`, `PIL`, `numpy`, `torch 2.16.0`; NO `loguru`/`soundfile`) |
 | **Cached HF Models** | `flux2-klein-4b-mflux-q4` (Apache-2.0), `flux-1-schnell-mflux-q4` (Apache-2.0), `anima-turbo-mflux-q4` (NC), `Kokoro-82M` (Apache-2.0; `af_heart`, `am_michael`, `am_puck`, `bm_george`), `Qwen3-TTS-12Hz-0.6B-CustomVoice` (Apache-2.0), `Depth-Anything-V2-Small-hf` (Apache-2.0), `faster-whisper-small`/`tiny.en` (MIT), `BiRefNet_lite-ONNX`, `all-MiniLM-L6-v2` |
 | **Incomplete cache** | `mlx-community--MuseTalk-1.5-q4` (empty `refs/`), `Systran--faster-whisper-small` (`256 MB` `.incomplete` blob — NOT usable offline) |
-| **Google Drive** | **`90/90` synced** via `rclone:gdrive-personal` (₹0). Main `RS`: `43` meta / `43` vid (`1JZMXiG014uKKsaiHKQ-LHW6g4tZnxbw-`, `1bkPF3rKnOkmptDXOHOZU5frK5gLYqRbl`). `Non_Publishable/`: `47` meta / `48` vid (incl. 1 untouched exact `RS-0067` dup `1LcQCve53jGvKCTjCMwX9EpHbX7GpNv7r`). |
+| **Google Drive** | **`92/92` synced** via `rclone:gdrive-personal` (₹0). Main `RS`: `44` meta / `44` vid (`1JZMXiG014uKKsaiHKQ-LHW6g4tZnxbw-`, `1bkPF3rKnOkmptDXOHOZU5frK5gLYqRbl`). `Non_Publishable/`: `48` meta / `49` vid (incl. 1 untouched exact `RS-0067` dup `1LcQCve53jGvKCTjCMwX9EpHbX7GpNv7r`). |
 | **Disk footprint** | `output/`: `903M` (untouched) · `trainingdata/`: `54M` (untouched) · `assets/`: `21M` · `Render Sandbox/`: `535M` · `experiments/motionforge_v/`: `275M` (videos gitignored) |
 
 ---
@@ -55,6 +55,12 @@
   - `creatoros/sceneforge/` (6 modules implementing `creatoros.core.SceneForgeHook`): `schema.py`, `lighting.py` (7 presets w/ directional contact shadows), `weather.py` (unified `WindField`, pooled particles, lightning), `library.py` (`rooftop_sunset`, `creatoros_lab`, `city_alley_rain`), `continuity.py` (`0.060 ms`, catches `ground_drift` & `light_flip`), `composer.py` (SHA-256 layer cache).
   - Benchmarks (`results/sf_benchmarks.json`): `creatoros_lab` **`25.4 ms/f` (`39.4 FPS`)**, `rooftop_sunset` **`35.4 ms/f` (`28.3 FPS`, `2.41×`)**, `city_alley_rain` **`49.0 ms/f` (`20.4 FPS`, `3.82×`)**; live demo cache **`2,201/19` hits (`99.14%`)**.
   - Two-Video Deliverables (`RS-0089`/`RS-0090`, both `SYNCED`): `SF-LAB.mp4` (`32.0s`, `-15.1 LUFS` / `-7.3 dBTP`, `11/11` QA PASS) + `SF-LAB_edu.mp4` (`68.53s`, `-14.6 LUFS` / `-2.4 dBTP`, 10/10 Constitution questions, warm `BGRA2RGBA` Kavi badge fixed, `11/11` QA PASS).
+- **Project FreeCanvas (`exp/freecanvas`, `RS-0091..RS-0092`):**
+  - Original vertical supernatural anime short ***THE LAST BELL (Aakhiri Ghanti)*** (`72.00s`, `1080×1920`, `30 FPS`, `51.18 MiB`, `244.35s` render @ `8.84 FPS`, `-14.6 LUFS` / `-2.3 dBTP`, `11/11` auto QA PASS, **`RS-0091`** `Non_Publishable/` `HOLD`).
+  - Custom **Luminous Ukiyo-Noir** 2D cel-shaded procedural engine (`anime_art.py`, `render_film.py`): 10 distinct shots, analytical 2-bone IK, 10-node scarf waves, swinging bronze bell, wagasa umbrella-blade, parabolic gravity leap, `pour`/`freeze`/`arrows` pooled rain, 2-frame B&W/white impact flashes, diagonal manga split-screen, sculpted kintsugi fox-mask, cliffhanger shadow eyes, centered title card, clean `thumbnail.jpg`.
+  - 3-voice Hinglish cast (`kokoro/af_heart` Rhea, `kokoro/bm_george` + cave echo Bell Echo, `qwen3_tts/ryan` warm `instruct` Dev) + original 48 kHz NumPy DSP score/SFX (`sound_design.py`, FM bronze bell, koto, taiko, rain bed) + English `.srt` & burned-in subs.
+  - Separate Kavi-narrated educational breakdown (`FreeCanvas_EDU.mp4`, `59.667s`, `30.87 MiB`, `114.72s` render, `-14.6 LUFS` / `-2.4 dBTP`, `131` DP-aligned words, `11/11` auto QA PASS, **`RS-0092`** `RS_Main` `ALLOW_PUBLIC`).
+  - Editable source archive `experiments/freecanvas/FreeCanvas_Source.zip` (`50,077` B, `15` source/config/report files). Honest caveat: phonetic English-trained TTS for Hinglish (no local Hindi weights cached); human listening/full-motion QA pending.
 
 ---
 

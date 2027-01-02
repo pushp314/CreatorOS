@@ -1,0 +1,185 @@
+1
+00:00:00,030 --> 00:00:01,080
+We built The Last
+
+2
+00:00:01,100 --> 00:00:01,360
+Bell —
+
+3
+00:00:01,380 --> 00:00:03,040
+an original 72-second
+
+4
+00:00:03,060 --> 00:00:04,540
+supernatural anime
+short
+
+5
+00:00:04,560 --> 00:00:06,020
+created entirely on an
+
+6
+00:00:06,040 --> 00:00:07,540
+Apple M4 laptop with
+
+7
+00:00:07,560 --> 00:00:08,740
+zero paid APIs.
+
+8
+00:00:09,950 --> 00:00:11,220
+Instead of stiff
+pasted
+
+9
+00:00:11,240 --> 00:00:12,720
+photos or smeared
+video
+
+10
+00:00:12,740 --> 00:00:14,460
+AI, we invented
+Luminous
+
+11
+00:00:14,480 --> 00:00:15,540
+Ukiyo-Noir:
+
+12
+00:00:15,560 --> 00:00:16,360
+crisp angular cel
+
+13
+00:00:16,380 --> 00:00:17,580
+silhouettes, bold ink
+
+14
+00:00:17,600 --> 00:00:18,880
+lines, and dynamic rim
+
+15
+00:00:18,900 --> 00:00:19,120
+lighting.
+
+16
+00:00:20,320 --> 00:00:21,890
+Every frame computes
+real
+
+17
+00:00:21,910 --> 00:00:23,710
+two-bone IK limbs,
+cloth
+
+18
+00:00:23,730 --> 00:00:24,410
+scarf waves,
+
+19
+00:00:24,970 --> 00:00:25,590
+swinging bell physics,
+
+20
+00:00:25,890 --> 00:00:26,810
+frozen rain particles,
+
+21
+00:00:26,830 --> 00:00:28,310
+manga split panels,
+and
+
+22
+00:00:28,330 --> 00:00:29,590
+two-frame impact
+flashes.
+
+23
+00:00:30,790 --> 00:00:32,020
+Three distinct local
+
+24
+00:00:32,040 --> 00:00:33,540
+voices play Rhea, Dev,
+
+25
+00:00:33,800 --> 00:00:34,540
+and the echoing bell
+
+26
+00:00:34,560 --> 00:00:35,700
+spirit in Hinglish
+with
+
+27
+00:00:35,720 --> 00:00:36,600
+English subtitles,
+
+28
+00:00:37,180 --> 00:00:37,920
+backed by an original
+
+29
+00:00:37,940 --> 00:00:39,620
+synthesized koto,
+taiko,
+
+30
+00:00:39,760 --> 00:00:40,720
+and bronze bell score.
+
+31
+00:00:41,885 --> 00:00:43,455
+Python streamed frames
+
+32
+00:00:43,475 --> 00:00:44,555
+directly into Apple
+
+33
+00:00:44,575 --> 00:00:46,475
+VideoToolbox H.264,
+
+34
+00:00:47,095 --> 00:00:47,575
+mastered through
+
+35
+00:00:47,595 --> 00:00:48,755
+VoiceForge sidechain
+
+36
+00:00:48,775 --> 00:00:50,095
+ducking to broadcast-
+safe
+
+37
+00:00:50,115 --> 00:00:50,575
+loudness.
+
+38
+00:00:51,655 --> 00:00:53,105
+Next upgrades include
+
+39
+00:00:53,125 --> 00:00:54,245
+multi-angle character
+
+40
+00:00:54,265 --> 00:00:55,685
+heads, hand-painted
+matte
+
+41
+00:00:55,705 --> 00:00:56,965
+layers, and fuller
+native
+
+42
+00:00:56,985 --> 00:00:58,185
+Hindi speech models
+when
+
+43
+00:00:58,205 --> 00:00:58,605
+approved.

@@ -1,26 +1,21 @@
 # CreatorOS — Active Research Checkpoint (`docs/ACTIVE_RESEARCH_CHECKPOINT.md`)
 
-**Programme:** Operation SceneForge (**COMPLETE — `RS-0089` & `RS-0090` `SYNCED`; Human QA Pending**)  
-**Branch:** `exp/sceneforge` (base: `docs/research-constitution @ cc7ed98`; `main` untouched @ `11226bd`)  
+**Programme:** Project FreeCanvas (**COMPLETE — `RS-0091` & `RS-0092` `SYNCED`; Human QA Pending**)  
+**Branch:** `exp/freecanvas` (base: `exp/sceneforge @ 43f1a2c`; `main` untouched @ `11226bd`)  
 **Updated:** 2027-01-02  
-**Highest Local RS ID:** **`RS-0090`** (**`90/90` `SYNCED`** via `rclone:gdrive-personal`; next available: **`RS-0091`**)
+**Highest Local RS ID:** **`RS-0092`** (**`92/92` `SYNCED`** via `rclone:gdrive-personal`; next available: **`RS-0093`**)
 
 ## 1. Completed Milestones
-- [x] Research Constitution (`DEC-016`) installed & honored end-to-end across all 10 gates
-- [x] `docs/SCENEFORGE_RESEARCH.md` (8-item learning spec + two-video plan)
-- [x] `creatoros/sceneforge/` (6 modules implementing `SceneForgeHook`) + `tests/test_sceneforge.py` (`5/5` PASS; `26/26` total w/ Core/VF/MF5)
-- [x] CPU benchmarks (`results/sf_benchmarks.json`): `25.4–49.0 ms/f` warm (`1.37–3.82×` speedup), `0.060 ms` continuity check
-- [x] Video A `SF-LAB.mp4` (`32.0s`, `2,201/19` cache hits, `-15.1 LUFS`, `11/11` QA PASS) + Video B `SF-LAB_edu.mp4` (`68.53s`, 10 questions, warm Kavi badge fixed, `-14.6 LUFS`, `11/11` QA PASS)
-- [x] Both sheets visually inspected; `RS-0089` (`Non_Publishable/`, `HOLD`) & `RS-0090` (`RS_Main`, `ALLOW_PUBLIC`) **`SYNCED`** via `rclone:gdrive-personal`
-- [x] `experiments/sceneforge/RESULTS.md`, `CURRENT_STATE.md`, `DECISIONS.md` (`DEC-017`), `EXPERIMENT_REGISTRY.md`, `PROJECT_MEMORY.md` updated
+- [x] Original concept ***THE LAST BELL (Aakhiri Ghanti)*** — 10-shot vertical supernatural mystery short (`1080×1920`, `30 FPS`, `72.00s`)
+- [x] Original 3-voice Hinglish audio + 48 kHz NumPy DSP score/SFX (`build_audio.py`, `sound_design.py`, `-14.75 LUFS` pre-mux / `-14.6 LUFS` final, `-2.3 dBTP`)
+- [x] Luminous Ukiyo-Noir v2 procedural animation engine (`anime_art.py`, `render_film.py`) — visual defect polish pass completed (haori flare, wagasa umbrella-blade, smooth jaw/iris close-ups, kintsugi fox-mask, centered title card, unobstructed `thumbnail.jpg`, exact `ffprobe` duration)
+- [x] Separate Kavi-narrated breakdown (`FreeCanvas_EDU.mp4`, `59.667s`, `131` DP-aligned words, `-14.6 LUFS`, `-2.4 dBTP`, `11/11` QA PASS)
+- [x] All 8 deliverables packaged incl. `FreeCanvas_Source.zip` (`50,077` B), `the_last_bell_en.srt`, `youtube_metadata.md`, `PRODUCTION_REPORT.md`, `RESULTS.md`, `film_qa.json`, `edu_qa.json`
+- [x] Both contact sheets & `thumbnail.jpg` visually inspected; `RS-0091` (`Non_Publishable/`, `HOLD`) & `RS-0092` (`RS_Main`, `ALLOW_PUBLIC`) **`SYNCED`** via `rclone:gdrive-personal`
+- [x] `CURRENT_STATE.md`, `DECISIONS.md` (`DEC-018`), `EXPERIMENT_REGISTRY.md` (`RS-0091..RS-0092`), `PROJECT_MEMORY.md` updated
 
 ## 2. Pending Human Items (Not Blocking Next Stage)
-- Human playback & listening review of `SF-LAB.mp4` and `SF-LAB_edu.mp4` (+ earlier `VF-LAB` / `MF5` items).
+- Human full-motion playback & listening review of `The_Last_Bell_FreeCanvas.mp4` (incl. phonetic Hinglish TTS evaluation) and `FreeCanvas_EDU.mp4`.
+- Optional approval for adding a local open-weight Hindi/Indic TTS model for future Hinglish episodes.
 - Optional manual Drive UI trash of duplicate `RS-0067` (`1LcQCve53jGvKCTjCMwX9EpHbX7GpNv7r`).
-- Next stage (**StoryForge**) NOT started automatically — awaiting founder go-ahead.
-
-## 2. Pending Human Items (Not Blocking Next Stage)
-- Human listening & full playback review of `VF-LAB.mp4`, `VF-LAB_edu.mp4`, `VF-03` A/B WAVs, `VF-05` emotion WAVs, and `VF-09` German WAV.
-- Optional manual Drive UI trash of duplicate `RS-0067` (`1LcQCve53jGvKCTjCMwX9EpHbX7GpNv7r`).
-- Optional approval to complete `faster-whisper-small` cache or add Hindi TTS weights.
-- Next stage (**SceneForge**) NOT started automatically — awaiting founder go-ahead.
+- Next stage (**StoryForge** or **Episode 02**) NOT started automatically — awaiting founder go-ahead.

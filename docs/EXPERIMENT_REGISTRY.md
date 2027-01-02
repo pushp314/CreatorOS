@@ -117,5 +117,7 @@
 | `RS-0088` | `VF-LAB` | edu | RS (`SYNCED`) | `ALLOW_PUBLIC` | 67.0 | *(see JSON)* | *(see JSON)* | `RS-0087` | True |
 | `RS-0089` | `SF-LAB` | raw | NP (`SYNCED`) | `HOLD` | 32.0 | 202.86 | null | null | True |
 | `RS-0090` | `SF-LAB` | edu | RS (`SYNCED`) | `ALLOW_PUBLIC` | 68.5 | 142.68 | null | `RS-0089` | True |
+| `RS-0091` | `FREECANVAS` | raw | NP (`SYNCED`) | `HOLD` | 72.0 | 244.35 | null | null | True |
+| `RS-0092` | `FREECANVAS` | edu | RS (`SYNCED`) | `ALLOW_PUBLIC` | 59.7 | 114.72 | null | `RS-0091` | True |
 
-**Current Totals:** `90` local archived (`RS-0001..RS-0090`, next expected: **`RS-0091`**) · **`90/90` synced on Drive** (`43` main `RS`, `47` `Non_Publishable/` + 1 untouched exact `RS-0067` dup). Transport for `RS-0070..RS-0090`: `rclone:gdrive-personal`.
+**Current Totals:** `92` local archived (`RS-0001..RS-0092`, next expected: **`RS-0093`**) · **`92/92` synced on Drive** (`44` main `RS`, `48` `Non_Publishable/` + 1 untouched exact `RS-0067` dup). Transport for `RS-0070..RS-0092`: `rclone:gdrive-personal`.

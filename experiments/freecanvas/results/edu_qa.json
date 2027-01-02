@@ -1,0 +1,36 @@
+{
+  "video": "experiments/freecanvas/videos/FreeCanvas_EDU.mp4",
+  "sheet": "experiments/freecanvas/results/sheet_edu.jpg",
+  "sha256": "aa7391fd4e4852e9b3d0bf35b075211cb1f9eaa19ccc7e329d82c70376c16b9d",
+  "file_size_bytes": 32365879,
+  "duration_s": 59.665,
+  "render_time_s": 114.719,
+  "qa": {
+    "passed": true,
+    "file_size_mb": 30.87,
+    "format_duration_s": 59.667,
+    "video_duration_s": 59.667,
+    "audio_duration_s": 59.662,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -14.6,
+    "true_peak_dbfs": -2.4,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  }
+}

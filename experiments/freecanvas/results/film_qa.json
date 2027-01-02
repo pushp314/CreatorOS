@@ -1,0 +1,40 @@
+{
+  "title": "THE LAST BELL (Aakhiri Ghanti)",
+  "video": "experiments/freecanvas/videos/The_Last_Bell_FreeCanvas.mp4",
+  "thumbnail": "experiments/freecanvas/results/thumbnail.jpg",
+  "sheet": "experiments/freecanvas/results/sheet_film.jpg",
+  "srt": "experiments/freecanvas/the_last_bell_en.srt",
+  "sha256": "14dd6d5fb34a69af054e2f169dc442426f7f1cd68cc3c2b59e0f0a1c33273f03",
+  "file_size_bytes": 53662743,
+  "duration_s": 72.0,
+  "render_time_s": 244.352,
+  "effective_fps": 8.84,
+  "qa": {
+    "passed": true,
+    "file_size_mb": 51.18,
+    "format_duration_s": 72.0,
+    "video_duration_s": 72.0,
+    "audio_duration_s": 72.0,
+    "resolution": "1080x1920",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pix_fmt": "yuv420p",
+    "integrated_lufs": -14.6,
+    "true_peak_dbfs": -2.3,
+    "black_segments": [],
+    "checks": {
+      "has_video_stream": true,
+      "has_audio_stream": true,
+      "video_codec_h264": true,
+      "audio_codec_aac": true,
+      "pixel_format_yuv420p": true,
+      "resolution_match": true,
+      "fps_match": true,
+      "duration_in_range": true,
+      "av_sync_ok": true,
+      "no_extended_black_frames": true,
+      "no_audio_clipping": true
+    }
+  }
+}
